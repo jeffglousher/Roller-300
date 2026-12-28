@@ -1,0 +1,126 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "25eb0d8e1b9294a2b4908eb8a8f1077dc213d9c5a89300c0849fb56e6acc7379",
+   "bytes": 5284
+  },
+  {
+   "path": "design/modular-fit/candidate.py",
+   "sha256": "b96a40848a5ada8388024d6411437a78e254a1fbf99963c9dc13bdecdf90fa1b",
+   "bytes": 1704
+  },
+  {
+   "path": "design/modular-drive/frame-b/spine.step",
+   "sha256": "71f947c7de6e8fabe8253175d8728b7df0307939a23934a426b9dde60d121403",
+   "bytes": 113483
+  }
+ ],
+ "release": false,
+ "parts": {
+  "spine": {
+   "body": 1,
+   "step": {
+    "path": "design/modular-fit/first/spine.step",
+    "sha256": "741f6d1b29e2b406e8e9683d4672ccc2e99bb7cdbfc9feac76aa863942227600",
+    "bytes": 112955
+   },
+   "stl": {
+    "path": "design/modular-fit/first/spine.stl",
+    "sha256": "3e4bceb588fea9eacc0f9fc46b13df95c92d403cc3ee6bc2963910c4621ab306",
+    "bytes": 139884
+   },
+   "mesh": {
+    "triangle_count": 2796,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -32.0,
+     -105.0,
+     54.0
+    ],
+    "bbox_max_mm": [
+     32.0,
+     105.0,
+     69.0
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 138398.374965941,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "assembly Z down"
+  },
+  "receiver": {
+   "body": 8,
+   "step": {
+    "path": "design/modular-fit/first/receiver.step",
+    "sha256": "6a6e2c57dc41dee76721d3f316389f2ccc9f05f8d56fbc7f5454cdd9b742da2f",
+    "bytes": 226007
+   },
+   "stl": {
+    "path": "design/modular-fit/first/receiver.stl",
+    "sha256": "479bbfcbc1cff01e1ca3063bd41c37934ecb9352584e885c03ccbeb6493ce832",
+    "bytes": 112584
+   },
+   "mesh": {
+    "triangle_count": 2250,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -20.5,
+     56.29999923706055,
+     102.5
+    ],
+    "bbox_max_mm": [
+     20.5,
+     89.0,
+     143.5
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 32111.18586536707,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  },
+  "axle": {
+   "body": 30,
+   "step": {
+    "path": "design/modular-fit/first/axle.step",
+    "sha256": "4acd1b1a447a51031a6757b8a48f82ff8b17b103574170fa27eb8c64365227c5",
+    "bytes": 60845
+   }
+  }
+ },
+ "model": {
+  "path": "design/modular-fit/first/first.limo",
+  "sha256": "e3dbc20dae7f9df638719fabae7559949f651ea6de6227d5b33cdec7b378025e",
+  "bytes": 41281
+ },
+ "features": 161,
+ "views": [
+  "first"
+ ]
+}
