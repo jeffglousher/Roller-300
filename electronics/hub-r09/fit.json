@@ -1,0 +1,185 @@
+{
+  "release": false,
+  "order": [
+    {
+      "step": [
+        "Data boot",
+        "Pi",
+        "Pi header",
+        "Pi packages",
+        "Power boot"
+      ],
+      "against": 76,
+      "hits": []
+    },
+    {
+      "step": [
+        "GH cable",
+        "OTG end",
+        "QT cable"
+      ],
+      "against": 81,
+      "hits": []
+    },
+    {
+      "step": [
+        "Rear bridge"
+      ],
+      "against": 84,
+      "hits": []
+    },
+    {
+      "step": [
+        "Isolator 34.75 -15.25",
+        "Isolator 34.75 15.25",
+        "Isolator 65.25 -15.25",
+        "Isolator 65.25 15.25"
+      ],
+      "against": 85,
+      "hits": []
+    },
+    {
+      "step": [
+        "Flight lower parts",
+        "Flight processor",
+        "Original",
+        "Power GH6",
+        "Serial 2",
+        "Servo leads"
+      ],
+      "against": 89,
+      "hits": []
+    },
+    {
+      "step": [
+        "Flight lower parts",
+        "Flight processor",
+        "Power GH6",
+        "Pro",
+        "Serial 2",
+        "Servo leads"
+      ],
+      "against": 89,
+      "hits": []
+    }
+  ],
+  "bridge_first_conflicts": [
+    [
+      "Data boot",
+      "Rear bridge"
+    ],
+    [
+      "Power boot",
+      "Rear bridge"
+    ]
+  ],
+  "plug_gaps_mm": {
+    "Power boot / OTG end": 1.6,
+    "Pi / OTG end": 1.4,
+    "GH cable / Pi": 1.7,
+    "QT cable / Servo leads": 6.9,
+    "Boot top / bridge underside": 1.0
+  },
+  "pockets": {
+    "left.M4.0": {
+      "center": [
+        14.95,
+        19
+      ],
+      "before_mm": 0.2,
+      "after_mm": 2.0
+    },
+    "left.M4.1": {
+      "center": [
+        -14.95,
+        19
+      ],
+      "before_mm": 0.2,
+      "after_mm": 2.0
+    },
+    "right.M4.0": {
+      "center": [
+        -14.95,
+        -19
+      ],
+      "before_mm": 0.2,
+      "after_mm": 2.0
+    },
+    "right.M4.1": {
+      "center": [
+        14.95,
+        -19
+      ],
+      "before_mm": 0.2,
+      "after_mm": 2.0
+    }
+  },
+  "wheel_mesh": {
+    "path": "design/modular-preload/wheel-d/wheel.stl",
+    "sha256": "66947f706da87f2d6b0fd92ffa5f68210803ec99c96febccab71f4a650b3b763",
+    "bytes": 829484
+  },
+  "triangles_per_wheel": 16588,
+  "hub": {
+    "path": "electronics/hub-r09/installed/Dock.limo",
+    "sha256": "512244621d0fcad2d7346f916a7aacf6972b37ba19a594862765f2466616706c",
+    "bytes": 150162
+  },
+  "chassis": {
+    "path": "design/roller-coupon/M5/Roller-300-M5.limo",
+    "sha256": "959fb154780b052422628d681b116d3b33bd9d2eedfd785739abf6fd5f4e4840",
+    "bytes": 2357272
+  },
+  "frame_mesh": {
+    "path": "design/roller-coupon/integral/frame.stl",
+    "sha256": "563c195bd2c882038667df91f22e7b1a31b08408999f4bc93d80e085a1f4a2f0",
+    "bytes": 274684
+  },
+  "chassis_bodies": 57,
+  "shift_mm": [
+    -33,
+    0,
+    0
+  ],
+  "hub_bodies": 144,
+  "pairs": 354,
+  "nearby": [
+    [
+      2.0,
+      "Sole",
+      "left.M4.0"
+    ],
+    [
+      2.0,
+      "Sole",
+      "left.M4.1"
+    ],
+    [
+      2.0,
+      "Sole",
+      "right.M4.0"
+    ],
+    [
+      2.0,
+      "Sole",
+      "right.M4.1"
+    ]
+  ],
+  "silhouette_margin_mm": 1.529,
+  "floor_candidates": [
+    "left.wheel",
+    "left.M4.0",
+    "right.wheel",
+    "right.M4.1",
+    "singles.frame"
+  ],
+  "frame_triangles": 5492,
+  "last_possible_shadow_x": 19.7,
+  "rods": {
+    "28,-22": [],
+    "28,22": [],
+    "48,-22": [],
+    "48,22": []
+  },
+  "scope": "Static chassis screen. Vertical sweeps cover the named rigid core groups only. The camera is at X37. Rod check uses vertical 6.4 mm square columns, without photometry."
+}

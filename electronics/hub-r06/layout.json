@@ -1,0 +1,702 @@
+{
+ "sources": [
+  {
+   "path": "parameters.json",
+   "sha256": "010f77a5e4d98e68fdca154e20a9feb1054ddb6e75fdeff2786a7eca85d15c80",
+   "bytes": 63403
+  },
+  {
+   "path": "Roller-300.nbcad",
+   "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+   "bytes": 5887308
+  },
+  {
+   "path": "design/modular-drive/M2/assembly.json",
+   "sha256": "6b73c7196848cad69bc11065430a09126c430ebe56be963e53d86c888800a322",
+   "bytes": 29099
+  },
+  {
+   "path": "electronics/hub-r06/Hub.kicad_pcb",
+   "sha256": "ff7755213faaf9c8a52727df038c832e1cf0177b150047e1536f6af1ae3d9289",
+   "bytes": 411569
+  },
+  {
+   "path": "electronics/hub-r06/Hub.step",
+   "sha256": "15d2c499e4c7a7be698c11e621eab0851ae961587b1241f51e7742470b0270cb",
+   "bytes": 3965632
+  },
+  {
+   "path": "electronics/hub-r06/assembly_study.py",
+   "sha256": "8958db5dd1c31ad38d7e7933ef7d17e6e13acbdad11d43d902f34f6b778edb67",
+   "bytes": 6995
+  },
+  {
+   "path": "electronics/pi-sensing-r05/fit.json",
+   "sha256": "47b43e4e87b50f827922a47ec507f077af5924b97bb0dc810f189572cc5b5c42",
+   "bytes": 25711
+  },
+  {
+   "path": "design/interior-refit-2026-10-10/equipment-interface-research.json",
+   "sha256": "6e9f155aae1dac27614d6b229fee68aacaf3057071a438dbc84cc9611a0ae3df",
+   "bytes": 69441
+  },
+  {
+   "path": "first-prints/interior-fit-gate-2026-10-12/native-source/S29-body-505.step",
+   "sha256": "9f50dc7b07e33ae6038db0fd5aa0e286c67029996d0dd76688ee67835c1d4c82",
+   "bytes": 2402094
+  },
+  {
+   "path": "design/interior-refit-2026-10-10/native/single-hood.step",
+   "sha256": "42d7c8925d93aa3e50e03224736f6b1b8711255802681b078f4b11b6e6b7c193",
+   "bytes": 1336273
+  }
+ ],
+ "application": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+ "holds": [
+  "mechanical concept only",
+  "no print, PCB fab or energized release"
+ ],
+ "M2": {
+  "path": "design/modular-drive/M2/Roller-300-M2.limo",
+  "sha256": "9522eb9df617a3ae1ac51e500b325ddd0997c2fe366a87789cd82e39cdd99c01",
+  "bytes": 2469370
+ },
+ "ids": {
+  "P08": 1,
+  "Pi": 2,
+  "PiComponents": 3,
+  "GPIO": 4,
+  "Pixracer": 5,
+  "FCstack": 6,
+  "FCarrow": 7,
+  "DataPlug": 8,
+  "PowerPlug": 9,
+  "TowerL": 10,
+  "SeatL": 11,
+  "ForkL": 12,
+  "ShoeL": 17,
+  "MarkerL": 22,
+  "FloorLEDL": 23,
+  "TowerR": 24,
+  "SeatR": 25,
+  "ForkR": 26,
+  "ShoeR": 31,
+  "MarkerR": 36,
+  "FloorLEDR": 37,
+  "TOPDON": 38,
+  "ThermalBezel": 39,
+  "ThermalGlass": 40,
+  "ThermalPlug": 41,
+  "DepthMount": 42,
+  "DepthBoard": 43,
+  "DepthLens": 44,
+  "DepthAperture": 45,
+  "CameraBridge": 46,
+  "CameraPCB": 47,
+  "CameraFFC": 48,
+  "CameraModule": 49,
+  "CameraLens": 50,
+  "PCB": 51,
+  "gh": 52,
+  "sh_a": 53
+ },
+ "model": {
+  "path": "electronics/hub-r06/R06.limo",
+  "sha256": "a59fbab8afc003f4d3f154933de423c477e9c1d010b8614d90557744f4729173",
+  "bytes": 1440229
+ },
+ "poses": {
+  "1": {
+   "bbox_max": [
+    24.100000381469727,
+    80.0,
+    158.5
+   ],
+   "bbox_min": [
+    -52.0,
+    -80.0,
+    150.0
+   ],
+   "id": 1,
+   "name": "Body1",
+   "triangle_count": 6760,
+   "vertex_count": 20280
+  },
+  "2": {
+   "bbox_max": [
+    23.0,
+    8.0,
+    160.10000610351562
+   ],
+   "bbox_min": [
+    -7.0,
+    -57.0,
+    158.5
+   ],
+   "id": 2,
+   "name": "Body2",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "3": {
+   "bbox_max": [
+    22.0,
+    6.0,
+    163.6999969482422
+   ],
+   "bbox_min": [
+    1.0,
+    -55.0,
+    160.10000610351562
+   ],
+   "id": 3,
+   "name": "Body3",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "4": {
+   "bbox_max": [
+    -1.0,
+    1.0,
+    162.60000610351562
+   ],
+   "bbox_min": [
+    -6.0,
+    -50.0,
+    160.10000610351562
+   ],
+   "id": 4,
+   "name": "Body4",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "5": {
+   "bbox_max": [
+    22.0,
+    55.0,
+    159.60000610351562
+   ],
+   "bbox_min": [
+    -14.0,
+    19.0,
+    158.0
+   ],
+   "id": 5,
+   "name": "Body5",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "6": {
+   "bbox_max": [
+    21.0,
+    54.0,
+    183.0
+   ],
+   "bbox_min": [
+    -13.0,
+    20.0,
+    159.60000610351562
+   ],
+   "id": 6,
+   "name": "Body6",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "7": {
+   "bbox_max": [
+    14.0,
+    39.0,
+    183.60000610351562
+   ],
+   "bbox_min": [
+    0.0,
+    35.0,
+    183.0
+   ],
+   "id": 7,
+   "name": "Body7",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "8": {
+   "bbox_max": [
+    49.0,
+    -10.600000381469727,
+    162.0
+   ],
+   "bbox_min": [
+    23.0,
+    -20.600000381469727,
+    155.0
+   ],
+   "id": 8,
+   "name": "Body8",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "9": {
+   "bbox_max": [
+    49.0,
+    1.0,
+    162.0
+   ],
+   "bbox_min": [
+    23.0,
+    -7.0,
+    155.0
+   ],
+   "id": 9,
+   "name": "Body9",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "10": {
+   "bbox_max": [
+    32.0,
+    33.0,
+    158.0
+   ],
+   "bbox_min": [
+    25.0,
+    25.0,
+    69.0
+   ],
+   "id": 10,
+   "name": "Body10",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "11": {
+   "bbox_max": [
+    47.0,
+    33.0,
+    164.0
+   ],
+   "bbox_min": [
+    25.0,
+    25.0,
+    158.0
+   ],
+   "id": 11,
+   "name": "Body11",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "12": {
+   "bbox_max": [
+    79.0,
+    33.0,
+    171.25
+   ],
+   "bbox_min": [
+    38.0,
+    25.0,
+    129.5
+   ],
+   "id": 12,
+   "name": "Body12",
+   "triangle_count": 332,
+   "vertex_count": 996
+  },
+  "17": {
+   "bbox_max": [
+    77.0,
+    33.0,
+    198.0
+   ],
+   "bbox_min": [
+    39.0,
+    25.0,
+    172.85000610351562
+   ],
+   "id": 17,
+   "name": "Body17",
+   "triangle_count": 340,
+   "vertex_count": 1020
+  },
+  "22": {
+   "bbox_max": [
+    80.0,
+    38.0,
+    175.0500030517578
+   ],
+   "bbox_min": [
+    76.0,
+    34.0,
+    172.85000610351562
+   ],
+   "id": 22,
+   "name": "Body22",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "23": {
+   "bbox_max": [
+    69.0,
+    38.0,
+    171.25
+   ],
+   "bbox_min": [
+    65.0,
+    34.0,
+    169.25
+   ],
+   "id": 23,
+   "name": "Body23",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "24": {
+   "bbox_max": [
+    32.0,
+    -25.0,
+    158.0
+   ],
+   "bbox_min": [
+    25.0,
+    -33.0,
+    69.0
+   ],
+   "id": 24,
+   "name": "Body24",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "25": {
+   "bbox_max": [
+    47.0,
+    -25.0,
+    164.0
+   ],
+   "bbox_min": [
+    25.0,
+    -33.0,
+    158.0
+   ],
+   "id": 25,
+   "name": "Body25",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "26": {
+   "bbox_max": [
+    79.0,
+    -25.0,
+    171.25
+   ],
+   "bbox_min": [
+    38.0,
+    -33.0,
+    129.5
+   ],
+   "id": 26,
+   "name": "Body26",
+   "triangle_count": 332,
+   "vertex_count": 996
+  },
+  "31": {
+   "bbox_max": [
+    77.0,
+    -25.0,
+    198.0
+   ],
+   "bbox_min": [
+    39.0,
+    -33.0,
+    172.85000610351562
+   ],
+   "id": 31,
+   "name": "Body31",
+   "triangle_count": 340,
+   "vertex_count": 1020
+  },
+  "36": {
+   "bbox_max": [
+    80.0,
+    -34.0,
+    175.0500030517578
+   ],
+   "bbox_min": [
+    76.0,
+    -38.0,
+    172.85000610351562
+   ],
+   "id": 36,
+   "name": "Body36",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "37": {
+   "bbox_max": [
+    69.0,
+    -34.0,
+    171.25
+   ],
+   "bbox_min": [
+    65.0,
+    -38.0,
+    169.25
+   ],
+   "id": 37,
+   "name": "Body37",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "38": {
+   "bbox_max": [
+    69.0,
+    35.5,
+    216.0
+   ],
+   "bbox_min": [
+    55.0,
+    -35.5,
+    174.0
+   ],
+   "id": 38,
+   "name": "Body38",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "39": {
+   "bbox_max": [
+    71.0,
+    10.5,
+    205.5
+   ],
+   "bbox_min": [
+    69.0,
+    -10.5,
+    184.5
+   ],
+   "id": 39,
+   "name": "Body39",
+   "triangle_count": 140,
+   "vertex_count": 420
+  },
+  "40": {
+   "bbox_max": [
+    72.0,
+    7.5,
+    202.5
+   ],
+   "bbox_min": [
+    71.0,
+    -7.5,
+    187.5
+   ],
+   "id": 40,
+   "name": "Body40",
+   "triangle_count": 140,
+   "vertex_count": 420
+  },
+  "41": {
+   "bbox_max": [
+    69.0,
+    7.5,
+    174.0
+   ],
+   "bbox_min": [
+    55.0,
+    -7.5,
+    138.0
+   ],
+   "id": 41,
+   "name": "Body41",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "42": {
+   "bbox_max": [
+    78.0,
+    33.0,
+    164.0
+   ],
+   "bbox_min": [
+    74.0,
+    -33.0,
+    154.0
+   ],
+   "id": 42,
+   "name": "Body42",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "43": {
+   "bbox_max": [
+    79.5999984741211,
+    12.699999809265137,
+    157.77999877929688
+   ],
+   "bbox_min": [
+    78.0,
+    -12.699999809265137,
+    140.0
+   ],
+   "id": 43,
+   "name": "Body43",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "44": {
+   "bbox_max": [
+    82.0,
+    3.5,
+    152.7949981689453
+   ],
+   "bbox_min": [
+    79.5999984741211,
+    -3.5,
+    148.7949981689453
+   ],
+   "id": 44,
+   "name": "Body44",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "45": {
+   "bbox_max": [
+    82.5,
+    2.5,
+    152.2949981689453
+   ],
+   "bbox_min": [
+    82.0,
+    -2.5,
+    149.2949981689453
+   ],
+   "id": 45,
+   "name": "Body45",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "46": {
+   "bbox_max": [
+    72.0,
+    25.0,
+    134.5
+   ],
+   "bbox_min": [
+    60.0,
+    -25.0,
+    129.5
+   ],
+   "id": 46,
+   "name": "Body46",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "47": {
+   "bbox_max": [
+    75.46199798583984,
+    12.5,
+    129.5
+   ],
+   "bbox_min": [
+    51.599998474121094,
+    -12.5,
+    128.3800048828125
+   ],
+   "id": 47,
+   "name": "Body47",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "48": {
+   "bbox_max": [
+    57.310001373291016,
+    9.0,
+    132.25
+   ],
+   "bbox_min": [
+    51.599998474121094,
+    -9.0,
+    129.5
+   ],
+   "id": 48,
+   "name": "Body48",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "49": {
+   "bbox_max": [
+    71.4000015258789,
+    5.400000095367432,
+    128.3800048828125
+   ],
+   "bbox_min": [
+    60.599998474121094,
+    -5.400000095367432,
+    120.0
+   ],
+   "id": 49,
+   "name": "Body49",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "50": {
+   "bbox_max": [
+    70.0,
+    4.0,
+    120.0
+   ],
+   "bbox_min": [
+    62.0,
+    -4.0,
+    118.0
+   ],
+   "id": 50,
+   "name": "Body50",
+   "triangle_count": 140,
+   "vertex_count": 420
+  },
+  "51": {
+   "bbox_max": [
+    80.0,
+    41.0,
+    177.1649932861328
+   ],
+   "bbox_min": [
+    -7.0,
+    -57.0,
+    162.6649932861328
+   ],
+   "id": 51,
+   "name": "Body51",
+   "triangle_count": 20606,
+   "vertex_count": 61818
+  },
+  "52": {
+   "bbox_max": [
+    11.0,
+    3.640000104904175,
+    190.85000610351562
+   ],
+   "bbox_min": [
+    1.0,
+    -11.359999656677246,
+    172.85000610351562
+   ],
+   "id": 52,
+   "name": "Body52",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "53": {
+   "bbox_max": [
+    8.899999618530273,
+    -37.869998931884766,
+    190.85000610351562
+   ],
+   "bbox_min": [
+    -0.10000000149011612,
+    -47.869998931884766,
+    172.85000610351562
+   ],
+   "id": 53,
+   "name": "Body53",
+   "triangle_count": 12,
+   "vertex_count": 36
+  }
+ }
+}

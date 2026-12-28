@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller 300 · R09 integration</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,CanvasText);font:14px/1.45 var(--font-sans,system-ui);font-variant-numeric:tabular-nums}main{max-width:884px;margin:auto;--line:var(--border,#8896a766);--ink:var(--muted-foreground,#8a949b);--accent:var(--chart-2,#169684)}
+button{appearance:none;background:none;font:inherit;color:inherit;cursor:pointer;border-radius:var(--radius,8px);border:1px solid var(--line);font-size:12px;padding:6px 10px}button[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 13%,transparent)}nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}figure,p,h3{margin:0}h3{font-size:15px;font-weight:600}figcaption,small{font-size:12px;color:var(--ink)}figcaption{margin-top:5px}b{font-weight:600}
+.columns{display:grid;grid-template-columns:1fr 1.08fr;gap:13px;align-items:start}.image{position:relative;overflow:hidden;border-radius:var(--radius,9px);aspect-ratio:1140/1280;background:#24292f}.image img,.image svg{position:absolute;width:100%;display:block;top:0;left:0}svg{pointer-events:none}svg rect,svg path{fill:none;stroke:currentColor;stroke-width:5;stroke-linejoin:round}svg text{font:700 36px var(--font-sans,system-ui);fill:white;paint-order:stroke;stroke:#152325;stroke-width:10;stroke-linejoin:round}.cad{aspect-ratio:1.58;margin-bottom:7px}.cad img{width:222%;left:-80%;top:-65%}.cad span{position:absolute;top:8px;left:11px;color:#f2f3f6;font-size:10px;letter-spacing:1px;font-weight:600}.side p{font-size:13px;margin-bottom:6px}
+[hidden]{display:none!important}
+.strip{display:flex;gap:7px;align-items:baseline;flex-wrap:wrap;justify-content:space-between;padding-top:12px;margin-top:13px;border-top:1px solid var(--line)}
+.cost{display:grid;grid-template-columns:165px 1fr 54px 54px;gap:9px 13px;align-items:center;text-align:right;font-size:13px;margin:9px 0}
+.cost>*:nth-child(4n+1){text-align:left}.bar{background:var(--accent);height:12px;border-radius:3px}.note{display:block;margin-top:7px}
+@media(max-width:580px){.columns{grid-template-columns:1fr}.cost{grid-template-columns:122px 1fr 40px 40px;gap:7px;font-size:12px}button{padding:5px 8px}}
+</style></head>
+<body><main>
+<nav><button aria-pressed="true">Top placement</button><button aria-pressed="false">Underside</button><button aria-pressed="false">Cable clearance</button><button aria-pressed="false">Full assembly</button></nav>
+<div class="columns">
+<figure><div class="image" id="board"><img src="top.png" alt="KiCad top view"><img src="bottom.png" alt="KiCad underside view" hidden>
+<svg viewBox="0 0 1140 1280">
+<g color="#ffd075"><rect x="268" y="142" width="605" height="88" rx="15"/><path d="M565 230v20l90 120"/><text x="622" y="412">J1 · Pi</text></g>
+<g color="#7debfa"><rect x="945" y="283" width="75" height="121" rx="9"/><rect x="945" y="579" width="75" height="92" rx="9"/><path d="M945 336h-60 M945 637h-40l-58 76"/><text x="726" y="348">J4 · FC</text><text x="675" y="749">J2 · ToF</text></g>
+<g color="#ffb791"><rect x="141" y="505" width="122" height="85" rx="12"/><text x="288" y="562">J8 · USB</text></g>
+</svg></div><figcaption id="caption">KiCad R09 · Forward is down. J8 is shown as pads. All six white LEDs mount on this face.</figcaption></figure>
+<div class="side"><div class="image cad"><img src="installed/wiring.png" alt="Inverted Pi in the open module"><img src="installed/exploded.png" hidden alt="Separated Pi and carrier"><img src="installed/bridge.png" hidden alt="Side view of the stacked controller and Pi"><img src="installed/assembled.png" hidden alt="Complete module with cover removed"><span id="tag">PI &amp; SOCKET</span></div>
+<h3 id="title">One placement side, four copper layers</h3>
+<p id="body">The Pi faces down into the 40-pin socket. Both harness plugs move to the right edge. A raised Pixracer clears the Pi leads.</p>
+<small id="note">51 surface-mount parts and one top-inserted socket. The assembler solders all 47 through-hole joints.</small>
+</div></div>
+<div class="strip"><h3>Factory-assembled carriers</h3><small>Estimated batch totals in USD · freight included</small></div>
+<div class="cost"><small>Build scope</small><small>Cost for two</small><small>2 pcs</small><small>5 pcs</small>
+<span>R08 both faces</span><div class="bar" style="width:100%;background:var(--muted-foreground,#89919a)"></div><b>$231</b><span>$324</span>
+<span>R09 standard</span><div class="bar" style="width:86.27%;background:var(--chart-1,#5688b8)"></div><b>$200</b><span>$292</span>
+<span>R09 economic</span><div class="bar" style="width:82.55%"></div><b>$191</b><span>$284</span>
+<span>With five alternates</span><div class="bar" style="width:75.91%;opacity:.78"></div><b>$176</b><span>$268</span></div>
+<small class="note">Board prices include all soldering, even J1 and both USB shields. Print the housing and mounts at home, then plug in the Pi, Pixracer and sensors. The lowest estimate needs five approved substitutions. Verify stock, process eligibility and tax.</small>
+</main><script>
+let $=x=>document.querySelector(x), b=[...document.querySelectorAll('button')], items=[...document.querySelectorAll('.cad img')], t=['#tag','#title','#body','#note','#caption'];
+const copy=[t.map(x=>$(x).textContent),['PI SEPARATED','No underside parts or stencil','The Pi header joints are visible along the rear edge. The four openings admit light from the upper face to the tracking camera below.','The offset Pi view shows the connector arrangement. The bridge is shown for reference. The Pi and its leads go in first.','KiCad · 103 through vias. The copper on the back carries signals and power.'],
+['BRIDGE SECTION','Seat the Pi and cables first','The printed bridge crosses over both USB leads. Fitting it first blocks the Pi assembly. The upright USB jumper now clears the power plug by 1.6 mm.','The limiting vertical gap is 1 mm below the bridge. Check the actual boots, cable bends and flush fasteners.','KiCad · J8 moved 3.1 mm outward and 3.6 mm rearward.'],
+['COVER REMOVED','One module for either controller','The thermal cradle, light guides and main vehicle holes stay in place. Original and Pro use the same carrier with separate mounting checks.','Limo CAD uses component and plug envelopes. Nominal fit still needs physical verification.','KiCad · J1 pin 1 is on the right. The short edge with the SD card faces right.']];
+let css=[[222,-80,-65],[206,-72,-61],[251,-96,-82],[190,-68,-60]];
+b.forEach((z,i)=>z.onclick=()=>{b.forEach((q,j)=>q.setAttribute('aria-pressed',i===j));items.forEach((q,j)=>q.hidden=i!==j);[...$('#board').children].forEach((q,j)=>q.toggleAttribute("hidden",(i===1)!==(j===1)));let [w,l,h]=css[i];Object.assign(items[i].style,{width:w+'%',left:l+'%',top:h+'%'});t.forEach((x,j)=>$(x).textContent=copy[i][j])})
+</script></body></html>

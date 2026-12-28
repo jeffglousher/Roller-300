@@ -1,0 +1,45 @@
+group,item,original,pro,total,recorded,inventory,note,assembly
+Controller,Original Pixracer,1,0,1,1,E02,Owner confirmed. Check revision and preinstalled output header,Home install
+Controller,mRo Pixracer Pro M10064C,0,1,1,1,E02P,One per purchase confirmation. Verify markings and preinstalled right-angle 3x8 output header,Home install
+Compute,Pi Zero 2 W with 40-pin header,1,1,2,1,E03,One further Pi needed for both hubs. Require preinstalled male header on each Pi,Home install
+Compute,Pi system microSD,1,1,2,?,-,Unique host identity and recovery image per unit,Home install
+Controller,Controller log microSD,1,1,2,?,-,Inspect each slot and supplied cards. Pro slot on underside,Home install
+PCB,R09 assembled hub PCB,1,1,2,0,R09,52 parts per board including J1. Factory solders all 40 socket pins and seven USB tabs and inspects assembly. Optional footprints stay empty,Factory fit and solder
+Optics,TOPDON TC002C Duo,1,1,2,1,S02,Full fit quantity. Use the owned camera for qualification. Second needed only for simultaneous thermal imaging,Home plug-in
+Optics,Adafruit 6574 VL53L7CX,1,1,2,?,R03A,One per nose. Owned TOF400C units are spares and do not replace an 8x8 head,Home plug-in
+Optics,Pi Camera Module 3 Standard,1,1,2,0,S03,Standard lens downward. Check focus and flat-floor texture,Home plug-in
+Interconnect,Straight 1:1 GH6 to GH6 lead,1,1,2,?,R03C,T2. DS-009 JST-GH 1.25 mm. Check kit for MRC0206 first. Trial 150 mm. Verify all six pins straight. J4 to TELEM2 or Pro U3/T2 only,Home plug-in with preterminated lead
+Interconnect,Qwiic SH4 cable,1,1,2,?,R03C,DEPTH. J2 to Adafruit 6574 CONN4. Pololu 5524 JST-SH 1.0 mm trial 160 mm. Switched 3.3 V,Home plug-in with preterminated lead
+Interconnect,Mini 22 to standard 15 CSI ribbon,1,1,2,?,CSI,FLOOR. Raspberry Pi camera cable 200 mm trial. Check bend and latch access,Home plug-in with preterminated lead
+Interconnect,Short Micro-B to Micro-B OTG data jumper,1,1,2,?,USB,USB HOST. StarTech UUUSBOTG8IN candidate. Host end at Pi data. Device end at J8. Confirm 8 inch lead bends and load,Home plug-in with preterminated lead
+Mount,Pi M2.5 stack set with spacer,4,4,8,?,H28,Four 11 mm long 5 mm OD top spacers under inverted Pi. Prove header engagement.,Home fit hardware
+Mount,Original controller M2.5 set,4,0,4,?,H28,Centering shoulder and washer. Verify isolation and thread engagement,Home fit hardware
+Mount,Pro M3 soft-mount set,0,4,4,?,-,Grommet and compression limiter. Confirm bore and actual kit,Home fit hardware
+Mount,Cable restraint and baffle set,1,1,2,?,-,Separate captive T2 and FC POWER paths. Check wrong-port reach on both units. Keep lead pull off GPIO and lenses. Keep vent open,Home print and fit
+Dock,Vehicle adapter and mounting set,1,1,2,?,-,Proposed four M3 stations. Design once per host. No finished mating part,Vehicle provision
+Dock,Protected Pi regulator and Micro-B feed,1,1,2,?,E04,PI PWR. Preterminated 5 V PWR IN lead. Plan 2.5 A capability per Pi with its loads. Separate from T2 and FC POWER,Vehicle provision
+Dock,Protected POWER supply and GH6 lead,1,1,2,?,E04,FC POWER. Preterminated analog JST-GH6. Target 5.3 V at source. Verify ratings and drop separately. Use both positives and returns. Leave sense pair open at source pending qualification,Vehicle provision
+Dock,Independent drive power cut and protection set,1,1,2,?,SAFE,Vehicle-specific. Feedback and deliberate reset required,Vehicle provision
+Dock,Two-channel signal and return harness,1,1,2,?,JDRV,OUT1 and OUT2. Two independent JR receiver bypass leads per set. Separate switched servo supply. Verify ground return and peak ratings. No signal Y,Vehicle provision
+Service,Original switch and buzzer set,1,0,1,?,-,Check original kit. Keep switch accessible,Service accessory
+Service,Pro CAN safety switch if required,0,1,1,?,-,Conditional. Verify supported switch and preterminated JST-GH4 CAN lead with twisted data pair. Retain independent cutoff,Service accessory
+Service,Micro-B data service lead,1,0,1,?,-,Original controller. Disconnect power and other interfaces,Service accessory
+Service,USB-C data service lead,0,1,1,?,-,Pro controller. Check extraction with carrier fitted,Service accessory
+Mount,Sole and integral seat set,1,1,2,0,DOCK,"Includes camera seats, deck posts, thermal cheeks, stops. Add retention and isolate controller",Home print and fit
+Mount,Ventilated cover,1,1,2,0,DOCK,Rear exit and side opening. Check 2.5 mm Qwiic edge gap plus fasteners and extraction,Home print and fit
+Mount,Front mask with thermal collar,1,1,2,0,DOCK,Keep thermal path open. Resolve barrel depth and captive retention,Home print and fit
+Mount,Soft cable ties,4,4,8,?,H02,Two T2 plus one FC POWER and one Qwiic. Fit paired 3.6 by 2 mm slots without compressing insulation,Home fit hardware
+Mount,Rear cable cap,1,1,2,0,DOCK,R09 two T2 shelves and FC POWER tongue. Check panel restraint and separate entry windows,Home print and fit
+Mount,Front diffuser,2,2,4,0,LED,"Center Z177.1, 19 x 4.2 x 3.03 mm. Bench check coupling",Home fit optical part
+Mount,Floor guide and opaque sleeve,4,4,8,0,LED,"Light-transmitting guide with printed opaque sleeve. Diameter 6.4 mm x 26.65 mm. Verify 0.4 mm target board gap, isolation and diffusion",Home print sleeve and fit optical guide
+Mount,Deck fixing set,4,4,8,?,DOCK,One per 31/70 x +/-38 deck post. Clear copper and cable,Home fit hardware
+Mount,Closure and optics restraint kit,1,1,2,?,DOCK,Pending access and tolerance proof. Front screw caps in CAD are visual,Home fit hardware
+Option,SEN0017 and fixed printed clip,2,2,4,0,S04,Optional per wheel on M4. Two vehicles assumed. Test the integral PETG optical track first,Deferred
+Option,J5 or J6 plus protection and lead,2,2,4,?,S04,Do not fit. SH3 pads and series resistance only. Condition externally and verify cable before use.,Deferred
+Mount,Printed guide rails,2,2,4,0,DOCK,Use R09 with relieved underside and right-hand Qwiic lacing tab,Home print and fit
+Mount,M2.5 rail screws and nuts,4,4,8,?,DOCK,"Gauge only. Use captive nuts, verify head and thread engagement",Home fit hardware
+Mount,Compliant top pads,2,2,4,?,DOCK,Select material and preload after shoulder measurement,Home fit hardware
+Option,Two-color PETG wheel substitutions,2,2,4,0,S04,One dark body and white inlay material per wheel. Replaces standard wheel if qualified,Deferred
+Mount,Rear bridge with captive flush anchor,1,1,2,0,R09,Beam spans Pi plugs. Prove strength and 1 mm nominal clearance. No protruding thread over cables,Home print with separate anchor
+Mount,Front controller riser,2,2,4,0,R09,16.9 mm support height plus 6 mm isolator. Prove fasteners on both boards,Home print and fit
+Mount,Isolator and compression stop,4,4,8,?,R09,Included in controller mount sets where supplied. Count only once. Verify actual mounting pitch and IMU isolation,Home fit hardware
