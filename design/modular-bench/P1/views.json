@@ -1,0 +1,759 @@
+{
+ "script": {
+  "path": "design/modular-bench/bench_cad.py",
+  "sha256": "0e742ab41d56cdfdb0d22b9eb2a47ad3f2093e31e3cbadd2897f9c56700b8a2a",
+  "bytes": 4320
+ },
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "release": false,
+ "inputs": [
+  {
+   "path": "design/modular-bench/trial.py",
+   "sha256": "ade70652ae3911aae4f2021d3151e0254c060484a88b17105280a8dac75d7020",
+   "bytes": 2848
+  },
+  {
+   "path": "design/modular-bench/stub/build.json",
+   "sha256": "4b3266aa39e9cb5f7c4f5890acfaba5475e86e02f062144ab526def0eb8fc3d1",
+   "bytes": 3880
+  },
+  {
+   "path": "design/modular-preload/final_check.py",
+   "sha256": "2ee76377a9f4fd8bd8f01641460087c10e754f9b159ba2b6730dfc275d758278",
+   "bytes": 8428
+  },
+  {
+   "path": "design/modular-preload/register.json",
+   "sha256": "ba713ee86b137f006fd8c5a8daa1f3d30f58e896cba2a8cbb4803f2c383ba173",
+   "bytes": 17584
+  },
+  {
+   "path": "design/modular-preload/M4/desktop.json",
+   "sha256": "a7a50f3b3dbf6e6628adea46ac2fb933c5d42459a7696e975f0de1a66dcf1868",
+   "bytes": 26781
+  },
+  {
+   "path": "design/modular-preload/bindings.json",
+   "sha256": "545ac06344e3af82d1ade03964872ae0ccf3e4c00a25bdaee85824d8a28d6be2",
+   "bytes": 23207
+  },
+  {
+   "path": "design/modular-bench/fixture.py",
+   "sha256": "9ac65830cb902d54907df2018d7103d21ac195da9bba25de1329757b99f4c206",
+   "bytes": 1721
+  },
+  {
+   "path": "design/modular-bench/stock/build.json",
+   "sha256": "b89458bffdf9f2a7cc3b986fc6b8a219ba16c9d04e128d26d8f12948bc7e4b3e",
+   "bytes": 3063
+  }
+ ],
+ "files": {
+  "spine": {
+   "path": "design/modular-fit/test-c/spine.step",
+   "sha256": "b94480eb06c19cf1ab28d981c30f4182a51aab7435ca91fa406acdafee85d3b2",
+   "bytes": 112955
+  },
+  "servo": {
+   "path": "design/modular-drive/installed/servo.step",
+   "sha256": "7a90c8de74817618129c38785f74c5ea4c92246c807b45e67ec662462ef3fa98",
+   "bytes": 115502
+  },
+  "bridge": {
+   "path": "design/modular-drive/frame-b/bridge.step",
+   "sha256": "725a8d3f663dc93d026bf38185773f8609c02504e754421db02851cae2d8d09d",
+   "bytes": 95057
+  },
+  "donor": {
+   "path": "design/modular-drive/installed/donor.step",
+   "sha256": "ba52257257f195395507917280a45eaff2f39db506ceedd8b182ed93e3699c91",
+   "bytes": 59715
+  },
+  "cushion_contact": {
+   "path": "design/modular-preload/elastomer/cushion_contact.step",
+   "sha256": "9dfdb221b10496a9d31f313045ad8f54f6fb29a1d81a308cad630217fb1cac0a",
+   "bytes": 134133
+  },
+  "receiver": {
+   "path": "design/modular-preload/socket-e/receiver.step",
+   "sha256": "fbf90cd399b113e3b7eab1b419b5db586e9e2430855d8ca7f3a1961107d4983e",
+   "bytes": 285172
+  },
+  "liner_contact": {
+   "path": "design/modular-preload/elastomer/liner_contact.step",
+   "sha256": "cda38df04755119f8a71c38a49cc0950610ddf2ffcb9d787ecbe04c11b531776",
+   "bytes": 134327
+  },
+  "bearing1": {
+   "path": "design/modular-drive/installed/bearing1.step",
+   "sha256": "6637c99a01d70b423c1bfaaca2693dde39d8347cb1c79b1d3f32eb3e9977d5e7",
+   "bytes": 9427
+  },
+  "inner": {
+   "path": "design/modular-drive/installed/inner.step",
+   "sha256": "4d69a4334ea5d02b56d92e89072bf979422239f7346ac4a96dfacf033c99c56e",
+   "bytes": 9506
+  },
+  "outer": {
+   "path": "design/modular-drive/installed/outer.step",
+   "sha256": "08590c496f6e3ce1e0fda9ba1327ba1bc75ef13741ecf19b0986e9b82d2a8292",
+   "bytes": 9438
+  },
+  "bearing2": {
+   "path": "design/modular-drive/installed/bearing2.step",
+   "sha256": "605a659f711ef0902cc32bcea7c168875c07e50e28ec48c517382e1c4c4b80e5",
+   "bytes": 9432
+  },
+  "carrier": {
+   "path": "design/modular-fit/lip/carrier.step",
+   "sha256": "048b37551ee1203e193cfed86ab581f6d28253e44cf8e9d9afbf4dfc05f80a35",
+   "bytes": 131091
+  },
+  "cap": {
+   "path": "design/modular-drive/installed/cap.step",
+   "sha256": "494526313602071a965cf203a1be6dd8c83a78b7eee4a6c41947a838f13e785e",
+   "bytes": 24078
+  },
+  "axle": {
+   "path": "design/modular-fit/test-c/axle.step",
+   "sha256": "05b2ff1b313db148a1f6beaedf965fbe8a0760c113b0eb58353a5b1414db5414",
+   "bytes": 60845
+  },
+  "capbolt": {
+   "path": "design/modular-drive/metal-a/capbolt.step",
+   "sha256": "b12fecd61c9b266ecbaadf27f2249c8a51b5dbb0da17f9353e02c6b336b617c1",
+   "bytes": 41261
+  },
+  "ear": {
+   "path": "design/modular-drive/metal-a/ear.step",
+   "sha256": "9c4311f40349f37072a6584c5bcb2d7a0541fbc59b835a64dcc237241d7a4d5c",
+   "bytes": 44091
+  },
+  "hold": {
+   "path": "design/modular-drive/metal-a/hold.step",
+   "sha256": "996b6b2605582ca537be7c288c6b111b2dc656e2c5e4e77c9a7d7ba7c5dafb52",
+   "bytes": 26757
+  },
+  "stub": {
+   "path": "design/modular-bench/stub/stub.step",
+   "sha256": "e3d50e855d7bee61b3dc06aaa2b0f8fd301616449cfc1c3d002d454f60f5e3ee",
+   "bytes": 53509
+  }
+ },
+ "source": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "status": "replayed",
+ "stock": {
+  "plate": {
+   "path": "design/modular-bench/stock/plate.step",
+   "sha256": "325548d824bb8833d68199ee71a2795a8266d0c896b9ed2d51ff1da866686736",
+   "bytes": 53968
+  },
+  "strap": {
+   "path": "design/modular-bench/stock/strap.step",
+   "sha256": "8e25f050c8bf514c7b247e9297e903a4f701514dca7d752707398c0f95ef71d9",
+   "bytes": 25114
+  },
+  "fastener-space": {
+   "path": "design/modular-bench/stock/fastener-space.step",
+   "sha256": "02e25af0546d934135c1ac6ef7386593be186627e99bed2ef5a937e088468bfe",
+   "bytes": 23307
+  }
+ },
+ "ids": {
+  "spine": 1,
+  "servo": 2,
+  "bridge": 3,
+  "donor": 4,
+  "cushion_contact": 5,
+  "receiver": 6,
+  "liner_contact": 7,
+  "bearing1": 8,
+  "inner": 9,
+  "outer": 10,
+  "bearing2": 11,
+  "carrier": 12,
+  "cap": 13,
+  "axle": 14,
+  "capbolt.0": 15,
+  "capbolt.1": 16,
+  "capbolt.2": 17,
+  "ear.0": 18,
+  "ear.1": 19,
+  "ear.2": 20,
+  "ear.3": 21,
+  "hold.0": 22,
+  "hold.1": 23,
+  "hold.2": 24,
+  "hold.3": 25,
+  "stub": 26,
+  "plate": 27,
+  "strap.0": 28,
+  "strap.1": 29,
+  "fastener-space.0": 30,
+  "fastener-space.1": 31,
+  "fastener-space.2": 32,
+  "fastener-space.3": 33
+ },
+ "model": {
+  "path": "design/modular-bench/P1/Roller-300-P1.limo",
+  "sha256": "89fd74ba0ead79df9cbff18533b8ae2dd1c7cff8831a4b32dc94f0278ce2e2ba",
+  "bytes": 364562
+ },
+ "features": 33,
+ "views": [
+  "01 Bench fixture - guard omitted",
+  "02 Single drive installed",
+  "03 Free assembly order - seated sleeve profiles",
+  "04 Clamped and aligned",
+  "05 Output and external nut",
+  "06 Under-plate reliefs",
+  "07 Straps off - withdraw cartridge 64 mm"
+ ],
+ "poses": {
+  "spine": {
+   "bbox_max": [
+    32.0,
+    105.0,
+    69.0
+   ],
+   "bbox_min": [
+    -32.0,
+    -105.0,
+    54.0
+   ],
+   "id": 1,
+   "name": "Body1",
+   "triangle_count": 1260,
+   "vertex_count": 3780
+  },
+  "servo": {
+   "bbox_max": [
+    10.000043869018555,
+    47.79999923706055,
+    141.25
+   ],
+   "bbox_min": [
+    -10.000000953674316,
+    6.300000190734863,
+    85.25
+   ],
+   "id": 2,
+   "name": "Body2",
+   "triangle_count": 532,
+   "vertex_count": 1596
+  },
+  "bridge": {
+   "bbox_max": [
+    21.0,
+    31.0,
+    145.0
+   ],
+   "bbox_min": [
+    -21.0,
+    10.0,
+    62.0
+   ],
+   "id": 3,
+   "name": "Body3",
+   "triangle_count": 680,
+   "vertex_count": 2040
+  },
+  "donor": {
+   "bbox_max": [
+    13.946725845336914,
+    67.0999984741211,
+    136.9467315673828
+   ],
+   "bbox_min": [
+    -13.946725845336914,
+    44.20000076293945,
+    109.05327606201172
+   ],
+   "id": 4,
+   "name": "Body4",
+   "triangle_count": 1096,
+   "vertex_count": 3288
+  },
+  "cushion_contact": {
+   "bbox_max": [
+    11.971962928771973,
+    64.5,
+    134.9719696044922
+   ],
+   "bbox_min": [
+    -11.971962928771973,
+    56.900001525878906,
+    111.02803802490234
+   ],
+   "id": 5,
+   "name": "Body5",
+   "triangle_count": 384,
+   "vertex_count": 1152
+  },
+  "receiver": {
+   "bbox_max": [
+    20.5,
+    89.0,
+    143.4815216064453
+   ],
+   "bbox_min": [
+    -20.426149368286133,
+    56.29999923706055,
+    102.51847076416016
+   ],
+   "id": 6,
+   "name": "Body6",
+   "triangle_count": 1254,
+   "vertex_count": 3762
+  },
+  "liner_contact": {
+   "bbox_max": [
+    14.800390243530273,
+    86.0999984741211,
+    137.80038452148438
+   ],
+   "bbox_min": [
+    -14.800390243530273,
+    78.5,
+    108.1996078491211
+   ],
+   "id": 7,
+   "name": "Body7",
+   "triangle_count": 384,
+   "vertex_count": 1152
+  },
+  "bearing1": {
+   "bbox_max": [
+    31.0,
+    103.0,
+    153.927734375
+   ],
+   "bbox_min": [
+    -31.0,
+    89.0,
+    92.072265625
+   ],
+   "id": 8,
+   "name": "Body8",
+   "triangle_count": 328,
+   "vertex_count": 984
+  },
+  "inner": {
+   "bbox_max": [
+    20.5,
+    110.0,
+    143.4815216064453
+   ],
+   "bbox_min": [
+    -20.426149368286133,
+    103.0,
+    102.51847076416016
+   ],
+   "id": 9,
+   "name": "Body9",
+   "triangle_count": 292,
+   "vertex_count": 876
+  },
+  "outer": {
+   "bbox_max": [
+    31.0,
+    110.0,
+    153.927734375
+   ],
+   "bbox_min": [
+    -31.0,
+    103.0,
+    92.072265625
+   ],
+   "id": 10,
+   "name": "Body10",
+   "triangle_count": 356,
+   "vertex_count": 1068
+  },
+  "bearing2": {
+   "bbox_max": [
+    31.0,
+    124.0,
+    153.927734375
+   ],
+   "bbox_min": [
+    -31.0,
+    110.0,
+    92.072265625
+   ],
+   "id": 11,
+   "name": "Body11",
+   "triangle_count": 328,
+   "vertex_count": 984
+  },
+  "carrier": {
+   "bbox_max": [
+    41.47116470336914,
+    127.30000305175781,
+    164.42642211914062
+   ],
+   "bbox_min": [
+    -41.47116470336914,
+    70.0,
+    62.0
+   ],
+   "id": 12,
+   "name": "Body12",
+   "triangle_count": 1696,
+   "vertex_count": 5088
+  },
+  "cap": {
+   "bbox_max": [
+    40.0,
+    89.0,
+    163.0
+   ],
+   "bbox_min": [
+    -40.0,
+    85.4000015258789,
+    83.0
+   ],
+   "id": 13,
+   "name": "Body13",
+   "triangle_count": 824,
+   "vertex_count": 2472
+  },
+  "axle": {
+   "bbox_max": [
+    6.0,
+    147.60000610351562,
+    129.0
+   ],
+   "bbox_min": [
+    -6.0,
+    68.5999984741211,
+    117.0
+   ],
+   "id": 14,
+   "name": "Body14",
+   "triangle_count": 476,
+   "vertex_count": 1428
+  },
+  "capbolt.0": {
+   "bbox_max": [
+    21.399999618530273,
+    126.94999694824219,
+    95.49629211425781
+   ],
+   "bbox_min": [
+    14.399999618530273,
+    76.94999694824219,
+    88.49629211425781
+   ],
+   "id": 15,
+   "name": "Body15",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "capbolt.1": {
+   "bbox_max": [
+    -32.29999923706055,
+    126.94999694824219,
+    126.5
+   ],
+   "bbox_min": [
+    -39.29999923706055,
+    76.94999694824219,
+    119.5
+   ],
+   "id": 16,
+   "name": "Body16",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "capbolt.2": {
+   "bbox_max": [
+    21.399999618530273,
+    126.94999694824219,
+    157.5037078857422
+   ],
+   "bbox_min": [
+    14.399999618530273,
+    76.94999694824219,
+    150.5037078857422
+   ],
+   "id": 17,
+   "name": "Body17",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "ear.0": {
+   "bbox_max": [
+    -1.5,
+    35.849998474121094,
+    141.25
+   ],
+   "bbox_min": [
+    -8.5,
+    18.200000762939453,
+    134.25
+   ],
+   "id": 18,
+   "name": "Body18",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "ear.1": {
+   "bbox_max": [
+    8.5,
+    35.849998474121094,
+    141.25
+   ],
+   "bbox_min": [
+    1.5,
+    18.200000762939453,
+    134.25
+   ],
+   "id": 19,
+   "name": "Body19",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "ear.2": {
+   "bbox_max": [
+    -1.5,
+    35.849998474121094,
+    92.25
+   ],
+   "bbox_min": [
+    -8.5,
+    18.200000762939453,
+    85.25
+   ],
+   "id": 20,
+   "name": "Body20",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "ear.3": {
+   "bbox_max": [
+    8.5,
+    35.849998474121094,
+    92.25
+   ],
+   "bbox_min": [
+    1.5,
+    18.200000762939453,
+    85.25
+   ],
+   "id": 21,
+   "name": "Body21",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "hold.0": {
+   "bbox_max": [
+    18.5,
+    21.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    9.5,
+    12.5,
+    51.0
+   ],
+   "id": 22,
+   "name": "Body22",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "hold.1": {
+   "bbox_max": [
+    -9.5,
+    21.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    -18.5,
+    12.5,
+    51.0
+   ],
+   "id": 23,
+   "name": "Body23",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "hold.2": {
+   "bbox_max": [
+    18.5,
+    82.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    9.5,
+    73.5,
+    51.0
+   ],
+   "id": 24,
+   "name": "Body24",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "hold.3": {
+   "bbox_max": [
+    -9.5,
+    82.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    -18.5,
+    73.5,
+    51.0
+   ],
+   "id": 25,
+   "name": "Body25",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "stub": {
+   "bbox_max": [
+    20.5,
+    143.6999969482422,
+    143.4815216064453
+   ],
+   "bbox_min": [
+    -20.426149368286133,
+    78.0,
+    102.51847076416016
+   ],
+   "id": 26,
+   "name": "Body26",
+   "triangle_count": 920,
+   "vertex_count": 2760
+  },
+  "plate": {
+   "bbox_max": [
+    75.0,
+    165.0,
+    54.0
+   ],
+   "bbox_min": [
+    -75.0,
+    -122.0,
+    42.0
+   ],
+   "id": 27,
+   "name": "Body27",
+   "triangle_count": 1196,
+   "vertex_count": 3588
+  },
+  "strap.0": {
+   "bbox_max": [
+    66.0,
+    58.0,
+    77.0
+   ],
+   "bbox_min": [
+    -66.0,
+    42.0,
+    69.0
+   ],
+   "id": 28,
+   "name": "Body28",
+   "triangle_count": 308,
+   "vertex_count": 924
+  },
+  "strap.1": {
+   "bbox_max": [
+    66.0,
+    -42.0,
+    77.0
+   ],
+   "bbox_min": [
+    -66.0,
+    -58.0,
+    69.0
+   ],
+   "id": 29,
+   "name": "Body29",
+   "triangle_count": 308,
+   "vertex_count": 924
+  },
+  "fastener-space.0": {
+   "bbox_max": [
+    61.0,
+    57.0,
+    87.0
+   ],
+   "bbox_min": [
+    47.0,
+    43.0,
+    33.0
+   ],
+   "id": 30,
+   "name": "Body30",
+   "triangle_count": 716,
+   "vertex_count": 2148
+  },
+  "fastener-space.1": {
+   "bbox_max": [
+    -47.0,
+    57.0,
+    87.0
+   ],
+   "bbox_min": [
+    -61.0,
+    43.0,
+    33.0
+   ],
+   "id": 31,
+   "name": "Body31",
+   "triangle_count": 716,
+   "vertex_count": 2148
+  },
+  "fastener-space.2": {
+   "bbox_max": [
+    61.0,
+    -43.0,
+    87.0
+   ],
+   "bbox_min": [
+    47.0,
+    -57.0,
+    33.0
+   ],
+   "id": 32,
+   "name": "Body32",
+   "triangle_count": 716,
+   "vertex_count": 2148
+  },
+  "fastener-space.3": {
+   "bbox_max": [
+    -47.0,
+    -43.0,
+    87.0
+   ],
+   "bbox_min": [
+    -61.0,
+    -57.0,
+    33.0
+   ],
+   "id": 33,
+   "name": "Body33",
+   "triangle_count": 716,
+   "vertex_count": 2148
+  }
+ },
+ "preserved": true
+}
