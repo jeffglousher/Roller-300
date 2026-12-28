@@ -1,0 +1,157 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "25eb0d8e1b9294a2b4908eb8a8f1077dc213d9c5a89300c0849fb56e6acc7379",
+   "bytes": 5284
+  },
+  {
+   "path": "design/modular-preload/coupons_m4.py",
+   "sha256": "25d32cd16a91af37bd0fdc7dce1aa48c5242e47aafde12233f2960a7acd034d4",
+   "bytes": 1161
+  },
+  {
+   "path": "design/modular-preload/square.py",
+   "sha256": "78c73d3b81fcfadbc9c9a6fa1876352350a1a326d5260a7c3c59ccf71f1a9d4b",
+   "bytes": 1455
+  },
+  {
+   "path": "design/modular-preload/base.py",
+   "sha256": "d08137c7125e07f33d2cba9dd5c6324df271a100fa51f91f9e399bdfaa677811",
+   "bytes": 1778
+  }
+ ],
+ "release": false,
+ "parts": {
+  "wheel-end": {
+   "body": 1,
+   "step": {
+    "path": "design/modular-preload/receiving/wheel-end.step",
+    "sha256": "8627a250214ac0ba80a2c80f27b36b13169839f13dfa86d4b96ad17acbb5c46b",
+    "bytes": 43260
+   },
+   "stl": {
+    "path": "design/modular-preload/receiving/wheel-end.stl",
+    "sha256": "f9f72405f56c19ba7bf78b8e496db244d6ed2f26f68ca2f9874980f79604fd6a",
+    "bytes": 51284
+   },
+   "mesh": {
+    "triangle_count": 1024,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -17.5,
+     78.0,
+     105.5
+    ],
+    "bbox_max_mm": [
+     17.5,
+     96.0,
+     140.5
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 9379.100505577033,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "rim-key": {
+   "body": 9,
+   "step": {
+    "path": "design/modular-preload/receiving/rim-key.step",
+    "sha256": "120b55073671edc42d955ca78621d02ea128f3fddf77a2688b1596599979e79c",
+    "bytes": 30270
+   },
+   "stl": {
+    "path": "design/modular-preload/receiving/rim-key.stl",
+    "sha256": "6e2e31fc9da944da5db65ac27173b8ad78f95636653d054f88ffd2a63b4a1680",
+    "bytes": 3084
+   },
+   "mesh": {
+    "triangle_count": 60,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     46.650333404541016,
+     129.6999969482422,
+     114.0
+    ],
+    "bbox_max_mm": [
+     51.75761032104492,
+     143.6999969482422,
+     132.0
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 1133.3272241450034,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "tread": {
+   "body": 12,
+   "step": {
+    "path": "design/modular-preload/receiving/tread.step",
+    "sha256": "0bf81b6bd0015eadab31fed01c8e50c02d5b3a5da5786ec605d034a1942c5c08",
+    "bytes": 33050
+   },
+   "stl": {
+    "path": "design/modular-preload/receiving/tread.stl",
+    "sha256": "965b8648a6f53c3c46df97e8337569eb8cd8d832385162c08839c5fe6f02914b",
+    "bytes": 3084
+   },
+   "mesh": {
+    "triangle_count": 60,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     80.19999694824219,
+     110.05000305175781,
+     114.0
+    ],
+    "bbox_max_mm": [
+     82.98680877685547,
+     124.05000305175781,
+     132.0
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 575.1725360872233,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  }
+ },
+ "model": {
+  "path": "design/modular-preload/receiving/receiving.limo",
+  "sha256": "7b9f6fda45ee354e34cec8c5fc118def6539d45ae341f7dd4c6cd711517a2d33",
+  "bytes": 9706
+ },
+ "features": 61,
+ "views": [
+  "receiving"
+ ]
+}

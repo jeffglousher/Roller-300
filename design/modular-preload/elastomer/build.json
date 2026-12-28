@@ -1,0 +1,171 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "25eb0d8e1b9294a2b4908eb8a8f1077dc213d9c5a89300c0849fb56e6acc7379",
+   "bytes": 5284
+  },
+  {
+   "path": "design/modular-preload/square.py",
+   "sha256": "78c73d3b81fcfadbc9c9a6fa1876352350a1a326d5260a7c3c59ccf71f1a9d4b",
+   "bytes": 1455
+  }
+ ],
+ "release": false,
+ "parts": {
+  "cushion": {
+   "body": 1,
+   "step": {
+    "path": "design/modular-preload/elastomer/cushion.step",
+    "sha256": "19a6a7694cc92e4cbdf2edd4a5e65f93fa3070f1a763bb9fdfcb116a81c5908d",
+    "bytes": 134308
+   },
+   "stl": {
+    "path": "design/modular-preload/elastomer/cushion.stl",
+    "sha256": "113c914afad4b6a4435116de6ccb0eab1463be8da6fc614816eccc790bdbf22a",
+    "bytes": 38484
+   },
+   "mesh": {
+    "triangle_count": 768,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -12.032798767089844,
+     56.900001525878906,
+     110.96720123291016
+    ],
+    "bbox_max_mm": [
+     12.032798767089844,
+     64.5,
+     135.03280639648438
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 1156.8164075917928,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  },
+  "cushion_contact": {
+   "body": 17,
+   "step": {
+    "path": "design/modular-preload/elastomer/cushion_contact.step",
+    "sha256": "9dfdb221b10496a9d31f313045ad8f54f6fb29a1d81a308cad630217fb1cac0a",
+    "bytes": 134133
+   }
+  },
+  "liner": {
+   "body": 33,
+   "step": {
+    "path": "design/modular-preload/elastomer/liner.step",
+    "sha256": "886ec5a006df8a7abb7ebad04515d53283ec334893a1f3f5e213fc026df80d43",
+    "bytes": 134249
+   },
+   "stl": {
+    "path": "design/modular-preload/elastomer/liner.stl",
+    "sha256": "8d99a766a8f4e6916edb783c9d329673e71364d5788278e2e877b9b01ccc70f9",
+    "bytes": 38484
+   },
+   "mesh": {
+    "triangle_count": 768,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -14.861226081848145,
+     78.5,
+     108.1387710571289
+    ],
+    "bbox_max_mm": [
+     14.861226081848145,
+     86.0999984741211,
+     137.86122131347656
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 1479.0570714015698,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  },
+  "liner_contact": {
+   "body": 49,
+   "step": {
+    "path": "design/modular-preload/elastomer/liner_contact.step",
+    "sha256": "cda38df04755119f8a71c38a49cc0950610ddf2ffcb9d787ecbe04c11b531776",
+    "bytes": 134327
+   }
+  },
+  "tread": {
+   "body": 65,
+   "step": {
+    "path": "design/modular-preload/elastomer/tread.step",
+    "sha256": "23e4bfbab8a45fce01dc4ad1a269fc68c72e9fed05800cb1f97dcf038d1c882c",
+    "bytes": 100985
+   },
+   "stl": {
+    "path": "design/modular-preload/elastomer/tread.stl",
+    "sha256": "dea2cbb6fa45a83a15da567474d665686e8e1dfd1fdd9eca5c5d32640cfcdfda",
+    "bytes": 82484
+   },
+   "mesh": {
+    "triangle_count": 1648,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -123.0,
+     110.05000305175781,
+     0.014875219203531742
+    ],
+    "bbox_max_mm": [
+     123.0,
+     143.5500030517578,
+     245.98512268066406
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 52377.63088911464,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  },
+  "tread_contact": {
+   "body": 72,
+   "step": {
+    "path": "design/modular-preload/elastomer/tread_contact.step",
+    "sha256": "4a63510b87c3c35cca4a470d3379947df4a99ff82d58aaee4354e4f07076ac3b",
+    "bytes": 100926
+   }
+  }
+ },
+ "model": {
+  "path": "design/modular-preload/elastomer/elastomer.limo",
+  "sha256": "6c94bd3c0572d6dd1eea98e81f639c839c4461211beda39197af92fd88204201",
+  "bytes": 24052
+ },
+ "features": 334,
+ "views": [
+  "elastomer"
+ ]
+}
