@@ -1,0 +1,134 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "25eb0d8e1b9294a2b4908eb8a8f1077dc213d9c5a89300c0849fb56e6acc7379",
+   "bytes": 5284
+  },
+  {
+   "path": "design/roller-coupon/caps.py",
+   "sha256": "28b6fe7f6e7db4dee1343e4ed83f09d472893732e8335d74a715a1a31c9677a4",
+   "bytes": 2595
+  },
+  {
+   "path": "design/roller-coupon/integral/build.json",
+   "sha256": "58dcaf66aeba913b727dac5554e0834e6ca395f1b09a9544e6fb4ee0f0edebea",
+   "bytes": 5875
+  }
+ ],
+ "release": false,
+ "parts": {
+  "keeper-in": {
+   "body": 1,
+   "step": {
+    "path": "design/roller-coupon/caps/keeper-in.step",
+    "sha256": "81651c6b301e5bce7e7010593decf2905f77d4ee5d7b203c345da8731f37690f",
+    "bytes": 88801
+   },
+   "stl": {
+    "path": "design/roller-coupon/caps/keeper-in.stl",
+    "sha256": "952d4c57f54f540dd0effb95c127f16d4d74ad83f27fcc3289c3bf39fcbb94ee",
+    "bytes": 55484
+   },
+   "mesh": {
+    "triangle_count": 1108,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -42.0,
+     85.30000305175781,
+     123.0
+    ],
+    "bbox_max_mm": [
+     42.0,
+     103.0,
+     160.0
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 12785.092545770982,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  },
+  "keeper-out": {
+   "body": 12,
+   "step": {
+    "path": "design/roller-coupon/caps/keeper-out.step",
+    "sha256": "3f246a2b6d1c5ec8cfa0cc175b43024f2dcd09084e0b9af4b9bc6528781ad491",
+    "bytes": 88906
+   },
+   "stl": {
+    "path": "design/roller-coupon/caps/keeper-out.stl",
+    "sha256": "f9a6ceab08ded3e6745db849865d6cacbaa37eb00d6526ad2e37c21b98990e4e",
+    "bytes": 55484
+   },
+   "mesh": {
+    "triangle_count": 1108,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -42.0,
+     110.0,
+     123.0
+    ],
+    "bbox_max_mm": [
+     42.0,
+     127.30000305175781,
+     160.0
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 12292.736879523287,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "M4": {
+   "body": 23,
+   "step": {
+    "path": "design/roller-coupon/caps/M4.step",
+    "sha256": "3bc332b903ebdf499f99d05eeeed10c0152dac0b9e42def063d021a232d1b086",
+    "bytes": 26966
+   }
+  },
+  "M5": {
+   "body": 28,
+   "step": {
+    "path": "design/roller-coupon/caps/M5.step",
+    "sha256": "02dc0f768b13f1bab63e082d503c8a80f5901d9d1566a4709b1a92d31546efeb",
+    "bytes": 26741
+   }
+  }
+ },
+ "model": {
+  "path": "design/roller-coupon/caps/caps.limo",
+  "sha256": "e7eebca27d2fc4857eb6fab7e20d20616db859f19e081efe06ca5e1ac4978faf",
+  "bytes": 17005
+ },
+ "features": 128,
+ "views": [
+  "caps"
+ ]
+}

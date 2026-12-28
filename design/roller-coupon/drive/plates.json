@@ -1,0 +1,2290 @@
+{
+ "source": {
+  "m4": {
+   "path": "design/modular-preload/M4/Roller-300-M4.limo",
+   "sha256": "ca6edef07f212a5cb0e4ba37d643736e4f9c1b084e4788d4f94351aa963794e9",
+   "bytes": 4660046
+  },
+  "m4_views": {
+   "path": "design/modular-preload/M4/views.json",
+   "sha256": "2408b9fcc0fc068cd2d1caccec462fa999a63a05d97af290ed04465f334e4f41",
+   "bytes": 10515
+  },
+  "m4_desktop": {
+   "path": "design/modular-preload/M4/desktop.json",
+   "sha256": "a7a50f3b3dbf6e6628adea46ac2fb933c5d42459a7696e975f0de1a66dcf1868",
+   "bytes": 26781
+  },
+  "m4_parts": {
+   "path": "design/modular-preload/register.json",
+   "sha256": "ba713ee86b137f006fd8c5a8daa1f3d30f58e896cba2a8cbb4803f2c383ba173",
+   "bytes": 17584
+  },
+  "p1": {
+   "path": "design/modular-bench/register.json",
+   "sha256": "5c8ecf349dd188ff89116f3e544e2337b2dc8ec78886eff62bba2951be73e834",
+   "bytes": 12850
+  },
+  "p1_fit": {
+   "path": "design/modular-bench/fit.json",
+   "sha256": "c1df5394a09ef8a0c0656c7fbf7557eac4eef1c67dd281ca28c9187881f9808a",
+   "bytes": 57530
+  },
+  "p1_views": {
+   "path": "design/modular-bench/P1/views.json",
+   "sha256": "99215a436304beb8129bf7df3109b7f015d7ac98848d9e66c41eae4f7e0962cf",
+   "bytes": 16503
+  },
+  "p1_stub": {
+   "path": "design/modular-bench/stub/build.json",
+   "sha256": "4b3266aa39e9cb5f7c4f5890acfaba5475e86e02f062144ab526def0eb8fc3d1",
+   "bytes": 3880
+  },
+  "m4_spine": {
+   "path": "design/modular-fit/test-c/spine.step",
+   "sha256": "b94480eb06c19cf1ab28d981c30f4182a51aab7435ca91fa406acdafee85d3b2",
+   "bytes": 112955
+  },
+  "m4_wheel": {
+   "path": "design/modular-preload/wheel-d/wheel.step",
+   "sha256": "1d3e4ad58dd1779acd7e78b7c13bbf41a1c97cbc86bd27a9de567971b22686c3",
+   "bytes": 7855960
+  }
+ },
+ "script": {
+  "path": "design/roller-coupon/slices.py",
+  "sha256": "68200b47c727da741ddc44b140076898f9941636f08481a23f738ab32559f8ad",
+  "bytes": 4555
+ },
+ "base": {
+  "path": "design/roller-coupon/coupon.py",
+  "sha256": "afc57b91f191277af064b6d1932aca2738c64997aa0019d4329b70d49622b6d5",
+  "bytes": 2128
+ },
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "status": "sliced",
+ "release": false,
+ "plates": {
+  "wheel-center": {
+   "role": "wheel-center",
+   "orientation": "outboard down",
+   "source_sha256": "1d9cba901f237428f68d8943e82a0bd26efebe2bd6eb1ecaf499925b5ab854a2",
+   "placed_bounds_mm": [
+    [
+     107.5,
+     148.5
+    ],
+    [
+     107.5,
+     148.5
+    ],
+    [
+     0.0,
+     65.69999694824219
+    ]
+   ],
+   "slicer_version_settings": "02.08.02.61",
+   "profile_bindings": {
+    "first-prints\\current-holder-fit-2026-10-12\\X2D-PETG-full-settings.json": "3e006ae29bf937ed33d9326cfc50dd67d53054fb6513e69bd8db8976ca8487bd",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json": "725e44be717fbf85866b250e47df3e8ce243af2929cedffdbbaf44a9fee3a22b",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_bbl_3dp_002_common.json": "3ec2c79c134f3e56020f88cd961da5018b85e1017fac22df626ced3ba5647b6f",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_machine_common.json": "402718c005c067e4aafe1fd74cc5a27750996043e20fc908331e91ab2c1b2687",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_start_gcode.json": "6af125a848d74f67f596a3ced053d9e4008499b58c8dc540fa101375b5f5439e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_end_gcode.json": "6ccda709c54b5368ec28343d71a8f295723b8d453b73569e4b1f5e0db1ff42a0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template layer_change_gcode.json": "b2a4b58177368d758bcb70a67fb8d60d250fbf26d20ae6b7620cd685b9560403",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template time_lapse_gcode.json": "589ae28095fe9e6eca2171ceea9f344bc8276e8275ad1a228992ba4a20936ce7",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template change_filament_gcode.json": "9c7174e488a33f3d34b0bb5bcfaee1358fa2b0a259c0715aa2e63a5ef754cbed",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\0.20mm Standard @BBL X2D.json": "b35235db90b9d7e7c9fc0680f8d158ecb16949f3719224e78198af629908a4ff",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_0.20_nozzle_0.4.json": "29a7af37f72c637073b5370e956235c366d4013623deeb6042464742a3fb9182",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_common.json": "cb90a2909c01b8e027bf58b88d149a0ffda69cb83cfc2ebcc6eed38ab9267274",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_common.json": "b2cada35ad8a1ccb623adbc312539f307ce5773f8d8ce3d3216724e29613fb9e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @BBL X2D 0.4 nozzle.json": "c85f8bf7acdc55e689f97ca00acb03d47df377e2f7fa227714aef195127691c2",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @base.json": "15184cd2b5b8d44785d770cc352da3dc2147ed7a13df4d53e4c8a7b6211a6029",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_pet.json": "4d8140e781e339b1cb52293d0dd7114b95b020e710ddb2426505b87e5c9a0dd0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json": "68e54331d80ddff4a4e2a4bb5aacc7e87af17f8af8ca08d2717a267dcb14f943",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_template_direct_bowden_e3d.json": "e0088c00ac37e56353cd094b06325da37c2bae650bbd322554540cddb53ac277"
+   },
+   "returncode": 0,
+   "enable_support": "0",
+   "process": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "brim_width": "3",
+    "brim_type": "outer_only",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "filament_settings_id": [
+     "Bambu PETG HF @BBL X2D 0.4 nozzle"
+    ]
+   },
+   "status": "zero-support slice",
+   "warnings": [],
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 2286,
+      "maximum_vertex_coordinate_difference_mm": 5.175781225830178e-08,
+      "placed_xyz_bounds_mm": [
+       [
+        107.5,
+        148.5
+       ],
+       [
+        107.5,
+        148.5
+       ],
+       [
+        0.0,
+        65.699997
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "toolpaths": {
+    "positive_xy_moves_by_feature": {
+     "Brim": 510,
+     "Outer wall": 45733,
+     "Inner wall": 131888,
+     "Bottom surface": 288,
+     "Internal solid infill": 4236,
+     "Sparse infill": 137816,
+     "Floating vertical shell": 3318,
+     "Overhang wall": 208,
+     "Bridge": 904,
+     "Gap infill": 119,
+     "Top surface": 390
+    },
+    "first_model_layer_features": [
+     "Bottom surface",
+     "Inner wall",
+     "Outer wall"
+    ],
+    "flagged_layers": {
+     "Floating vertical shell": [
+      14,
+      93,
+      95,
+      96,
+      97,
+      99,
+      100,
+      268,
+      274,
+      275,
+      323
+     ],
+     "Overhang wall": [
+      29
+     ],
+     "Bridge": [
+      29,
+      94,
+      269,
+      324
+     ]
+    },
+    "support_xy_moves": 0,
+    "layers": 328
+   },
+   "estimate_g": 28.67,
+   "estimate_s": 4572,
+   "sliced_sha256": "f2bb8d72424ce82b9fe949d547a5121181a1c252f57e1f82fde767bd34d41c59",
+   "applied": {
+    "wall_loops": "4",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "layer_height": "0.2",
+    "brim_width": "3",
+    "brim_type": "outer_only"
+   },
+   "path_sha256": "47971664d4bf3c415146f6a2ca3ecaf848050221b8fd5decb32dba1279120180",
+   "flags": {
+    "Floating vertical shell": {
+     "14": [
+      84,
+      115.815,
+      115.805,
+      140.201,
+      140.196
+     ],
+     "93": [
+      84,
+      109.28,
+      109.284,
+      146.72,
+      146.72
+     ],
+     "95": [
+      840,
+      109.31,
+      109.312,
+      146.686,
+      146.69
+     ],
+     "96": [
+      840,
+      109.31,
+      109.311,
+      146.686,
+      146.69
+     ],
+     "97": [
+      840,
+      109.31,
+      109.311,
+      146.686,
+      146.69
+     ],
+     "99": [
+      168,
+      112.367,
+      112.368,
+      143.63,
+      143.633
+     ],
+     "100": [
+      168,
+      112.367,
+      112.368,
+      143.633,
+      143.633
+     ],
+     "268": [
+      120,
+      112.28,
+      112.28,
+      143.72,
+      143.72
+     ],
+     "274": [
+      56,
+      117.874,
+      117.829,
+      138.171,
+      138.171
+     ],
+     "275": [
+      56,
+      117.874,
+      117.829,
+      138.171,
+      138.171
+     ],
+     "323": [
+      62,
+      117.827,
+      117.827,
+      138.173,
+      138.173
+     ]
+    },
+    "Overhang wall": {
+     "29": [
+      208,
+      122.595,
+      122.595,
+      133.405,
+      133.405
+     ]
+    },
+    "Bridge": {
+     "29": [
+      171,
+      119.478,
+      119.49,
+      136.522,
+      136.51
+     ],
+     "94": [
+      360,
+      109.29,
+      109.295,
+      146.71,
+      146.71
+     ],
+     "269": [
+      229,
+      112.287,
+      112.291,
+      143.698,
+      143.783
+     ],
+     "324": [
+      144,
+      117.908,
+      118.218,
+      138.202,
+      137.875
+     ]
+    }
+   },
+   "project": {
+    "path": "design/roller-coupon/drive/wheel-center.3mf",
+    "sha256": "b9732ff06209732090ced59d017f342946d28afc49f3c1ef04dce25f5fc58c02",
+    "bytes": 37149
+   }
+  },
+  "receiver": {
+   "role": "receiver",
+   "orientation": "inboard down",
+   "source_sha256": "682741e88bc0d68f8451c89e1d1cb9bce37fc8cb135cd265dc9af21ecaf53c19",
+   "placed_bounds_mm": [
+    [
+     107.5,
+     148.5
+    ],
+    [
+     107.5,
+     148.5
+    ],
+    [
+     0.0,
+     32.70000076293945
+    ]
+   ],
+   "slicer_version_settings": "02.08.02.61",
+   "profile_bindings": {
+    "first-prints\\current-holder-fit-2026-10-12\\X2D-PETG-full-settings.json": "3e006ae29bf937ed33d9326cfc50dd67d53054fb6513e69bd8db8976ca8487bd",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json": "725e44be717fbf85866b250e47df3e8ce243af2929cedffdbbaf44a9fee3a22b",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_bbl_3dp_002_common.json": "3ec2c79c134f3e56020f88cd961da5018b85e1017fac22df626ced3ba5647b6f",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_machine_common.json": "402718c005c067e4aafe1fd74cc5a27750996043e20fc908331e91ab2c1b2687",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_start_gcode.json": "6af125a848d74f67f596a3ced053d9e4008499b58c8dc540fa101375b5f5439e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_end_gcode.json": "6ccda709c54b5368ec28343d71a8f295723b8d453b73569e4b1f5e0db1ff42a0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template layer_change_gcode.json": "b2a4b58177368d758bcb70a67fb8d60d250fbf26d20ae6b7620cd685b9560403",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template time_lapse_gcode.json": "589ae28095fe9e6eca2171ceea9f344bc8276e8275ad1a228992ba4a20936ce7",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template change_filament_gcode.json": "9c7174e488a33f3d34b0bb5bcfaee1358fa2b0a259c0715aa2e63a5ef754cbed",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\0.20mm Standard @BBL X2D.json": "b35235db90b9d7e7c9fc0680f8d158ecb16949f3719224e78198af629908a4ff",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_0.20_nozzle_0.4.json": "29a7af37f72c637073b5370e956235c366d4013623deeb6042464742a3fb9182",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_common.json": "cb90a2909c01b8e027bf58b88d149a0ffda69cb83cfc2ebcc6eed38ab9267274",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_common.json": "b2cada35ad8a1ccb623adbc312539f307ce5773f8d8ce3d3216724e29613fb9e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @BBL X2D 0.4 nozzle.json": "c85f8bf7acdc55e689f97ca00acb03d47df377e2f7fa227714aef195127691c2",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @base.json": "15184cd2b5b8d44785d770cc352da3dc2147ed7a13df4d53e4c8a7b6211a6029",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_pet.json": "4d8140e781e339b1cb52293d0dd7114b95b020e710ddb2426505b87e5c9a0dd0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json": "68e54331d80ddff4a4e2a4bb5aacc7e87af17f8af8ca08d2717a267dcb14f943",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_template_direct_bowden_e3d.json": "e0088c00ac37e56353cd094b06325da37c2bae650bbd322554540cddb53ac277"
+   },
+   "returncode": 0,
+   "enable_support": "0",
+   "process": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "brim_width": "3",
+    "brim_type": "outer_only",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "filament_settings_id": [
+     "Bambu PETG HF @BBL X2D 0.4 nozzle"
+    ]
+   },
+   "status": "zero-support slice",
+   "warnings": [],
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 2438,
+      "maximum_vertex_coordinate_difference_mm": 1.900000000887303e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        107.5,
+        148.5
+       ],
+       [
+        107.5,
+        148.5
+       ],
+       [
+        -1.900000000887303e-06,
+        32.6999989
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "toolpaths": {
+    "positive_xy_moves_by_feature": {
+     "Brim": 510,
+     "Outer wall": 24260,
+     "Inner wall": 66180,
+     "Bottom surface": 293,
+     "Internal solid infill": 3376,
+     "Sparse infill": 64954,
+     "Floating vertical shell": 2158,
+     "Overhang wall": 208,
+     "Bridge": 706,
+     "Gap infill": 995,
+     "Top surface": 454
+    },
+    "first_model_layer_features": [
+     "Bottom surface",
+     "Inner wall",
+     "Outer wall"
+    ],
+    "flagged_layers": {
+     "Floating vertical shell": [
+      45,
+      46,
+      47,
+      48,
+      51,
+      52,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      83,
+      98,
+      104,
+      105,
+      148,
+      150
+     ],
+     "Overhang wall": [
+      82
+     ],
+     "Bridge": [
+      82,
+      99,
+      149
+     ]
+    },
+    "support_xy_moves": 0,
+    "layers": 163
+   },
+   "estimate_g": 18.87,
+   "estimate_s": 2736,
+   "sliced_sha256": "faedbd30a2196cf9a728171dad709204e66aa4355c6d3b9cd06a20abcaf24186",
+   "applied": {
+    "wall_loops": "4",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "layer_height": "0.2",
+    "brim_width": "3",
+    "brim_type": "outer_only"
+   },
+   "path_sha256": "17eb021e20ddde48817d575ea11e886814ab58a2157eb536f102e3a2b7dee4ff",
+   "flags": {
+    "Floating vertical shell": {
+     "45": [
+      22,
+      115.553,
+      115.553,
+      140.451,
+      140.451
+     ],
+     "46": [
+      4,
+      125.712,
+      115.197,
+      140.814,
+      140.814
+     ],
+     "47": [
+      74,
+      114.545,
+      114.544,
+      141.456,
+      141.455
+     ],
+     "48": [
+      35,
+      114.702,
+      114.712,
+      141.297,
+      141.298
+     ],
+     "51": [
+      48,
+      114.787,
+      114.787,
+      141.208,
+      141.213
+     ],
+     "52": [
+      17,
+      114.92,
+      114.92,
+      141.047,
+      141.08
+     ],
+     "59": [
+      49,
+      116.912,
+      116.915,
+      139.088,
+      139.085
+     ],
+     "60": [
+      52,
+      117.26,
+      117.268,
+      138.74,
+      138.731
+     ],
+     "61": [
+      58,
+      117.608,
+      117.621,
+      138.392,
+      138.379
+     ],
+     "62": [
+      61,
+      117.952,
+      117.973,
+      138.048,
+      138.027
+     ],
+     "63": [
+      70,
+      118.3,
+      118.325,
+      137.7,
+      137.675
+     ],
+     "64": [
+      119,
+      118.649,
+      118.672,
+      137.351,
+      137.322
+     ],
+     "65": [
+      116,
+      118.998,
+      119.02,
+      137.002,
+      136.98
+     ],
+     "83": [
+      233,
+      120.351,
+      121.373,
+      135.621,
+      134.627
+     ],
+     "98": [
+      92,
+      109.28,
+      110.112,
+      146.72,
+      145.886
+     ],
+     "104": [
+      104,
+      110.831,
+      110.831,
+      145.167,
+      145.169
+     ],
+     "105": [
+      105,
+      110.832,
+      110.83,
+      145.167,
+      145.168
+     ],
+     "148": [
+      126,
+      109.28,
+      109.304,
+      146.699,
+      146.72
+     ],
+     "150": [
+      773,
+      109.31,
+      109.314,
+      146.689,
+      146.69
+     ]
+    },
+    "Overhang wall": {
+     "82": [
+      208,
+      123.243,
+      123.243,
+      132.757,
+      132.757
+     ]
+    },
+    "Bridge": {
+     "82": [
+      133,
+      120.351,
+      121.373,
+      135.649,
+      134.796
+     ],
+     "99": [
+      247,
+      109.294,
+      109.974,
+      146.713,
+      146.217
+     ],
+     "149": [
+      326,
+      109.269,
+      109.322,
+      146.679,
+      146.712
+     ]
+    }
+   },
+   "project": {
+    "path": "design/roller-coupon/drive/receiver.3mf",
+    "sha256": "1f516e857507b654d599c6272aa66de9daac1ad3448a35a031bebabae8f77c0c",
+    "bytes": 40530
+   }
+  },
+  "cushion": {
+   "role": "tread",
+   "orientation": "inboard down",
+   "source_sha256": "113c914afad4b6a4435116de6ccb0eab1463be8da6fc614816eccc790bdbf22a",
+   "placed_bounds_mm": [
+    [
+     115.96720123291016,
+     140.03279876708984
+    ],
+    [
+     115.96719741821289,
+     140.0328025817871
+    ],
+    [
+     0.0,
+     7.599998474121094
+    ]
+   ],
+   "slicer_version_settings": "02.08.02.61",
+   "profile_bindings": {
+    "first-prints\\current-holder-fit-2026-10-12\\X2D-PETG-full-settings.json": "3e006ae29bf937ed33d9326cfc50dd67d53054fb6513e69bd8db8976ca8487bd",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json": "725e44be717fbf85866b250e47df3e8ce243af2929cedffdbbaf44a9fee3a22b",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_bbl_3dp_002_common.json": "3ec2c79c134f3e56020f88cd961da5018b85e1017fac22df626ced3ba5647b6f",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_machine_common.json": "402718c005c067e4aafe1fd74cc5a27750996043e20fc908331e91ab2c1b2687",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_start_gcode.json": "6af125a848d74f67f596a3ced053d9e4008499b58c8dc540fa101375b5f5439e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_end_gcode.json": "6ccda709c54b5368ec28343d71a8f295723b8d453b73569e4b1f5e0db1ff42a0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template layer_change_gcode.json": "b2a4b58177368d758bcb70a67fb8d60d250fbf26d20ae6b7620cd685b9560403",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template time_lapse_gcode.json": "589ae28095fe9e6eca2171ceea9f344bc8276e8275ad1a228992ba4a20936ce7",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template change_filament_gcode.json": "9c7174e488a33f3d34b0bb5bcfaee1358fa2b0a259c0715aa2e63a5ef754cbed",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\0.20mm Standard @BBL X2D.json": "b35235db90b9d7e7c9fc0680f8d158ecb16949f3719224e78198af629908a4ff",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_0.20_nozzle_0.4.json": "29a7af37f72c637073b5370e956235c366d4013623deeb6042464742a3fb9182",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_common.json": "cb90a2909c01b8e027bf58b88d149a0ffda69cb83cfc2ebcc6eed38ab9267274",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_common.json": "b2cada35ad8a1ccb623adbc312539f307ce5773f8d8ce3d3216724e29613fb9e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu TPU for AMS @BBL X2D 0.4 nozzle.json": "7fc96a8f1929ab2ab8a901ba81d27e5d297552f4a1161a5bbec293d6b7a3029d",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu TPU for AMS @base.json": "3d863ec934a6d7f354ba830a73b9a5ed2e279ea92debd25f812896b250975774",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_tpu.json": "56cd86890b1f3629ca27e67378ee62f7668886ccc1b0ba8632b3c44b8d4945af",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json": "68e54331d80ddff4a4e2a4bb5aacc7e87af17f8af8ca08d2717a267dcb14f943",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_template_direct_bowden_e3d.json": "e0088c00ac37e56353cd094b06325da37c2bae650bbd322554540cddb53ac277"
+   },
+   "returncode": 0,
+   "enable_support": "0",
+   "process": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "brim_width": "3",
+    "brim_type": "outer_only",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "filament_settings_id": [
+     "Bambu TPU for AMS @BBL X2D 0.4 nozzle"
+    ]
+   },
+   "status": "zero-support slice",
+   "warnings": [],
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 768,
+      "maximum_vertex_coordinate_difference_mm": 3.8560058612802095e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        115.9672012,
+        140.0327988
+       ],
+       [
+        115.9671936,
+        140.0327988
+       ],
+       [
+        0.0,
+        7.59999848
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "toolpaths": {
+    "positive_xy_moves_by_feature": {
+     "Brim": 378,
+     "Outer wall": 3864,
+     "Inner wall": 7246,
+     "Gap infill": 1766,
+     "Top surface": 90
+    },
+    "first_model_layer_features": [
+     "Gap infill",
+     "Inner wall",
+     "Outer wall"
+    ],
+    "flagged_layers": {},
+    "support_xy_moves": 0,
+    "layers": 38
+   },
+   "estimate_g": 1.43,
+   "estimate_s": 758,
+   "sliced_sha256": "33f3cd8070277ce3b9dbc1cd733256e0041c43ba1490c4dd7bf7a9400187d4c3",
+   "applied": {
+    "wall_loops": "4",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "layer_height": "0.2",
+    "brim_width": "3",
+    "brim_type": "outer_only"
+   },
+   "path_sha256": "df40045291c0f4138bb549f730b0457bc46514b6ae2d11aea5069e29c3012320",
+   "flags": {},
+   "project": {
+    "path": "design/roller-coupon/drive/cushion.3mf",
+    "sha256": "5f94fc2cd19c494a4d9dff24ad8054de3849c52e47c9592d7edc17d89e4a20ec",
+    "bytes": 21277
+   }
+  },
+  "liner": {
+   "role": "tread",
+   "orientation": "inboard down",
+   "source_sha256": "8d99a766a8f4e6916edb783c9d329673e71364d5788278e2e877b9b01ccc70f9",
+   "placed_bounds_mm": [
+    [
+     113.13877391815186,
+     142.86122608184814
+    ],
+    [
+     113.13877487182617,
+     142.86122512817383
+    ],
+    [
+     0.0,
+     7.599998474121094
+    ]
+   ],
+   "slicer_version_settings": "02.08.02.61",
+   "profile_bindings": {
+    "first-prints\\current-holder-fit-2026-10-12\\X2D-PETG-full-settings.json": "3e006ae29bf937ed33d9326cfc50dd67d53054fb6513e69bd8db8976ca8487bd",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json": "725e44be717fbf85866b250e47df3e8ce243af2929cedffdbbaf44a9fee3a22b",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_bbl_3dp_002_common.json": "3ec2c79c134f3e56020f88cd961da5018b85e1017fac22df626ced3ba5647b6f",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_machine_common.json": "402718c005c067e4aafe1fd74cc5a27750996043e20fc908331e91ab2c1b2687",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_start_gcode.json": "6af125a848d74f67f596a3ced053d9e4008499b58c8dc540fa101375b5f5439e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_end_gcode.json": "6ccda709c54b5368ec28343d71a8f295723b8d453b73569e4b1f5e0db1ff42a0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template layer_change_gcode.json": "b2a4b58177368d758bcb70a67fb8d60d250fbf26d20ae6b7620cd685b9560403",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template time_lapse_gcode.json": "589ae28095fe9e6eca2171ceea9f344bc8276e8275ad1a228992ba4a20936ce7",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template change_filament_gcode.json": "9c7174e488a33f3d34b0bb5bcfaee1358fa2b0a259c0715aa2e63a5ef754cbed",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\0.20mm Standard @BBL X2D.json": "b35235db90b9d7e7c9fc0680f8d158ecb16949f3719224e78198af629908a4ff",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_0.20_nozzle_0.4.json": "29a7af37f72c637073b5370e956235c366d4013623deeb6042464742a3fb9182",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_common.json": "cb90a2909c01b8e027bf58b88d149a0ffda69cb83cfc2ebcc6eed38ab9267274",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_common.json": "b2cada35ad8a1ccb623adbc312539f307ce5773f8d8ce3d3216724e29613fb9e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu TPU for AMS @BBL X2D 0.4 nozzle.json": "7fc96a8f1929ab2ab8a901ba81d27e5d297552f4a1161a5bbec293d6b7a3029d",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu TPU for AMS @base.json": "3d863ec934a6d7f354ba830a73b9a5ed2e279ea92debd25f812896b250975774",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_tpu.json": "56cd86890b1f3629ca27e67378ee62f7668886ccc1b0ba8632b3c44b8d4945af",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json": "68e54331d80ddff4a4e2a4bb5aacc7e87af17f8af8ca08d2717a267dcb14f943",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_template_direct_bowden_e3d.json": "e0088c00ac37e56353cd094b06325da37c2bae650bbd322554540cddb53ac277"
+   },
+   "returncode": 0,
+   "enable_support": "0",
+   "process": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "brim_width": "3",
+    "brim_type": "outer_only",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "filament_settings_id": [
+     "Bambu TPU for AMS @BBL X2D 0.4 nozzle"
+    ]
+   },
+   "status": "zero-support slice",
+   "warnings": [],
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 768,
+      "maximum_vertex_coordinate_difference_mm": 3.862353509020977e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        113.1387739,
+        142.8612261
+       ],
+       [
+        113.1387787,
+        142.86122890000001
+       ],
+       [
+        -3.8099999999374745e-06,
+        7.59999466
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "toolpaths": {
+    "positive_xy_moves_by_feature": {
+     "Brim": 378,
+     "Outer wall": 3874,
+     "Inner wall": 7196,
+     "Gap infill": 1681,
+     "Top surface": 110
+    },
+    "first_model_layer_features": [
+     "Gap infill",
+     "Inner wall",
+     "Outer wall"
+    ],
+    "flagged_layers": {},
+    "support_xy_moves": 0,
+    "layers": 38
+   },
+   "estimate_g": 1.83,
+   "estimate_s": 768,
+   "sliced_sha256": "a391236d51b73c3a4aaad9a57926b39293deb8e9e737f95c68d0fbf8a4a93bb5",
+   "applied": {
+    "wall_loops": "4",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "layer_height": "0.2",
+    "brim_width": "3",
+    "brim_type": "outer_only"
+   },
+   "path_sha256": "c4b56ab068cb3c8d606c157629a3e9c31c8735297c2cf7e4b398f048cb063fba",
+   "flags": {},
+   "project": {
+    "path": "design/roller-coupon/drive/liner.3mf",
+    "sha256": "3ef904c8804641407acca3bd99a7c1838455ba685cb4ca502be5399394a380f4",
+    "bytes": 21209
+   }
+  },
+  "short-inner": {
+   "role": "short-inner",
+   "orientation": "inboard down",
+   "source_sha256": "3b7e7c0e9f6b6b57789dee0741a725c6c23c4080e1ae11e65339faf212e718cb",
+   "placed_bounds_mm": [
+    [
+     107.5,
+     148.5
+    ],
+    [
+     107.5,
+     148.5
+    ],
+    [
+     0.0,
+     7.0
+    ]
+   ],
+   "slicer_version_settings": "02.08.02.61",
+   "profile_bindings": {
+    "first-prints\\current-holder-fit-2026-10-12\\X2D-PETG-full-settings.json": "3e006ae29bf937ed33d9326cfc50dd67d53054fb6513e69bd8db8976ca8487bd",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json": "725e44be717fbf85866b250e47df3e8ce243af2929cedffdbbaf44a9fee3a22b",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_bbl_3dp_002_common.json": "3ec2c79c134f3e56020f88cd961da5018b85e1017fac22df626ced3ba5647b6f",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_machine_common.json": "402718c005c067e4aafe1fd74cc5a27750996043e20fc908331e91ab2c1b2687",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_start_gcode.json": "6af125a848d74f67f596a3ced053d9e4008499b58c8dc540fa101375b5f5439e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_end_gcode.json": "6ccda709c54b5368ec28343d71a8f295723b8d453b73569e4b1f5e0db1ff42a0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template layer_change_gcode.json": "b2a4b58177368d758bcb70a67fb8d60d250fbf26d20ae6b7620cd685b9560403",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template time_lapse_gcode.json": "589ae28095fe9e6eca2171ceea9f344bc8276e8275ad1a228992ba4a20936ce7",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template change_filament_gcode.json": "9c7174e488a33f3d34b0bb5bcfaee1358fa2b0a259c0715aa2e63a5ef754cbed",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\0.20mm Standard @BBL X2D.json": "b35235db90b9d7e7c9fc0680f8d158ecb16949f3719224e78198af629908a4ff",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_0.20_nozzle_0.4.json": "29a7af37f72c637073b5370e956235c366d4013623deeb6042464742a3fb9182",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_common.json": "cb90a2909c01b8e027bf58b88d149a0ffda69cb83cfc2ebcc6eed38ab9267274",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_common.json": "b2cada35ad8a1ccb623adbc312539f307ce5773f8d8ce3d3216724e29613fb9e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @BBL X2D 0.4 nozzle.json": "c85f8bf7acdc55e689f97ca00acb03d47df377e2f7fa227714aef195127691c2",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @base.json": "15184cd2b5b8d44785d770cc352da3dc2147ed7a13df4d53e4c8a7b6211a6029",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_pet.json": "4d8140e781e339b1cb52293d0dd7114b95b020e710ddb2426505b87e5c9a0dd0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json": "68e54331d80ddff4a4e2a4bb5aacc7e87af17f8af8ca08d2717a267dcb14f943",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_template_direct_bowden_e3d.json": "e0088c00ac37e56353cd094b06325da37c2bae650bbd322554540cddb53ac277"
+   },
+   "returncode": 0,
+   "enable_support": "0",
+   "process": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "brim_width": "3",
+    "brim_type": "outer_only",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "filament_settings_id": [
+     "Bambu PETG HF @BBL X2D 0.4 nozzle"
+    ]
+   },
+   "status": "zero-support slice",
+   "warnings": [],
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 672,
+      "maximum_vertex_coordinate_difference_mm": 4.921875529362296e-08,
+      "placed_xyz_bounds_mm": [
+       [
+        107.5,
+        148.5
+       ],
+       [
+        107.5,
+        148.5
+       ],
+       [
+        0.0,
+        7.0
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "toolpaths": {
+    "positive_xy_moves_by_feature": {
+     "Brim": 510,
+     "Outer wall": 6476,
+     "Inner wall": 12216,
+     "Gap infill": 2988,
+     "Top surface": 202
+    },
+    "first_model_layer_features": [
+     "Gap infill",
+     "Inner wall",
+     "Outer wall"
+    ],
+    "flagged_layers": {},
+    "support_xy_moves": 0,
+    "layers": 35
+   },
+   "estimate_g": 2.94,
+   "estimate_s": 723,
+   "sliced_sha256": "454eaf7ab78da977766c662595f3ff81796fa4e807b2a8e3ff9d4ccff8c8b52e",
+   "applied": {
+    "wall_loops": "4",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "layer_height": "0.2",
+    "brim_width": "3",
+    "brim_type": "outer_only"
+   },
+   "path_sha256": "42ac8d22f8bbcfbea04b3822d84b722479dd6014eda48d8ee7cb1f9762a722be",
+   "flags": {},
+   "project": {
+    "path": "design/roller-coupon/drive/short-inner.3mf",
+    "sha256": "8bd72e97c43269d92136b31c7c32f96c71168374ca6ed25926f2d52179215fae",
+    "bytes": 20176
+   }
+  },
+  "short-outer": {
+   "role": "short-outer",
+   "orientation": "inboard down",
+   "source_sha256": "2d70cfa23bd7ada1509cc42612f7d5ac87c06b9034a377126baaf92346fd43f1",
+   "placed_bounds_mm": [
+    [
+     97.00749778747559,
+     158.9925022125244
+    ],
+    [
+     97.00374984741211,
+     158.9962501525879
+    ],
+    [
+     0.0,
+     7.0
+    ]
+   ],
+   "slicer_version_settings": "02.08.02.61",
+   "profile_bindings": {
+    "first-prints\\current-holder-fit-2026-10-12\\X2D-PETG-full-settings.json": "3e006ae29bf937ed33d9326cfc50dd67d53054fb6513e69bd8db8976ca8487bd",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json": "725e44be717fbf85866b250e47df3e8ce243af2929cedffdbbaf44a9fee3a22b",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_bbl_3dp_002_common.json": "3ec2c79c134f3e56020f88cd961da5018b85e1017fac22df626ced3ba5647b6f",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_machine_common.json": "402718c005c067e4aafe1fd74cc5a27750996043e20fc908331e91ab2c1b2687",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_start_gcode.json": "6af125a848d74f67f596a3ced053d9e4008499b58c8dc540fa101375b5f5439e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_end_gcode.json": "6ccda709c54b5368ec28343d71a8f295723b8d453b73569e4b1f5e0db1ff42a0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template layer_change_gcode.json": "b2a4b58177368d758bcb70a67fb8d60d250fbf26d20ae6b7620cd685b9560403",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template time_lapse_gcode.json": "589ae28095fe9e6eca2171ceea9f344bc8276e8275ad1a228992ba4a20936ce7",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template change_filament_gcode.json": "9c7174e488a33f3d34b0bb5bcfaee1358fa2b0a259c0715aa2e63a5ef754cbed",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\0.20mm Standard @BBL X2D.json": "b35235db90b9d7e7c9fc0680f8d158ecb16949f3719224e78198af629908a4ff",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_0.20_nozzle_0.4.json": "29a7af37f72c637073b5370e956235c366d4013623deeb6042464742a3fb9182",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_common.json": "cb90a2909c01b8e027bf58b88d149a0ffda69cb83cfc2ebcc6eed38ab9267274",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_common.json": "b2cada35ad8a1ccb623adbc312539f307ce5773f8d8ce3d3216724e29613fb9e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @BBL X2D 0.4 nozzle.json": "c85f8bf7acdc55e689f97ca00acb03d47df377e2f7fa227714aef195127691c2",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @base.json": "15184cd2b5b8d44785d770cc352da3dc2147ed7a13df4d53e4c8a7b6211a6029",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_pet.json": "4d8140e781e339b1cb52293d0dd7114b95b020e710ddb2426505b87e5c9a0dd0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json": "68e54331d80ddff4a4e2a4bb5aacc7e87af17f8af8ca08d2717a267dcb14f943",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_template_direct_bowden_e3d.json": "e0088c00ac37e56353cd094b06325da37c2bae650bbd322554540cddb53ac277"
+   },
+   "returncode": 0,
+   "enable_support": "0",
+   "process": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "brim_width": "3",
+    "brim_type": "outer_only",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "filament_settings_id": [
+     "Bambu PETG HF @BBL X2D 0.4 nozzle"
+    ]
+   },
+   "status": "zero-support slice",
+   "warnings": [],
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 788,
+      "maximum_vertex_coordinate_difference_mm": 3.864404305886637e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        97.0074978,
+        158.9925022
+       ],
+       [
+        97.0037537,
+        158.996254
+       ],
+       [
+        0.0,
+        7.0
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "toolpaths": {
+    "positive_xy_moves_by_feature": {
+     "Brim": 611,
+     "Outer wall": 7201,
+     "Inner wall": 20616,
+     "Gap infill": 241,
+     "Top surface": 312
+    },
+    "first_model_layer_features": [
+     "Gap infill",
+     "Inner wall",
+     "Outer wall"
+    ],
+    "flagged_layers": {},
+    "support_xy_moves": 0,
+    "layers": 35
+   },
+   "estimate_g": 5.14,
+   "estimate_s": 755,
+   "sliced_sha256": "e3f5feb0179bcd3d728da132716e944e8ccfae392d05b876327278875ddbc8ed",
+   "applied": {
+    "wall_loops": "4",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "layer_height": "0.2",
+    "brim_width": "3",
+    "brim_type": "outer_only"
+   },
+   "path_sha256": "1f5314f90001fbc94667f05ee670aae0e6c67653baa8b8d9ed9591fb6fc27422",
+   "flags": {},
+   "project": {
+    "path": "design/roller-coupon/drive/short-outer.3mf",
+    "sha256": "edc33b168281a411e0cd575465ac36955ea3ca3b22be65a2e04b6d3f75b961ec",
+    "bytes": 22153
+   }
+  },
+  "donor-servo-adapter": {
+   "role": "donor-servo-adapter",
+   "orientation": "outboard down",
+   "source_sha256": "a82f505fbd092750b509796f41f1472ce33db5b48a16efd25231d386f5d03a25",
+   "placed_bounds_mm": [
+    [
+     114.0,
+     142.0
+    ],
+    [
+     114.0,
+     142.0
+    ],
+    [
+     0.0,
+     22.899993896484375
+    ]
+   ],
+   "slicer_version_settings": "02.08.02.61",
+   "profile_bindings": {
+    "first-prints\\current-holder-fit-2026-10-12\\X2D-PETG-full-settings.json": "3e006ae29bf937ed33d9326cfc50dd67d53054fb6513e69bd8db8976ca8487bd",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json": "725e44be717fbf85866b250e47df3e8ce243af2929cedffdbbaf44a9fee3a22b",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_bbl_3dp_002_common.json": "3ec2c79c134f3e56020f88cd961da5018b85e1017fac22df626ced3ba5647b6f",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_machine_common.json": "402718c005c067e4aafe1fd74cc5a27750996043e20fc908331e91ab2c1b2687",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_start_gcode.json": "6af125a848d74f67f596a3ced053d9e4008499b58c8dc540fa101375b5f5439e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_end_gcode.json": "6ccda709c54b5368ec28343d71a8f295723b8d453b73569e4b1f5e0db1ff42a0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template layer_change_gcode.json": "b2a4b58177368d758bcb70a67fb8d60d250fbf26d20ae6b7620cd685b9560403",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template time_lapse_gcode.json": "589ae28095fe9e6eca2171ceea9f344bc8276e8275ad1a228992ba4a20936ce7",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template change_filament_gcode.json": "9c7174e488a33f3d34b0bb5bcfaee1358fa2b0a259c0715aa2e63a5ef754cbed",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\0.20mm Standard @BBL X2D.json": "b35235db90b9d7e7c9fc0680f8d158ecb16949f3719224e78198af629908a4ff",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_0.20_nozzle_0.4.json": "29a7af37f72c637073b5370e956235c366d4013623deeb6042464742a3fb9182",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_common.json": "cb90a2909c01b8e027bf58b88d149a0ffda69cb83cfc2ebcc6eed38ab9267274",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_common.json": "b2cada35ad8a1ccb623adbc312539f307ce5773f8d8ce3d3216724e29613fb9e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @BBL X2D 0.4 nozzle.json": "c85f8bf7acdc55e689f97ca00acb03d47df377e2f7fa227714aef195127691c2",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @base.json": "15184cd2b5b8d44785d770cc352da3dc2147ed7a13df4d53e4c8a7b6211a6029",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_pet.json": "4d8140e781e339b1cb52293d0dd7114b95b020e710ddb2426505b87e5c9a0dd0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json": "68e54331d80ddff4a4e2a4bb5aacc7e87af17f8af8ca08d2717a267dcb14f943",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_template_direct_bowden_e3d.json": "e0088c00ac37e56353cd094b06325da37c2bae650bbd322554540cddb53ac277"
+   },
+   "returncode": 0,
+   "enable_support": "0",
+   "process": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "brim_width": "3",
+    "brim_type": "outer_only",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "filament_settings_id": [
+     "Bambu PETG HF @BBL X2D 0.4 nozzle"
+    ]
+   },
+   "status": "zero-support slice",
+   "warnings": [],
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 2716,
+      "maximum_vertex_coordinate_difference_mm": 9.648437426790224e-08,
+      "placed_xyz_bounds_mm": [
+       [
+        114.0,
+        142.0
+       ],
+       [
+        114.0,
+        142.0
+       ],
+       [
+        0.0,
+        22.8999938
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "toolpaths": {
+    "positive_xy_moves_by_feature": {
+     "Brim": 510,
+     "Outer wall": 12951,
+     "Inner wall": 33811,
+     "Bottom surface": 164,
+     "Internal solid infill": 7424,
+     "Sparse infill": 11569,
+     "Overhang wall": 64,
+     "Floating vertical shell": 1429,
+     "Bridge": 273,
+     "Gap infill": 867,
+     "Top surface": 218
+    },
+    "first_model_layer_features": [
+     "Bottom surface",
+     "Inner wall",
+     "Outer wall"
+    ],
+    "flagged_layers": {
+     "Overhang wall": [
+      19
+     ],
+     "Floating vertical shell": [
+      19,
+      20,
+      24,
+      26,
+      28,
+      29,
+      30,
+      32,
+      33,
+      51
+     ],
+     "Bridge": [
+      27,
+      52
+     ]
+    },
+    "support_xy_moves": 0,
+    "layers": 114
+   },
+   "estimate_g": 6.15,
+   "estimate_s": 1811,
+   "sliced_sha256": "9629bde19299603790326e2ec0696364c925cadd958cf3bc53330e331e440555",
+   "applied": {
+    "wall_loops": "4",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "layer_height": "0.2",
+    "brim_width": "3",
+    "brim_type": "outer_only"
+   },
+   "path_sha256": "9825c70a45473ed49e8e10fae05a4e52768dc58f4d893cd63abd37a78c994525",
+   "flags": {
+    "Overhang wall": {
+     "19": [
+      64,
+      125.701,
+      125.701,
+      130.299,
+      130.299
+     ]
+    },
+    "Floating vertical shell": {
+     "19": [
+      123,
+      123.706,
+      123.706,
+      132.297,
+      132.294
+     ],
+     "20": [
+      115,
+      123.706,
+      123.706,
+      132.296,
+      132.294
+     ],
+     "24": [
+      84,
+      117.481,
+      117.482,
+      138.519,
+      138.519
+     ],
+     "26": [
+      32,
+      124.524,
+      124.527,
+      131.474,
+      131.474
+     ],
+     "28": [
+      255,
+      122.398,
+      122.383,
+      133.602,
+      133.617
+     ],
+     "29": [
+      250,
+      122.398,
+      122.383,
+      133.602,
+      133.617
+     ],
+     "30": [
+      252,
+      122.398,
+      122.383,
+      133.602,
+      133.617
+     ],
+     "32": [
+      94,
+      122.455,
+      122.463,
+      133.545,
+      133.537
+     ],
+     "33": [
+      91,
+      122.455,
+      122.465,
+      133.545,
+      133.535
+     ],
+     "51": [
+      133,
+      115.78,
+      115.78,
+      140.22,
+      140.22
+     ]
+    },
+    "Bridge": {
+     "27": [
+      93,
+      116.711,
+      119.796,
+      138.431,
+      135.947
+     ],
+     "52": [
+      180,
+      115.792,
+      115.802,
+      140.208,
+      140.205
+     ]
+    }
+   },
+   "project": {
+    "path": "design/roller-coupon/drive/donor-servo-adapter.3mf",
+    "sha256": "9e46e5be3ffe12d02519b22b224b8483c3e73a445a9377e2f10caf1351cad4b9",
+    "bytes": 39199
+   }
+  },
+  "wheel": {
+   "role": "wheel",
+   "orientation": "outboard down",
+   "source_sha256": "66947f706da87f2d6b0fd92ffa5f68210803ec99c96febccab71f4a650b3b763",
+   "placed_bounds_mm": [
+    [
+     5.807464599609375,
+     250.19253540039062
+    ],
+    [
+     5.803728848695755,
+     250.19627115130424
+    ],
+    [
+     0.0,
+     65.69999694824219
+    ]
+   ],
+   "slicer_version_settings": "02.08.02.61",
+   "profile_bindings": {
+    "first-prints\\current-holder-fit-2026-10-12\\X2D-PETG-full-settings.json": "3e006ae29bf937ed33d9326cfc50dd67d53054fb6513e69bd8db8976ca8487bd",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json": "725e44be717fbf85866b250e47df3e8ce243af2929cedffdbbaf44a9fee3a22b",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_bbl_3dp_002_common.json": "3ec2c79c134f3e56020f88cd961da5018b85e1017fac22df626ced3ba5647b6f",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_machine_common.json": "402718c005c067e4aafe1fd74cc5a27750996043e20fc908331e91ab2c1b2687",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_start_gcode.json": "6af125a848d74f67f596a3ced053d9e4008499b58c8dc540fa101375b5f5439e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_end_gcode.json": "6ccda709c54b5368ec28343d71a8f295723b8d453b73569e4b1f5e0db1ff42a0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template layer_change_gcode.json": "b2a4b58177368d758bcb70a67fb8d60d250fbf26d20ae6b7620cd685b9560403",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template time_lapse_gcode.json": "589ae28095fe9e6eca2171ceea9f344bc8276e8275ad1a228992ba4a20936ce7",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template change_filament_gcode.json": "9c7174e488a33f3d34b0bb5bcfaee1358fa2b0a259c0715aa2e63a5ef754cbed",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\0.20mm Standard @BBL X2D.json": "b35235db90b9d7e7c9fc0680f8d158ecb16949f3719224e78198af629908a4ff",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_0.20_nozzle_0.4.json": "29a7af37f72c637073b5370e956235c366d4013623deeb6042464742a3fb9182",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_common.json": "cb90a2909c01b8e027bf58b88d149a0ffda69cb83cfc2ebcc6eed38ab9267274",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_common.json": "b2cada35ad8a1ccb623adbc312539f307ce5773f8d8ce3d3216724e29613fb9e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @BBL X2D 0.4 nozzle.json": "c85f8bf7acdc55e689f97ca00acb03d47df377e2f7fa227714aef195127691c2",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @base.json": "15184cd2b5b8d44785d770cc352da3dc2147ed7a13df4d53e4c8a7b6211a6029",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_pet.json": "4d8140e781e339b1cb52293d0dd7114b95b020e710ddb2426505b87e5c9a0dd0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json": "68e54331d80ddff4a4e2a4bb5aacc7e87af17f8af8ca08d2717a267dcb14f943",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_template_direct_bowden_e3d.json": "e0088c00ac37e56353cd094b06325da37c2bae650bbd322554540cddb53ac277"
+   },
+   "returncode": 0,
+   "enable_support": "0",
+   "process": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "brim_width": "3",
+    "brim_type": "outer_only",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "filament_settings_id": [
+     "Bambu PETG HF @BBL X2D 0.4 nozzle"
+    ]
+   },
+   "status": "zero-support slice",
+   "warnings": [],
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 16588,
+      "maximum_vertex_coordinate_difference_mm": 6.9075336455171055e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        5.807464999999993,
+        250.19253500000002
+       ],
+       [
+        5.803734000000006,
+        250.19627400000002
+       ],
+       [
+        0.0,
+        65.699997
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "toolpaths": {
+    "positive_xy_moves_by_feature": {
+     "Brim": 1669,
+     "Outer wall": 200483,
+     "Inner wall": 589485,
+     "Gap infill": 15578,
+     "Bottom surface": 4418,
+     "Internal solid infill": 35118,
+     "Sparse infill": 549590,
+     "Floating vertical shell": 16061,
+     "Top surface": 4476,
+     "Overhang wall": 264,
+     "Bridge": 3421
+    },
+    "first_model_layer_features": [
+     "Bottom surface",
+     "Gap infill",
+     "Inner wall",
+     "Outer wall"
+    ],
+    "flagged_layers": {
+     "Floating vertical shell": [
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      38,
+      39,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      69,
+      70,
+      71,
+      76,
+      77,
+      93,
+      95,
+      96,
+      97,
+      99,
+      100,
+      172,
+      268,
+      274,
+      275,
+      323
+     ],
+     "Overhang wall": [
+      29,
+      172
+     ],
+     "Bridge": [
+      29,
+      39,
+      64,
+      71,
+      94,
+      269,
+      324
+     ]
+    },
+    "support_xy_moves": 0,
+    "layers": 328
+   },
+   "estimate_g": 237.11,
+   "estimate_s": 22000,
+   "sliced_sha256": "c676f0bdbd0a043d4b2404328cb50fd0e2a14843c37412c8f259d94e240f4652",
+   "applied": {
+    "wall_loops": "4",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "layer_height": "0.2",
+    "brim_width": "3",
+    "brim_type": "outer_only"
+   },
+   "path_sha256": "49aeccfb90abbee01a672bb6430864f35596bc708acaf3713ac20260bb0c5663",
+   "flags": {
+    "Floating vertical shell": {
+     "12": [
+      84,
+      10.592,
+      26.328,
+      245.393,
+      229.672
+     ],
+     "13": [
+      936,
+      10.592,
+      26.328,
+      245.393,
+      229.672
+     ],
+     "14": [
+      1010,
+      10.592,
+      26.328,
+      245.393,
+      229.672
+     ],
+     "15": [
+      920,
+      10.592,
+      26.328,
+      245.393,
+      229.672
+     ],
+     "17": [
+      76,
+      10.592,
+      26.328,
+      245.393,
+      229.672
+     ],
+     "18": [
+      76,
+      10.592,
+      26.328,
+      245.393,
+      229.672
+     ],
+     "38": [
+      421,
+      9.001,
+      22.372,
+      246.984,
+      233.628
+     ],
+     "39": [
+      253,
+      9.001,
+      22.372,
+      246.983,
+      233.628
+     ],
+     "40": [
+      255,
+      9.001,
+      22.372,
+      246.983,
+      233.628
+     ],
+     "41": [
+      253,
+      9.001,
+      22.372,
+      246.983,
+      233.628
+     ],
+     "43": [
+      186,
+      9.001,
+      22.372,
+      246.983,
+      233.628
+     ],
+     "44": [
+      624,
+      9.001,
+      22.372,
+      246.983,
+      233.628
+     ],
+     "45": [
+      473,
+      74.323,
+      80.537,
+      181.66,
+      175.463
+     ],
+     "46": [
+      250,
+      97.227,
+      97.238,
+      158.764,
+      158.762
+     ],
+     "47": [
+      253,
+      97.425,
+      97.443,
+      158.564,
+      158.557
+     ],
+     "48": [
+      246,
+      97.624,
+      97.644,
+      158.364,
+      158.356
+     ],
+     "49": [
+      218,
+      97.826,
+      97.848,
+      158.164,
+      158.154
+     ],
+     "50": [
+      212,
+      98.023,
+      98.048,
+      157.964,
+      157.952
+     ],
+     "51": [
+      175,
+      98.222,
+      98.254,
+      157.763,
+      157.746
+     ],
+     "52": [
+      148,
+      98.42,
+      98.453,
+      157.563,
+      157.548
+     ],
+     "53": [
+      148,
+      98.619,
+      98.653,
+      157.363,
+      157.347
+     ],
+     "54": [
+      148,
+      98.819,
+      98.853,
+      157.163,
+      157.147
+     ],
+     "55": [
+      148,
+      99.019,
+      99.052,
+      156.963,
+      156.948
+     ],
+     "56": [
+      148,
+      99.219,
+      99.252,
+      156.763,
+      156.748
+     ],
+     "57": [
+      148,
+      99.42,
+      99.452,
+      156.562,
+      156.548
+     ],
+     "58": [
+      163,
+      99.63,
+      99.653,
+      156.362,
+      156.347
+     ],
+     "59": [
+      192,
+      99.819,
+      99.85,
+      156.163,
+      156.15
+     ],
+     "60": [
+      213,
+      100.019,
+      100.049,
+      155.963,
+      155.951
+     ],
+     "61": [
+      219,
+      100.223,
+      100.249,
+      155.764,
+      155.751
+     ],
+     "62": [
+      230,
+      100.427,
+      100.451,
+      155.558,
+      155.549
+     ],
+     "63": [
+      221,
+      100.619,
+      100.646,
+      155.366,
+      155.354
+     ],
+     "69": [
+      168,
+      109.36,
+      109.368,
+      146.623,
+      146.633
+     ],
+     "70": [
+      844,
+      11.864,
+      12.074,
+      243.859,
+      243.987
+     ],
+     "71": [
+      887,
+      11.365,
+      11.324,
+      244.62,
+      244.676
+     ],
+     "76": [
+      374,
+      11.365,
+      11.324,
+      244.62,
+      244.676
+     ],
+     "77": [
+      376,
+      11.365,
+      11.324,
+      244.62,
+      244.676
+     ],
+     "93": [
+      84,
+      109.273,
+      109.28,
+      146.712,
+      146.72
+     ],
+     "95": [
+      841,
+      109.302,
+      109.31,
+      146.678,
+      146.69
+     ],
+     "96": [
+      840,
+      109.302,
+      109.31,
+      146.678,
+      146.69
+     ],
+     "97": [
+      840,
+      109.302,
+      109.31,
+      146.678,
+      146.69
+     ],
+     "99": [
+      168,
+      112.36,
+      112.368,
+      143.623,
+      143.633
+     ],
+     "100": [
+      168,
+      112.36,
+      112.368,
+      143.625,
+      143.633
+     ],
+     "172": [
+      1131,
+      8.605,
+      8.613,
+      247.384,
+      247.387
+     ],
+     "268": [
+      120,
+      112.273,
+      112.28,
+      143.712,
+      143.72
+     ],
+     "274": [
+      56,
+      117.867,
+      117.829,
+      138.163,
+      138.171
+     ],
+     "275": [
+      56,
+      117.867,
+      117.829,
+      138.163,
+      138.171
+     ],
+     "323": [
+      61,
+      117.819,
+      117.827,
+      138.166,
+      138.173
+     ]
+    },
+    "Overhang wall": {
+     "29": [
+      207,
+      122.588,
+      122.595,
+      133.398,
+      133.405
+     ],
+     "172": [
+      57,
+      21.75,
+      7.015,
+      234.24,
+      248.985
+     ]
+    },
+    "Bridge": {
+     "29": [
+      167,
+      119.471,
+      119.586,
+      136.514,
+      136.414
+     ],
+     "39": [
+      913,
+      70.909,
+      75.919,
+      185.004,
+      179.377
+     ],
+     "64": [
+      454,
+      100.785,
+      100.802,
+      155.201,
+      155.198
+     ],
+     "71": [
+      1157,
+      11.653,
+      11.936,
+      244.019,
+      243.975
+     ],
+     "94": [
+      361,
+      109.28,
+      109.288,
+      146.705,
+      146.712
+     ],
+     "269": [
+      226,
+      112.28,
+      112.291,
+      143.69,
+      143.709
+     ],
+     "324": [
+      143,
+      117.915,
+      118.153,
+      138.07,
+      137.847
+     ]
+    }
+   },
+   "project": {
+    "path": "design/roller-coupon/drive/wheel.3mf",
+    "sha256": "d72731608e4a430d15799de4d95e494f8db50a2fc41f4833a7d0a058eca20491",
+    "bytes": 229753
+   }
+  },
+  "rim-ring": {
+   "role": "rim-ring",
+   "orientation": "inboard down",
+   "source_sha256": "428f0e4de2eb6cf3c10e7aa56cfe11bfebd5628609014db1a8b2b634b87e7848",
+   "placed_bounds_mm": [
+    [
+     6.007450103759766,
+     249.99254989624023
+    ],
+    [
+     6.003724277019501,
+     249.9962757229805
+    ],
+    [
+     0.0,
+     4.600006103515625
+    ]
+   ],
+   "slicer_version_settings": "02.08.02.61",
+   "profile_bindings": {
+    "first-prints\\current-holder-fit-2026-10-12\\X2D-PETG-full-settings.json": "3e006ae29bf937ed33d9326cfc50dd67d53054fb6513e69bd8db8976ca8487bd",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json": "725e44be717fbf85866b250e47df3e8ce243af2929cedffdbbaf44a9fee3a22b",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_bbl_3dp_002_common.json": "3ec2c79c134f3e56020f88cd961da5018b85e1017fac22df626ced3ba5647b6f",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_machine_common.json": "402718c005c067e4aafe1fd74cc5a27750996043e20fc908331e91ab2c1b2687",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_start_gcode.json": "6af125a848d74f67f596a3ced053d9e4008499b58c8dc540fa101375b5f5439e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_end_gcode.json": "6ccda709c54b5368ec28343d71a8f295723b8d453b73569e4b1f5e0db1ff42a0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template layer_change_gcode.json": "b2a4b58177368d758bcb70a67fb8d60d250fbf26d20ae6b7620cd685b9560403",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template time_lapse_gcode.json": "589ae28095fe9e6eca2171ceea9f344bc8276e8275ad1a228992ba4a20936ce7",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template change_filament_gcode.json": "9c7174e488a33f3d34b0bb5bcfaee1358fa2b0a259c0715aa2e63a5ef754cbed",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\0.20mm Standard @BBL X2D.json": "b35235db90b9d7e7c9fc0680f8d158ecb16949f3719224e78198af629908a4ff",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_0.20_nozzle_0.4.json": "29a7af37f72c637073b5370e956235c366d4013623deeb6042464742a3fb9182",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_common.json": "cb90a2909c01b8e027bf58b88d149a0ffda69cb83cfc2ebcc6eed38ab9267274",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_common.json": "b2cada35ad8a1ccb623adbc312539f307ce5773f8d8ce3d3216724e29613fb9e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @BBL X2D 0.4 nozzle.json": "c85f8bf7acdc55e689f97ca00acb03d47df377e2f7fa227714aef195127691c2",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @base.json": "15184cd2b5b8d44785d770cc352da3dc2147ed7a13df4d53e4c8a7b6211a6029",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_pet.json": "4d8140e781e339b1cb52293d0dd7114b95b020e710ddb2426505b87e5c9a0dd0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json": "68e54331d80ddff4a4e2a4bb5aacc7e87af17f8af8ca08d2717a267dcb14f943",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_template_direct_bowden_e3d.json": "e0088c00ac37e56353cd094b06325da37c2bae650bbd322554540cddb53ac277"
+   },
+   "returncode": 0,
+   "enable_support": "0",
+   "process": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "brim_width": "3",
+    "brim_type": "outer_only",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "filament_settings_id": [
+     "Bambu PETG HF @BBL X2D 0.4 nozzle"
+    ]
+   },
+   "status": "zero-support slice",
+   "warnings": [],
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 5608,
+      "maximum_vertex_coordinate_difference_mm": 5.425701147032669e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        6.007446000000002,
+        249.99255399999998
+       ],
+       [
+        6.003722999999994,
+        249.99627700000002
+       ],
+       [
+        0.0,
+        4.6000061
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "toolpaths": {
+    "positive_xy_moves_by_feature": {
+     "Brim": 1212,
+     "Outer wall": 14998,
+     "Inner wall": 42292,
+     "Gap infill": 2300,
+     "Bottom surface": 2167,
+     "Internal solid infill": 13187,
+     "Sparse infill": 78883,
+     "Floating vertical shell": 5007,
+     "Bridge": 2715,
+     "Top surface": 1531
+    },
+    "first_model_layer_features": [
+     "Bottom surface",
+     "Gap infill",
+     "Inner wall",
+     "Outer wall"
+    ],
+    "flagged_layers": {
+     "Floating vertical shell": [
+      9,
+      11,
+      12,
+      13,
+      15,
+      16,
+      18
+     ],
+     "Bridge": [
+      10,
+      19
+     ]
+    },
+    "support_xy_moves": 0,
+    "layers": 23
+   },
+   "estimate_g": 38.41,
+   "estimate_s": 4037,
+   "sliced_sha256": "e064b61b505a8f2cb2dd8cc3c94445711facbdd7d0174d6abcb1b830f6d174a4",
+   "applied": {
+    "wall_loops": "4",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "layer_height": "0.2",
+    "brim_width": "3",
+    "brim_type": "outer_only"
+   },
+   "path_sha256": "9330a556fedfbe21ab302d1ec40acd59e2af6918399f2817fab6db66f03dc606",
+   "flags": {
+    "Floating vertical shell": {
+     "9": [
+      176,
+      7.786,
+      28.291,
+      242.566,
+      231.22
+     ],
+     "11": [
+      1134,
+      11.375,
+      26.254,
+      244.594,
+      229.731
+     ],
+     "12": [
+      1126,
+      11.375,
+      26.254,
+      244.594,
+      229.731
+     ],
+     "13": [
+      1125,
+      11.375,
+      26.254,
+      244.594,
+      229.731
+     ],
+     "15": [
+      411,
+      11.456,
+      26.315,
+      244.537,
+      229.674
+     ],
+     "16": [
+      415,
+      11.436,
+      26.313,
+      244.536,
+      229.677
+     ],
+     "18": [
+      620,
+      7.786,
+      7.783,
+      248.213,
+      248.217
+     ]
+    },
+    "Bridge": {
+     "10": [
+      490,
+      7.793,
+      20.425,
+      245.989,
+      232.019
+     ],
+     "19": [
+      2225,
+      7.591,
+      7.793,
+      248.206,
+      248.206
+     ]
+    }
+   },
+   "project": {
+    "path": "design/roller-coupon/drive/rim-ring.3mf",
+    "sha256": "c2d7773a0bfdb540d888405857a8c8288be4b72ee6b04ee4cae6decf23ad4cb3",
+    "bytes": 71268
+   }
+  },
+  "tread": {
+   "role": "tread",
+   "orientation": "inboard down",
+   "source_sha256": "dea2cbb6fa45a83a15da567474d665686e8e1dfd1fdd9eca5c5d32640cfcdfda",
+   "placed_bounds_mm": [
+    [
+     5.0,
+     251.0
+    ],
+    [
+     5.014876269269735,
+     250.98512373073027
+    ],
+    [
+     0.0,
+     33.5
+    ]
+   ],
+   "slicer_version_settings": "02.08.02.61",
+   "profile_bindings": {
+    "first-prints\\current-holder-fit-2026-10-12\\X2D-PETG-full-settings.json": "3e006ae29bf937ed33d9326cfc50dd67d53054fb6513e69bd8db8976ca8487bd",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json": "725e44be717fbf85866b250e47df3e8ce243af2929cedffdbbaf44a9fee3a22b",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_bbl_3dp_002_common.json": "3ec2c79c134f3e56020f88cd961da5018b85e1017fac22df626ced3ba5647b6f",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_machine_common.json": "402718c005c067e4aafe1fd74cc5a27750996043e20fc908331e91ab2c1b2687",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_start_gcode.json": "6af125a848d74f67f596a3ced053d9e4008499b58c8dc540fa101375b5f5439e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template machine_end_gcode.json": "6ccda709c54b5368ec28343d71a8f295723b8d453b73569e4b1f5e0db1ff42a0",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template layer_change_gcode.json": "b2a4b58177368d758bcb70a67fb8d60d250fbf26d20ae6b7620cd685b9560403",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template time_lapse_gcode.json": "589ae28095fe9e6eca2171ceea9f344bc8276e8275ad1a228992ba4a20936ce7",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle template change_filament_gcode.json": "9c7174e488a33f3d34b0bb5bcfaee1358fa2b0a259c0715aa2e63a5ef754cbed",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\0.20mm Standard @BBL X2D.json": "b35235db90b9d7e7c9fc0680f8d158ecb16949f3719224e78198af629908a4ff",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_0.20_nozzle_0.4.json": "29a7af37f72c637073b5370e956235c366d4013623deeb6042464742a3fb9182",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_dual_common.json": "cb90a2909c01b8e027bf58b88d149a0ffda69cb83cfc2ebcc6eed38ab9267274",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\process\\fdm_process_common.json": "b2cada35ad8a1ccb623adbc312539f307ce5773f8d8ce3d3216724e29613fb9e",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu TPU for AMS @BBL X2D 0.4 nozzle.json": "7fc96a8f1929ab2ab8a901ba81d27e5d297552f4a1161a5bbec293d6b7a3029d",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu TPU for AMS @base.json": "3d863ec934a6d7f354ba830a73b9a5ed2e279ea92debd25f812896b250975774",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_tpu.json": "56cd86890b1f3629ca27e67378ee62f7668886ccc1b0ba8632b3c44b8d4945af",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json": "68e54331d80ddff4a4e2a4bb5aacc7e87af17f8af8ca08d2717a267dcb14f943",
+    "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_template_direct_bowden_e3d.json": "e0088c00ac37e56353cd094b06325da37c2bae650bbd322554540cddb53ac277"
+   },
+   "returncode": 0,
+   "enable_support": "0",
+   "process": {
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "brim_width": "3",
+    "brim_type": "outer_only",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "filament_settings_id": [
+     "Bambu TPU for AMS @BBL X2D 0.4 nozzle"
+    ]
+   },
+   "status": "zero-support slice",
+   "warnings": [],
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 1648,
+      "maximum_vertex_coordinate_difference_mm": 5.229997839251155e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        5.0,
+        251.0
+       ],
+       [
+        5.0148769999999985,
+        250.985123
+       ],
+       [
+        0.0,
+        33.5
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "toolpaths": {
+    "positive_xy_moves_by_feature": {
+     "Brim": 1218,
+     "Outer wall": 72694,
+     "Inner wall": 76886,
+     "Gap infill": 54830,
+     "Top surface": 1298
+    },
+    "first_model_layer_features": [
+     "Gap infill",
+     "Inner wall",
+     "Outer wall"
+    ],
+    "flagged_layers": {},
+    "support_xy_moves": 0,
+    "layers": 168
+   },
+   "estimate_g": 63.33,
+   "estimate_s": 4474,
+   "sliced_sha256": "e9b091c8508e4adbac04456ba03bfe6c3e18179fabd8ef1694652033a59f3975",
+   "applied": {
+    "wall_loops": "4",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "layer_height": "0.2",
+    "brim_width": "3",
+    "brim_type": "outer_only"
+   },
+   "path_sha256": "a67658aaa84005233e040358bf38baf029198fb65d11c3ec8a6b383b1e8bb278",
+   "flags": {},
+   "project": {
+    "path": "design/roller-coupon/drive/tread.3mf",
+    "sha256": "f117b8bba6e108aa5d919e398411312e03a7ea26e8c91c1b05853e17bb16c4cc",
+    "bytes": 30641
+   }
+  }
+ },
+ "engine": "265b4dc058be421b434d0673965c45f6bde2f98805ae31c4ccd0d33b7a478b3d",
+ "exe": "caf2e7511c339481de3af64eded5a55ceae80ea391a8db9610b179708d92a76d",
+ "preserved": true
+}
