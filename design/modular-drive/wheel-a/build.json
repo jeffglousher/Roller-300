@@ -1,0 +1,147 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "bed69dd458847d9bc70b2da097417252648a76a8b4f41c1f97487167b301f56b",
+   "bytes": 5285
+  },
+  {
+   "path": "design/modular-drive/rotor.py",
+   "sha256": "73dafdf7bfbfe0816a9cad38cad1ae3ffffbbec5c1da63d46a918ac648028e65",
+   "bytes": 3579
+  }
+ ],
+ "release": false,
+ "parts": {
+  "wheel": {
+   "body": 9,
+   "step": {
+    "path": "design/modular-drive/wheel-a/wheel.step",
+    "sha256": "625fbb3fa077a4302add1a37336b556f82b8ef74c1488a85a42e9f5af3e88e39",
+    "bytes": 7945969
+   },
+   "stl": {
+    "path": "design/modular-drive/wheel-a/wheel.stl",
+    "sha256": "1ef4cb491b829202e140005ae9053e751895eadbb4c58337c53f4030fbbd07c7",
+    "bytes": 803584
+   },
+   "mesh": {
+    "triangle_count": 16070,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -121.98509979248047,
+     110.0,
+     1.0037254095077515
+    ],
+    "bbox_max_mm": [
+     122.0,
+     145.3000030517578,
+     244.99627685546875
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 252715.8752663908,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "tread": {
+   "body": 50,
+   "step": {
+    "path": "design/modular-drive/wheel-a/tread.step",
+    "sha256": "3726cd6a4dd40dc5955d6bf2d1cb6b322b6ec44aadcce3c611eef9329a488821",
+    "bytes": 100935
+   },
+   "stl": {
+    "path": "design/modular-drive/wheel-a/tread.stl",
+    "sha256": "01287400877caf7661356d03357156d69c6bfaf9c86bb984ff8dea676f9d8bba",
+    "bytes": 82484
+   },
+   "mesh": {
+    "triangle_count": 1648,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -123.0,
+     111.3499984741211,
+     0.014875219203531742
+    ],
+    "bbox_max_mm": [
+     123.0,
+     145.14999389648438,
+     245.98512268066406
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 52757.87989010538,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  },
+  "rim-ring": {
+   "body": 57,
+   "step": {
+    "path": "design/modular-drive/wheel-a/rim-ring.step",
+    "sha256": "e6badd238c7b7be76be63e0a14f9789f9b0e7d75f8d4abbf40a26024c0e281a4",
+    "bytes": 67385
+   },
+   "stl": {
+    "path": "design/modular-drive/wheel-a/rim-ring.stl",
+    "sha256": "cc1442ad306158f0d835dfca0700c447fad7f72c3330ab6e3c8189219b023099",
+    "bytes": 281284
+   },
+   "mesh": {
+    "triangle_count": 5624,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -121.98509979248047,
+     145.3000030517578,
+     1.0037254095077515
+    ],
+    "bbox_max_mm": [
+     122.0,
+     148.3000030517578,
+     244.99627685546875
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 25815.97465667275,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  }
+ },
+ "model": {
+  "path": "design/modular-drive/wheel-a/wheel-a.limo",
+  "sha256": "7ea8ee973f8ab13c6c1228982a85636dcc1cf714c8b725f9f56bfae3714df38f",
+  "bytes": 22574
+ },
+ "features": 134,
+ "views": [
+  "wheel-a"
+ ]
+}

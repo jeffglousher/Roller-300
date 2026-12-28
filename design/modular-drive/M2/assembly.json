@@ -1,0 +1,1486 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "source": {
+  "path": "work/mechanical-review-2026-12-27/cup/Roller-300-mechanical-review.limo",
+  "sha256": "cb7c54948098d059557bfa4be0be55778bda33adaddf210e14b59158ef20ff1f",
+  "bytes": 177490
+ },
+ "inputs": {
+  "hub": {
+   "path": "design/modular-drive/rotor-b/hub.step",
+   "sha256": "3b283e55f8577c68c939410aeed4c4516320a556cc6450e8d942d8f01ca8339b",
+   "bytes": 318726
+  },
+  "receiver": {
+   "path": "design/modular-drive/rotor-b/receiver.step",
+   "sha256": "1e4d8f2a5f878d8b672369e937c7195046b8a84c29ef203f74101a5deba68567",
+   "bytes": 142323
+  },
+  "spine": {
+   "path": "design/modular-drive/frame-b/spine.step",
+   "sha256": "71f947c7de6e8fabe8253175d8728b7df0307939a23934a426b9dde60d121403",
+   "bytes": 113483
+  },
+  "bridge": {
+   "path": "design/modular-drive/frame-b/bridge.step",
+   "sha256": "725a8d3f663dc93d026bf38185773f8609c02504e754421db02851cae2d8d09d",
+   "bytes": 95057
+  },
+  "carrier": {
+   "path": "design/modular-drive/frame-b/carrier.step",
+   "sha256": "4ba6043bfedf5ff2642f2575f445e21a8d0a459a6f73e4d2f205a53752308542",
+   "bytes": 104240
+  },
+  "wheel": {
+   "path": "design/modular-drive/wheel-f/wheel.step",
+   "sha256": "7fd7e58e0995409a8886921ae635383c499a4a452dc040e9323e61eeb81c6420",
+   "bytes": 7926030
+  },
+  "tread": {
+   "path": "design/modular-drive/wheel-f/tread.step",
+   "sha256": "2cfca0bd6ccce788514cb3bcd491f4cf9e38b62b7add8fcf89cc55e4f9c3fa93",
+   "bytes": 100841
+  },
+  "rim-ring": {
+   "path": "design/modular-drive/wheel-f/rim-ring.step",
+   "sha256": "4f3ce9b5cfc28a306338a198054d070ec0788a2faf3458b61310859a2797fbe3",
+   "bytes": 67419
+  },
+  "axle": {
+   "path": "design/modular-drive/metal-a/axle.step",
+   "sha256": "c64a5f32c45247d1e97c82b6e7cbb9f235d4b2d2192da1584754a41588ce4e54",
+   "bytes": 41193
+  },
+  "lug": {
+   "path": "design/modular-drive/metal-a/lug.step",
+   "sha256": "6a2f663cbb6f1f4e34fc5b343561d4fda2a99161d03e6dad151430d22b394b0a",
+   "bytes": 36288
+  },
+  "trim": {
+   "path": "design/modular-drive/metal-a/trim.step",
+   "sha256": "b56f9c8842bf19997589617676aad97ce01fd3d65f92aabf45444c233b39781e",
+   "bytes": 36821
+  },
+  "capbolt": {
+   "path": "design/modular-drive/metal-a/capbolt.step",
+   "sha256": "b12fecd61c9b266ecbaadf27f2249c8a51b5dbb0da17f9353e02c6b336b617c1",
+   "bytes": 41261
+  },
+  "ear": {
+   "path": "design/modular-drive/metal-a/ear.step",
+   "sha256": "9c4311f40349f37072a6584c5bcb2d7a0541fbc59b835a64dcc237241d7a4d5c",
+   "bytes": 44091
+  },
+  "hold": {
+   "path": "design/modular-drive/metal-a/hold.step",
+   "sha256": "996b6b2605582ca537be7c288c6b111b2dc656e2c5e4e77c9a7d7ba7c5dafb52",
+   "bytes": 26757
+  },
+  "donor": {
+   "path": "design/modular-drive/installed/donor.step",
+   "sha256": "ba52257257f195395507917280a45eaff2f39db506ceedd8b182ed93e3699c91",
+   "bytes": 59715
+  },
+  "servo": {
+   "path": "design/modular-drive/installed/servo.step",
+   "sha256": "7a90c8de74817618129c38785f74c5ea4c92246c807b45e67ec662462ef3fa98",
+   "bytes": 115502
+  },
+  "opposite": {
+   "path": "design/modular-drive/installed/opposite.step",
+   "sha256": "336edf72ecc5d18852dfed481a239d0cf76d05e0557502a862a35a2039c287c2",
+   "bytes": 115649
+  },
+  "cap": {
+   "path": "design/modular-drive/installed/cap.step",
+   "sha256": "494526313602071a965cf203a1be6dd8c83a78b7eee4a6c41947a838f13e785e",
+   "bytes": 24078
+  },
+  "inner": {
+   "path": "design/modular-drive/installed/inner.step",
+   "sha256": "4d69a4334ea5d02b56d92e89072bf979422239f7346ac4a96dfacf033c99c56e",
+   "bytes": 9506
+  },
+  "outer": {
+   "path": "design/modular-drive/installed/outer.step",
+   "sha256": "08590c496f6e3ce1e0fda9ba1327ba1bc75ef13741ecf19b0986e9b82d2a8292",
+   "bytes": 9438
+  },
+  "bearing1": {
+   "path": "design/modular-drive/installed/bearing1.step",
+   "sha256": "6637c99a01d70b423c1bfaaca2693dde39d8347cb1c79b1d3f32eb3e9977d5e7",
+   "bytes": 9427
+  },
+  "bearing2": {
+   "path": "design/modular-drive/installed/bearing2.step",
+   "sha256": "605a659f711ef0902cc32bcea7c168875c07e50e28ec48c517382e1c4c4b80e5",
+   "bytes": 9432
+  }
+ },
+ "script": {
+  "path": "design/modular-drive/assembly.py",
+  "sha256": "c706ebbd9894322cd2e41af17eda81d3e9fc6ab4472737bfec18c124c0671850",
+  "bytes": 6516
+ },
+ "release": false,
+ "left": {
+  "servo": 81,
+  "donor": 82,
+  "bridge": 83,
+  "receiver": 84,
+  "carrier": 85,
+  "cap": 86,
+  "bearing1": 87,
+  "bearing2": 88,
+  "inner": 89,
+  "outer": 90,
+  "hub": 91,
+  "axle": 92,
+  "tread": 93,
+  "rim-ring": 94,
+  "lug.0": 95,
+  "lug.1": 96,
+  "lug.2": 97,
+  "lug.3": 98,
+  "lug.4": 99,
+  "lug.5": 100,
+  "trim.0": 101,
+  "trim.1": 102,
+  "trim.2": 103,
+  "trim.3": 104,
+  "trim.4": 105,
+  "trim.5": 106,
+  "capbolt.0": 107,
+  "capbolt.1": 108,
+  "capbolt.2": 109,
+  "ear.0": 110,
+  "ear.1": 111,
+  "ear.2": 112,
+  "ear.3": 113,
+  "hold.0": 114,
+  "hold.1": 115,
+  "hold.2": 116,
+  "hold.3": 117,
+  "wheel": 155
+ },
+ "right": {
+  "servo": 118,
+  "donor": 119,
+  "bridge": 120,
+  "receiver": 121,
+  "carrier": 122,
+  "cap": 123,
+  "bearing1": 124,
+  "bearing2": 125,
+  "inner": 126,
+  "outer": 127,
+  "hub": 128,
+  "axle": 129,
+  "tread": 130,
+  "rim-ring": 131,
+  "lug.0": 132,
+  "lug.1": 133,
+  "lug.2": 134,
+  "lug.3": 135,
+  "lug.4": 136,
+  "lug.5": 137,
+  "trim.0": 138,
+  "trim.1": 139,
+  "trim.2": 140,
+  "trim.3": 141,
+  "trim.4": 142,
+  "trim.5": 143,
+  "capbolt.0": 144,
+  "capbolt.1": 145,
+  "capbolt.2": 146,
+  "ear.0": 147,
+  "ear.1": 148,
+  "ear.2": 149,
+  "ear.3": 150,
+  "hold.0": 151,
+  "hold.1": 152,
+  "hold.2": 153,
+  "hold.3": 154,
+  "wheel": 156
+ },
+ "spine": 80,
+ "model": {
+  "path": "design/modular-drive/M2/Roller-300-M2.limo",
+  "sha256": "9522eb9df617a3ae1ac51e500b325ddd0997c2fe366a87789cd82e39cdd99c01",
+  "bytes": 2469370
+ },
+ "features": 406,
+ "views": [
+  "01 Hornless 6007 bench assembly",
+  "02 Direct auger servo attachment",
+  "03 Wheel cartridge exploded",
+  "04 Wheel mounting interface",
+  "05 Existing interference - wheel screws and cap",
+  "06 Review only - single entry cup",
+  "07 Review only - bearing loading order",
+  "08 Review only - pull one side outward",
+  "09 Axial gap - cup and rotating wheel screws",
+  "10 Modular drive - both sides",
+  "11 Chassis and independent drives",
+  "12 Wheel off - fasteners and shoulder",
+  "13 Service - wheel and carrier out 64 mm",
+  "14 Service - motor out 110 mm",
+  "15 Cartridge loading order",
+  "16 Wheel trim and tread",
+  "17 Underside restraints",
+  "18 Motor module"
+ ],
+ "poses": {
+  "80": {
+   "bbox_max": [
+    32.0,
+    105.0,
+    69.0
+   ],
+   "bbox_min": [
+    -32.0,
+    -105.0,
+    54.0
+   ],
+   "id": 80,
+   "name": "Body80",
+   "triangle_count": 1260,
+   "vertex_count": 3780
+  },
+  "81": {
+   "bbox_max": [
+    10.000043869018555,
+    47.79999923706055,
+    141.25
+   ],
+   "bbox_min": [
+    -10.000000953674316,
+    6.300000190734863,
+    85.25
+   ],
+   "id": 81,
+   "name": "Body81",
+   "triangle_count": 532,
+   "vertex_count": 1596
+  },
+  "82": {
+   "bbox_max": [
+    13.946725845336914,
+    67.0999984741211,
+    136.9467315673828
+   ],
+   "bbox_min": [
+    -13.946725845336914,
+    44.20000076293945,
+    109.05327606201172
+   ],
+   "id": 82,
+   "name": "Body82",
+   "triangle_count": 1096,
+   "vertex_count": 3288
+  },
+  "83": {
+   "bbox_max": [
+    21.0,
+    31.0,
+    145.0
+   ],
+   "bbox_min": [
+    -21.0,
+    10.0,
+    62.0
+   ],
+   "id": 83,
+   "name": "Body83",
+   "triangle_count": 680,
+   "vertex_count": 2040
+  },
+  "84": {
+   "bbox_max": [
+    20.5,
+    89.0,
+    143.4815216064453
+   ],
+   "bbox_min": [
+    -20.426149368286133,
+    56.29999923706055,
+    102.51847076416016
+   ],
+   "id": 84,
+   "name": "Body84",
+   "triangle_count": 838,
+   "vertex_count": 2514
+  },
+  "85": {
+   "bbox_max": [
+    39.95585250854492,
+    127.30000305175781,
+    162.92572021484375
+   ],
+   "bbox_min": [
+    -39.95585250854492,
+    70.0,
+    62.0
+   ],
+   "id": 85,
+   "name": "Body85",
+   "triangle_count": 1660,
+   "vertex_count": 4980
+  },
+  "86": {
+   "bbox_max": [
+    40.0,
+    89.0,
+    163.0
+   ],
+   "bbox_min": [
+    -40.0,
+    85.4000015258789,
+    83.0
+   ],
+   "id": 86,
+   "name": "Body86",
+   "triangle_count": 824,
+   "vertex_count": 2472
+  },
+  "87": {
+   "bbox_max": [
+    31.0,
+    103.0,
+    153.927734375
+   ],
+   "bbox_min": [
+    -31.0,
+    89.0,
+    92.072265625
+   ],
+   "id": 87,
+   "name": "Body87",
+   "triangle_count": 328,
+   "vertex_count": 984
+  },
+  "88": {
+   "bbox_max": [
+    31.0,
+    124.0,
+    153.927734375
+   ],
+   "bbox_min": [
+    -31.0,
+    110.0,
+    92.072265625
+   ],
+   "id": 88,
+   "name": "Body88",
+   "triangle_count": 328,
+   "vertex_count": 984
+  },
+  "89": {
+   "bbox_max": [
+    20.5,
+    110.0,
+    143.4815216064453
+   ],
+   "bbox_min": [
+    -20.426149368286133,
+    103.0,
+    102.51847076416016
+   ],
+   "id": 89,
+   "name": "Body89",
+   "triangle_count": 292,
+   "vertex_count": 876
+  },
+  "90": {
+   "bbox_max": [
+    31.0,
+    110.0,
+    153.927734375
+   ],
+   "bbox_min": [
+    -31.0,
+    103.0,
+    92.072265625
+   ],
+   "id": 90,
+   "name": "Body90",
+   "triangle_count": 356,
+   "vertex_count": 1068
+  },
+  "91": {
+   "bbox_max": [
+    43.0,
+    138.0,
+    165.92724609375
+   ],
+   "bbox_min": [
+    -43.0,
+    78.0,
+    80.07274627685547
+   ],
+   "id": 91,
+   "name": "Body91",
+   "triangle_count": 1828,
+   "vertex_count": 5484
+  },
+  "92": {
+   "bbox_max": [
+    6.0,
+    142.89999389648438,
+    129.0
+   ],
+   "bbox_min": [
+    -6.0,
+    64.5999984741211,
+    117.0
+   ],
+   "id": 92,
+   "name": "Body92",
+   "triangle_count": 596,
+   "vertex_count": 1788
+  },
+  "93": {
+   "bbox_max": [
+    123.0,
+    145.14999389648438,
+    245.92507934570312
+   ],
+   "bbox_min": [
+    -123.0,
+    111.6500015258789,
+    0.07492827624082565
+   ],
+   "id": 93,
+   "name": "Body93",
+   "triangle_count": 792,
+   "vertex_count": 2376
+  },
+  "94": {
+   "bbox_max": [
+    122.0,
+    148.3000030517578,
+    244.92567443847656
+   ],
+   "bbox_min": [
+    -122.0,
+    145.3000030517578,
+    1.0743191242218018
+   ],
+   "id": 94,
+   "name": "Body94",
+   "triangle_count": 2448,
+   "vertex_count": 7344
+  },
+  "95": {
+   "bbox_max": [
+    41.04145050048828,
+    147.5,
+    126.80000305175781
+   ],
+   "bbox_min": [
+    32.95854949951172,
+    129.3000030517578,
+    119.19999694824219
+   ],
+   "id": 95,
+   "name": "Body95",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "96": {
+   "bbox_max": [
+    22.541452407836914,
+    147.5,
+    94.7570571899414
+   ],
+   "bbox_min": [
+    14.458548545837402,
+    129.3000030517578,
+    87.15705871582031
+   ],
+   "id": 96,
+   "name": "Body96",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "97": {
+   "bbox_max": [
+    -14.458548545837402,
+    147.5,
+    94.7570571899414
+   ],
+   "bbox_min": [
+    -22.541452407836914,
+    129.3000030517578,
+    87.15705871582031
+   ],
+   "id": 97,
+   "name": "Body97",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "98": {
+   "bbox_max": [
+    -32.95854949951172,
+    147.5,
+    126.80000305175781
+   ],
+   "bbox_min": [
+    -41.04145050048828,
+    129.3000030517578,
+    119.19999694824219
+   ],
+   "id": 98,
+   "name": "Body98",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "99": {
+   "bbox_max": [
+    -14.458548545837402,
+    147.5,
+    158.8429412841797
+   ],
+   "bbox_min": [
+    -22.541452407836914,
+    129.3000030517578,
+    151.24293518066406
+   ],
+   "id": 99,
+   "name": "Body99",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "100": {
+   "bbox_max": [
+    22.541452407836914,
+    147.5,
+    158.8429412841797
+   ],
+   "bbox_min": [
+    14.458548545837402,
+    129.3000030517578,
+    151.24293518066406
+   ],
+   "id": 100,
+   "name": "Body100",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "101": {
+   "bbox_max": [
+    114.17542266845703,
+    148.14999389648438,
+    125.8499984741211
+   ],
+   "bbox_min": [
+    107.82457733154297,
+    138.5,
+    120.1500015258789
+   ],
+   "id": 101,
+   "name": "Body101",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "102": {
+   "bbox_max": [
+    58.6754264831543,
+    148.14999389648438,
+    29.721179962158203
+   ],
+   "bbox_min": [
+    52.3245735168457,
+    138.5,
+    24.021181106567383
+   ],
+   "id": 102,
+   "name": "Body102",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "103": {
+   "bbox_max": [
+    -52.3245735168457,
+    148.14999389648438,
+    29.721179962158203
+   ],
+   "bbox_min": [
+    -58.6754264831543,
+    138.5,
+    24.021181106567383
+   ],
+   "id": 103,
+   "name": "Body103",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "104": {
+   "bbox_max": [
+    -107.82457733154297,
+    148.14999389648438,
+    125.8499984741211
+   ],
+   "bbox_min": [
+    -114.17542266845703,
+    138.5,
+    120.1500015258789
+   ],
+   "id": 104,
+   "name": "Body104",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "105": {
+   "bbox_max": [
+    -52.3245735168457,
+    148.14999389648438,
+    221.97882080078125
+   ],
+   "bbox_min": [
+    -58.6754264831543,
+    138.5,
+    216.27882385253906
+   ],
+   "id": 105,
+   "name": "Body105",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "106": {
+   "bbox_max": [
+    58.6754264831543,
+    148.14999389648438,
+    221.97882080078125
+   ],
+   "bbox_min": [
+    52.3245735168457,
+    138.5,
+    216.27882385253906
+   ],
+   "id": 106,
+   "name": "Body106",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "107": {
+   "bbox_max": [
+    21.399999618530273,
+    126.94999694824219,
+    95.49629211425781
+   ],
+   "bbox_min": [
+    14.399999618530273,
+    76.94999694824219,
+    88.49629211425781
+   ],
+   "id": 107,
+   "name": "Body107",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "108": {
+   "bbox_max": [
+    -32.29999923706055,
+    126.94999694824219,
+    126.5
+   ],
+   "bbox_min": [
+    -39.29999923706055,
+    76.94999694824219,
+    119.5
+   ],
+   "id": 108,
+   "name": "Body108",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "109": {
+   "bbox_max": [
+    21.399999618530273,
+    126.94999694824219,
+    157.5037078857422
+   ],
+   "bbox_min": [
+    14.399999618530273,
+    76.94999694824219,
+    150.5037078857422
+   ],
+   "id": 109,
+   "name": "Body109",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "110": {
+   "bbox_max": [
+    -1.5,
+    35.849998474121094,
+    141.25
+   ],
+   "bbox_min": [
+    -8.5,
+    18.200000762939453,
+    134.25
+   ],
+   "id": 110,
+   "name": "Body110",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "111": {
+   "bbox_max": [
+    8.5,
+    35.849998474121094,
+    141.25
+   ],
+   "bbox_min": [
+    1.5,
+    18.200000762939453,
+    134.25
+   ],
+   "id": 111,
+   "name": "Body111",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "112": {
+   "bbox_max": [
+    -1.5,
+    35.849998474121094,
+    92.25
+   ],
+   "bbox_min": [
+    -8.5,
+    18.200000762939453,
+    85.25
+   ],
+   "id": 112,
+   "name": "Body112",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "113": {
+   "bbox_max": [
+    8.5,
+    35.849998474121094,
+    92.25
+   ],
+   "bbox_min": [
+    1.5,
+    18.200000762939453,
+    85.25
+   ],
+   "id": 113,
+   "name": "Body113",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "114": {
+   "bbox_max": [
+    18.5,
+    21.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    9.5,
+    12.5,
+    51.0
+   ],
+   "id": 114,
+   "name": "Body114",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "115": {
+   "bbox_max": [
+    -9.5,
+    21.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    -18.5,
+    12.5,
+    51.0
+   ],
+   "id": 115,
+   "name": "Body115",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "116": {
+   "bbox_max": [
+    18.5,
+    82.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    9.5,
+    73.5,
+    51.0
+   ],
+   "id": 116,
+   "name": "Body116",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "117": {
+   "bbox_max": [
+    -9.5,
+    82.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    -18.5,
+    73.5,
+    51.0
+   ],
+   "id": 117,
+   "name": "Body117",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "118": {
+   "bbox_max": [
+    10.000043869018555,
+    -6.300000190734863,
+    141.25
+   ],
+   "bbox_min": [
+    -10.000000953674316,
+    -47.79999923706055,
+    85.25
+   ],
+   "id": 118,
+   "name": "Body118",
+   "triangle_count": 532,
+   "vertex_count": 1596
+  },
+  "119": {
+   "bbox_max": [
+    13.946725845336914,
+    -44.20000076293945,
+    136.9467315673828
+   ],
+   "bbox_min": [
+    -13.946725845336914,
+    -67.0999984741211,
+    109.05327606201172
+   ],
+   "id": 119,
+   "name": "Body119",
+   "triangle_count": 1096,
+   "vertex_count": 3288
+  },
+  "120": {
+   "bbox_max": [
+    21.0,
+    -10.0,
+    145.0
+   ],
+   "bbox_min": [
+    -21.0,
+    -31.0,
+    62.0
+   ],
+   "id": 120,
+   "name": "Body120",
+   "triangle_count": 680,
+   "vertex_count": 2040
+  },
+  "121": {
+   "bbox_max": [
+    20.426149368286133,
+    -56.29999923706055,
+    143.4815216064453
+   ],
+   "bbox_min": [
+    -20.5,
+    -89.0,
+    102.51847076416016
+   ],
+   "id": 121,
+   "name": "Body121",
+   "triangle_count": 838,
+   "vertex_count": 2514
+  },
+  "122": {
+   "bbox_max": [
+    39.95585250854492,
+    -70.0,
+    162.92572021484375
+   ],
+   "bbox_min": [
+    -39.95585250854492,
+    -127.30000305175781,
+    62.0
+   ],
+   "id": 122,
+   "name": "Body122",
+   "triangle_count": 1660,
+   "vertex_count": 4980
+  },
+  "123": {
+   "bbox_max": [
+    40.0,
+    -85.4000015258789,
+    163.0
+   ],
+   "bbox_min": [
+    -40.0,
+    -89.0,
+    83.0
+   ],
+   "id": 123,
+   "name": "Body123",
+   "triangle_count": 824,
+   "vertex_count": 2472
+  },
+  "124": {
+   "bbox_max": [
+    31.0,
+    -89.0,
+    153.927734375
+   ],
+   "bbox_min": [
+    -31.0,
+    -103.0,
+    92.072265625
+   ],
+   "id": 124,
+   "name": "Body124",
+   "triangle_count": 328,
+   "vertex_count": 984
+  },
+  "125": {
+   "bbox_max": [
+    31.0,
+    -110.0,
+    153.927734375
+   ],
+   "bbox_min": [
+    -31.0,
+    -124.0,
+    92.072265625
+   ],
+   "id": 125,
+   "name": "Body125",
+   "triangle_count": 328,
+   "vertex_count": 984
+  },
+  "126": {
+   "bbox_max": [
+    20.426149368286133,
+    -103.0,
+    143.4815216064453
+   ],
+   "bbox_min": [
+    -20.5,
+    -110.0,
+    102.51847076416016
+   ],
+   "id": 126,
+   "name": "Body126",
+   "triangle_count": 292,
+   "vertex_count": 876
+  },
+  "127": {
+   "bbox_max": [
+    31.0,
+    -103.0,
+    153.927734375
+   ],
+   "bbox_min": [
+    -31.0,
+    -110.0,
+    92.072265625
+   ],
+   "id": 127,
+   "name": "Body127",
+   "triangle_count": 356,
+   "vertex_count": 1068
+  },
+  "128": {
+   "bbox_max": [
+    43.0,
+    -78.0,
+    165.92724609375
+   ],
+   "bbox_min": [
+    -43.0,
+    -138.0,
+    80.07274627685547
+   ],
+   "id": 128,
+   "name": "Body128",
+   "triangle_count": 1828,
+   "vertex_count": 5484
+  },
+  "129": {
+   "bbox_max": [
+    6.0,
+    -64.5999984741211,
+    129.0
+   ],
+   "bbox_min": [
+    -6.0,
+    -142.89999389648438,
+    117.0
+   ],
+   "id": 129,
+   "name": "Body129",
+   "triangle_count": 596,
+   "vertex_count": 1788
+  },
+  "130": {
+   "bbox_max": [
+    123.0,
+    -111.6500015258789,
+    245.92507934570312
+   ],
+   "bbox_min": [
+    -123.0,
+    -145.14999389648438,
+    0.07492827624082565
+   ],
+   "id": 130,
+   "name": "Body130",
+   "triangle_count": 792,
+   "vertex_count": 2376
+  },
+  "131": {
+   "bbox_max": [
+    122.0,
+    -145.3000030517578,
+    244.92567443847656
+   ],
+   "bbox_min": [
+    -122.0,
+    -148.3000030517578,
+    1.0743191242218018
+   ],
+   "id": 131,
+   "name": "Body131",
+   "triangle_count": 2448,
+   "vertex_count": 7344
+  },
+  "132": {
+   "bbox_max": [
+    -32.95854949951172,
+    -129.3000030517578,
+    126.80000305175781
+   ],
+   "bbox_min": [
+    -41.04145050048828,
+    -147.5,
+    119.19999694824219
+   ],
+   "id": 132,
+   "name": "Body132",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "133": {
+   "bbox_max": [
+    -14.458548545837402,
+    -129.3000030517578,
+    94.7570571899414
+   ],
+   "bbox_min": [
+    -22.541452407836914,
+    -147.5,
+    87.15705871582031
+   ],
+   "id": 133,
+   "name": "Body133",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "134": {
+   "bbox_max": [
+    22.541452407836914,
+    -129.3000030517578,
+    94.7570571899414
+   ],
+   "bbox_min": [
+    14.458548545837402,
+    -147.5,
+    87.15705871582031
+   ],
+   "id": 134,
+   "name": "Body134",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "135": {
+   "bbox_max": [
+    41.04145050048828,
+    -129.3000030517578,
+    126.80000305175781
+   ],
+   "bbox_min": [
+    32.95854949951172,
+    -147.5,
+    119.19999694824219
+   ],
+   "id": 135,
+   "name": "Body135",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "136": {
+   "bbox_max": [
+    22.541452407836914,
+    -129.3000030517578,
+    158.8429412841797
+   ],
+   "bbox_min": [
+    14.458548545837402,
+    -147.5,
+    151.24293518066406
+   ],
+   "id": 136,
+   "name": "Body136",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "137": {
+   "bbox_max": [
+    -14.458548545837402,
+    -129.3000030517578,
+    158.8429412841797
+   ],
+   "bbox_min": [
+    -22.541452407836914,
+    -147.5,
+    151.24293518066406
+   ],
+   "id": 137,
+   "name": "Body137",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "138": {
+   "bbox_max": [
+    -107.82457733154297,
+    -138.5,
+    125.8499984741211
+   ],
+   "bbox_min": [
+    -114.17542266845703,
+    -148.14999389648438,
+    120.1500015258789
+   ],
+   "id": 138,
+   "name": "Body138",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "139": {
+   "bbox_max": [
+    -52.3245735168457,
+    -138.5,
+    29.721179962158203
+   ],
+   "bbox_min": [
+    -58.6754264831543,
+    -148.14999389648438,
+    24.021181106567383
+   ],
+   "id": 139,
+   "name": "Body139",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "140": {
+   "bbox_max": [
+    58.6754264831543,
+    -138.5,
+    29.721179962158203
+   ],
+   "bbox_min": [
+    52.3245735168457,
+    -148.14999389648438,
+    24.021181106567383
+   ],
+   "id": 140,
+   "name": "Body140",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "141": {
+   "bbox_max": [
+    114.17542266845703,
+    -138.5,
+    125.8499984741211
+   ],
+   "bbox_min": [
+    107.82457733154297,
+    -148.14999389648438,
+    120.1500015258789
+   ],
+   "id": 141,
+   "name": "Body141",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "142": {
+   "bbox_max": [
+    58.6754264831543,
+    -138.5,
+    221.97882080078125
+   ],
+   "bbox_min": [
+    52.3245735168457,
+    -148.14999389648438,
+    216.27882385253906
+   ],
+   "id": 142,
+   "name": "Body142",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "143": {
+   "bbox_max": [
+    -52.3245735168457,
+    -138.5,
+    221.97882080078125
+   ],
+   "bbox_min": [
+    -58.6754264831543,
+    -148.14999389648438,
+    216.27882385253906
+   ],
+   "id": 143,
+   "name": "Body143",
+   "triangle_count": 452,
+   "vertex_count": 1356
+  },
+  "144": {
+   "bbox_max": [
+    -14.399999618530273,
+    -76.94999694824219,
+    95.49629211425781
+   ],
+   "bbox_min": [
+    -21.399999618530273,
+    -126.94999694824219,
+    88.49629211425781
+   ],
+   "id": 144,
+   "name": "Body144",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "145": {
+   "bbox_max": [
+    39.29999923706055,
+    -76.94999694824219,
+    126.5
+   ],
+   "bbox_min": [
+    32.29999923706055,
+    -126.94999694824219,
+    119.5
+   ],
+   "id": 145,
+   "name": "Body145",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "146": {
+   "bbox_max": [
+    -14.399999618530273,
+    -76.94999694824219,
+    157.5037078857422
+   ],
+   "bbox_min": [
+    -21.399999618530273,
+    -126.94999694824219,
+    150.5037078857422
+   ],
+   "id": 146,
+   "name": "Body146",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "147": {
+   "bbox_max": [
+    8.5,
+    -18.200000762939453,
+    141.25
+   ],
+   "bbox_min": [
+    1.5,
+    -35.849998474121094,
+    134.25
+   ],
+   "id": 147,
+   "name": "Body147",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "148": {
+   "bbox_max": [
+    -1.5,
+    -18.200000762939453,
+    141.25
+   ],
+   "bbox_min": [
+    -8.5,
+    -35.849998474121094,
+    134.25
+   ],
+   "id": 148,
+   "name": "Body148",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "149": {
+   "bbox_max": [
+    8.5,
+    -18.200000762939453,
+    92.25
+   ],
+   "bbox_min": [
+    1.5,
+    -35.849998474121094,
+    85.25
+   ],
+   "id": 149,
+   "name": "Body149",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "150": {
+   "bbox_max": [
+    -1.5,
+    -18.200000762939453,
+    92.25
+   ],
+   "bbox_min": [
+    -8.5,
+    -35.849998474121094,
+    85.25
+   ],
+   "id": 150,
+   "name": "Body150",
+   "triangle_count": 740,
+   "vertex_count": 2220
+  },
+  "151": {
+   "bbox_max": [
+    -9.5,
+    -12.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    -18.5,
+    -21.5,
+    51.0
+   ],
+   "id": 151,
+   "name": "Body151",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "152": {
+   "bbox_max": [
+    18.5,
+    -12.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    9.5,
+    -21.5,
+    51.0
+   ],
+   "id": 152,
+   "name": "Body152",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "153": {
+   "bbox_max": [
+    -9.5,
+    -73.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    -18.5,
+    -82.5,
+    51.0
+   ],
+   "id": 153,
+   "name": "Body153",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "154": {
+   "bbox_max": [
+    18.5,
+    -73.5,
+    83.19999694824219
+   ],
+   "bbox_min": [
+    9.5,
+    -82.5,
+    51.0
+   ],
+   "id": 154,
+   "name": "Body154",
+   "triangle_count": 860,
+   "vertex_count": 2580
+  },
+  "155": {
+   "bbox_max": [
+    122.19999694824219,
+    145.3000030517578,
+    245.1255645751953
+   ],
+   "bbox_min": [
+    -122.19999694824219,
+    110.0,
+    0.8744409680366516
+   ],
+   "id": 155,
+   "name": "Body155",
+   "triangle_count": 11500,
+   "vertex_count": 34500
+  },
+  "156": {
+   "bbox_max": [
+    122.19999694824219,
+    -110.0,
+    245.1255645751953
+   ],
+   "bbox_min": [
+    -122.19999694824219,
+    -145.3000030517578,
+    0.8744409680366516
+   ],
+   "id": 156,
+   "name": "Body156",
+   "triangle_count": 11500,
+   "vertex_count": 34500
+  }
+ },
+ "width": 296.6000061035156
+}

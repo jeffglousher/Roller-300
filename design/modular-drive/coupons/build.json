@@ -1,0 +1,386 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "bed69dd458847d9bc70b2da097417252648a76a8b4f41c1f97487167b301f56b",
+   "bytes": 5285
+  },
+  {
+   "path": "design/modular-drive/coupons.py",
+   "sha256": "30e8eb57a264ade3f0ef45906c819a82f7ef9b1eb326c97ca91caf76f521e19e",
+   "bytes": 1269
+  }
+ ],
+ "release": false,
+ "parts": {
+  "seat-62.1": {
+   "body": 1,
+   "step": {
+    "path": "design/modular-drive/coupons/seat-62.1.step",
+    "sha256": "68665853ca7fc405d1030cabd7310287316866b518e42b078786e07ea2731063",
+    "bytes": 9351
+   },
+   "stl": {
+    "path": "design/modular-drive/coupons/seat-62.1.stl",
+    "sha256": "e791076f0b784fb0092b83624353c18ce46acad3210824cbcd11b7ded8e4bb1b",
+    "bytes": 42684
+   },
+   "mesh": {
+    "triangle_count": 852,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -116.98518371582031,
+     0.0,
+     86.00370788574219
+    ],
+    "bbox_max_mm": [
+     -43.0,
+     6.0,
+     159.9962921142578
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 7629.849673079996,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "seat-62.2": {
+   "body": 2,
+   "step": {
+    "path": "design/modular-drive/coupons/seat-62.2.step",
+    "sha256": "0867cf528cdc415b6468b632ed5f766c75fd4d7acd05e0ea6b0b8b04463b0b70",
+    "bytes": 9422
+   },
+   "stl": {
+    "path": "design/modular-drive/coupons/seat-62.2.stl",
+    "sha256": "8f4f5ce20b8986af08c5a1808246555a4c43abeda0ef34a37a21db4a1359fc09",
+    "bytes": 42684
+   },
+   "mesh": {
+    "triangle_count": 852,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -36.98517990112305,
+     0.0,
+     86.00370788574219
+    ],
+    "bbox_max_mm": [
+     37.0,
+     6.0,
+     159.9962921142578
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 7571.311894902358,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "seat-62.3": {
+   "body": 3,
+   "step": {
+    "path": "design/modular-drive/coupons/seat-62.3.step",
+    "sha256": "8cabf223809140c20c969ce8b14a854aad9eb3bc5fb07b5c1953901c63d8355b",
+    "bytes": 9343
+   },
+   "stl": {
+    "path": "design/modular-drive/coupons/seat-62.3.stl",
+    "sha256": "f3d1dc7d43e457877ca724386f675944bb34ba45bfecfeec6b6d6885473c3217",
+    "bytes": 42684
+   },
+   "mesh": {
+    "triangle_count": 852,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     43.01482009887695,
+     0.0,
+     86.00370788574219
+    ],
+    "bbox_max_mm": [
+     117.0,
+     6.0,
+     159.9962921142578
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 7512.681055004185,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "journal-34.8": {
+   "body": 4,
+   "step": {
+    "path": "design/modular-drive/coupons/journal-34.8.step",
+    "sha256": "deed581e1416fc8a8c02bbb5d999b640a1705df3cd5e99b399b7023bab3799d1",
+    "bytes": 9398
+   },
+   "stl": {
+    "path": "design/modular-drive/coupons/journal-34.8.stl",
+    "sha256": "f06471445858a5bf57bca5c434acbd9e322f9388e94436dd9c3db36a9aa91ecb",
+    "bytes": 33684
+   },
+   "mesh": {
+    "triangle_count": 672,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -57.400001525878906,
+     0.0,
+     172.60000610351562
+    ],
+    "bbox_max_mm": [
+     -22.600000381469727,
+     9.0,
+     207.39999389648438
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 4138.611575485702,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "journal-34.9": {
+   "body": 5,
+   "step": {
+    "path": "design/modular-drive/coupons/journal-34.9.step",
+    "sha256": "b6c7774c1442cdafa7b5cbcb1710c41dc405268648086626031c298713fba0fb",
+    "bytes": 9478
+   },
+   "stl": {
+    "path": "design/modular-drive/coupons/journal-34.9.stl",
+    "sha256": "8d3f4271d6fb9c99b52c05a2b44603050c48e64b4562648a1a620131b49423da",
+    "bytes": 33684
+   },
+   "mesh": {
+    "triangle_count": 672,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -17.450000762939453,
+     0.0,
+     172.5500030517578
+    ],
+    "bbox_max_mm": [
+     17.450000762939453,
+     9.0,
+     207.4499969482422
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 4187.832606169795,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "journal-35.0": {
+   "body": 6,
+   "step": {
+    "path": "design/modular-drive/coupons/journal-35.0.step",
+    "sha256": "580dab26539e97b41a91d5b011eed7503ae2555e16ba38bca39397bda3b75b0e",
+    "bytes": 9320
+   },
+   "stl": {
+    "path": "design/modular-drive/coupons/journal-35.0.stl",
+    "sha256": "0010ca607f8681126ccbd82a759eaa12eb5502822adeed22af521d9dcafc9932",
+    "bytes": 33684
+   },
+   "mesh": {
+    "triangle_count": 672,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     22.5,
+     0.0,
+     172.5
+    ],
+    "bbox_max_mm": [
+     57.5,
+     9.0,
+     207.5
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 4237.196052417916,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "nut-M3": {
+   "body": 7,
+   "step": {
+    "path": "design/modular-drive/coupons/nut-M3.step",
+    "sha256": "381e1c9008759149af32ce62fc7f2265c6e5338e413eb718f8dca7f03773837f",
+    "bytes": 27212
+   },
+   "stl": {
+    "path": "design/modular-drive/coupons/nut-M3.stl",
+    "sha256": "919720da5ad6f21ae264ea5aa8a3730636192afaa39b3e2786158f831132bdcf",
+    "bytes": 18084
+   },
+   "mesh": {
+    "triangle_count": 360,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -49.5,
+     -4.440892098500626e-16,
+     59.5
+    ],
+    "bbox_max_mm": [
+     -30.5,
+     7.0,
+     78.5
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 1775.3876897311554,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "nut-M4": {
+   "body": 11,
+   "step": {
+    "path": "design/modular-drive/coupons/nut-M4.step",
+    "sha256": "6dd35cc9db916e5eb610febd022a1514da75d6e5152ebb44bd2dbd30cf61dae3",
+    "bytes": 27547
+   },
+   "stl": {
+    "path": "design/modular-drive/coupons/nut-M4.stl",
+    "sha256": "de1c99ffd1ffe372f54b0c9113f8d8d774c82d01d72484e5cd7f1660f64aaacd",
+    "bytes": 18084
+   },
+   "mesh": {
+    "triangle_count": 360,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -9.5,
+     -4.440892098500626e-16,
+     59.5
+    ],
+    "bbox_max_mm": [
+     9.5,
+     7.0,
+     78.5
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 1655.3565962359487,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "nut-M6": {
+   "body": 15,
+   "step": {
+    "path": "design/modular-drive/coupons/nut-M6.step",
+    "sha256": "8b02cfde9afb363905ed76d2272c7d6c4e6b2c76de3e3016d6ab1e42fb52a5c4",
+    "bytes": 27210
+   },
+   "stl": {
+    "path": "design/modular-drive/coupons/nut-M6.stl",
+    "sha256": "e7582e222732f39d15c109b2f67daa842805c0961bf24fe746045f6cad599c88",
+    "bytes": 18084
+   },
+   "mesh": {
+    "triangle_count": 360,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     30.5,
+     -4.440892098500626e-16,
+     59.5
+    ],
+    "bbox_max_mm": [
+     49.5,
+     7.0,
+     78.5
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 1333.4549975691066,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "clamp": {
+   "body": 19,
+   "step": {
+    "path": "design/modular-drive/coupons/clamp.step",
+    "sha256": "d824a7e19cb88b0ba31f50ad7fb7dd6bf3ad310c302fa3cf78e02110afeff40a",
+    "bytes": 47639
+   },
+   "stl": {
+    "path": "design/modular-drive/coupons/clamp.stl",
+    "sha256": "798e2d3ca771badd218fcc62d450bab66ebb07a48d41dce4a7db052c87050b02",
+    "bytes": 2684
+   },
+   "mesh": {
+    "triangle_count": 52,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -14.0,
+     10.0,
+     49.0
+    ],
+    "bbox_max_mm": [
+     14.0,
+     26.0,
+     59.0
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 4056.799980363431,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  }
+ },
+ "note": "Separate virtual plates. Map each measured outcome by filename. No printer submission.",
+ "model": {
+  "path": "design/modular-drive/coupons/coupons.limo",
+  "sha256": "95c52d92356d348129a193181f55cb15e8e0b772d234f7fcbf9462d5e9b76f19",
+  "bytes": 11528
+ },
+ "features": 91,
+ "views": [
+  "coupons"
+ ]
+}
