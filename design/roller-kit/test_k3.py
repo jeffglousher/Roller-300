@@ -2,6 +2,7 @@
 import unittest
 from unittest.mock import patch
 import verify_k3 as v
+import material_check as materials
 
 class K3(unittest.TestCase):
     def reject(self,doc,change,fn):
@@ -29,6 +30,26 @@ class K3(unittest.TestCase):
     def test_width(self):
         def change(d):d['poses'][str(d['left']['rim-ring'])]['bbox_max'][1]=152
         self.reject('K3/views',change,v.model)
+
+    def test_wrong_project_material(self):
+        row=v.data('register')['printed']['liner']
+        with v.zipfile.ZipFile(v.ARCHIVE)as z, v.zipfile.ZipFile(materials.io.BytesIO(z.read(row['archive_member'])))as project:
+            cfg=v.json.loads(project.read(materials.CONFIG))
+        materials.validate_filament(cfg,row)
+        for key,value in [('filament_ids',['GFG99']),('filament_settings_id',['Generic TPU']),
+                          ('filament_type',['PETG']),('filament_ids',[])]:
+            with self.subTest(key=key,value=value),self.assertRaises(AssertionError):
+                materials.validate_filament(cfg|{key:value},row)
+
+    def test_wrong_slicer_tray(self):
+        r=v.data('material-check')
+        r['plates']['02-drive/cushion.3mf']['tray_info_idx']='GFG02'
+        with self.assertRaises(AssertionError):materials.verify_materials(r)
+
+    def test_wrong_tread_features(self):
+        r=v.data('material-check')
+        r['plates']['05-full-only/tread.3mf']['toolpaths']['flagged_layers']['Bridge']=[6]
+        with self.assertRaises(AssertionError):materials.verify_materials(r)
 
     def test_support_move(self):
         plate=v.data('revised/plates')['plates']['frame-coupon']

@@ -1,6 +1,7 @@
 """Fail closed on missing variants, swapped geometries, support moves or failed controls."""
 from inventory import *
 from verify import proof
+from material_check import verify_materials
 from package_kit import check
 import re
 
@@ -110,10 +111,16 @@ def inventory():
                 read(p['stl'])
                 m=p['mesh']
                 assert m['connected_components']==1 and m['boundary_edge_count']==m['nonmanifold_edge_count']==0
+    receipts=data('material-check')
     for v in [*r['printed'].values(),*r['gauges'].values()]:
         p=json.loads(read(v['slice']))['plates'][Path(v['project']['path']).stem]
         validate_profile(p,v)
-    check(K/'Roller-K3-projects.zip')
+        saved=receipts['plates'][v['archive_member']]
+        assert saved['toolpaths']==p['toolpaths'] and saved['seconds']==p['estimate_s']
+    assert {k for k,v in r['printed'].items() if v['filament_id']=='GFU02'}=={'cushion','liner','tread'}
+    assert r['totals']['trial']['TPU']=='3.26' and r['totals']['vehicle']['TPU']=='119.72'
+    check(ARCHIVE)
+    verify_materials(receipts)
     print('K3 mechanical inventory reconciled. Physical release HOLD.')
 
 if __name__=='__main__':

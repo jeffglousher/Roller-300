@@ -2,6 +2,16 @@
 from decimal import Decimal
 from verify_kit import *
 
+ARCHIVE=K/'Roller-K3-projects.zip'
+FLEXIBLE={'cushion','liner','tread'}
+FILAMENTS={'TPU':('Bambu TPU for AMS','GFU02','TPU-AMS','1.26'),
+           'PETG':('Bambu PETG HF','GFG02','PETG','1.28')}
+FOLDERS=[('01-first-fit','nut-slot strap-end'),
+         ('02-drive','donor-servo-adapter receiver cushion liner short-inner short-outer'),
+         ('03-keepers','servo-keeper keeper-in keeper-out'),
+         ('04-trial-only','frame-coupon wheel-center'),
+         ('05-full-only','frame wheel tread rim-ring')]
+
 def issue():
     baseline=load(C/'register.json')
     b=load(K/'K3/views.json')
@@ -40,6 +50,15 @@ def issue():
         assert b['files'][v['role']]==v['installed']
         if k=='tread':assert b['files'][k]==v['step']
         for key in ('project','step','stl','installed','slice'):read(v[key])
+    result['archive']=ARCHIVE.relative_to(ROOT).as_posix()
+    parts=selected|result['gauges']
+    for folder,keys in FOLDERS:
+        for k in keys.split():
+            v=parts.pop(k)
+            assert v['material']==('TPU' if k in FLEXIBLE else 'PETG')
+            v['filament'],v['filament_id']=FILAMENTS[v['material']][:2]
+            v['archive_member']=folder+'/'+k+'.3mf'
+    assert not parts
     for mode in ('trial','vehicle'):
         totals={m:sum(Decimal(v['grams'])*v[mode] for v in selected.values() if v['material']==m)for m in ('PETG','TPU')}
         result['totals'][mode]=dict(grams=str(sum(totals.values())),**{k:str(v)for k,v in totals.items()},
