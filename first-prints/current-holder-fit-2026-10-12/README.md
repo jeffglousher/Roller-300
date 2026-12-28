@@ -1,0 +1,17 @@
+# Current interior fit projects
+
+The P08 electronics cassette, P09 internal guard pair and P11 battery cradle are unchanged in S31. Their existing native exports and sliced Bambu Studio fit projects retain their S29 source bindings; the strict [hood transfer](../../design/interior-refit-2026-10-10/hood-source-transfer-validation.json) records their unchanged geometry. They use the retained X2D main 0.4 mm / Generic PETG / 0.2 mm / five walls / 15% gyroid process and a 3 mm outer brim. No printer submission or physical fit is recorded.
+
+The enclosure now has one structural hood incorporating the roof and front skin. The separate P10 panel project is retired from the current print set. Saved view40 positions the single hood front down on the X2D bed, **unsliced/HOLD**. Actual hood fit, gasket interfaces, supports and strength are not released.
+
+Print the separate [six-interface receiving gate](../interior-fit-gate-2026-10-12/README.md) before committing to complete interior parts. Existing coupons cover only their unchanged receiving interfaces; they do not qualify the new hood or its seal. The original unpowered one-drive article uses no electronics holders, battery or service covers. These projects do not extend its kit scope.
+
+- [P08 electronics cassette](P08-cassette-s29-PETG.3mf): approximately **12.04 g / 48 min 34 s**, underside down. Eight local support blockers protect the retained nut cells. Actual G-code has zero support extrusion; all sixteen 0.6 mm arms and sixteen keeper tips retain positive extrusion. The short crowns still need the PETG coupon trial.
+- [P09 internal guard pair](P09-s29-PETG.3mf): approximately **23.32 g / 47 min 45 s**, top down. Four local blockers keep screw seats and mating keeper regions clear. All four 0.6 mm lips retain twenty extrusion layers; screw cores remain open. Trial the C05/C06 mating pair before printing complete guards. These are internal drive guards, reached after the single hood is removed.
+- [P11 allowance battery cradle](P11-s29-PETG.3mf): approximately **10.26 g / 27 min 53 s**, floor down. Small external supports remain at the open ear interfaces. Remove them with the cradle empty. The pack is an unselected allocation; this project does not release a battery, strap or lead route.
+
+[Project validation](holder-project-validation.json) retains the original native-export, placed-triangle, slice-setting, project/G-code, bed-extent and inspected-preview evidence. Its P08/P09/P11 projects remain fit candidates for unchanged parts. The P10 entry is a donor reference for the former panel and cannot be used to print the S31 hood. The manufacturing comparison checks every normal triangle corner in its placed coordinates with a 0.0001 mm tolerance; its maximum observed difference is below 0.00001 mm. This checks source transfer, not physical dimensional accuracy.
+
+The local blocker projects protect functional P08/P09 cavities while preserving their thin-feature paths. Support mode remains enabled in the process so exterior supports can be retained where needed. Read the actual G-code feature counts in the linked audits rather than relying on a generic support-enabled flag.
+
+Individual board screws, actual PETG insertion force/fatigue, received hardware, full PCB registration/accessories, actual pack/straps/leads, hood sealing/stiffness and populated harness handling remain gates. Keep all physical and powered-release fields false until their results are recorded.

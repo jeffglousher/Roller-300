@@ -1,0 +1,82 @@
+{
+  "schema": "roller300.drive-stack-installation-scout.v1",
+  "created_at_utc": "2026-10-30T03:35:56.727706+00:00",
+  "run_complete": false,
+  "status": "FAILED/INCOMPLETE",
+  "inputs": {
+    "handoff": {
+      "path": "design/drive-stack-redesign-2026-10-18/native-DS4-export-handoff.json",
+      "sha256": "a6d675863536f999ac9a69656a4597676cf9052c902ca9439191a0aefd09b801",
+      "bytes": 67072
+    },
+    "native": {
+      "path": "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS4-6906-rotating-hub.limo",
+      "sha256": "639af14bcee15500b58e0b0ef2686f576925ee32ee4dfbb42cfef71ba8b29ed9",
+      "bytes": 2223551
+    },
+    "tool": {
+      "path": "tools/inspect_drive_stack_installation.py",
+      "sha256": "a96112939f8ac7f3e3707ec14cb7d179d743f4baf5764b63a0ae29167feeabbf",
+      "bytes": 5567
+    },
+    "shared_audit": {
+      "path": "tools/verify_drive_stack_chassis.py",
+      "sha256": "553aa8570663e1d66446a70220f74653fdf8f9a62c6a300cb23720b789665a88",
+      "bytes": 42568
+    }
+  },
+  "native_runtime": {
+    "path": "C:\\Users\\jeffg\\AppData\\Local\\limo-cad\\bevy\\Limo-CAD.exe",
+    "sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+    "manifest_sha256": "ea89b27952a6b4ae46aab2752acc2c125d1e708fac7a6eaa81761d685c5be153",
+    "payload_count": 63,
+    "all_payloads_verified": true
+  },
+  "native_boolean_ledger": [
+    {
+      "id": 0,
+      "label": "control:identical-housing",
+      "source_body_id": 137,
+      "scratch_body_id": 491,
+      "tool_body_id": 137,
+      "operation": "intersect",
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 491,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "cc53a385da5eaac237efe93f92c77ad748ec4f537564a22f4869b9141f5b494c",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+      "result_metrics": {
+        "id": 491,
+        "triangle_count": 0,
+        "vertex_count": 0,
+        "bbox_min": null,
+        "bbox_max": null
+      }
+    }
+  ],
+  "poses": [],
+  "controls": [],
+  "scope": "Housing alone versus frame; failure suffices to reject a housing path. Caps, bearings and engaged hardware are not qualified by this scout.",
+  "installation_path_qualified": false,
+  "physical_release": "HOLD",
+  "saved_CAD_written": false,
+  "GUI_touched": false,
+  "independent_replay": {
+    "features": 2045,
+    "native_error_count": 0,
+    "named_view_count": 27,
+    "serialized_named_views_sha256": "652a756b4b63e5850b2d002962c2c4ac7fedf6cc34b918a670b1328dd65363cd",
+    "named_views_preserved_exactly": true
+  },
+  "failure": {
+    "type": "RuntimeError",
+    "message": "Positive Common control failed"
+  }
+}

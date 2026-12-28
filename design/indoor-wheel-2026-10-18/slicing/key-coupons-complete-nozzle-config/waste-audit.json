@@ -1,0 +1,136 @@
+{
+  "source_sliced_project_sha256": "a962d31baab22d51e0cce69bde0b1cfe5a6762fe3f7cd1289c3fe678cfcebfac",
+  "saved_result_sha256": "f4fe910d89130f8532fb64ac5691812886e6c6cbf128587297dee4d174554c3a",
+  "filaments": [
+    {
+      "filament_id": "GFG02",
+      "id": 1,
+      "main_used_g": 3.270963668823242,
+      "total_used_g": 44.386959075927734,
+      "material": "PETG",
+      "density_g_cm3": 1.28,
+      "deposited_features_g": {
+        "Custom": 0.0,
+        "Prime tower": 9.567549,
+        "Support interface": 0.006347,
+        "Brim": 0.033877,
+        "Outer wall": 0.918831,
+        "Inner wall": 2.277604,
+        "Gap infill": 0.008194,
+        "Overhang wall": 0.006015,
+        "Top surface": 0.020097
+      },
+      "gcode_deposited_main_g": 3.2709650000000003,
+      "object_g": 3.2307410000000005,
+      "support_g": 0.006347,
+      "brim_g": 0.033877,
+      "prime_tower_g": 9.567549,
+      "slicer_total_minus_main_and_deposited_tower_g": 31.548446407104493
+    },
+    {
+      "filament_id": "GFU02",
+      "id": 2,
+      "main_used_g": 2.1993305683135986,
+      "total_used_g": 39.82350158691406,
+      "material": "TPU-AMS",
+      "density_g_cm3": 1.26,
+      "deposited_features_g": {
+        "Prime tower": 6.583823,
+        "Overhang wall": 0.010333,
+        "Gap infill": 0.353888,
+        "Inner wall": 0.990431,
+        "Outer wall": 0.834439,
+        "Top surface": 0.01024
+      },
+      "gcode_deposited_main_g": 2.199331,
+      "object_g": 2.199331,
+      "support_g": 0,
+      "brim_g": 0,
+      "prime_tower_g": 6.583823,
+      "slicer_total_minus_main_and_deposited_tower_g": 31.040348018600465
+    }
+  ],
+  "total_filament_g": 84.2104606628418,
+  "predicted_seconds": 18009.162109375,
+  "filament_cost_USD": 2.5731745160293578,
+  "total_layer_count": 184,
+  "mixed_material_layer_ranges": [
+    {
+      "filament_list": "0 1",
+      "layer_ranges": "1 176"
+    }
+  ],
+  "material_changes": 176,
+  "real_change_counts_by_incoming_material_zero_based": {
+    "1": 88,
+    "0": 88
+  },
+  "M620_A1_macro_flush_length_mm": 20488.16,
+  "maximum_M620_A1_macro_flush_length_mm": 116.41,
+  "M620_A1_macro_flush_nominal_volume_mm3": 49279.79990839126,
+  "nominal_macro_purge_mass_density_bounds_g": [
+    62.09254788457299,
+    63.07814388274081
+  ],
+  "purge_accounting": "A0/A1 duplicate setup counted once via A1; positive E excludes unretract. Per-material chute remainder uses slicer total minus main minus deposited tower. Macro purge changes from OLD to NEW filament, so do not assign all to incoming filament. Firmware startup/calibration extras are not a weighed physical result.",
+  "bed_layout": {
+    "bbox_all": [
+      12.238410000000002,
+      113.15757,
+      133.45095,
+      254.33614000000003
+    ],
+    "bbox_objects": [
+      {
+        "area": 71.35627746582031,
+        "bbox": [
+          122.15984000000002,
+          113.15757,
+          133.45095,
+          142.84241
+        ],
+        "id": 37,
+        "layer_height": 0.20000000298023224,
+        "name": "Assembled core and sleeve"
+      },
+      {
+        "area": 0.0,
+        "bbox": [
+          12.238410000000002,
+          217.22608000000002,
+          50.25920000000001,
+          254.33614000000003
+        ],
+        "id": 1000,
+        "layer_height": 0.0,
+        "name": "wipe_tower"
+      }
+    ],
+    "bed_type": "textured_plate",
+    "filament_colors": [
+      "#505050",
+      "#20B5AA"
+    ],
+    "filament_ids": [
+      0,
+      1
+    ],
+    "first_extruder": 0,
+    "first_layer_time": 0.0,
+    "is_seq_print": false,
+    "nozzle_diameter": 0.4000000059604645,
+    "version": 2
+  },
+  "bed_temperature_commands": [
+    "M140 S70 ; heat heatbed first",
+    "M190 S70; ensure bed temp",
+    "M190 S70; ensure bed temp",
+    "M140 S70",
+    "M190 S70",
+    "M140 S0 ; turn off bed"
+  ],
+  "warning_message": "",
+  "physical_print": false,
+  "printer_submission": false,
+  "slice_consumption_valid": true
+}

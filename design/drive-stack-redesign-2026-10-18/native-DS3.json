@@ -1,0 +1,1158 @@
+{
+  "schema_version": 1,
+  "revision": "DS3",
+  "run_complete": false,
+  "status": "INCOMPLETE/REJECTED DS3; no clearance or print release",
+  "owner": "Roller-300 /root/indoor_design_audit",
+  "created_at_utc": "2026-10-18T23:47:37.588915+00:00",
+  "output_budget_bytes": 67108864,
+  "inputs": {
+    "source_record": {
+      "path": "design/drive-stack-redesign-2026-10-18/native-DS2.json",
+      "sha256": "7aadcfa6c3d9c22570c4bc142e955731bd2c8992ac29979a45c41fb3685772cf",
+      "bytes": 78211
+    },
+    "source_native": {
+      "path": "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS2-6906-rotating-hub.limo",
+      "sha256": "306c05ea55e40f45c3b54bc2cb3d6c56752cca4f0517902e4e40232b86ca338b",
+      "bytes": 2156946
+    },
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+      "bytes": 5887308
+    },
+    "authoring_tool": {
+      "path": "tools/refine_drive_stack.py",
+      "sha256": "8e8fa8ae8fbb66f09032962b696c644777cf95f5f63beca7c35d934bfe6c1d44",
+      "bytes": 29283
+    },
+    "robust_small_hex_helper": {
+      "path": "tools/inspect_wheel_nut_envelopes.py",
+      "sha256": "8fc466d1d9ccc53dc343a67c146b5760d9c4bcb3cfb6f6b5352e82bb6e71df50",
+      "bytes": 7940
+    }
+  },
+  "native_runtime": {
+    "path": "C:\\Users\\jeffg\\AppData\\Local\\limo-cad\\bevy\\Limo-CAD.exe",
+    "sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+    "manifest_sha256": "ea89b27952a6b4ae46aab2752acc2c125d1e708fac7a6eaa81761d685c5be153",
+    "payload_count": 63,
+    "all_payloads_verified": true
+  },
+  "parts": {
+    "wheel-pulley": 235,
+    "wheel-core": 1,
+    "rotating-hub": 247,
+    "tread": 41,
+    "tread-ring": 48,
+    "inner-spacer": 395,
+    "bearing-housing": 137,
+    "inboard-housing-cap": 297,
+    "outboard-housing-cap": 298,
+    "bearing-reference-1": 329,
+    "bearing-reference-2": 330,
+    "candidate-frame": 96
+  },
+  "retired_source_parts": {
+    "inner-spacer": 290
+  },
+  "true_hex_receipts": [
+    {
+      "name": "DS3 true female AF25.8",
+      "body_id": 333,
+      "AF_mm": 25.8,
+      "Y_mm": [
+        78,
+        94.1
+      ],
+      "center_XZ_mm": [
+        0,
+        123
+      ],
+      "strip_length_mm": 103.2,
+      "strip_angles_rad": [
+        0,
+        1.0471975511965976,
+        -1.0471975511965976
+      ],
+      "native_export_sha256": "e2476b0676c36c5fcf12e45a4a1f497a4ac49268e351e06f9399ae2d52eb846e",
+      "mesh_review": {
+        "triangle_count": 20,
+        "encoding": "ASCII",
+        "bbox_min_mm": [
+          -14.895636558532715,
+          78.0,
+          110.0999984741211
+        ],
+        "bbox_max_mm": [
+          14.895636558532715,
+          94.0999984741211,
+          135.89999389648438
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 9281.021744203723,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "independent_expected_volume_mm3": 9281.024511378684,
+      "native_export_response": {
+        "tool": "solid_export_stl",
+        "arguments": {
+          "body_ids": [
+            333
+          ],
+          "scope": "definition",
+          "linear_deflection": 0.01,
+          "angular_deflection": 0.1
+        },
+        "raw_response_metadata": {
+          "content": [
+            {
+              "text": {
+                "parsed_JSON_text": {
+                  "_disclosure": {
+                    "active_focus": "print",
+                    "advertised": true,
+                    "mode": "dynamic",
+                    "pack": "print",
+                    "state": "active"
+                  },
+                  "byte_length": 4146,
+                  "bytes_base64": {
+                    "encoded_characters": 5528,
+                    "encoded_text_sha256": "b2bf45ff7e68cb0bba66a21795eecca08463310d2537093f192daf944ad66212"
+                  },
+                  "encoding": "base64",
+                  "format": "stl",
+                  "slicer_target": "standard"
+                }
+              },
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "_disclosure": {
+              "active_focus": "print",
+              "advertised": true,
+              "mode": "dynamic",
+              "pack": "print",
+              "state": "active"
+            },
+            "byte_length": 4146,
+            "bytes_base64": {
+              "encoded_characters": 5528,
+              "encoded_text_sha256": "b2bf45ff7e68cb0bba66a21795eecca08463310d2537093f192daf944ad66212"
+            },
+            "encoding": "base64",
+            "format": "stl",
+            "slicer_target": "standard"
+          }
+        },
+        "warnings_or_errors": []
+      }
+    },
+    {
+      "name": "DS3 true M6 AF10.3",
+      "body_id": 336,
+      "AF_mm": 10.3,
+      "Y_mm": [
+        65,
+        74
+      ],
+      "center_XZ_mm": [
+        0,
+        123
+      ],
+      "strip_length_mm": 20,
+      "strip_angles_rad": [
+        0,
+        1.0471975511965976,
+        -1.0471975511965976
+      ],
+      "native_export_sha256": "cc193ee78b8aac271af2585c0c111a814c83bfd07c9f86a4af18a0c3b01c131b",
+      "mesh_review": {
+        "triangle_count": 20,
+        "encoding": "ASCII",
+        "bbox_min_mm": [
+          -5.946707725524902,
+          65.0,
+          117.8499984741211
+        ],
+        "bbox_max_mm": [
+          5.946707725524902,
+          74.0,
+          128.14999389648438
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 826.8893417390245,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "independent_expected_volume_mm3": 826.8897157874198,
+      "native_export_response": {
+        "tool": "solid_export_stl",
+        "arguments": {
+          "body_ids": [
+            336
+          ],
+          "scope": "definition",
+          "linear_deflection": 0.01,
+          "angular_deflection": 0.1
+        },
+        "raw_response_metadata": {
+          "content": [
+            {
+              "text": {
+                "parsed_JSON_text": {
+                  "_disclosure": {
+                    "active_focus": "print",
+                    "advertised": true,
+                    "mode": "dynamic",
+                    "pack": "print",
+                    "state": "active"
+                  },
+                  "byte_length": 4546,
+                  "bytes_base64": {
+                    "encoded_characters": 6064,
+                    "encoded_text_sha256": "73fc4359af3b9238b64079639e86bd38b706ba5aa568986fd6fb57c71486ba48"
+                  },
+                  "encoding": "base64",
+                  "format": "stl",
+                  "slicer_target": "standard"
+                }
+              },
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "_disclosure": {
+              "active_focus": "print",
+              "advertised": true,
+              "mode": "dynamic",
+              "pack": "print",
+              "state": "active"
+            },
+            "byte_length": 4546,
+            "bytes_base64": {
+              "encoded_characters": 6064,
+              "encoded_text_sha256": "73fc4359af3b9238b64079639e86bd38b706ba5aa568986fd6fb57c71486ba48"
+            },
+            "encoding": "base64",
+            "format": "stl",
+            "slicer_target": "standard"
+          }
+        },
+        "warnings_or_errors": []
+      }
+    },
+    {
+      "name": "DS3 true male AF25.5 gap2",
+      "body_id": 343,
+      "AF_mm": 25.5,
+      "Y_mm": [
+        80,
+        94.2
+      ],
+      "center_XZ_mm": [
+        0,
+        123
+      ],
+      "strip_length_mm": 102.0,
+      "strip_angles_rad": [
+        0,
+        1.0471975511965976,
+        -1.0471975511965976
+      ],
+      "native_export_sha256": "d0d51d18c01ef24a57f5ea74dc12b40dd5fe2832c2935906302f962c4f75f780",
+      "mesh_review": {
+        "triangle_count": 20,
+        "encoding": "ASCII",
+        "bbox_min_mm": [
+          -14.722432136535645,
+          80.0,
+          110.25
+        ],
+        "bbox_max_mm": [
+          14.722432136535645,
+          94.19999694824219,
+          135.75
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 7996.4872964137285,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "independent_expected_volume_mm3": 7996.488867113803,
+      "native_export_response": {
+        "tool": "solid_export_stl",
+        "arguments": {
+          "body_ids": [
+            343
+          ],
+          "scope": "definition",
+          "linear_deflection": 0.01,
+          "angular_deflection": 0.1
+        },
+        "raw_response_metadata": {
+          "content": [
+            {
+              "text": {
+                "parsed_JSON_text": {
+                  "_disclosure": {
+                    "active_focus": "print",
+                    "advertised": true,
+                    "mode": "dynamic",
+                    "pack": "print",
+                    "state": "active"
+                  },
+                  "byte_length": 4422,
+                  "bytes_base64": {
+                    "encoded_characters": 5896,
+                    "encoded_text_sha256": "720a90111ebf602963389cfb9cf5d0def7bb0f39f501b4e9023cfc7f5908846c"
+                  },
+                  "encoding": "base64",
+                  "format": "stl",
+                  "slicer_target": "standard"
+                }
+              },
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "_disclosure": {
+              "active_focus": "print",
+              "advertised": true,
+              "mode": "dynamic",
+              "pack": "print",
+              "state": "active"
+            },
+            "byte_length": 4422,
+            "bytes_base64": {
+              "encoded_characters": 5896,
+              "encoded_text_sha256": "720a90111ebf602963389cfb9cf5d0def7bb0f39f501b4e9023cfc7f5908846c"
+            },
+            "encoding": "base64",
+            "format": "stl",
+            "slicer_target": "standard"
+          }
+        },
+        "warnings_or_errors": []
+      }
+    },
+    {
+      "name": "DS3 M4nyloc AF7.4 cell0",
+      "body_id": 353,
+      "AF_mm": 7.4,
+      "Y_mm": [
+        130.9,
+        136.2
+      ],
+      "center_XZ_mm": [
+        37.0,
+        123.0
+      ],
+      "strip_length_mm": 20,
+      "strip_angles_rad": [
+        0,
+        1.0471975511965976,
+        -1.0471975511965976
+      ],
+      "native_export_sha256": "a07f2440a0370c2bed42b10b31d2ecd96cd519a40064110c65ba1d56746feec3",
+      "mesh_review": {
+        "triangle_count": 20,
+        "encoding": "ASCII",
+        "bbox_min_mm": [
+          32.72760772705078,
+          130.89999389648438,
+          119.30000305175781
+        ],
+        "bbox_max_mm": [
+          41.27239227294922,
+          136.1999969482422,
+          126.69999694824219
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 251.34477483360524,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "independent_expected_volume_mm3": 251.34482088954925,
+      "native_export_response": {
+        "tool": "solid_export_stl",
+        "arguments": {
+          "body_ids": [
+            353
+          ],
+          "scope": "definition",
+          "linear_deflection": 0.01,
+          "angular_deflection": 0.1
+        },
+        "raw_response_metadata": {
+          "content": [
+            {
+              "text": {
+                "parsed_JSON_text": {
+                  "_disclosure": {
+                    "active_focus": "print",
+                    "advertised": true,
+                    "mode": "dynamic",
+                    "pack": "print",
+                    "state": "active"
+                  },
+                  "byte_length": 5105,
+                  "bytes_base64": {
+                    "encoded_characters": 6808,
+                    "encoded_text_sha256": "b745dbc95631a069db536fb436571662b006a0d9aad7be508a76dd2f155aaf14"
+                  },
+                  "encoding": "base64",
+                  "format": "stl",
+                  "slicer_target": "standard"
+                }
+              },
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "_disclosure": {
+              "active_focus": "print",
+              "advertised": true,
+              "mode": "dynamic",
+              "pack": "print",
+              "state": "active"
+            },
+            "byte_length": 5105,
+            "bytes_base64": {
+              "encoded_characters": 6808,
+              "encoded_text_sha256": "b745dbc95631a069db536fb436571662b006a0d9aad7be508a76dd2f155aaf14"
+            },
+            "encoding": "base64",
+            "format": "stl",
+            "slicer_target": "standard"
+          }
+        },
+        "warnings_or_errors": []
+      }
+    },
+    {
+      "name": "DS3 M4nyloc AF7.4 cell1",
+      "body_id": 360,
+      "AF_mm": 7.4,
+      "Y_mm": [
+        130.9,
+        136.2
+      ],
+      "center_XZ_mm": [
+        18.500000000000004,
+        90.95706005997577
+      ],
+      "strip_length_mm": 20,
+      "strip_angles_rad": [
+        0,
+        1.0471975511965976,
+        -1.0471975511965976
+      ],
+      "native_export_sha256": "c3aafe6bc5694f6f1ea085b0bbad01545e5ab74349fad8a227760cfad65bd4f1",
+      "mesh_review": {
+        "triangle_count": 20,
+        "encoding": "ASCII",
+        "bbox_min_mm": [
+          14.227607727050781,
+          130.89999389648438,
+          87.2570571899414
+        ],
+        "bbox_max_mm": [
+          22.77239227294922,
+          136.1999969482422,
+          94.65705871582031
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 251.34503397010036,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "independent_expected_volume_mm3": 251.34482088954925,
+      "native_export_response": {
+        "tool": "solid_export_stl",
+        "arguments": {
+          "body_ids": [
+            360
+          ],
+          "scope": "definition",
+          "linear_deflection": 0.01,
+          "angular_deflection": 0.1
+        },
+        "raw_response_metadata": {
+          "content": [
+            {
+              "text": {
+                "parsed_JSON_text": {
+                  "_disclosure": {
+                    "active_focus": "print",
+                    "advertised": true,
+                    "mode": "dynamic",
+                    "pack": "print",
+                    "state": "active"
+                  },
+                  "byte_length": 5034,
+                  "bytes_base64": {
+                    "encoded_characters": 6712,
+                    "encoded_text_sha256": "8004718f8ea9e5df1803e665dac188a896ba8958426d0d6c496e0638603bf3a3"
+                  },
+                  "encoding": "base64",
+                  "format": "stl",
+                  "slicer_target": "standard"
+                }
+              },
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "_disclosure": {
+              "active_focus": "print",
+              "advertised": true,
+              "mode": "dynamic",
+              "pack": "print",
+              "state": "active"
+            },
+            "byte_length": 5034,
+            "bytes_base64": {
+              "encoded_characters": 6712,
+              "encoded_text_sha256": "8004718f8ea9e5df1803e665dac188a896ba8958426d0d6c496e0638603bf3a3"
+            },
+            "encoding": "base64",
+            "format": "stl",
+            "slicer_target": "standard"
+          }
+        },
+        "warnings_or_errors": []
+      }
+    },
+    {
+      "name": "DS3 M4nyloc AF7.4 cell2",
+      "body_id": 367,
+      "AF_mm": 7.4,
+      "Y_mm": [
+        130.9,
+        136.2
+      ],
+      "center_XZ_mm": [
+        -18.499999999999993,
+        90.95706005997576
+      ],
+      "strip_length_mm": 20,
+      "strip_angles_rad": [
+        0,
+        1.0471975511965976,
+        -1.0471975511965976
+      ],
+      "native_export_sha256": "2641f7ea8ece10e695693d256052de897a48ef92206d099ae2481300c9bb1d44",
+      "mesh_review": {
+        "triangle_count": 20,
+        "encoding": "ASCII",
+        "bbox_min_mm": [
+          -22.77239227294922,
+          130.89999389648438,
+          87.2570571899414
+        ],
+        "bbox_max_mm": [
+          -14.227607727050781,
+          136.1999969482422,
+          94.65705871582031
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 251.3450339700973,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "independent_expected_volume_mm3": 251.34482088954925,
+      "native_export_response": {
+        "tool": "solid_export_stl",
+        "arguments": {
+          "body_ids": [
+            367
+          ],
+          "scope": "definition",
+          "linear_deflection": 0.01,
+          "angular_deflection": 0.1
+        },
+        "raw_response_metadata": {
+          "content": [
+            {
+              "text": {
+                "parsed_JSON_text": {
+                  "_disclosure": {
+                    "active_focus": "print",
+                    "advertised": true,
+                    "mode": "dynamic",
+                    "pack": "print",
+                    "state": "active"
+                  },
+                  "byte_length": 5139,
+                  "bytes_base64": {
+                    "encoded_characters": 6852,
+                    "encoded_text_sha256": "97b1dea0384a408c2b30edd4a750fb42d53349ef39e588f74ce5cd2da6079092"
+                  },
+                  "encoding": "base64",
+                  "format": "stl",
+                  "slicer_target": "standard"
+                }
+              },
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "_disclosure": {
+              "active_focus": "print",
+              "advertised": true,
+              "mode": "dynamic",
+              "pack": "print",
+              "state": "active"
+            },
+            "byte_length": 5139,
+            "bytes_base64": {
+              "encoded_characters": 6852,
+              "encoded_text_sha256": "97b1dea0384a408c2b30edd4a750fb42d53349ef39e588f74ce5cd2da6079092"
+            },
+            "encoding": "base64",
+            "format": "stl",
+            "slicer_target": "standard"
+          }
+        },
+        "warnings_or_errors": []
+      }
+    },
+    {
+      "name": "DS3 M4nyloc AF7.4 cell3",
+      "body_id": 374,
+      "AF_mm": 7.4,
+      "Y_mm": [
+        130.9,
+        136.2
+      ],
+      "center_XZ_mm": [
+        -37.0,
+        123.0
+      ],
+      "strip_length_mm": 20,
+      "strip_angles_rad": [
+        0,
+        1.0471975511965976,
+        -1.0471975511965976
+      ],
+      "native_export_sha256": "c7ea8b11077470e4ee6775c16b53abe14a9d969eed61585b903f5d9257a80c8f",
+      "mesh_review": {
+        "triangle_count": 20,
+        "encoding": "ASCII",
+        "bbox_min_mm": [
+          -41.27239227294922,
+          130.89999389648438,
+          119.30000305175781
+        ],
+        "bbox_max_mm": [
+          -32.72760772705078,
+          136.1999969482422,
+          126.69999694824219
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 251.3447748336069,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "independent_expected_volume_mm3": 251.34482088954925,
+      "native_export_response": {
+        "tool": "solid_export_stl",
+        "arguments": {
+          "body_ids": [
+            374
+          ],
+          "scope": "definition",
+          "linear_deflection": 0.01,
+          "angular_deflection": 0.1
+        },
+        "raw_response_metadata": {
+          "content": [
+            {
+              "text": {
+                "parsed_JSON_text": {
+                  "_disclosure": {
+                    "active_focus": "print",
+                    "advertised": true,
+                    "mode": "dynamic",
+                    "pack": "print",
+                    "state": "active"
+                  },
+                  "byte_length": 5165,
+                  "bytes_base64": {
+                    "encoded_characters": 6888,
+                    "encoded_text_sha256": "a20162e73eb1b94ab6b0daeb913260e4085cfbb4d0d624493ff22820dabed7a8"
+                  },
+                  "encoding": "base64",
+                  "format": "stl",
+                  "slicer_target": "standard"
+                }
+              },
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "_disclosure": {
+              "active_focus": "print",
+              "advertised": true,
+              "mode": "dynamic",
+              "pack": "print",
+              "state": "active"
+            },
+            "byte_length": 5165,
+            "bytes_base64": {
+              "encoded_characters": 6888,
+              "encoded_text_sha256": "a20162e73eb1b94ab6b0daeb913260e4085cfbb4d0d624493ff22820dabed7a8"
+            },
+            "encoding": "base64",
+            "format": "stl",
+            "slicer_target": "standard"
+          }
+        },
+        "warnings_or_errors": []
+      }
+    },
+    {
+      "name": "DS3 M4nyloc AF7.4 cell4",
+      "body_id": 381,
+      "AF_mm": 7.4,
+      "Y_mm": [
+        130.9,
+        136.2
+      ],
+      "center_XZ_mm": [
+        -18.500000000000018,
+        155.0429399400242
+      ],
+      "strip_length_mm": 20,
+      "strip_angles_rad": [
+        0,
+        1.0471975511965976,
+        -1.0471975511965976
+      ],
+      "native_export_sha256": "5fa40e477f2effb909437bfd8e3ea38db550b7d86767bbcec315c44ba202c693",
+      "mesh_review": {
+        "triangle_count": 20,
+        "encoding": "ASCII",
+        "bbox_min_mm": [
+          -22.77239227294922,
+          130.89999389648438,
+          151.3429412841797
+        ],
+        "bbox_max_mm": [
+          -14.227607727050781,
+          136.1999969482422,
+          158.74293518066406
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 251.3447748336131,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "independent_expected_volume_mm3": 251.34482088954925,
+      "native_export_response": {
+        "tool": "solid_export_stl",
+        "arguments": {
+          "body_ids": [
+            381
+          ],
+          "scope": "definition",
+          "linear_deflection": 0.01,
+          "angular_deflection": 0.1
+        },
+        "raw_response_metadata": {
+          "content": [
+            {
+              "text": {
+                "parsed_JSON_text": {
+                  "_disclosure": {
+                    "active_focus": "print",
+                    "advertised": true,
+                    "mode": "dynamic",
+                    "pack": "print",
+                    "state": "active"
+                  },
+                  "byte_length": 5138,
+                  "bytes_base64": {
+                    "encoded_characters": 6852,
+                    "encoded_text_sha256": "a6faa97c2de9e4cde45f742aa2bfc78e10d1e40ecc64928c5ee5e2100585bf78"
+                  },
+                  "encoding": "base64",
+                  "format": "stl",
+                  "slicer_target": "standard"
+                }
+              },
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "_disclosure": {
+              "active_focus": "print",
+              "advertised": true,
+              "mode": "dynamic",
+              "pack": "print",
+              "state": "active"
+            },
+            "byte_length": 5138,
+            "bytes_base64": {
+              "encoded_characters": 6852,
+              "encoded_text_sha256": "a6faa97c2de9e4cde45f742aa2bfc78e10d1e40ecc64928c5ee5e2100585bf78"
+            },
+            "encoding": "base64",
+            "format": "stl",
+            "slicer_target": "standard"
+          }
+        },
+        "warnings_or_errors": []
+      }
+    },
+    {
+      "name": "DS3 M4nyloc AF7.4 cell5",
+      "body_id": 388,
+      "AF_mm": 7.4,
+      "Y_mm": [
+        130.9,
+        136.2
+      ],
+      "center_XZ_mm": [
+        18.500000000000004,
+        155.0429399400242
+      ],
+      "strip_length_mm": 20,
+      "strip_angles_rad": [
+        0,
+        1.0471975511965976,
+        -1.0471975511965976
+      ],
+      "native_export_sha256": "938501a50ce8765d3d20f11e5c110c79420c493dd57e066aab79b26878b33efe",
+      "mesh_review": {
+        "triangle_count": 20,
+        "encoding": "ASCII",
+        "bbox_min_mm": [
+          14.227607727050781,
+          130.89999389648438,
+          151.3429412841797
+        ],
+        "bbox_max_mm": [
+          22.77239227294922,
+          136.1999969482422,
+          158.74293518066406
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 251.34477483360962,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "independent_expected_volume_mm3": 251.34482088954925,
+      "native_export_response": {
+        "tool": "solid_export_stl",
+        "arguments": {
+          "body_ids": [
+            388
+          ],
+          "scope": "definition",
+          "linear_deflection": 0.01,
+          "angular_deflection": 0.1
+        },
+        "raw_response_metadata": {
+          "content": [
+            {
+              "text": {
+                "parsed_JSON_text": {
+                  "_disclosure": {
+                    "active_focus": "print",
+                    "advertised": true,
+                    "mode": "dynamic",
+                    "pack": "print",
+                    "state": "active"
+                  },
+                  "byte_length": 5101,
+                  "bytes_base64": {
+                    "encoded_characters": 6804,
+                    "encoded_text_sha256": "175239da35f2ed035abba2d40a7d3c2801ee765434a2f594cd6da6ce4ab96c17"
+                  },
+                  "encoding": "base64",
+                  "format": "stl",
+                  "slicer_target": "standard"
+                }
+              },
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "_disclosure": {
+              "active_focus": "print",
+              "advertised": true,
+              "mode": "dynamic",
+              "pack": "print",
+              "state": "active"
+            },
+            "byte_length": 5101,
+            "bytes_base64": {
+              "encoded_characters": 6804,
+              "encoded_text_sha256": "175239da35f2ed035abba2d40a7d3c2801ee765434a2f594cd6da6ce4ab96c17"
+            },
+            "encoding": "base64",
+            "format": "stl",
+            "slicer_target": "standard"
+          }
+        },
+        "warnings_or_errors": []
+      }
+    }
+  ],
+  "exports": {},
+  "operation_receipts": [
+    {
+      "role": "pulley",
+      "target": 235,
+      "female_AF_Y": [
+        25.8,
+        78,
+        94.1
+      ],
+      "M6_AF_Y": [
+        10.3,
+        65,
+        74
+      ],
+      "contact_OD": 33.5
+    }
+  ],
+  "hardware": {
+    "wheel_bolt_radius_mm": 37,
+    "housing_bolt_radius_mm": 28.2,
+    "housing_axis_angles_degrees": [
+      60,
+      180,
+      300
+    ],
+    "wheel_axis_angles_degrees": [
+      0,
+      60,
+      120,
+      180,
+      240,
+      300
+    ],
+    "front_nut_cavity_Y_mm": [
+      103.3,
+      107.6
+    ],
+    "rear_nut_cavity_Y_mm": [
+      114.6,
+      118.9
+    ],
+    "front_nut_Y_mm": [
+      103.3,
+      107.3
+    ],
+    "rear_nut_Y_mm": [
+      114.9,
+      118.9
+    ],
+    "wheel_nut_cavity_Y_mm": [
+      130.9,
+      136.2
+    ],
+    "wheel_nut_Y_mm": [
+      131.2,
+      136.2
+    ],
+    "central_nut_cavity_Y_mm": [
+      65,
+      74
+    ],
+    "central_nut_Y_mm": [
+      68,
+      74
+    ],
+    "central_nut_AF_mm": 10,
+    "housing_nut_AF_mm": 5.5,
+    "wheel_nut_AF_mm": 7,
+    "central_M6_screw_nominal_mm": 80,
+    "housing_M3_screw_nominal_mm": 18,
+    "wheel_M4_screw_nominal_mm": 16,
+    "central_washer_OD_ID_t_mm": [
+      12,
+      6.4,
+      1.6
+    ],
+    "central_button_head_D_h_mm": [
+      10.5,
+      3.3
+    ],
+    "central_washer_seat_Y_mm": 143.8,
+    "central_nominal_underhead_Y_mm": 145.4,
+    "central_nominal_tip_Y_mm": 65.4,
+    "central_washer_thickness_range_mm": [
+      1.4,
+      1.8
+    ],
+    "central_maximum_underhead_Y_mm": 145.6,
+    "central_maximum_head_end_Y_mm": 148.9,
+    "housing_front_underhead_Y_mm": 92.1,
+    "housing_rear_underhead_Y_mm": 130.2,
+    "housing_front_tip_Y_mm": 110.1,
+    "housing_rear_tip_Y_mm": 112.2,
+    "housing_front_rod_channel_Y_mm": [
+      93.8,
+      110.8
+    ],
+    "housing_rear_rod_channel_Y_mm": [
+      111.5,
+      128.5
+    ],
+    "housing_opposed_nominal_tip_gap_mm": 2.1,
+    "wheel_underhead_Y_mm": 145.3,
+    "wheel_tip_Y_mm": 129.3,
+    "nut_plan": "DIN985 nyloc M6/M3/M4; nominal envelopes, actual nylon engagement/tip tolerances remain physical gates",
+    "inner_race_contact_OD_mm": 33.5,
+    "pulley_land_Y_mm": [
+      93.6,
+      94
+    ],
+    "spacer_OD_ID_Y_mm": [
+      33.5,
+      30.3,
+      103,
+      119
+    ],
+    "outboard_shoulder_Y_mm": [
+      128,
+      133.2
+    ],
+    "housing_OD_mm": 64,
+    "cap_OD_ID_mm": [
+      64,
+      41
+    ],
+    "frame_aperture_D_mm": 66,
+    "housing_front_cap_Y_mm": [
+      90.3,
+      93.9
+    ],
+    "housing_rear_cap_Y_mm": [
+      128.4,
+      132
+    ],
+    "male_hex_AF_Y_mm": [
+      25.5,
+      80,
+      94.2
+    ],
+    "female_hex_AF_Y_mm": [
+      25.8,
+      78,
+      94.1
+    ],
+    "nominal_hex_tip_gap_mm": 2,
+    "round_journal_relief_D_Y_mm": [
+      30.3,
+      92,
+      94.2
+    ],
+    "effective_hex_engagement_Y_mm": [
+      80,
+      92
+    ],
+    "calibrated_inner_spacer_length_required": true,
+    "gap_does_not_qualify_bearing_preload_or_wrong_spacer": true,
+    "actual_hardware_or_selected_QJZ_seal_faces_qualified": false
+  },
+  "module_Common_checks": "NOT RUN here; independent module/hardware/chassis verifiers required",
+  "physical_fit_qualified": false,
+  "strength_qualified": false,
+  "print_release": false,
+  "error": {
+    "type": "RuntimeError",
+    "text": "{\"content\":[{\"text\":\"Sketch name must be non-empty, printable, and unique\",\"type\":\"text\"}],\"isError\":true}"
+  },
+  "last_native_export_response": {
+    "tool": "solid_export_stl",
+    "arguments": {
+      "body_ids": [
+        388
+      ],
+      "scope": "definition",
+      "linear_deflection": 0.01,
+      "angular_deflection": 0.1
+    },
+    "raw_response_metadata": {
+      "content": [
+        {
+          "text": {
+            "parsed_JSON_text": {
+              "_disclosure": {
+                "active_focus": "print",
+                "advertised": true,
+                "mode": "dynamic",
+                "pack": "print",
+                "state": "active"
+              },
+              "byte_length": 5101,
+              "bytes_base64": {
+                "encoded_characters": 6804,
+                "encoded_text_sha256": "175239da35f2ed035abba2d40a7d3c2801ee765434a2f594cd6da6ce4ab96c17"
+              },
+              "encoding": "base64",
+              "format": "stl",
+              "slicer_target": "standard"
+            }
+          },
+          "type": "text"
+        }
+      ],
+      "isError": false,
+      "structuredContent": {
+        "_disclosure": {
+          "active_focus": "print",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "print",
+          "state": "active"
+        },
+        "byte_length": 5101,
+        "bytes_base64": {
+          "encoded_characters": 6804,
+          "encoded_text_sha256": "175239da35f2ed035abba2d40a7d3c2801ee765434a2f594cd6da6ce4ab96c17"
+        },
+        "encoding": "base64",
+        "format": "stl",
+        "slicer_target": "standard"
+      }
+    },
+    "warnings_or_errors": []
+  }
+}

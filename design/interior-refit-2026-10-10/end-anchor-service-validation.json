@@ -1,0 +1,6704 @@
+{
+  "schema_version": 1,
+  "record_kind": "Current cassette end anchors and guard service interfaces",
+  "revision": "S29",
+  "source": "Roller-300.nbcad",
+  "source_sha256": "6d5f23d2cdf6bca129a64fd365f4c606f9b20ed3f1b906123fca6e27ebf2c0fc",
+  "status": "saved_nominal_interfaces_pass_physical_and_connected_service_open",
+  "canonical_binding_verified": true,
+  "checked_date_local": "2026-10-11",
+  "source_geometry": [
+    {
+      "semantic_body_id": 505,
+      "STEP_sha256": "de5b4cf469d4b3a0e62d715a3d3a82aa262a5c862ff9c29386f24acaca975ef6",
+      "native_import_body_id": 1
+    },
+    {
+      "semantic_body_id": 32,
+      "STEP_sha256": "e146bb475cb071fbda58a24d38a5324fa055f426d295a2fccf6c36ab9980251f",
+      "native_import_body_id": 2
+    },
+    {
+      "semantic_body_id": 558,
+      "STEP_sha256": "e8afeabec36801b11061971ad7f6c5642427163888ef4b28969532e7228abd25",
+      "native_import_body_id": 3
+    },
+    {
+      "semantic_body_id": 575,
+      "STEP_sha256": "ec47853924a9808e0e5902b80758a53a8834d16e1fd2bf4db298603caa4e0ceb",
+      "native_import_body_id": 4
+    },
+    {
+      "semantic_body_id": 540,
+      "STEP_sha256": "6f2f07411b04c47d2fc3d392d100d53c43e831c05e075860dc2f020c0f17d9ea",
+      "native_import_body_id": 5
+    },
+    {
+      "semantic_body_id": 541,
+      "STEP_sha256": "4720ad8921e2e5b7a1209fc4f27576f7b739210b22a58cbef68ecf064c556a8a",
+      "native_import_body_id": 6
+    }
+  ],
+  "candidate_geometry": {
+    "sha256": "4f1872514d252d55130bf513ec8ccbd70d0d64bc95f4160013d2836630fa64b3",
+    "manifold_solid_brep_count": 1,
+    "closed_shell_count": 1
+  },
+  "native_geometry": {
+    "manifold_solid_brep_count": 1,
+    "closed_shell_count": 1,
+    "feature_errors": 0
+  },
+  "anchors": [
+    {
+      "id": "A03",
+      "center_XY_mm": [
+        -26,
+        -68
+      ],
+      "pad_XY_mm": [
+        6,
+        11
+      ],
+      "mouth_XY_mm": [
+        3.5,
+        8
+      ],
+      "pad_Z_mm": [
+        150,
+        153
+      ],
+      "mouth_cut_Z_mm": [
+        149,
+        154
+      ],
+      "role": "Rear USB loom tie; own Pi-side disconnects and parked-lead service remain required."
+    },
+    {
+      "id": "A04",
+      "center_XY_mm": [
+        7.5,
+        60
+      ],
+      "pad_XY_mm": [
+        11,
+        5.4
+      ],
+      "mouth_XY_mm": [
+        8,
+        3.5
+      ],
+      "pad_Z_mm": [
+        150,
+        153
+      ],
+      "mouth_cut_Z_mm": [
+        149,
+        154
+      ],
+      "role": "Positive-end Pixracer harness tie; complete connected cable routing unqualified."
+    },
+    {
+      "id": "A05",
+      "center_XY_mm": [
+        17,
+        60
+      ],
+      "pad_XY_mm": [
+        11,
+        5.4
+      ],
+      "mouth_XY_mm": [
+        8,
+        3.5
+      ],
+      "pad_Z_mm": [
+        150,
+        153
+      ],
+      "mouth_cut_Z_mm": [
+        149,
+        154
+      ],
+      "role": "Positive-end Pixracer harness tie; complete connected cable routing unqualified."
+    }
+  ],
+  "rear_A01_A02_unchanged": true,
+  "edge_trim": {
+    "positive_box_min_mm": [
+      -19,
+      62.7,
+      149
+    ],
+    "positive_box_max_mm": [
+      25,
+      70,
+      154
+    ],
+    "negative_box_min_mm": [
+      -19,
+      -70,
+      149
+    ],
+    "negative_box_max_mm": [
+      25,
+      -62.7,
+      154
+    ],
+    "chassis_lobes_X_le_minus26_untouched": true
+  },
+  "tie_candidate": {
+    "model": "HellermannTyton T18R 111-00405",
+    "selected": false,
+    "source_url": "https://www.hellermanntyton.com/products/cable-ties-inside-serrated/t18r/111-00405",
+    "source_checked_date_local": "2026-10-10",
+    "retained_claim_capture": "design/interior-refit-2026-10-10/sources/hellermanntyton-t18r-11100405-claims.json",
+    "head_length_width_height_mm": [
+      4.8,
+      4.45,
+      3.7
+    ],
+    "tail_width_thickness_mm": [
+      2.5,
+      1
+    ],
+    "head_Z_mm": [
+      153,
+      156.7
+    ],
+    "positive_head_slot_play_XY_mm": [
+      3.5,
+      0.5
+    ],
+    "A03_head_slot_play_XY_mm": [
+      0.5,
+      3.5
+    ],
+    "head_side_ledge_nominal_mm": 0.475,
+    "side_ledge_scope": "Retention proposal only; actual loop direction, play, elastic handling, head tilt and printing remain open."
+  },
+  "checks": {
+    "cell_geometry_preservation": {
+      "regions": 8,
+      "native_empty_difference_crops": 16,
+      "passed": true,
+      "records": [
+        {
+          "kind": "removed",
+          "cell": "Pi lower left",
+          "box_min_mm": [
+            -8,
+            -58,
+            149.9
+          ],
+          "box_max_mm": [
+            4.5,
+            -49,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "removed",
+          "cell": "Pi upper left",
+          "box_min_mm": [
+            -8,
+            0,
+            149.9
+          ],
+          "box_max_mm": [
+            4.5,
+            9,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "removed",
+          "cell": "Pi lower right",
+          "box_min_mm": [
+            11.5,
+            -58,
+            149.9
+          ],
+          "box_max_mm": [
+            24,
+            -49,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "removed",
+          "cell": "Pi upper right",
+          "box_min_mm": [
+            11.5,
+            0,
+            149.9
+          ],
+          "box_max_mm": [
+            24,
+            9,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "removed",
+          "cell": "Pix lower left",
+          "box_min_mm": [
+            -15.75,
+            17.25,
+            149.9
+          ],
+          "box_max_mm": [
+            -3.25,
+            26.25,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "removed",
+          "cell": "Pix upper left",
+          "box_min_mm": [
+            -15.75,
+            47.75,
+            149.9
+          ],
+          "box_max_mm": [
+            -3.25,
+            56.75,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "removed",
+          "cell": "Pix lower right",
+          "box_min_mm": [
+            11.25,
+            17.25,
+            149.9
+          ],
+          "box_max_mm": [
+            23.75,
+            26.25,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "removed",
+          "cell": "Pix upper right",
+          "box_min_mm": [
+            11.25,
+            47.75,
+            149.9
+          ],
+          "box_max_mm": [
+            23.75,
+            56.75,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "added",
+          "cell": "Pi lower left",
+          "box_min_mm": [
+            -8,
+            -58,
+            149.9
+          ],
+          "box_max_mm": [
+            4.5,
+            -49,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "added",
+          "cell": "Pi upper left",
+          "box_min_mm": [
+            -8,
+            0,
+            149.9
+          ],
+          "box_max_mm": [
+            4.5,
+            9,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "added",
+          "cell": "Pi lower right",
+          "box_min_mm": [
+            11.5,
+            -58,
+            149.9
+          ],
+          "box_max_mm": [
+            24,
+            -49,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "added",
+          "cell": "Pi upper right",
+          "box_min_mm": [
+            11.5,
+            0,
+            149.9
+          ],
+          "box_max_mm": [
+            24,
+            9,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "added",
+          "cell": "Pix lower left",
+          "box_min_mm": [
+            -15.75,
+            17.25,
+            149.9
+          ],
+          "box_max_mm": [
+            -3.25,
+            26.25,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "added",
+          "cell": "Pix upper left",
+          "box_min_mm": [
+            -15.75,
+            47.75,
+            149.9
+          ],
+          "box_max_mm": [
+            -3.25,
+            56.75,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "added",
+          "cell": "Pix lower right",
+          "box_min_mm": [
+            11.25,
+            17.25,
+            149.9
+          ],
+          "box_max_mm": [
+            23.75,
+            26.25,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        },
+        {
+          "kind": "added",
+          "cell": "Pix upper right",
+          "box_min_mm": [
+            11.25,
+            47.75,
+            149.9
+          ],
+          "box_max_mm": [
+            23.75,
+            56.75,
+            158.6
+          ],
+          "native_result_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "empty": true
+        }
+      ],
+      "transfer_scope": "Whole original cell boxes include post seats, keeper arms/floor releases, pockets and screw channels. Added and removed native material both intersect every protected cell box as empty geometry. This preserves the existing32 nut fits,16 shaft channels and sampled retention geometry without claiming received or physical retention."
+    },
+    "tie_head_and_play": {
+      "native_pair_count": 66,
+      "no_volumetric_overlap": true,
+      "records": [
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "nominal",
+          "head_min_mm": [
+            5.1,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            9.9,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 505,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 55,
+            "closest_point_a": [
+              5.1,
+              57.775,
+              153.0
+            ],
+            "closest_point_b": [
+              5.1,
+              57.775,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 7,
+            "occurrence_b": 31,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "nominal",
+          "head_min_mm": [
+            5.1,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            9.9,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 32,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 55,
+            "closest_point_a": [
+              6.0,
+              64.0,
+              164.0
+            ],
+            "closest_point_b": [
+              6.0,
+              62.225,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 7.5126975847561015,
+            "occurrence_a": 2,
+            "occurrence_b": 31,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "nominal",
+          "head_min_mm": [
+            5.1,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            9.9,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 540,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 5,
+            "body_b": 55,
+            "closest_point_a": [
+              5.100000000000001,
+              8.0,
+              158.5
+            ],
+            "closest_point_b": [
+              5.1,
+              57.775,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 49.807535825415016,
+            "occurrence_a": 5,
+            "occurrence_b": 31,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "nominal",
+          "head_min_mm": [
+            5.1,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            9.9,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 541,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 55,
+            "closest_point_a": [
+              5.100000000000001,
+              55.0,
+              158.0
+            ],
+            "closest_point_b": [
+              5.1,
+              57.775,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 3.064412668032819,
+            "occurrence_a": 6,
+            "occurrence_b": 31,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "nominal",
+          "head_min_mm": [
+            5.1,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            9.9,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 558,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 3,
+            "body_b": 55,
+            "closest_point_a": [
+              6.5,
+              64.3,
+              156.0
+            ],
+            "closest_point_b": [
+              6.5,
+              62.225,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 2.0749999999999957,
+            "occurrence_a": 3,
+            "occurrence_b": 31,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "nominal",
+          "head_min_mm": [
+            5.1,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            9.9,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 575,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 4,
+            "body_b": 55,
+            "closest_point_a": [
+              -5.2,
+              -63.2,
+              156.0
+            ],
+            "closest_point_b": [
+              5.1,
+              57.775,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 121.41268724890327,
+            "occurrence_a": 4,
+            "occurrence_b": 31,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "nominal",
+          "head_min_mm": [
+            5.1,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            9.9,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 825,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 50,
+            "body_b": 55,
+            "closest_point_a": [
+              -9.0,
+              -23.0,
+              164.0
+            ],
+            "closest_point_b": [
+              5.1,
+              57.775,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 82.32071807874371,
+            "occurrence_a": 26,
+            "occurrence_b": 31,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "nominal",
+          "head_min_mm": [
+            5.1,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            9.9,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 826,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 51,
+            "body_b": 55,
+            "closest_point_a": [
+              -8.25,
+              -39.0,
+              164.0
+            ],
+            "closest_point_b": [
+              5.1,
+              57.775,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 97.96383580178964,
+            "occurrence_a": 27,
+            "occurrence_b": 31,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "nominal",
+          "head_min_mm": [
+            5.1,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            9.9,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 827,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 52,
+            "body_b": 55,
+            "closest_point_a": [
+              -26.0,
+              -35.5,
+              137.0
+            ],
+            "closest_point_b": [
+              5.1,
+              57.775,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 99.6164425433874,
+            "occurrence_a": 28,
+            "occurrence_b": 31,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "nominal",
+          "head_min_mm": [
+            5.1,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            9.9,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 828,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 55,
+            "body_b": 53,
+            "closest_point_a": [
+              9.9,
+              57.775,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              -10.600000000000001,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 69.6186083242117,
+            "occurrence_a": 31,
+            "occurrence_b": 29,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "nominal",
+          "head_min_mm": [
+            5.1,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            9.9,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 829,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 55,
+            "body_b": 54,
+            "closest_point_a": [
+              9.9,
+              57.775,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              2.0,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 57.292762413763924,
+            "occurrence_a": 31,
+            "occurrence_b": 30,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            1.5999999999999996,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            13.4,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 505,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 56,
+            "closest_point_a": [
+              2.0,
+              62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              2.0,
+              62.7,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 7,
+            "occurrence_b": 32,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            1.5999999999999996,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            13.4,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 32,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 56,
+            "closest_point_a": [
+              6.0,
+              64.0,
+              164.0
+            ],
+            "closest_point_b": [
+              6.0,
+              62.725,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 7.410507742388518,
+            "occurrence_a": 2,
+            "occurrence_b": 32,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            1.5999999999999996,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            13.4,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 540,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 5,
+            "body_b": 56,
+            "closest_point_a": [
+              1.6000000000000014,
+              8.0,
+              158.5
+            ],
+            "closest_point_b": [
+              1.5999999999999996,
+              57.275,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 49.307865751825034,
+            "occurrence_a": 5,
+            "occurrence_b": 32,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            1.5999999999999996,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            13.4,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 541,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 56,
+            "closest_point_a": [
+              1.6000000000000014,
+              55.0,
+              158.0
+            ],
+            "closest_point_b": [
+              1.5999999999999996,
+              57.275,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 2.6202337681970334,
+            "occurrence_a": 6,
+            "occurrence_b": 32,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            1.5999999999999996,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            13.4,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 558,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 3,
+            "body_b": 56,
+            "closest_point_a": [
+              6.5,
+              64.3,
+              156.0
+            ],
+            "closest_point_b": [
+              6.5,
+              62.725,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 1.5749999999999957,
+            "occurrence_a": 3,
+            "occurrence_b": 32,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            1.5999999999999996,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            13.4,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 575,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 4,
+            "body_b": 56,
+            "closest_point_a": [
+              -5.2,
+              -63.2,
+              156.0
+            ],
+            "closest_point_b": [
+              1.5999999999999996,
+              57.275,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 120.6667544313677,
+            "occurrence_a": 4,
+            "occurrence_b": 32,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            1.5999999999999996,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            13.4,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 825,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 50,
+            "body_b": 56,
+            "closest_point_a": [
+              -9.0,
+              -23.0,
+              164.0
+            ],
+            "closest_point_b": [
+              1.5999999999999996,
+              57.275,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 81.30021909564574,
+            "occurrence_a": 26,
+            "occurrence_b": 32,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            1.5999999999999996,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            13.4,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 826,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 51,
+            "body_b": 56,
+            "closest_point_a": [
+              -8.25,
+              -39.0,
+              164.0
+            ],
+            "closest_point_b": [
+              1.5999999999999996,
+              57.275,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 97.05250189974497,
+            "occurrence_a": 27,
+            "occurrence_b": 32,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            1.5999999999999996,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            13.4,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 827,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 52,
+            "body_b": 56,
+            "closest_point_a": [
+              -26.0,
+              -35.5,
+              137.0
+            ],
+            "closest_point_b": [
+              1.5999999999999996,
+              57.275,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 98.10688367795606,
+            "occurrence_a": 28,
+            "occurrence_b": 32,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            1.5999999999999996,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            13.4,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 828,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 56,
+            "body_b": 53,
+            "closest_point_a": [
+              13.4,
+              57.275,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              -10.600000000000001,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 68.55053336772808,
+            "occurrence_a": 32,
+            "occurrence_b": 29,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A04 Pix UART",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            1.5999999999999996,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            13.4,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 829,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 56,
+            "body_b": 54,
+            "closest_point_a": [
+              13.4,
+              57.275,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              2.0,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 56.10245649701981,
+            "occurrence_a": 32,
+            "occurrence_b": 30,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "nominal",
+          "head_min_mm": [
+            14.6,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            19.4,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 505,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 58,
+            "closest_point_a": [
+              14.6,
+              57.775,
+              153.0
+            ],
+            "closest_point_b": [
+              14.6,
+              57.775,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 7,
+            "occurrence_b": 34,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "nominal",
+          "head_min_mm": [
+            14.6,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            19.4,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 32,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 58,
+            "closest_point_a": [
+              6.0,
+              64.0,
+              164.0
+            ],
+            "closest_point_b": [
+              14.6,
+              62.225,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 11.419309304857284,
+            "occurrence_a": 2,
+            "occurrence_b": 34,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "nominal",
+          "head_min_mm": [
+            14.6,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            19.4,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 540,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 5,
+            "body_b": 58,
+            "closest_point_a": [
+              14.6,
+              8.0,
+              158.5
+            ],
+            "closest_point_b": [
+              14.6,
+              57.775,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 49.807535825415016,
+            "occurrence_a": 5,
+            "occurrence_b": 34,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "nominal",
+          "head_min_mm": [
+            14.6,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            19.4,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 541,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 58,
+            "closest_point_a": [
+              14.6,
+              55.0,
+              158.0
+            ],
+            "closest_point_b": [
+              14.6,
+              57.775,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 3.064412668032819,
+            "occurrence_a": 6,
+            "occurrence_b": 34,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "nominal",
+          "head_min_mm": [
+            14.6,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            19.4,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 558,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 3,
+            "body_b": 58,
+            "closest_point_a": [
+              23.0,
+              64.3,
+              156.0
+            ],
+            "closest_point_b": [
+              19.4,
+              62.225,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 4.1551925346486644,
+            "occurrence_a": 3,
+            "occurrence_b": 34,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "nominal",
+          "head_min_mm": [
+            14.6,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            19.4,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 575,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 4,
+            "body_b": 58,
+            "closest_point_a": [
+              16.0,
+              -64.3,
+              156.0
+            ],
+            "closest_point_b": [
+              16.0,
+              57.77499999999999,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 122.07499999999999,
+            "occurrence_a": 4,
+            "occurrence_b": 34,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "nominal",
+          "head_min_mm": [
+            14.6,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            19.4,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 825,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 50,
+            "body_b": 58,
+            "closest_point_a": [
+              -9.0,
+              -23.0,
+              164.0
+            ],
+            "closest_point_b": [
+              14.6,
+              57.775,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 84.46804499335829,
+            "occurrence_a": 26,
+            "occurrence_b": 34,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "nominal",
+          "head_min_mm": [
+            14.6,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            19.4,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 826,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 51,
+            "body_b": 58,
+            "closest_point_a": [
+              -8.25,
+              -39.0,
+              164.0
+            ],
+            "closest_point_b": [
+              14.6,
+              57.775,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 99.7036264385604,
+            "occurrence_a": 27,
+            "occurrence_b": 34,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "nominal",
+          "head_min_mm": [
+            14.6,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            19.4,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 827,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 52,
+            "body_b": 58,
+            "closest_point_a": [
+              -26.0,
+              -35.5,
+              137.0
+            ],
+            "closest_point_b": [
+              14.6,
+              57.775,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 102.97856876554462,
+            "occurrence_a": 28,
+            "occurrence_b": 34,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "nominal",
+          "head_min_mm": [
+            14.6,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            19.4,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 828,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 58,
+            "body_b": 53,
+            "closest_point_a": [
+              19.4,
+              57.775,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              -10.600000000000001,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 68.46970589246021,
+            "occurrence_a": 34,
+            "occurrence_b": 29,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "nominal",
+          "head_min_mm": [
+            14.6,
+            57.775,
+            153
+          ],
+          "head_max_mm": [
+            19.4,
+            62.225,
+            156.7
+          ],
+          "fixed_semantic_body_id": 829,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 58,
+            "body_b": 54,
+            "closest_point_a": [
+              19.4,
+              57.775,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              2.0,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 55.89106033168453,
+            "occurrence_a": 34,
+            "occurrence_b": 30,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            22.9,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 505,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 59,
+            "closest_point_a": [
+              22.5,
+              62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              62.7,
+              153.00000000000003
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 7,
+            "occurrence_b": 35,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            22.9,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 32,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 59,
+            "closest_point_a": [
+              6.0,
+              64.0,
+              164.0
+            ],
+            "closest_point_b": [
+              11.1,
+              62.725,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 8.995867106621803,
+            "occurrence_a": 2,
+            "occurrence_b": 35,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            22.9,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 540,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 5,
+            "body_b": 59,
+            "closest_point_a": [
+              11.1,
+              8.0,
+              158.5
+            ],
+            "closest_point_b": [
+              11.1,
+              57.275,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 49.307865751825034,
+            "occurrence_a": 5,
+            "occurrence_b": 35,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            22.9,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 541,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 59,
+            "closest_point_a": [
+              22.0,
+              55.0,
+              158.0
+            ],
+            "closest_point_b": [
+              22.0,
+              57.275,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 2.6202337681970334,
+            "occurrence_a": 6,
+            "occurrence_b": 35,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            22.9,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 558,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 3,
+            "body_b": 59,
+            "closest_point_a": [
+              23.0,
+              64.3,
+              156.0
+            ],
+            "closest_point_b": [
+              22.9,
+              62.725,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 1.5781714102086588,
+            "occurrence_a": 3,
+            "occurrence_b": 35,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            22.9,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 575,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 4,
+            "body_b": 59,
+            "closest_point_a": [
+              -5.2,
+              -63.2,
+              156.0
+            ],
+            "closest_point_b": [
+              11.1,
+              57.275,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 121.572676309276,
+            "occurrence_a": 4,
+            "occurrence_b": 35,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            22.9,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 825,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 50,
+            "body_b": 59,
+            "closest_point_a": [
+              -9.0,
+              -23.0,
+              164.0
+            ],
+            "closest_point_b": [
+              11.1,
+              57.275,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 83.07451850597752,
+            "occurrence_a": 26,
+            "occurrence_b": 35,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            22.9,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 826,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 51,
+            "body_b": 59,
+            "closest_point_a": [
+              -8.25,
+              -39.0,
+              164.0
+            ],
+            "closest_point_b": [
+              11.1,
+              57.275,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 98.47125532357147,
+            "occurrence_a": 27,
+            "occurrence_b": 35,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            22.9,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 827,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 52,
+            "body_b": 59,
+            "closest_point_a": [
+              -26.0,
+              -35.5,
+              137.0
+            ],
+            "closest_point_b": [
+              11.1,
+              57.275,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 101.19096118231114,
+            "occurrence_a": 28,
+            "occurrence_b": 35,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            22.9,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 828,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 59,
+            "body_b": 53,
+            "closest_point_a": [
+              22.9,
+              57.275,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              -10.600000000000001,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 67.87507366478508,
+            "occurrence_a": 35,
+            "occurrence_b": 29,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "head_max_mm": [
+            22.9,
+            62.725,
+            156.7
+          ],
+          "fixed_semantic_body_id": 829,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 59,
+            "body_b": 54,
+            "closest_point_a": [
+              22.9,
+              57.275,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              2.0,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 55.27509045673286,
+            "occurrence_a": 35,
+            "occurrence_b": 30,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "nominal",
+          "head_min_mm": [
+            -28.225,
+            -70.4,
+            153
+          ],
+          "head_max_mm": [
+            -23.775,
+            -65.6,
+            156.7
+          ],
+          "fixed_semantic_body_id": 505,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 61,
+            "closest_point_a": [
+              -28.225,
+              -70.4,
+              153.0
+            ],
+            "closest_point_b": [
+              -28.225,
+              -70.4,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 7,
+            "occurrence_b": 37,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "nominal",
+          "head_min_mm": [
+            -28.225,
+            -70.4,
+            153
+          ],
+          "head_max_mm": [
+            -23.775,
+            -65.6,
+            156.7
+          ],
+          "fixed_semantic_body_id": 32,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 61,
+            "closest_point_a": [
+              -22.0,
+              -70.4,
+              153.0
+            ],
+            "closest_point_b": [
+              -23.775,
+              -70.4,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 1.7749999999999986,
+            "occurrence_a": 2,
+            "occurrence_b": 37,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "nominal",
+          "head_min_mm": [
+            -28.225,
+            -70.4,
+            153
+          ],
+          "head_max_mm": [
+            -23.775,
+            -65.6,
+            156.7
+          ],
+          "fixed_semantic_body_id": 540,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 61,
+            "body_b": 5,
+            "closest_point_a": [
+              -23.775,
+              -65.6,
+              156.7
+            ],
+            "closest_point_b": [
+              -7.0,
+              -57.0,
+              158.5
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 18.936753285608383,
+            "occurrence_a": 37,
+            "occurrence_b": 5,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "nominal",
+          "head_min_mm": [
+            -28.225,
+            -70.4,
+            153
+          ],
+          "head_max_mm": [
+            -23.775,
+            -65.6,
+            156.7
+          ],
+          "fixed_semantic_body_id": 541,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 61,
+            "body_b": 6,
+            "closest_point_a": [
+              -23.775,
+              -65.6,
+              156.7
+            ],
+            "closest_point_b": [
+              -14.0,
+              19.0,
+              158.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 85.17276926929169,
+            "occurrence_a": 37,
+            "occurrence_b": 6,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "nominal",
+          "head_min_mm": [
+            -28.225,
+            -70.4,
+            153
+          ],
+          "head_max_mm": [
+            -23.775,
+            -65.6,
+            156.7
+          ],
+          "fixed_semantic_body_id": 558,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 61,
+            "body_b": 3,
+            "closest_point_a": [
+              -23.775,
+              -65.6,
+              156.7
+            ],
+            "closest_point_b": [
+              -17.7,
+              64.3,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 130.04197639608526,
+            "occurrence_a": 37,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "nominal",
+          "head_min_mm": [
+            -28.225,
+            -70.4,
+            153
+          ],
+          "head_max_mm": [
+            -23.775,
+            -65.6,
+            156.7
+          ],
+          "fixed_semantic_body_id": 575,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 61,
+            "body_b": 4,
+            "closest_point_a": [
+              -23.775,
+              -70.4,
+              156.7
+            ],
+            "closest_point_b": [
+              -17.7,
+              -70.4,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 6.074999999999999,
+            "occurrence_a": 37,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "nominal",
+          "head_min_mm": [
+            -28.225,
+            -70.4,
+            153
+          ],
+          "head_max_mm": [
+            -23.775,
+            -65.6,
+            156.7
+          ],
+          "fixed_semantic_body_id": 825,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 61,
+            "body_b": 50,
+            "closest_point_a": [
+              -23.775,
+              -65.6,
+              156.7
+            ],
+            "closest_point_b": [
+              -15.0,
+              -33.0,
+              164.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 34.54056492010517,
+            "occurrence_a": 37,
+            "occurrence_b": 26,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "nominal",
+          "head_min_mm": [
+            -28.225,
+            -70.4,
+            153
+          ],
+          "head_max_mm": [
+            -23.775,
+            -65.6,
+            156.7
+          ],
+          "fixed_semantic_body_id": 826,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 61,
+            "body_b": 51,
+            "closest_point_a": [
+              -23.775,
+              -65.6,
+              156.7
+            ],
+            "closest_point_b": [
+              -15.75,
+              -49.0,
+              164.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 19.830547773573983,
+            "occurrence_a": 37,
+            "occurrence_b": 27,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "nominal",
+          "head_min_mm": [
+            -28.225,
+            -70.4,
+            153
+          ],
+          "head_max_mm": [
+            -23.775,
+            -65.6,
+            156.7
+          ],
+          "fixed_semantic_body_id": 827,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 52,
+            "body_b": 61,
+            "closest_point_a": [
+              -26.0,
+              -61.5,
+              137.0
+            ],
+            "closest_point_b": [
+              -26.0,
+              -65.6,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 16.516960979550685,
+            "occurrence_a": 28,
+            "occurrence_b": 37,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "nominal",
+          "head_min_mm": [
+            -28.225,
+            -70.4,
+            153
+          ],
+          "head_max_mm": [
+            -23.775,
+            -65.6,
+            156.7
+          ],
+          "fixed_semantic_body_id": 828,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 61,
+            "body_b": 53,
+            "closest_point_a": [
+              -23.775,
+              -65.6,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              -20.6,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 64.90686115504276,
+            "occurrence_a": 37,
+            "occurrence_b": 29,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "nominal",
+          "head_min_mm": [
+            -28.225,
+            -70.4,
+            153
+          ],
+          "head_max_mm": [
+            -23.775,
+            -65.6,
+            156.7
+          ],
+          "fixed_semantic_body_id": 829,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 61,
+            "body_b": 54,
+            "closest_point_a": [
+              -23.775,
+              -65.6,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              -8.0,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 74.20013898234961,
+            "occurrence_a": 37,
+            "occurrence_b": 30,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "head_max_mm": [
+            -23.275,
+            -62.1,
+            156.7
+          ],
+          "fixed_semantic_body_id": 505,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 62,
+            "closest_point_a": [
+              -25.2,
+              -62.5,
+              153.0
+            ],
+            "closest_point_b": [
+              -25.2,
+              -62.5,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 7,
+            "occurrence_b": 38,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "head_max_mm": [
+            -23.275,
+            -62.1,
+            156.7
+          ],
+          "fixed_semantic_body_id": 32,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 62,
+            "closest_point_a": [
+              -22.0,
+              -71.0,
+              156.0
+            ],
+            "closest_point_b": [
+              -23.275,
+              -71.0,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 1.2749999999999986,
+            "occurrence_a": 2,
+            "occurrence_b": 38,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "head_max_mm": [
+            -23.275,
+            -62.1,
+            156.7
+          ],
+          "fixed_semantic_body_id": 540,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 62,
+            "body_b": 5,
+            "closest_point_a": [
+              -23.275,
+              -62.1,
+              156.7
+            ],
+            "closest_point_b": [
+              -7.0,
+              -57.0,
+              158.5
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 17.15009110762972,
+            "occurrence_a": 38,
+            "occurrence_b": 5,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "head_max_mm": [
+            -23.275,
+            -62.1,
+            156.7
+          ],
+          "fixed_semantic_body_id": 541,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 62,
+            "body_b": 6,
+            "closest_point_a": [
+              -23.275,
+              -62.1,
+              156.7
+            ],
+            "closest_point_b": [
+              -14.0,
+              19.0,
+              158.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 81.6389957373313,
+            "occurrence_a": 38,
+            "occurrence_b": 6,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "head_max_mm": [
+            -23.275,
+            -62.1,
+            156.7
+          ],
+          "fixed_semantic_body_id": 558,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 62,
+            "body_b": 3,
+            "closest_point_a": [
+              -23.275,
+              -62.1,
+              153.0
+            ],
+            "closest_point_b": [
+              -5.8,
+              63.2,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 126.51270934178906,
+            "occurrence_a": 38,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "head_max_mm": [
+            -23.275,
+            -62.1,
+            156.7
+          ],
+          "fixed_semantic_body_id": 575,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 62,
+            "body_b": 4,
+            "closest_point_a": [
+              -23.275,
+              -73.9,
+              156.7
+            ],
+            "closest_point_b": [
+              -17.7,
+              -73.9,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 5.574999999999999,
+            "occurrence_a": 38,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "head_max_mm": [
+            -23.275,
+            -62.1,
+            156.7
+          ],
+          "fixed_semantic_body_id": 825,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 62,
+            "body_b": 50,
+            "closest_point_a": [
+              -23.275,
+              -62.1,
+              156.7
+            ],
+            "closest_point_b": [
+              -15.0,
+              -33.0,
+              164.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 31.121947641495705,
+            "occurrence_a": 38,
+            "occurrence_b": 26,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "head_max_mm": [
+            -23.275,
+            -62.1,
+            156.7
+          ],
+          "fixed_semantic_body_id": 826,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 62,
+            "body_b": 51,
+            "closest_point_a": [
+              -23.275,
+              -62.1,
+              156.7
+            ],
+            "closest_point_b": [
+              -15.75,
+              -49.0,
+              164.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 16.77872536875195,
+            "occurrence_a": 38,
+            "occurrence_b": 27,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "head_max_mm": [
+            -23.275,
+            -62.1,
+            156.7
+          ],
+          "fixed_semantic_body_id": 827,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 52,
+            "body_b": 62,
+            "closest_point_a": [
+              -26.0,
+              -61.5,
+              137.0
+            ],
+            "closest_point_b": [
+              -26.0,
+              -62.1,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 16.011246047700347,
+            "occurrence_a": 28,
+            "occurrence_b": 38,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "head_max_mm": [
+            -23.275,
+            -62.1,
+            156.7
+          ],
+          "fixed_semantic_body_id": 828,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 62,
+            "body_b": 53,
+            "closest_point_a": [
+              -23.275,
+              -62.1,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              -20.6,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 62.15806966919098,
+            "occurrence_a": 38,
+            "occurrence_b": 29,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "kind": "free_slot_play_envelope",
+          "head_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "head_max_mm": [
+            -23.275,
+            -62.1,
+            156.7
+          ],
+          "fixed_semantic_body_id": 829,
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 62,
+            "body_b": 54,
+            "closest_point_a": [
+              -23.275,
+              -62.1,
+              156.7
+            ],
+            "closest_point_b": [
+              23.0,
+              -8.0,
+              156.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 71.19119064182028,
+            "occurrence_a": 38,
+            "occurrence_b": 30,
+            "overlap_volume_mm3": 0.0
+          }
+        }
+      ],
+      "contact_scope": "Intentional head-base contact with the pad floor is allowed; zero minimum distance with zero overlap is not an installed handling demonstration."
+    },
+    "nominal_tail_channels": {
+      "count": 3,
+      "passed": true,
+      "records": [
+        {
+          "anchor": "A04 Pix UART",
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 57,
+            "closest_point_a": [
+              8.0,
+              61.75,
+              150.0
+            ],
+            "closest_point_b": [
+              8.0,
+              61.25,
+              150.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.5,
+            "occurrence_a": 7,
+            "occurrence_b": 33,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A05 Pix PWM",
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 60,
+            "closest_point_a": [
+              17.5,
+              61.75,
+              150.0
+            ],
+            "closest_point_b": [
+              17.5,
+              61.25,
+              150.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.5,
+            "occurrence_a": 7,
+            "occurrence_b": 36,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "anchor": "A03 Pi USB",
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 63,
+            "closest_point_a": [
+              -24.25,
+              -68.5,
+              150.0
+            ],
+            "closest_point_b": [
+              -24.75,
+              -68.5,
+              150.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.5,
+            "occurrence_a": 7,
+            "occurrence_b": 39,
+            "overlap_volume_mm3": 0.0
+          }
+        }
+      ]
+    },
+    "HOLD_static_reservations": {
+      "count": 5,
+      "passed": true,
+      "records": [
+        {
+          "semantic_reference_body_id": 825,
+          "bounds_min_mm": [
+            -15,
+            -33,
+            164
+          ],
+          "bounds_max_mm": [
+            -9,
+            -23,
+            168
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 50,
+            "closest_point_a": [
+              -15.0,
+              -33.0,
+              153.0
+            ],
+            "closest_point_b": [
+              -15.0,
+              -33.0,
+              164.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 11.0,
+            "occurrence_a": 7,
+            "occurrence_b": 26,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "semantic_reference_body_id": 826,
+          "bounds_min_mm": [
+            -15.75,
+            -49,
+            164
+          ],
+          "bounds_max_mm": [
+            -8.25,
+            -39,
+            168
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 51,
+            "closest_point_a": [
+              -6.0408343936703925,
+              -51.092893732312255,
+              158.5
+            ],
+            "closest_point_b": [
+              -8.25,
+              -49.0,
+              164.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 6.285747119550832,
+            "occurrence_a": 7,
+            "occurrence_b": 27,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "semantic_reference_body_id": 827,
+          "bounds_min_mm": [
+            -47,
+            -61.5,
+            132
+          ],
+          "bounds_max_mm": [
+            -26,
+            -35.5,
+            137
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 52,
+            "closest_point_a": [
+              -46.0,
+              -62.0,
+              150.0
+            ],
+            "closest_point_b": [
+              -46.0,
+              -61.5,
+              137.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 13.009611831257688,
+            "occurrence_a": 7,
+            "occurrence_b": 28,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "semantic_reference_body_id": 828,
+          "bounds_min_mm": [
+            23,
+            -20.6,
+            155
+          ],
+          "bounds_max_mm": [
+            49,
+            -10.6,
+            162
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 53,
+            "closest_point_a": [
+              22.5,
+              -20.6,
+              153.0
+            ],
+            "closest_point_b": [
+              23.0,
+              -20.6,
+              155.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 2.0615528128088303,
+            "occurrence_a": 7,
+            "occurrence_b": 29,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "semantic_reference_body_id": 829,
+          "bounds_min_mm": [
+            23,
+            -8,
+            155
+          ],
+          "bounds_max_mm": [
+            49,
+            2,
+            162
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 54,
+            "closest_point_a": [
+              22.9,
+              0.0,
+              157.0
+            ],
+            "closest_point_b": [
+              23.0,
+              0.0,
+              157.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.10000000000000009,
+            "occurrence_a": 7,
+            "occurrence_b": 30,
+            "overlap_volume_mm3": 0.0
+          }
+        }
+      ],
+      "scope": "Faithful native cuboids for authored HOLD allocations. No actual wire bend or mounted-equipment fit is asserted."
+    },
+    "output_driver_vs_P08": {
+      "count": 2,
+      "passed": true,
+      "records": [
+        {
+          "side": "L",
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 64,
+            "closest_point_a": [
+              -3.6080467493826562,
+              59.0,
+              150.0
+            ],
+            "closest_point_b": [
+              -3.6080467493826562,
+              59.24999987554118,
+              150.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.24999987554117808,
+            "occurrence_a": 7,
+            "occurrence_b": 40,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "side": "R",
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 64,
+            "closest_point_a": [
+              -5.8,
+              -58.0,
+              150.0
+            ],
+            "closest_point_b": [
+              -4.739987585943222,
+              -59.58903810035451,
+              149.88858820584844
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 1.913395147430036,
+            "occurrence_a": 7,
+            "occurrence_b": 40,
+            "overlap_volume_mm3": 0.0
+          }
+        }
+      ]
+    },
+    "guard_waypoints": {
+      "count": 66,
+      "passed": true,
+      "records": [
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 505,
+          "segment": "forward",
+          "position_mm": 0,
+          "translation_mm": [
+            0,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 3,
+            "closest_point_a": [
+              -6.5,
+              60.5,
+              153.0
+            ],
+            "closest_point_b": [
+              -5.8,
+              63.2,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 2.7892651361962733,
+            "occurrence_a": 7,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 541,
+          "segment": "forward",
+          "position_mm": 0,
+          "translation_mm": [
+            0,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 3,
+            "body_b": 6,
+            "closest_point_a": [
+              -5.8,
+              63.2,
+              156.0
+            ],
+            "closest_point_b": [
+              -5.800000000000001,
+              55.0,
+              158.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 8.44037913840368,
+            "occurrence_a": 3,
+            "occurrence_b": 6,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 32,
+          "segment": "forward",
+          "position_mm": 0,
+          "translation_mm": [
+            0,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 3,
+            "closest_point_a": [
+              -10.3,
+              67.0,
+              156.0
+            ],
+            "closest_point_b": [
+              -10.3,
+              67.0,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 2,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 505,
+          "segment": "forward",
+          "position_mm": 9,
+          "translation_mm": [
+            9,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 3,
+            "closest_point_a": [
+              3.8,
+              62.7,
+              151.8
+            ],
+            "closest_point_b": [
+              3.8,
+              63.2,
+              151.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.5,
+            "occurrence_a": 7,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 541,
+          "segment": "forward",
+          "position_mm": 9,
+          "translation_mm": [
+            9,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 3,
+            "closest_point_a": [
+              3.1999999999999993,
+              55.0,
+              158.0
+            ],
+            "closest_point_b": [
+              3.2,
+              63.2,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 8.44037913840368,
+            "occurrence_a": 6,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 32,
+          "segment": "forward",
+          "position_mm": 9,
+          "translation_mm": [
+            9,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 3,
+            "closest_point_a": [
+              -6.0,
+              71.0,
+              156.0
+            ],
+            "closest_point_b": [
+              -6.0,
+              71.0,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 2,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 505,
+          "segment": "forward",
+          "position_mm": 36,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 3,
+            "closest_point_a": [
+              22.5,
+              62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              64.3,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 3.3999999999999972,
+            "occurrence_a": 7,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 541,
+          "segment": "forward",
+          "position_mm": 36,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 3,
+            "closest_point_a": [
+              22.0,
+              55.0,
+              158.2
+            ],
+            "closest_point_b": [
+              22.0,
+              64.3,
+              158.2
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 9.299999999999997,
+            "occurrence_a": 6,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 32,
+          "segment": "forward",
+          "position_mm": 36,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 3,
+            "closest_point_a": [
+              6.0,
+              64.3,
+              164.0
+            ],
+            "closest_point_b": [
+              18.3,
+              64.3,
+              163.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 12.303657992645928,
+            "occurrence_a": 2,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 505,
+          "segment": "forward",
+          "position_mm": 1,
+          "translation_mm": [
+            1,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 3,
+            "closest_point_a": [
+              -6.5,
+              60.5,
+              153.0
+            ],
+            "closest_point_b": [
+              -4.8,
+              63.2,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 3.190611226708766,
+            "occurrence_a": 7,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 541,
+          "segment": "forward",
+          "position_mm": 1,
+          "translation_mm": [
+            1,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 3,
+            "body_b": 6,
+            "closest_point_a": [
+              -4.8,
+              63.2,
+              156.0
+            ],
+            "closest_point_b": [
+              -4.800000000000001,
+              55.0,
+              158.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 8.44037913840368,
+            "occurrence_a": 3,
+            "occurrence_b": 6,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 32,
+          "segment": "forward",
+          "position_mm": 1,
+          "translation_mm": [
+            1,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 3,
+            "closest_point_a": [
+              -6.0,
+              71.0,
+              156.0
+            ],
+            "closest_point_b": [
+              -6.0,
+              71.0,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 2,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 505,
+          "segment": "forward",
+          "position_mm": 18,
+          "translation_mm": [
+            18,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 3,
+            "closest_point_a": [
+              12.8,
+              62.7,
+              151.8
+            ],
+            "closest_point_b": [
+              12.8,
+              63.2,
+              151.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.5,
+            "occurrence_a": 7,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 541,
+          "segment": "forward",
+          "position_mm": 18,
+          "translation_mm": [
+            18,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 3,
+            "closest_point_a": [
+              12.2,
+              55.0,
+              158.0
+            ],
+            "closest_point_b": [
+              12.2,
+              63.2,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 8.44037913840368,
+            "occurrence_a": 6,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 32,
+          "segment": "forward",
+          "position_mm": 18,
+          "translation_mm": [
+            18,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 3,
+            "closest_point_a": [
+              0.3000000000000007,
+              99.7,
+              164.0
+            ],
+            "closest_point_b": [
+              0.3000000000000007,
+              99.7,
+              163.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.29999999999998295,
+            "occurrence_a": 2,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 1,
+          "translation_mm": [
+            36,
+            0,
+            1
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 3,
+            "closest_point_a": [
+              22.5,
+              62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              64.3,
+              157.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 4.308131845707601,
+            "occurrence_a": 7,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 1,
+          "translation_mm": [
+            36,
+            0,
+            1
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 3,
+            "closest_point_a": [
+              22.0,
+              55.0,
+              158.2
+            ],
+            "closest_point_b": [
+              22.0,
+              64.3,
+              158.2
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 9.299999999999997,
+            "occurrence_a": 6,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 1,
+          "translation_mm": [
+            36,
+            0,
+            1
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 3,
+            "closest_point_a": [
+              6.0,
+              64.3,
+              164.7
+            ],
+            "closest_point_b": [
+              18.3,
+              64.3,
+              164.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 12.3,
+            "occurrence_a": 2,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 50,
+          "translation_mm": [
+            36,
+            0,
+            50
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 3,
+            "closest_point_a": [
+              21.901650429449553,
+              54.90165042944955,
+              158.0
+            ],
+            "closest_point_b": [
+              30.2,
+              63.2,
+              201.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 45.34495794672337,
+            "occurrence_a": 7,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 50,
+          "translation_mm": [
+            36,
+            0,
+            50
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 3,
+            "closest_point_a": [
+              22.0,
+              55.0,
+              158.2
+            ],
+            "closest_point_b": [
+              30.2,
+              63.2,
+              201.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 45.11585087305793,
+            "occurrence_a": 6,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 50,
+          "translation_mm": [
+            36,
+            0,
+            50
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 3,
+            "closest_point_a": [
+              17.224852617357215,
+              99.7,
+              201.12364848309585
+            ],
+            "closest_point_b": [
+              18.3,
+              99.7,
+              206.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 4.99347033743238,
+            "occurrence_a": 2,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 100,
+          "translation_mm": [
+            36,
+            0,
+            100
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 3,
+            "closest_point_a": [
+              21.901650429449553,
+              54.90165042944955,
+              158.0
+            ],
+            "closest_point_b": [
+              30.2,
+              63.2,
+              251.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 94.53129223273164,
+            "occurrence_a": 7,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 100,
+          "translation_mm": [
+            36,
+            0,
+            100
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 3,
+            "closest_point_a": [
+              22.0,
+              55.0,
+              158.2
+            ],
+            "closest_point_b": [
+              30.2,
+              63.2,
+              251.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 94.3156402724384,
+            "occurrence_a": 6,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 100,
+          "translation_mm": [
+            36,
+            0,
+            100
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 3,
+            "closest_point_a": [
+              18.0,
+              90.0,
+              200.94870107962
+            ],
+            "closest_point_b": [
+              30.2,
+              82.8,
+              251.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 52.78763682804753,
+            "occurrence_a": 2,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 0,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 3,
+            "closest_point_a": [
+              22.5,
+              62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              64.3,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 3.3999999999999972,
+            "occurrence_a": 7,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 0,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 3,
+            "closest_point_a": [
+              22.0,
+              55.0,
+              158.2
+            ],
+            "closest_point_b": [
+              22.0,
+              64.3,
+              158.2
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 9.299999999999997,
+            "occurrence_a": 6,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 0,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 3,
+            "closest_point_a": [
+              6.0,
+              64.3,
+              164.0
+            ],
+            "closest_point_b": [
+              18.3,
+              64.3,
+              163.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 12.303657992645928,
+            "occurrence_a": 2,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 5,
+          "translation_mm": [
+            36,
+            0,
+            5
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 3,
+            "closest_point_a": [
+              22.5,
+              62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              64.3,
+              161.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 8.158431221748454,
+            "occurrence_a": 7,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 5,
+          "translation_mm": [
+            36,
+            0,
+            5
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 3,
+            "closest_point_a": [
+              22.0,
+              55.0,
+              158.2
+            ],
+            "closest_point_b": [
+              22.0,
+              64.3,
+              161.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 9.712363255150624,
+            "occurrence_a": 6,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 5,
+          "translation_mm": [
+            36,
+            0,
+            5
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 3,
+            "closest_point_a": [
+              6.0,
+              64.3,
+              168.7
+            ],
+            "closest_point_b": [
+              18.3,
+              64.3,
+              168.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 12.3,
+            "occurrence_a": 2,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 25,
+          "translation_mm": [
+            36,
+            0,
+            25
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 3,
+            "closest_point_a": [
+              23.75,
+              56.75,
+              157.0
+            ],
+            "closest_point_b": [
+              30.2,
+              63.2,
+              176.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 21.800114678597463,
+            "occurrence_a": 7,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 25,
+          "translation_mm": [
+            36,
+            0,
+            25
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 3,
+            "closest_point_a": [
+              22.0,
+              55.0,
+              158.2
+            ],
+            "closest_point_b": [
+              30.2,
+              63.2,
+              176.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 21.918941580286237,
+            "occurrence_a": 6,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 558,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 25,
+          "translation_mm": [
+            36,
+            0,
+            25
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 3,
+            "closest_point_a": [
+              18.0,
+              90.0,
+              196.83765976789
+            ],
+            "closest_point_b": [
+              18.3,
+              90.0,
+              188.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 8.14318773564355,
+            "occurrence_a": 2,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 505,
+          "segment": "forward",
+          "position_mm": 0,
+          "translation_mm": [
+            0,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 4,
+            "closest_point_a": [
+              22.5,
+              -62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              23.0,
+              -64.3,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 3.4365680554879137,
+            "occurrence_a": 7,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 541,
+          "segment": "forward",
+          "position_mm": 0,
+          "translation_mm": [
+            0,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 4,
+            "body_b": 6,
+            "closest_point_a": [
+              -5.8,
+              -63.2,
+              156.0
+            ],
+            "closest_point_b": [
+              -5.800000000000001,
+              19.0,
+              158.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 82.22432730037991,
+            "occurrence_a": 4,
+            "occurrence_b": 6,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 32,
+          "segment": "forward",
+          "position_mm": 0,
+          "translation_mm": [
+            0,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 4,
+            "closest_point_a": [
+              -10.3,
+              -79.0,
+              156.0
+            ],
+            "closest_point_b": [
+              -10.3,
+              -79.0,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 2,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 505,
+          "segment": "forward",
+          "position_mm": 9,
+          "translation_mm": [
+            9,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 4,
+            "closest_point_a": [
+              22.5,
+              -62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              -64.29999999999998,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 3.3999999999999906,
+            "occurrence_a": 7,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 541,
+          "segment": "forward",
+          "position_mm": 9,
+          "translation_mm": [
+            9,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 4,
+            "closest_point_a": [
+              3.1999999999999993,
+              19.0,
+              158.0
+            ],
+            "closest_point_b": [
+              3.2,
+              -63.2,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 82.22432730037991,
+            "occurrence_a": 6,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 32,
+          "segment": "forward",
+          "position_mm": 9,
+          "translation_mm": [
+            9,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 4,
+            "closest_point_a": [
+              -6.0,
+              -83.0,
+              156.0
+            ],
+            "closest_point_b": [
+              -6.0,
+              -83.0,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 2,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 505,
+          "segment": "forward",
+          "position_mm": 36,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 4,
+            "closest_point_a": [
+              22.5,
+              -62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              -64.29999999999998,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 3.3999999999999906,
+            "occurrence_a": 7,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 541,
+          "segment": "forward",
+          "position_mm": 36,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 4,
+            "closest_point_a": [
+              22.0,
+              19.0,
+              158.0
+            ],
+            "closest_point_b": [
+              30.2,
+              -63.2,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 82.63219711468406,
+            "occurrence_a": 6,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 32,
+          "segment": "forward",
+          "position_mm": 36,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 4,
+            "closest_point_a": [
+              6.0,
+              -99.7,
+              164.0
+            ],
+            "closest_point_b": [
+              18.3,
+              -99.7,
+              163.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 12.303657992645928,
+            "occurrence_a": 2,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 505,
+          "segment": "forward",
+          "position_mm": 1,
+          "translation_mm": [
+            1,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 4,
+            "closest_point_a": [
+              16.5,
+              -62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              16.5,
+              -64.29999999999998,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 3.3999999999999906,
+            "occurrence_a": 7,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 541,
+          "segment": "forward",
+          "position_mm": 1,
+          "translation_mm": [
+            1,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 4,
+            "body_b": 6,
+            "closest_point_a": [
+              -4.8,
+              -63.2,
+              156.0
+            ],
+            "closest_point_b": [
+              -4.800000000000001,
+              19.0,
+              158.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 82.22432730037991,
+            "occurrence_a": 4,
+            "occurrence_b": 6,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 32,
+          "segment": "forward",
+          "position_mm": 1,
+          "translation_mm": [
+            1,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 4,
+            "closest_point_a": [
+              -6.0,
+              -83.0,
+              156.0
+            ],
+            "closest_point_b": [
+              -6.0,
+              -83.0,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 2,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 505,
+          "segment": "forward",
+          "position_mm": 18,
+          "translation_mm": [
+            18,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 4,
+            "closest_point_a": [
+              22.5,
+              -62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              -64.29999999999998,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 3.3999999999999906,
+            "occurrence_a": 7,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 541,
+          "segment": "forward",
+          "position_mm": 18,
+          "translation_mm": [
+            18,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 4,
+            "closest_point_a": [
+              12.2,
+              19.0,
+              158.0
+            ],
+            "closest_point_b": [
+              12.2,
+              -63.2,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 82.22432730037991,
+            "occurrence_a": 6,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 32,
+          "segment": "forward",
+          "position_mm": 18,
+          "translation_mm": [
+            18,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 4,
+            "closest_point_a": [
+              4.476845378829999,
+              -64.3,
+              164.0
+            ],
+            "closest_point_b": [
+              4.476845378829999,
+              -64.3,
+              163.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.29999999999998295,
+            "occurrence_a": 2,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 1,
+          "translation_mm": [
+            36,
+            0,
+            1
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 4,
+            "closest_point_a": [
+              22.5,
+              -62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              -64.29999999999998,
+              157.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 4.308131845707596,
+            "occurrence_a": 7,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 1,
+          "translation_mm": [
+            36,
+            0,
+            1
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 4,
+            "closest_point_a": [
+              22.0,
+              19.0,
+              158.0
+            ],
+            "closest_point_b": [
+              30.2,
+              -63.2,
+              157.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 82.61404238989883,
+            "occurrence_a": 6,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 1,
+          "translation_mm": [
+            36,
+            0,
+            1
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 4,
+            "closest_point_a": [
+              6.0,
+              -99.7,
+              164.7
+            ],
+            "closest_point_b": [
+              18.3,
+              -99.7,
+              164.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 12.3,
+            "occurrence_a": 2,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 50,
+          "translation_mm": [
+            36,
+            0,
+            50
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 4,
+            "closest_point_a": [
+              22.09307746200202,
+              -55.85073377396445,
+              158.5
+            ],
+            "closest_point_b": [
+              30.2,
+              -63.2,
+              201.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 44.66121255741101,
+            "occurrence_a": 7,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 50,
+          "translation_mm": [
+            36,
+            0,
+            50
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 4,
+            "closest_point_a": [
+              22.0,
+              19.0,
+              158.2
+            ],
+            "closest_point_b": [
+              30.2,
+              -63.2,
+              201.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 93.40792257619266,
+            "occurrence_a": 6,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 50,
+          "translation_mm": [
+            36,
+            0,
+            50
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 4,
+            "closest_point_a": [
+              17.224852617357215,
+              -99.69999999999999,
+              201.12364848309585
+            ],
+            "closest_point_b": [
+              18.3,
+              -99.7,
+              206.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 4.99347033743238,
+            "occurrence_a": 2,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 100,
+          "translation_mm": [
+            36,
+            0,
+            100
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 4,
+            "closest_point_a": [
+              22.09307746200202,
+              -55.85073377396445,
+              158.5
+            ],
+            "closest_point_b": [
+              30.2,
+              -63.2,
+              251.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 93.93946937841542,
+            "occurrence_a": 7,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 100,
+          "translation_mm": [
+            36,
+            0,
+            100
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 4,
+            "closest_point_a": [
+              22.0,
+              19.0,
+              158.2
+            ],
+            "closest_point_b": [
+              30.2,
+              -63.2,
+              251.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 124.84005767380918,
+            "occurrence_a": 6,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 100,
+          "translation_mm": [
+            36,
+            0,
+            100
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 4,
+            "closest_point_a": [
+              18.0,
+              -90.0,
+              200.94870107962
+            ],
+            "closest_point_b": [
+              30.2,
+              -82.8,
+              251.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 52.78763682804753,
+            "occurrence_a": 2,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 0,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 4,
+            "closest_point_a": [
+              22.5,
+              -62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              -64.29999999999998,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 3.3999999999999906,
+            "occurrence_a": 7,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 0,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 4,
+            "closest_point_a": [
+              22.0,
+              19.0,
+              158.0
+            ],
+            "closest_point_b": [
+              30.2,
+              -63.2,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 82.63219711468406,
+            "occurrence_a": 6,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 0,
+          "translation_mm": [
+            36,
+            0,
+            0
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 4,
+            "closest_point_a": [
+              6.0,
+              -99.7,
+              164.0
+            ],
+            "closest_point_b": [
+              18.3,
+              -99.7,
+              163.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 12.303657992645928,
+            "occurrence_a": 2,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 5,
+          "translation_mm": [
+            36,
+            0,
+            5
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 4,
+            "closest_point_a": [
+              24.0,
+              -58.0,
+              157.0
+            ],
+            "closest_point_b": [
+              24.0,
+              -64.29999999999998,
+              161.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 7.462573282722239,
+            "occurrence_a": 7,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 5,
+          "translation_mm": [
+            36,
+            0,
+            5
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 4,
+            "closest_point_a": [
+              22.0,
+              19.0,
+              158.2
+            ],
+            "closest_point_b": [
+              30.2,
+              -63.2,
+              158.2
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 82.60798992833563,
+            "occurrence_a": 6,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 5,
+          "translation_mm": [
+            36,
+            0,
+            5
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 4,
+            "closest_point_a": [
+              6.0,
+              -99.7,
+              168.7
+            ],
+            "closest_point_b": [
+              18.3,
+              -99.7,
+              168.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 12.3,
+            "occurrence_a": 2,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 505,
+          "segment": "lift",
+          "position_mm": 25,
+          "translation_mm": [
+            36,
+            0,
+            25
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 4,
+            "closest_point_a": [
+              22.09307746200202,
+              -55.85073377396445,
+              158.5
+            ],
+            "closest_point_b": [
+              30.2,
+              -63.2,
+              176.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 21.321911431629363,
+            "occurrence_a": 7,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 541,
+          "segment": "lift",
+          "position_mm": 25,
+          "translation_mm": [
+            36,
+            0,
+            25
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 4,
+            "closest_point_a": [
+              22.0,
+              19.0,
+              158.2
+            ],
+            "closest_point_b": [
+              30.2,
+              -63.2,
+              176.8
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 84.67608871458341,
+            "occurrence_a": 6,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_semantic_body_id": 575,
+          "fixed_semantic_body_id": 32,
+          "segment": "lift",
+          "position_mm": 25,
+          "translation_mm": [
+            36,
+            0,
+            25
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 4,
+            "closest_point_a": [
+              18.0,
+              -90.0,
+              196.83765976789
+            ],
+            "closest_point_b": [
+              18.3,
+              -90.0,
+              188.7
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 8.14318773564355,
+            "occurrence_a": 2,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        }
+      ],
+      "fixed_scope": [
+        505,
+        541,
+        32
+      ],
+      "moving_scope": [
+        558,
+        575
+      ],
+      "route": "Each guard +X36, then +Z100, after hatch/front panel removal; cassette and Pix reference retained. All other fixed pairs require separate source-bound scope."
+    },
+    "guard_filled_sweeps": {
+      "records": [
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "forward",
+          "fixed_part": "P08",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 1,
+            "body_b": 10,
+            "closest_point_a": [
+              22.5,
+              62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              63.09999885559081,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.39999885559080894,
+            "occurrence_a": 1,
+            "occurrence_b": 10,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "forward",
+          "fixed_part": "Pix sheet",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 10,
+            "body_b": 5,
+            "closest_point_a": [
+              -14.0,
+              63.09999885559081,
+              158.0
+            ],
+            "closest_point_b": [
+              -14.0,
+              55.0,
+              158.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 8.099998855590812,
+            "occurrence_a": 10,
+            "occurrence_b": 5,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "forward",
+          "fixed_part": "frame",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 10,
+            "closest_point_a": [
+              -6.0,
+              71.0,
+              156.0
+            ],
+            "closest_point_b": [
+              -6.0,
+              71.0,
+              156.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 2,
+            "occurrence_b": 10,
+            "overlap_volume_mm3": 446.8069282628745
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "forward",
+          "fixed_part": "A04 Pix UART",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 10,
+            "body_b": 6,
+            "closest_point_a": [
+              13.4,
+              63.09999885559081,
+              153.0
+            ],
+            "closest_point_b": [
+              13.4,
+              62.725,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.37499885559081036,
+            "occurrence_a": 10,
+            "occurrence_b": 6,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "forward",
+          "fixed_part": "A05 Pix PWM",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 10,
+            "body_b": 7,
+            "closest_point_a": [
+              22.9,
+              63.09999885559081,
+              153.0
+            ],
+            "closest_point_b": [
+              22.9,
+              62.725,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.37499885559081036,
+            "occurrence_a": 10,
+            "occurrence_b": 7,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "forward",
+          "fixed_part": "A03 rear USB",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 8,
+            "body_b": 10,
+            "closest_point_a": [
+              -23.275,
+              -62.1,
+              153.0
+            ],
+            "closest_point_b": [
+              -17.799999999999997,
+              63.09999885559081,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 125.31965264251231,
+            "occurrence_a": 8,
+            "occurrence_b": 10,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "lift",
+          "fixed_part": "P08",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 1,
+            "body_b": 11,
+            "closest_point_a": [
+              22.5,
+              62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              63.09999885559081,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.39999885559080184,
+            "occurrence_a": 1,
+            "occurrence_b": 11,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "lift",
+          "fixed_part": "Pix sheet",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 5,
+            "body_b": 11,
+            "closest_point_a": [
+              22.0,
+              55.0,
+              158.2
+            ],
+            "closest_point_b": [
+              22.0,
+              63.09999885559081,
+              158.2
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 8.099998855590812,
+            "occurrence_a": 5,
+            "occurrence_b": 11,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "lift",
+          "fixed_part": "frame",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 11,
+            "closest_point_a": [
+              18.0,
+              90.0,
+              196.83765976789
+            ],
+            "closest_point_b": [
+              18.200000000000003,
+              90.0,
+              196.83765976789
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.20000000000000284,
+            "occurrence_a": 2,
+            "occurrence_b": 11,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "lift",
+          "fixed_part": "A04 Pix UART",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 11,
+            "closest_point_a": [
+              13.4,
+              62.725,
+              153.0
+            ],
+            "closest_point_b": [
+              18.200000000000003,
+              63.09999885559081,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 4.814626064575985,
+            "occurrence_a": 6,
+            "occurrence_b": 11,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "lift",
+          "fixed_part": "A05 Pix PWM",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 11,
+            "closest_point_a": [
+              22.9,
+              62.725,
+              153.0
+            ],
+            "closest_point_b": [
+              22.9,
+              63.09999885559081,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.37499885559081036,
+            "occurrence_a": 7,
+            "occurrence_b": 11,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 558,
+          "segment": "lift",
+          "fixed_part": "A03 rear USB",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            63.20000076293945,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            99.69999694824219,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            63.10000076293945,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            99.79999694824218,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 8,
+            "body_b": 11,
+            "closest_point_a": [
+              -23.275,
+              -62.1,
+              153.0
+            ],
+            "closest_point_b": [
+              18.200000000000003,
+              63.09999885559081,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 131.89092212294196,
+            "occurrence_a": 8,
+            "occurrence_b": 11,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "forward",
+          "fixed_part": "P08",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 1,
+            "body_b": 12,
+            "closest_point_a": [
+              22.5,
+              -62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              -63.09999885559082,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.39999885559081605,
+            "occurrence_a": 1,
+            "occurrence_b": 12,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "forward",
+          "fixed_part": "Pix sheet",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 12,
+            "body_b": 5,
+            "closest_point_a": [
+              -14.0,
+              -63.099998855590826,
+              158.0
+            ],
+            "closest_point_b": [
+              -14.0,
+              19.0,
+              158.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 82.09999885559083,
+            "occurrence_a": 12,
+            "occurrence_b": 5,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "forward",
+          "fixed_part": "frame",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 12,
+            "closest_point_a": [
+              -6.0,
+              -83.0,
+              156.0
+            ],
+            "closest_point_b": [
+              -6.0,
+              -83.0,
+              156.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 2,
+            "occurrence_b": 12,
+            "overlap_volume_mm3": 446.8069282628742
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "forward",
+          "fixed_part": "A04 Pix UART",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 12,
+            "body_b": 6,
+            "closest_point_a": [
+              1.5999999999999996,
+              -63.09999885559082,
+              153.0
+            ],
+            "closest_point_b": [
+              1.5999999999999996,
+              57.275,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 120.37499885559082,
+            "occurrence_a": 12,
+            "occurrence_b": 6,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "forward",
+          "fixed_part": "A05 Pix PWM",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 12,
+            "body_b": 7,
+            "closest_point_a": [
+              11.1,
+              -63.09999885559082,
+              153.0
+            ],
+            "closest_point_b": [
+              11.1,
+              57.275,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 120.37499885559082,
+            "occurrence_a": 12,
+            "occurrence_b": 7,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "forward",
+          "fixed_part": "A03 rear USB",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            -17.800000762939455,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            163.79999694824218
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 8,
+            "body_b": 12,
+            "closest_point_a": [
+              -23.275,
+              -73.9,
+              153.0
+            ],
+            "closest_point_b": [
+              -17.799999999999997,
+              -73.9,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 5.475000000000001,
+            "occurrence_a": 8,
+            "occurrence_b": 12,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "lift",
+          "fixed_part": "P08",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 1,
+            "body_b": 13,
+            "closest_point_a": [
+              22.5,
+              -62.7,
+              153.0
+            ],
+            "closest_point_b": [
+              22.5,
+              -63.09999885559082,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.39999885559081605,
+            "occurrence_a": 1,
+            "occurrence_b": 13,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "lift",
+          "fixed_part": "Pix sheet",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 5,
+            "body_b": 13,
+            "closest_point_a": [
+              22.0,
+              19.0,
+              158.2
+            ],
+            "closest_point_b": [
+              22.0,
+              -63.099998855590826,
+              158.2
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 82.09999885559083,
+            "occurrence_a": 5,
+            "occurrence_b": 13,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "lift",
+          "fixed_part": "frame",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 2,
+            "body_b": 13,
+            "closest_point_a": [
+              18.0,
+              -90.0,
+              196.83765976789
+            ],
+            "closest_point_b": [
+              18.200000000000003,
+              -90.0,
+              196.83765976789
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.20000000000000284,
+            "occurrence_a": 2,
+            "occurrence_b": 13,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "lift",
+          "fixed_part": "A04 Pix UART",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 6,
+            "body_b": 13,
+            "closest_point_a": [
+              13.4,
+              57.275,
+              153.0
+            ],
+            "closest_point_b": [
+              18.200000000000003,
+              -63.09999885559082,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 120.47066177905512,
+            "occurrence_a": 6,
+            "occurrence_b": 13,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "lift",
+          "fixed_part": "A05 Pix PWM",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 7,
+            "body_b": 13,
+            "closest_point_a": [
+              22.9,
+              57.275,
+              153.0
+            ],
+            "closest_point_b": [
+              22.9,
+              -63.09999885559082,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 120.37499885559082,
+            "occurrence_a": 7,
+            "occurrence_b": 13,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "moving_guard_semantic_body_id": 575,
+          "segment": "lift",
+          "fixed_part": "A03 rear USB",
+          "source_native_guard_bbox_min_mm": [
+            -17.700000762939453,
+            -99.69999694824219,
+            151.8000030517578
+          ],
+          "source_native_guard_bbox_max_mm": [
+            55.70000076293945,
+            -63.20000076293945,
+            163.6999969482422
+          ],
+          "outward_envelope_margin_mm": 0.1,
+          "filled_sweep_min_mm": [
+            18.199999237060545,
+            -99.79999694824218,
+            151.70000305175782
+          ],
+          "filled_sweep_max_mm": [
+            91.80000076293945,
+            -63.10000076293945,
+            263.7999969482422
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 8,
+            "body_b": 13,
+            "closest_point_a": [
+              -23.275,
+              -73.9,
+              153.0
+            ],
+            "closest_point_b": [
+              18.200000000000003,
+              -73.9,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 41.475,
+            "occurrence_a": 8,
+            "occurrence_b": 13,
+            "overlap_volume_mm3": 0.0
+          }
+        }
+      ],
+      "outward_native_bbox_margin_mm": 0.1,
+      "continuous_passed_vs_P08_Pix_and_full_head_play": true,
+      "continuous_frame_forward_qualified": false,
+      "continuous_frame_lift_passed": true,
+      "minimum_P08_Pix_head_clearance_mm": 0.37499885559081036,
+      "scope": "Filled conservative guard envelopes prove complete forward0..36 and lift0..100 clearance to P08/Pix/T18R play boxes. Forward boxes fill empty mounting passages and intersect the frame, so this test does not certify continuous frame-forward travel; actual frame waypoints pass."
+    },
+    "mux_full_sweep": {
+      "native_pair_count": 4,
+      "passed": true,
+      "records": [
+        {
+          "fixed_part": "P08",
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 1,
+            "body_b": 9,
+            "closest_point_a": [
+              -46.0,
+              -62.0,
+              150.0
+            ],
+            "closest_point_b": [
+              -46.0,
+              -61.5,
+              150.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.5,
+            "occurrence_a": 1,
+            "occurrence_b": 9,
+            "overlap_volume_mm3": 0.0
+          },
+          "mux_sweep_min_mm": [
+            -47,
+            -61.5,
+            132
+          ],
+          "mux_sweep_max_mm": [
+            -26,
+            -35.5,
+            277
+          ]
+        },
+        {
+          "fixed_part": "A04 Pix UART",
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 9,
+            "body_b": 6,
+            "closest_point_a": [
+              -26.0,
+              -35.5,
+              153.0
+            ],
+            "closest_point_b": [
+              1.5999999999999996,
+              57.275,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 96.79339143247333,
+            "occurrence_a": 9,
+            "occurrence_b": 6,
+            "overlap_volume_mm3": 0.0
+          },
+          "mux_sweep_min_mm": [
+            -47,
+            -61.5,
+            132
+          ],
+          "mux_sweep_max_mm": [
+            -26,
+            -35.5,
+            277
+          ]
+        },
+        {
+          "fixed_part": "A05 Pix PWM",
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 9,
+            "body_b": 7,
+            "closest_point_a": [
+              -26.0,
+              -35.5,
+              153.0
+            ],
+            "closest_point_b": [
+              11.1,
+              57.275,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 99.91801952100532,
+            "occurrence_a": 9,
+            "occurrence_b": 7,
+            "overlap_volume_mm3": 0.0
+          },
+          "mux_sweep_min_mm": [
+            -47,
+            -61.5,
+            132
+          ],
+          "mux_sweep_max_mm": [
+            -26,
+            -35.5,
+            277
+          ]
+        },
+        {
+          "fixed_part": "A03 rear USB",
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 9,
+            "body_b": 8,
+            "closest_point_a": [
+              -28.725,
+              -61.5,
+              153.0
+            ],
+            "closest_point_b": [
+              -28.725,
+              -62.1,
+              153.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.6000000000000014,
+            "occurrence_a": 9,
+            "occurrence_b": 8,
+            "overlap_volume_mm3": 0.0
+          },
+          "mux_sweep_min_mm": [
+            -47,
+            -61.5,
+            132
+          ],
+          "mux_sweep_max_mm": [
+            -26,
+            -35.5,
+            277
+          ]
+        }
+      ],
+      "translation_range_mm": [
+        0,
+        140
+      ],
+      "minimum_clearance_mm": 0.5,
+      "scope": "Complete conservative mux-allocation vertical sweep against P08 and three T18R full-play boxes. Actual wiring, mounted headers and module handling remain unqualified."
+    },
+    "cassette_lift_new_pads_and_head_play_vs_frame": {
+      "native_pair_count": 6,
+      "passed": true,
+      "translation_range_mm": [
+        0,
+        80
+      ],
+      "frame_STEP_sha256": "e146bb475cb071fbda58a24d38a5324fa055f426d295a2fccf6c36ab9980251f",
+      "records": [
+        {
+          "label": "A04 pad",
+          "filled_min_mm": [
+            2,
+            57.3,
+            150
+          ],
+          "filled_max_mm": [
+            13,
+            62.7,
+            233
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 1,
+            "body_b": 2,
+            "closest_point_a": [
+              6.0,
+              64.0,
+              164.0
+            ],
+            "closest_point_b": [
+              6.0,
+              62.7,
+              164.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 1.2999999999999972,
+            "occurrence_a": 1,
+            "occurrence_b": 2,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "label": "A05 pad",
+          "filled_min_mm": [
+            11.5,
+            57.3,
+            150
+          ],
+          "filled_max_mm": [
+            22.5,
+            62.7,
+            233
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 1,
+            "body_b": 3,
+            "closest_point_a": [
+              6.0,
+              64.0,
+              164.0
+            ],
+            "closest_point_b": [
+              11.5,
+              62.7,
+              164.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 5.651548460377916,
+            "occurrence_a": 1,
+            "occurrence_b": 3,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "label": "A03 pad",
+          "filled_min_mm": [
+            -29,
+            -73.5,
+            150
+          ],
+          "filled_max_mm": [
+            -23,
+            -62.5,
+            233
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 1,
+            "body_b": 4,
+            "closest_point_a": [
+              -22.0,
+              -71.0,
+              156.0
+            ],
+            "closest_point_b": [
+              -23.0,
+              -71.0,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 1.0,
+            "occurrence_a": 1,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "label": "A04 full head play",
+          "filled_min_mm": [
+            1.6,
+            57.275,
+            153
+          ],
+          "filled_max_mm": [
+            13.4,
+            62.725,
+            236.7
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 1,
+            "body_b": 5,
+            "closest_point_a": [
+              6.0,
+              64.0,
+              164.0
+            ],
+            "closest_point_b": [
+              6.0,
+              62.725,
+              164.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 1.2749999999999986,
+            "occurrence_a": 1,
+            "occurrence_b": 5,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "label": "A05 full head play",
+          "filled_min_mm": [
+            11.1,
+            57.275,
+            153
+          ],
+          "filled_max_mm": [
+            22.9,
+            62.725,
+            236.7
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 1,
+            "body_b": 6,
+            "closest_point_a": [
+              6.0,
+              64.0,
+              164.0
+            ],
+            "closest_point_b": [
+              11.1,
+              62.725,
+              164.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 5.256959672662517,
+            "occurrence_a": 1,
+            "occurrence_b": 6,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "label": "A03 full head play",
+          "filled_min_mm": [
+            -28.725,
+            -73.9,
+            153
+          ],
+          "filled_max_mm": [
+            -23.275,
+            -62.1,
+            236.7
+          ],
+          "native_exact_pair": {
+            "below_clearance": true,
+            "body_a": 1,
+            "body_b": 7,
+            "closest_point_a": [
+              -22.0,
+              -71.0,
+              156.0
+            ],
+            "closest_point_b": [
+              -23.275,
+              -71.0,
+              156.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 1.2749999999999986,
+            "occurrence_a": 1,
+            "occurrence_b": 7,
+            "overlap_volume_mm3": 0.0
+          }
+        }
+      ],
+      "minimum_clearance_mm": 1.0,
+      "scope": "Conservative full0..80mm cassette-lift prisms for every new pad and full T18R head-slot-play envelope against actual frame only. Board references move with cassette; hatch is removed."
+    },
+    "tie_anchor_drive_transfer": {
+      "evidence": "design/interior-refit-2026-10-10/tie-anchor-drive-transfer-validation.json",
+      "sha256": "6e47485bc1575136a9e40dc8384de40250933403e698e6bbf61203f02a2e29b6",
+      "pad_inverse_pairs": 84,
+      "head_play_inverse_pairs": 84,
+      "translation_range_mm": [
+        0,
+        140
+      ],
+      "passed": true,
+      "scope": "Native added-material containment in pad-only union, plus individual pad and full head-slot-play inverse covers against all28 input members. This is retained-cassette input-lift scope; cassette-direction checks are separate."
+    }
+  },
+  "physical_fit": false,
+  "powered_test": false,
+  "complete_connected_service_qualified": false,
+  "open_gates": [
+    "Other unchanged fixed-chassis route scope",
+    "Actual connected USB/Pix lead routing and slack",
+    "User-selected cable ties and head orientation",
+    "Loop retention and PETG walls under handling",
+    "Actual card/socket and finger/tool access",
+    "Slicer and physical receiving-fit print"
+  ],
+  "features": 2688,
+  "feature_errors": 0,
+  "native_named_views": 37,
+  "canonical_native_STEP_sha256": "50bc9a2d8a91eb865d22cfa8ca12be00f0ef4e370a691ca33cfa5add7acc040a",
+  "geometry_transfer_certificate": {
+    "path": "design/interior-refit-2026-10-10/cassette-geometry-equivalence.json",
+    "sha256": "221389807bb556c384962f8cb892a027de1d3398d8d20735f33384e2c6783e93"
+  }
+}

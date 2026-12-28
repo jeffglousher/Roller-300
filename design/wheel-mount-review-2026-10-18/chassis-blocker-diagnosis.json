@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "status": "FOUR REAL BOUNDARY-CONTACT FINDINGS; correction proposals require native validation",
+  "owner": "Roller-300 /root/wheel_belt_review",
+  "inputs": {
+    "chassis_boundary_screen": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-chassis.json",
+      "sha256": "5bf3773fa987316a06bb95155e5a0dd274d6b5146a5444bf1279a0f4524324f0",
+      "bytes": 212902
+    },
+    "current_colliding_native": {
+      "path": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final.limo",
+      "sha256": "42e201c00810e80b10591972a0899b14702d8f99b01cbb3a3e8f94acd3e2218a",
+      "bytes": 2113096
+    },
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+      "bytes": 5887308
+    },
+    "mechanical_audit": {
+      "path": "design/wheel-mount-review-2026-10-18/mechanical-audit.json",
+      "sha256": "052edd035b7c7aa9b8b60b749768a012ec836831c8aebd9688cd8120f812f765",
+      "bytes": 53930
+    }
+  },
+  "physical_release": "HOLD",
+  "strength_qualified": false,
+  "blockers": [
+    {
+      "side": "left",
+      "spindle_body_id": 881,
+      "obstacle_body_id": 437,
+      "native_query": {
+        "stationary": {
+          "body_id": 437,
+          "occurrence_id": 243,
+          "name": "Body437"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 881,
+          "body_b": 437,
+          "closest_point_a": [
+            26.0,
+            49.081632653028954,
+            87.0
+          ],
+          "closest_point_b": [
+            26.0,
+            49.081632653028954,
+            87.0
+          ],
+          "interfering": true,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 331,
+          "occurrence_b": 243,
+          "overlap_volume_mm3": 31.224489795852993
+        },
+        "no_penetration_and_margin_pass": false,
+        "spatial_witness_check": {
+          "point_distance_tolerance_mm": 0.0001,
+          "scene_bbox_allowance_mm": 0.2,
+          "obstacle_translation_X_mm": 0,
+          "points_inside_actual_translated_bounds": true
+        }
+      }
+    },
+    {
+      "side": "left",
+      "spindle_body_id": 881,
+      "obstacle_body_id": 664,
+      "native_query": {
+        "stationary": {
+          "body_id": 664,
+          "occurrence_id": 283,
+          "name": "P11 S25 independent rear battery cradle HOLD"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 664,
+          "body_b": 881,
+          "closest_point_a": [
+            -20.0,
+            34.0,
+            99.0
+          ],
+          "closest_point_b": [
+            -20.0,
+            34.0,
+            99.0
+          ],
+          "interfering": true,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 283,
+          "occurrence_b": 331,
+          "overlap_volume_mm3": 11.999999999999993
+        },
+        "no_penetration_and_margin_pass": false,
+        "spatial_witness_check": {
+          "point_distance_tolerance_mm": 0.0001,
+          "scene_bbox_allowance_mm": 0.2,
+          "obstacle_translation_X_mm": 0,
+          "points_inside_actual_translated_bounds": true
+        }
+      }
+    },
+    {
+      "side": "right",
+      "spindle_body_id": 882,
+      "obstacle_body_id": 440,
+      "native_query": {
+        "stationary": {
+          "body_id": 440,
+          "occurrence_id": 244,
+          "name": "Body440"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 882,
+          "body_b": 440,
+          "closest_point_a": [
+            26.0,
+            -30.0,
+            87.0
+          ],
+          "closest_point_b": [
+            26.0,
+            -30.0,
+            87.0
+          ],
+          "interfering": true,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 332,
+          "occurrence_b": 244,
+          "overlap_volume_mm3": 31.224489795852993
+        },
+        "no_penetration_and_margin_pass": false,
+        "spatial_witness_check": {
+          "point_distance_tolerance_mm": 0.0001,
+          "scene_bbox_allowance_mm": 0.2,
+          "obstacle_translation_X_mm": 0,
+          "points_inside_actual_translated_bounds": true
+        }
+      }
+    },
+    {
+      "side": "right",
+      "spindle_body_id": 882,
+      "obstacle_body_id": 664,
+      "native_query": {
+        "stationary": {
+          "body_id": 664,
+          "occurrence_id": 283,
+          "name": "P11 S25 independent rear battery cradle HOLD"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 664,
+          "body_b": 882,
+          "closest_point_a": [
+            -20.0,
+            -34.0,
+            99.0
+          ],
+          "closest_point_b": [
+            -20.0,
+            -34.0,
+            99.0
+          ],
+          "interfering": true,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 283,
+          "occurrence_b": 332,
+          "overlap_volume_mm3": 12.0
+        },
+        "no_penetration_and_margin_pass": false,
+        "spatial_witness_check": {
+          "point_distance_tolerance_mm": 0.0001,
+          "scene_bbox_allowance_mm": 0.2,
+          "obstacle_translation_X_mm": 0,
+          "points_inside_actual_translated_bounds": true
+        }
+      }
+    }
+  ],
+  "retained_blocker_bounds": [
+    {
+      "bbox_max": [
+        70.17230224609375,
+        90.0,
+        143.12367248535156
+      ],
+      "bbox_min": [
+        25.5,
+        0.0,
+        84.0
+      ],
+      "id": 437,
+      "name": "Body437",
+      "triangle_count": 5182,
+      "vertex_count": 15546
+    },
+    {
+      "bbox_max": [
+        70.17230224609375,
+        0.0,
+        143.12367248535156
+      ],
+      "bbox_min": [
+        25.5,
+        -90.0,
+        84.0
+      ],
+      "id": 440,
+      "name": "Body440",
+      "triangle_count": 5182,
+      "vertex_count": 15546
+    },
+    {
+      "bbox_max": [
+        -20.0,
+        44.0,
+        109.0
+      ],
+      "bbox_min": [
+        -66.0,
+        -44.0,
+        99.0
+      ],
+      "id": 664,
+      "name": "Body664",
+      "triangle_count": 492,
+      "vertex_count": 1476
+    }
+  ],
+  "canonical_names": {
+    "437": "L sliding input carrier",
+    "440": "R sliding input carrier",
+    "664": "P11 S25 independent rear battery cradle HOLD"
+  },
+  "source_history": [
+    {
+      "type": "move_copy",
+      "feature_id": 1409,
+      "name": "S15 copy L input support for sliding carrier",
+      "body_ids": [
+        32
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": true,
+      "result_body_ids": [
+        437
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 1413,
+      "name": "S15 L isolate internal input supports",
+      "target_body_id": 437,
+      "tool_body_ids": [
+        438
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    }
+  ],
+  "boundary_oracle_limitation": {
+    "positive_control": {
+      "path": "design/wheel-mount-review-2026-10-18/verification-floor-probe-diagnostic.json",
+      "sha256": "4c2a1affad589e576c56edb46d86dfe777f576baedc9440708bef2df5a320b4a",
+      "bytes": 2020
+    },
+    "finding": "assembly_interference_check can return zero overlap for a fully contained annulus, with positive boundary distance. Its exact flag does not independently certify absence of contained material.",
+    "local_primary_source": "C:/Users/jeffg/dev/noBS-CAD/crates/occt/src/shim.cpp:10711-10788",
+    "logic": "exact_shape_interference returns without evaluating OCCT Common if exact_shape_distance.possible_overlap is false; possible_overlap requires InnerSolution or near-zero boundary distance. Direct solid_combine intersect invokes Common unconditionally at lines2953-2961.",
+    "all_zero_overlap_pairs_containment_closed": false
+  },
+  "proposed_minimal_subtractions": [
+    {
+      "kind": "Carrier clearance at both X faces",
+      "scope": "New lower webs only; preserve feet belowZ83.8, upperlegs and all journal datums",
+      "left_native_box_origins": [
+        [
+          -26.1,
+          29.9,
+          83.8
+        ],
+        [
+          23.2,
+          29.9,
+          83.8
+        ]
+      ],
+      "left_native_box_sizes": [
+        [
+          2.9,
+          68.2,
+          14.3
+        ],
+        [
+          2.9,
+          68.2,
+          14.3
+        ]
+      ],
+      "remaining_web_X_width_mm": 5.2,
+      "previous_web_X_width_mm": 8,
+      "width_reduction_percent": 35,
+      "reason": "Retained carrier Xmin25.5; screened Xtravel[-2,2]. Proposed web Xmax23.2 leaves0.3mm atworst carrier translation before tolerances.",
+      "nominal_worst_X_gap_mm": 0.3,
+      "not_authored_by_this_review": true
+    },
+    {
+      "kind": "Rear cradle local corner clearance",
+      "scope": "Both outer X faces on left source so180Z rightcopy remains symmetric; onlyY29.9..44.2,Z98.8..109.2",
+      "left_native_box_origins": [
+        [
+          -21.1,
+          29.9,
+          98.8
+        ],
+        [
+          19.7,
+          29.9,
+          98.8
+        ]
+      ],
+      "left_native_box_sizes": [
+        [
+          1.4,
+          14.3,
+          10.4
+        ],
+        [
+          1.4,
+          14.3,
+          10.4
+        ]
+      ],
+      "outer_leg_limit_absolute_X_mm": 19.7,
+      "cradle_Xmax_mm": -20,
+      "nominal_X_gap_mm": 0.3,
+      "not_authored_by_this_review": true
+    }
+  ],
+  "conditional_leg_section_screen": {
+    "scope": "Proposed ideal two9x31 rectangles atZ100 minus1.3X by14.2Y outer strips, without root overlap/notches/print texture. Geometric demand comparison only; final native section must be measured.",
+    "old_area_per_leg_mm2": 279,
+    "new_area_per_leg_mm2": 260.54,
+    "old_centroid_Y_mm": 45.5,
+    "new_centroid_Y_mm": 46.095163890381514,
+    "old_Ix_per_leg_mm4": 22343.25,
+    "new_Ix_per_leg_mm4": 20638.234373168547,
+    "old_Sx_per_leg_mm3": 1441.5,
+    "new_min_Sx_per_leg_mm3": 1282.2630768924307,
+    "section_modulus_reduction_percent": 11.046612771943753,
+    "capacity_qualified": false
+  },
+  "proposed_next_validation": "Native control: unconditional Common on contained/noncontained controls; then final exact immutable STEP/Common emptiness all79nominal pairs plus boundaryclearance continuous inputtranslation from nonintersectingnominal starts. Native author owns model corrections.",
+  "no_model_authoring_or_shared_runtime_changes": true
+}

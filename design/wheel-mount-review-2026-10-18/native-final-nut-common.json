@@ -1,0 +1,2229 @@
+{
+  "schema": "roller300.continuous-nut-common.v1",
+  "owner": "Roller-300",
+  "run_complete": true,
+  "source": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final.limo",
+  "source_sha256": "42e201c00810e80b10591972a0899b14702d8f99b01cbb3a3e8f94acd3e2218a",
+  "helper": "tools/verify_wheel_nut_common.py",
+  "helper_sha256": "b4cc65567e515185d00510acc695c60651c144f5b42903e089053bddee7699cf",
+  "shared_helpers": [
+    {
+      "path": "tools/verify_wheel_nut_entry.py",
+      "sha256": "e7e9d432f6f9b533a1aa2b7b6b5d042846cff420055b3e91f4b89d26294af68c"
+    },
+    {
+      "path": "tools/inspect_wheel_nut_envelopes.py",
+      "sha256": "8fc466d1d9ccc53dc343a67c146b5760d9c4bcb3cfb6f6b5352e82bb6e71df50"
+    },
+    {
+      "path": "tools/native_cad_client.py",
+      "sha256": "555989635907b61b652ecced8d4f057f9792b0848356251107c7b6e6925fc469"
+    },
+    {
+      "path": "tools/validate_frame_adjustment.py",
+      "sha256": "638f7cf7bb3091e115bbd3f994b092a6c3e4d22750a67aa31947b4e5d3610c03"
+    }
+  ],
+  "Common_controls": {
+    "upstream_report_path": "design/wheel-mount-review-2026-10-18/native-NM1-hardware-common.json",
+    "upstream_completed_report_sha256": "943f00064d0f8d9c2a68f0009ffdc54e43ef1baf1d706e891b02eedc9afa1f80",
+    "upstream_candidate": {
+      "path": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final.limo",
+      "sha256": "42e201c00810e80b10591972a0899b14702d8f99b01cbb3a3e8f94acd3e2218a",
+      "bytes": 2113096
+    },
+    "upstream_checker": {
+      "path": "tools/check_wheel_mount_hardware_common.py",
+      "sha256": "075b71f522881fdb2c83d76427b6305ab62811d6f7df6712716f9c6bf6de094a",
+      "bytes": 9354
+    },
+    "contained_positive_control": {
+      "role": "Positive fully-contained floor cube",
+      "witness_body_id": 231,
+      "target_body_id": 137,
+      "expected_bbox_mm": [
+        [
+          -24,
+          55.5,
+          51
+        ],
+        [
+          -23,
+          56.5,
+          52
+        ]
+      ],
+      "actual_native_bbox_mm": [
+        [
+          -24.0,
+          55.5,
+          51.0
+        ],
+        [
+          -23.0,
+          56.5,
+          52.0
+        ]
+      ],
+      "bbox_verified": true,
+      "boundary_only_native_query": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 231,
+          "closest_point_a": [
+            -24.0,
+            55.5,
+            50.0
+          ],
+          "closest_point_b": [
+            -24.0,
+            55.5,
+            51.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 1.0,
+          "occurrence_a": 137,
+          "occurrence_b": 231,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "scratch_copy_body_id": 232,
+      "copy_feature_ids": [
+        944
+      ],
+      "operation": "intersect",
+      "keep_tools": true,
+      "tool_body_ids": [
+        137
+      ],
+      "common_feature_ids": [
+        945
+      ],
+      "native_topology_counts": {
+        "faces": 6,
+        "edges": 12
+      },
+      "raw_native_topology": {
+        "body_id": 232,
+        "faces": "NONEMPTY",
+        "edges": "NONEMPTY"
+      },
+      "native_query_errors": [],
+      "nonempty_common_native_metrics": {
+        "bbox_max": [
+          -23.0,
+          56.5,
+          52.0
+        ],
+        "bbox_min": [
+          -24.0,
+          55.5,
+          51.0
+        ],
+        "id": 232,
+        "name": "Body232",
+        "triangle_count": 12,
+        "vertex_count": 36
+      }
+    },
+    "empty_negative_control": {
+      "role": "OD12 upperwasher maxthickness",
+      "witness_body_id": 233,
+      "target_body_id": 137,
+      "expected_bbox_mm": [
+        [
+          -25,
+          51.5,
+          54.5
+        ],
+        [
+          -13,
+          63.5,
+          55.6
+        ]
+      ],
+      "actual_native_bbox_mm": [
+        [
+          -25.0,
+          51.5,
+          54.5
+        ],
+        [
+          -13.0,
+          63.5,
+          55.599998474121094
+        ]
+      ],
+      "bbox_verified": true,
+      "boundary_only_native_query": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 233,
+          "closest_point_a": [
+            -16.8,
+            57.5,
+            54.5
+          ],
+          "closest_point_b": [
+            -16.8,
+            57.5,
+            54.50000000000001
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 7.105427357601002e-15,
+          "occurrence_a": 137,
+          "occurrence_b": 233,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "scratch_copy_body_id": 264,
+      "copy_feature_ids": [
+        1063
+      ],
+      "operation": "intersect",
+      "keep_tools": true,
+      "tool_body_ids": [
+        137
+      ],
+      "common_feature_ids": [
+        1064
+      ],
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 264,
+        "faces": [],
+        "edges": []
+      },
+      "native_query_errors": [],
+      "empty_common_verified": true
+    },
+    "note": "The completed upstream report and these exact control objects are bound; this proof uses the contained-positive and literal-empty negative oracle controls.",
+    "retained_control_objects_sha256": "f90a1d555edc1190d99e3c84a6bcc7dc97ab8c01126b629a176a09d848a92ede"
+  },
+  "source_target_component_poses": {
+    "1": {
+      "definition": {
+        "id": 1,
+        "name": "Body1 Part",
+        "body_ids": [
+          1
+        ],
+        "local_coordinate_system": {
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "promoted": true
+      },
+      "occurrence": {
+        "id": 1,
+        "name": "Body1",
+        "component_id": 1,
+        "parent_occurrence_id": null,
+        "local_pose": {
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "visible": true,
+        "grounded": false
+      }
+    },
+    "71": {
+      "definition": {
+        "id": 71,
+        "name": "Body71 Part",
+        "body_ids": [
+          71
+        ],
+        "local_coordinate_system": {
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "promoted": true
+      },
+      "occurrence": {
+        "id": 71,
+        "name": "Body71",
+        "component_id": 71,
+        "parent_occurrence_id": null,
+        "local_pose": {
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "visible": true,
+        "grounded": false
+      }
+    }
+  },
+  "source_geometry_table_lengths": {
+    "sketches": 223,
+    "extrudes": 223,
+    "revolves": 0,
+    "sweeps": 0,
+    "lofts": 0,
+    "ribs": 0,
+    "fillets": 0,
+    "chamfers": 0,
+    "holes": 0,
+    "datum_planes": 0,
+    "body_features": 494
+  },
+  "source_geometry_table_canonical_digests": {
+    "sketches": "cae524f94db5b4784e9790c171c671112802928460014bd8766e440601cdfc98",
+    "extrudes": "72003a893f7fcf705f42c1d588432e57074140474df90535f8c19f8229b11f5f",
+    "revolves": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "sweeps": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "lofts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "ribs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fillets": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "chamfers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "holes": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "datum_planes": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "body_features": "c849263241125999b395108b2aaf89b7800dc38c61c39a8c8e0e6ada4439b33f"
+  },
+  "source_history_count": 940,
+  "source_history_canonical_digest": "f5a7f3b9f9ae697af711ed9fae9186475e5b49c611fef266a4747c619933631e",
+  "transfer_contract": "A later candidate may reuse this target-only proof only with exact source geometry/history prefixes, unchanged1/71definition/occurrence poses and exclusively appended stator137/new-tool cuts. No transfer by name or boundingbox alone.",
+  "method": "Whole continuous AF5.5xheight2.4 envelopes; literal empty native Common faces AND edges. Boundary-query volume is not used as the emptiness oracle.",
+  "template_method": "Three cell1 path envelopes copied natively by60degree increments aboutY/(0,0,123); regularhex60degree symmetry preserves global orientation. One seated cap nut copied by120degrees. All21 actual boundingextrema checked independently.",
+  "path": {
+    "A": "centerR110, nut advancesY100..102.4 to137.1..139.5; prismY100..139.5",
+    "B": "centerR110\u2192115 atY137.1..139.5; exact hex-plus-line-segment Minkowski hull",
+    "C": "centerR115, nut advancesY137.1..139.5 to141.1..143.5; prismY137.1..143.5"
+  },
+  "record_budget_bytes": 524288,
+  "scratch_project_saved": false,
+  "source_saved": false,
+  "GUI_touched": false,
+  "physical_fit_qualified": false,
+  "strength_qualified": false,
+  "release": "HOLD",
+  "rows": [
+    {
+      "role": "flange-entry",
+      "cell": 1,
+      "leg": "A",
+      "witness_body_id": 231,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          106.82457351945706,
+          100,
+          120.25
+        ],
+        [
+          113.17542648054294,
+          139.5,
+          125.75
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          113.17542266845703,
+          139.5,
+          125.75
+        ],
+        "bbox_min": [
+          106.82457733154297,
+          100.0,
+          120.25
+        ],
+        "id": 231,
+        "name": "Body231",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 240,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 240,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 984,
+        "name": "Combine229",
+        "target_body_id": 240,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 983,
+        "name": "MoveCopy289",
+        "body_ids": [
+          231
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          240
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 1,
+      "leg": "B",
+      "witness_body_id": 234,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          106.82457351945706,
+          137.1,
+          120.25
+        ],
+        [
+          118.17542648054294,
+          139.5,
+          125.75
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          118.17542266845703,
+          139.5,
+          125.75
+        ],
+        "bbox_min": [
+          106.82457733154297,
+          137.10000610351562,
+          120.25
+        ],
+        "id": 234,
+        "name": "Body234",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 241,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 241,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 986,
+        "name": "Combine230",
+        "target_body_id": 241,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 985,
+        "name": "MoveCopy290",
+        "body_ids": [
+          234
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          241
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 1,
+      "leg": "C",
+      "witness_body_id": 237,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          111.82457351945706,
+          137.1,
+          120.25
+        ],
+        [
+          118.17542648054294,
+          143.5,
+          125.75
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          118.17542266845703,
+          143.5,
+          125.75
+        ],
+        "bbox_min": [
+          111.82457733154297,
+          137.10000610351562,
+          120.25
+        ],
+        "id": 237,
+        "name": "Body237",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 242,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 242,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 988,
+        "name": "Combine231",
+        "target_body_id": 242,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 987,
+        "name": "MoveCopy291",
+        "body_ids": [
+          237
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          242
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 2,
+      "leg": "A",
+      "witness_body_id": 243,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          51.824573519457076,
+          100,
+          24.987205583711756
+        ],
+        [
+          58.17542648054295,
+          139.5,
+          30.487205583711756
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          58.1754264831543,
+          139.5,
+          30.487205505371094
+        ],
+        "bbox_min": [
+          51.8245735168457,
+          100.0,
+          24.987205505371094
+        ],
+        "id": 243,
+        "name": "Body243",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 246,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 246,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 991,
+        "name": "Combine232",
+        "target_body_id": 246,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 990,
+        "name": "MoveCopy293",
+        "body_ids": [
+          243
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          246
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 2,
+      "leg": "B",
+      "witness_body_id": 244,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          51.824573519457076,
+          137.1,
+          20.657078564789558
+        ],
+        [
+          60.67542648054295,
+          139.5,
+          30.487205583711756
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          60.6754264831543,
+          139.5,
+          30.487205505371094
+        ],
+        "bbox_min": [
+          51.8245735168457,
+          137.10000610351562,
+          20.65707778930664
+        ],
+        "id": 244,
+        "name": "Body244",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 247,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 247,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 993,
+        "name": "Combine233",
+        "target_body_id": 247,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 992,
+        "name": "MoveCopy294",
+        "body_ids": [
+          244
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          247
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 2,
+      "leg": "C",
+      "witness_body_id": 245,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          54.324573519457076,
+          137.1,
+          20.657078564789558
+        ],
+        [
+          60.67542648054295,
+          143.5,
+          26.157078564789558
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          60.6754264831543,
+          143.5,
+          26.15707778930664
+        ],
+        "bbox_min": [
+          54.3245735168457,
+          137.10000610351562,
+          20.65707778930664
+        ],
+        "id": 245,
+        "name": "Body245",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 248,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 248,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 995,
+        "name": "Combine234",
+        "target_body_id": 248,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 994,
+        "name": "MoveCopy295",
+        "body_ids": [
+          245
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          248
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 3,
+      "leg": "A",
+      "witness_body_id": 249,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          -58.17542648054292,
+          100,
+          24.98720558371174
+        ],
+        [
+          -51.82457351945704,
+          139.5,
+          30.48720558371174
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          -51.8245735168457,
+          139.5,
+          30.487205505371094
+        ],
+        "bbox_min": [
+          -58.1754264831543,
+          100.0,
+          24.987205505371094
+        ],
+        "id": 249,
+        "name": "Body249",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 252,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 252,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 998,
+        "name": "Combine235",
+        "target_body_id": 252,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 997,
+        "name": "MoveCopy297",
+        "body_ids": [
+          249
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          252
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 3,
+      "leg": "B",
+      "witness_body_id": 250,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          -60.67542648054291,
+          137.1,
+          20.657078564789543
+        ],
+        [
+          -51.82457351945704,
+          139.5,
+          30.48720558371174
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          -51.8245735168457,
+          139.5,
+          30.487205505371094
+        ],
+        "bbox_min": [
+          -60.6754264831543,
+          137.10000610351562,
+          20.65707778930664
+        ],
+        "id": 250,
+        "name": "Body250",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 253,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 253,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1000,
+        "name": "Combine236",
+        "target_body_id": 253,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 999,
+        "name": "MoveCopy298",
+        "body_ids": [
+          250
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          253
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 3,
+      "leg": "C",
+      "witness_body_id": 251,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          -60.67542648054291,
+          137.1,
+          20.657078564789543
+        ],
+        [
+          -54.32457351945703,
+          143.5,
+          26.157078564789543
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          -54.3245735168457,
+          143.5,
+          26.15707778930664
+        ],
+        "bbox_min": [
+          -60.6754264831543,
+          137.10000610351562,
+          20.65707778930664
+        ],
+        "id": 251,
+        "name": "Body251",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 254,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 254,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1002,
+        "name": "Combine237",
+        "target_body_id": 254,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1001,
+        "name": "MoveCopy299",
+        "body_ids": [
+          251
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          254
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 4,
+      "leg": "A",
+      "witness_body_id": 255,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          -113.17542648054294,
+          100,
+          120.24999999999999
+        ],
+        [
+          -106.82457351945706,
+          139.5,
+          125.74999999999999
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          -106.82457733154297,
+          139.5,
+          125.75
+        ],
+        "bbox_min": [
+          -113.17542266845703,
+          100.0,
+          120.25
+        ],
+        "id": 255,
+        "name": "Body255",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 258,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 258,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1005,
+        "name": "Combine238",
+        "target_body_id": 258,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1004,
+        "name": "MoveCopy301",
+        "body_ids": [
+          255
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          258
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 4,
+      "leg": "B",
+      "witness_body_id": 256,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          -118.17542648054294,
+          137.1,
+          120.24999999999999
+        ],
+        [
+          -106.82457351945706,
+          139.5,
+          125.74999999999999
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          -106.82457733154297,
+          139.5,
+          125.75
+        ],
+        "bbox_min": [
+          -118.17542266845703,
+          137.10000610351562,
+          120.25
+        ],
+        "id": 256,
+        "name": "Body256",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 259,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 259,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1007,
+        "name": "Combine239",
+        "target_body_id": 259,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1006,
+        "name": "MoveCopy302",
+        "body_ids": [
+          256
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          259
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 4,
+      "leg": "C",
+      "witness_body_id": 257,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          -118.17542648054294,
+          137.1,
+          120.24999999999999
+        ],
+        [
+          -111.82457351945706,
+          143.5,
+          125.74999999999999
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          -111.82457733154297,
+          143.5,
+          125.75
+        ],
+        "bbox_min": [
+          -118.17542266845703,
+          137.10000610351562,
+          120.25
+        ],
+        "id": 257,
+        "name": "Body257",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 260,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 260,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1009,
+        "name": "Combine240",
+        "target_body_id": 260,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1008,
+        "name": "MoveCopy303",
+        "body_ids": [
+          257
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          260
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 5,
+      "leg": "A",
+      "witness_body_id": 261,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          -58.17542648054299,
+          100,
+          215.51279441628822
+        ],
+        [
+          -51.82457351945711,
+          139.5,
+          221.01279441628822
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          -51.8245735168457,
+          139.5,
+          221.01278686523438
+        ],
+        "bbox_min": [
+          -58.1754264831543,
+          100.0,
+          215.51278686523438
+        ],
+        "id": 261,
+        "name": "Body261",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 264,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 264,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1012,
+        "name": "Combine241",
+        "target_body_id": 264,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1011,
+        "name": "MoveCopy305",
+        "body_ids": [
+          261
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          264
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 5,
+      "leg": "B",
+      "witness_body_id": 262,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          -60.67542648054299,
+          137.1,
+          215.51279441628822
+        ],
+        [
+          -51.82457351945711,
+          139.5,
+          225.34292143521043
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          -51.8245735168457,
+          139.5,
+          225.34292602539062
+        ],
+        "bbox_min": [
+          -60.6754264831543,
+          137.10000610351562,
+          215.51278686523438
+        ],
+        "id": 262,
+        "name": "Body262",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 265,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 265,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1014,
+        "name": "Combine242",
+        "target_body_id": 265,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1013,
+        "name": "MoveCopy306",
+        "body_ids": [
+          262
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          265
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 5,
+      "leg": "C",
+      "witness_body_id": 263,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          -60.67542648054299,
+          137.1,
+          219.84292143521043
+        ],
+        [
+          -54.32457351945711,
+          143.5,
+          225.34292143521043
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          -54.3245735168457,
+          143.5,
+          225.34292602539062
+        ],
+        "bbox_min": [
+          -60.6754264831543,
+          137.10000610351562,
+          219.84292602539062
+        ],
+        "id": 263,
+        "name": "Body263",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 266,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 266,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1016,
+        "name": "Combine243",
+        "target_body_id": 266,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1015,
+        "name": "MoveCopy307",
+        "body_ids": [
+          263
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          266
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 6,
+      "leg": "A",
+      "witness_body_id": 267,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          51.824573519457076,
+          100,
+          215.51279441628824
+        ],
+        [
+          58.17542648054295,
+          139.5,
+          221.01279441628824
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          58.1754264831543,
+          139.5,
+          221.01278686523438
+        ],
+        "bbox_min": [
+          51.8245735168457,
+          100.0,
+          215.51278686523438
+        ],
+        "id": 267,
+        "name": "Body267",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 270,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 270,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1019,
+        "name": "Combine244",
+        "target_body_id": 270,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1018,
+        "name": "MoveCopy309",
+        "body_ids": [
+          267
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          270
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 6,
+      "leg": "B",
+      "witness_body_id": 268,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          51.824573519457076,
+          137.1,
+          215.51279441628824
+        ],
+        [
+          60.67542648054295,
+          139.5,
+          225.34292143521043
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          60.6754264831543,
+          139.5,
+          225.34292602539062
+        ],
+        "bbox_min": [
+          51.8245735168457,
+          137.10000610351562,
+          215.51278686523438
+        ],
+        "id": 268,
+        "name": "Body268",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 271,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 271,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1021,
+        "name": "Combine245",
+        "target_body_id": 271,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1020,
+        "name": "MoveCopy310",
+        "body_ids": [
+          268
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          271
+        ]
+      }
+    },
+    {
+      "role": "flange-entry",
+      "cell": 6,
+      "leg": "C",
+      "witness_body_id": 269,
+      "target_body_id": 1,
+      "expected_bbox_mm": [
+        [
+          54.324573519457076,
+          137.1,
+          219.84292143521043
+        ],
+        [
+          60.67542648054295,
+          143.5,
+          225.34292143521043
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          60.6754264831543,
+          143.5,
+          225.34292602539062
+        ],
+        "bbox_min": [
+          54.3245735168457,
+          137.10000610351562,
+          219.84292602539062
+        ],
+        "id": 269,
+        "name": "Body269",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 272,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 272,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1023,
+        "name": "Combine246",
+        "target_body_id": 272,
+        "tool_body_ids": [
+          1
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1022,
+        "name": "MoveCopy311",
+        "body_ids": [
+          269
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          272
+        ]
+      }
+    },
+    {
+      "role": "fixed-cap-seated-nut",
+      "cell": 1,
+      "leg": "loaded",
+      "witness_body_id": 273,
+      "target_body_id": 71,
+      "expected_bbox_mm": [
+        [
+          1.4495735194570591,
+          145.3,
+          112.23926501499395
+        ],
+        [
+          7.800426480542942,
+          147.7,
+          117.73926501499395
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          7.800426483154297,
+          147.6999969482422,
+          117.73926544189453
+        ],
+        "bbox_min": [
+          1.4495735168457031,
+          145.3000030517578,
+          112.23926544189453
+        ],
+        "id": 273,
+        "name": "Body273",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 276,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 276,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1039,
+        "name": "Combine249",
+        "target_body_id": 276,
+        "tool_body_ids": [
+          71
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1038,
+        "name": "MoveCopy318",
+        "body_ids": [
+          273
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          276
+        ]
+      }
+    },
+    {
+      "role": "fixed-cap-seated-nut",
+      "cell": 2,
+      "leg": "loaded",
+      "witness_body_id": 277,
+      "target_body_id": 71,
+      "expected_bbox_mm": [
+        [
+          -12.425426480542942,
+          145.3,
+          120.25
+        ],
+        [
+          -6.074573519457058,
+          147.7,
+          125.75
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          -6.074573516845703,
+          147.6999969482422,
+          125.75
+        ],
+        "bbox_min": [
+          -12.425426483154297,
+          145.3000030517578,
+          120.25
+        ],
+        "id": 277,
+        "name": "Body277",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 278,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 278,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1042,
+        "name": "Combine250",
+        "target_body_id": 278,
+        "tool_body_ids": [
+          71
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1041,
+        "name": "MoveCopy320",
+        "body_ids": [
+          277
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          278
+        ]
+      }
+    },
+    {
+      "role": "fixed-cap-seated-nut",
+      "cell": 3,
+      "leg": "loaded",
+      "witness_body_id": 279,
+      "target_body_id": 71,
+      "expected_bbox_mm": [
+        [
+          1.449573519457052,
+          145.3,
+          128.26073498500605
+        ],
+        [
+          7.800426480542935,
+          147.7,
+          133.76073498500605
+        ]
+      ],
+      "actual_native_metrics": {
+        "bbox_max": [
+          7.800426483154297,
+          147.6999969482422,
+          133.7607421875
+        ],
+        "bbox_min": [
+          1.4495735168457031,
+          145.3000030517578,
+          128.2607421875
+        ],
+        "id": 279,
+        "name": "Body279",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "scratch_identity_copy_body_id": 280,
+      "operation": "intersect",
+      "keep_tools": true,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "body_id": 280,
+        "faces": [],
+        "edges": []
+      },
+      "native_errors": [],
+      "literal_empty_Common": true,
+      "actual_native_Common_feature": {
+        "type": "combine",
+        "feature_id": 1045,
+        "name": "Combine251",
+        "target_body_id": 280,
+        "tool_body_ids": [
+          71
+        ],
+        "operation": "intersect",
+        "keep_tools": true
+      },
+      "actual_native_identity_copy_feature": {
+        "type": "move_copy",
+        "feature_id": 1044,
+        "name": "MoveCopy322",
+        "body_ids": [
+          279
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": true,
+        "result_body_ids": [
+          280
+        ]
+      }
+    }
+  ],
+  "owned_native_process_id": 36632,
+  "native_executable_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+  "source_geometry_prefix_preserved": true,
+  "source_history_prefix_preserved": true,
+  "native_replay_ledger": {
+    "encoding": "zlib-base64",
+    "uncompressed_bytes": 50274,
+    "uncompressed_sha256": "8da4e793feb949612e4e2d21cd327c2f58c50725056f6177095730b2ba1c9140",
+    "compressed_bytes": 3403,
+    "data_base64": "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",
+    "decompression_byte_identity_verified": true,
+    "purpose": "Exact native temporary geometry/history suffix; reconstruct with frozen source. No full scratch project saved."
+  },
+  "temporary_geometry_table_counts": {
+    "sketches": 12,
+    "extrudes": 12,
+    "body_features": 81
+  },
+  "temporary_history_feature_count": 105,
+  "source_bodies_not_mutated": true,
+  "source_components_unchanged": true,
+  "source_named_views_unchanged": true,
+  "native_error_count": 0,
+  "source_bytes_unchanged": true,
+  "shared_helpers_unchanged": true,
+  "all_21_literal_empty_Common": true
+}

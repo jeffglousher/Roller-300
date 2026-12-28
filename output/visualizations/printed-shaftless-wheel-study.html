@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Printed wheel cost and shaftless concept</title>
+<style>
+html,body{margin:0;background:transparent;color:var(--foreground);font-family:var(--font-sans,system-ui,sans-serif)}*{box-sizing:border-box}main{padding:0;width:100%}h2,h3,strong{font-weight:500}h2,h3{font-size:1rem;margin:0 0 12px}p{line-height:1.5;margin:8px 0}.muted{color:var(--muted-foreground);font-size:.875rem}.cost-row{display:grid;grid-template-columns:minmax(0,1fr) 85px 120px;gap:10px;padding:10px 0;border-bottom:1px solid var(--border);align-items:center}.cost-row .money,.mass{text-align:right;font-variant-numeric:tabular-nums}.sum{font-weight:500}.bar{display:flex;height:15px;width:100%;margin-top:12px}.petg{background:var(--chart-1)}.tpu{background:var(--chart-2)}.legend{display:flex;flex-wrap:wrap;gap:10px 20px;margin:10px 0}.key{display:inline-block;width:11px;height:11px;margin-right:6px;border-radius:50%}.bearing{background:var(--muted-foreground)}.fixed{background:var(--chart-3)}.section{margin-top:24px;padding-top:18px;border-top:1px solid var(--border)}.concept{display:grid;grid-template-columns:minmax(250px,1fr) minmax(230px,1fr);gap:20px;align-items:center}.diagram{display:block;width:100%;height:270px}.notes{display:grid;gap:12px}.notes p{margin:0}.sources{margin-top:18px}a{color:inherit;text-underline-offset:3px}@media(max-width:580px){.concept{grid-template-columns:1fr;gap:8px}.cost-row{grid-template-columns:minmax(0,1fr) 60px 104px;gap:5px}.diagram{height:250px}}
+</style></head><body><main id="printed-wheel-study">
+<h2>Current wheel geometry: $18.49–$19.50 in filament per wheel</h2>
+<p class="muted">246 mm outside diameter × 40 mm wide. Repriced existing PETG slice plus a calculated solid 8 mm radial TPU band.</p>
+<div class="cost-row muted"><span>Component</span><span class="mass">Material</span><span class="money">Cost / wheel</span></div>
+<div class="cost-row"><span>PETG core print<br><span class="muted">Existing slice, including supports</span></span><span class="mass">337 g</span><span class="money">$6.73–$7.74</span></div>
+<div class="cost-row"><span>TPU for AMS tread<br><span class="muted">Solid band: Ø230 → Ø246 mm</span></span><span class="mass">301 g</span><span class="money">$11.75</span></div>
+<div class="cost-row sum"><span>Two wheels</span><span></span><span class="money">$36.97–$38.99</span></div>
+<div class="bar" role="img" aria-label="At refill prices, PETG contributes 6.73 dollars and TPU 11.75 dollars per wheel."><span class="petg" style="width:36.412%"></span><span class="tpu" style="width:63.588%"></span></div>
+<div class="legend muted"><span><i class="key petg"></i>PETG</span><span><i class="key tpu"></i>TPU for AMS</span></div>
+<p class="muted">Filament only. Excludes bearings, fasteners, shipping, tax, electricity, printer wear, failures and additional TPU supports/purge. Tread is calculated volume, not a new slice. The existing core alone is about 8 h 38 min.</p>
+<p class="muted">Lighter redesign budget: 200 g PETG + 150 g TPU would be about $9.85–$10.45 per wheel. These are planning masses, not demonstrated geometry or strength.</p>
+
+<section class="section" aria-label="Shaftless wheel architecture">
+<h3>Yes: remove the long output shaft by supporting the wheel on a hollow hub</h3>
+<div class="concept">
+<svg id="wheel-section" class="diagram" role="img" aria-label="Conceptual end view of a hollow fixed printed carrier, purchased bearing ring, rotating PETG spokes and pulley, and replaceable outer TPU tread."></svg>
+<div class="notes">
+<p><i class="key fixed"></i><strong>Fixed PETG carrier</strong><br><span class="muted">Bolts to the chassis; hollow centre replaces the long steel shaft.</span></p>
+<p><i class="key bearing"></i><strong>Purchased steel bearings</strong><br><span class="muted">Study two spaced sealed bearings per wheel to support side loads and tipping moments.</span></p>
+<p><i class="key petg"></i><strong>Rotating PETG hub + pulley</strong><br><span class="muted">Belt turns the wheel directly. Pulley size, belt plane and chassis mount need redesign.</span></p>
+<p><i class="key tpu"></i><strong>Replaceable TPU tyre</strong><br><span class="muted">Mechanical keys and a removable retaining flange; no assumed PETG/TPU bond.</span></p>
+</div></div>
+<p class="muted">Topology sketch only; no dimensions or bearing size selected. Both bearing positions overlap in this end view. The centre is a hollow hub, not an opening large enough for the whole chassis.</p>
+<p><strong>Packaging catch:</strong> the current 48T pulley has a Ø45.84 mm pitch circle, so it cannot simply surround a Ø50 mm fixed bearing journal. A larger pulley or a different axial arrangement is needed.</p>
+</section>
+<section class="section">
+<p><strong>Material choice:</strong> TPU for AMS is Shore 68D, a relatively hard TPU. Tread shape must supply compliance; floor grip, noise and wear remain physical tests.</p>
+<p class="muted">Print the core and tyre separately on the X2D’s main 0.4 mm nozzle. This keeps the wearing part replaceable and avoids relying on the auxiliary nozzle for TPU.</p>
+<div class="sources muted">Price basis: <a href="https://us.store.bambulab.com/pages/bambu-filament" target="_blank" rel="noreferrer">Bambu PETG HF</a> $19.99/kg refill or $22.99/kg with spool; <a href="https://bambulab-us.myshopify.com/products/tpu-for-ams" target="_blank" rel="noreferrer">TPU for AMS</a> $38.99/kg. <a href="https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_TPU_for_AMS_Technical_Data_Sheet.pdf?v=1730944629" target="_blank" rel="noreferrer">TPU density / hardness</a>: 1.26 g/cm³ / 68D. <a href="https://wiki.bambulab.com/en/x2d/manual/tpu-printing-guide" target="_blank" rel="noreferrer">X2D TPU guide</a>. Checked 17 October 2026; discounts excluded.</div>
+</section>
+</main><script>
+(()=>{
+const svg=document.getElementById('wheel-section');
+const p=336.7090148925781,t=Math.PI/4*(246*246-230*230)*40/1000*1.26;
+const total=p*.01999+t*.03899;
+console.assert(Math.abs(t-301.47225758672226)<1e-8,'TPU annulus mass');
+console.assert(Math.abs(total-18.485216531008938)<1e-8,'current material total');
+console.assert(Math.abs(p*.02299+t*.03899-19.495343575686675)<1e-8,'spooled PETG total');
+function draw(){
+ const w=svg.getBoundingClientRect().width,h=svg.getBoundingClientRect().height,s=Math.min((w-35)/246,(h-34)/246),x=w/2,y=h/2;
+ svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+ const path=[];
+ for(let k=0;k<6;k++){let a=k*Math.PI/3;path.push(`<path d="M${x+43*s*Math.cos(a)} ${y+43*s*Math.sin(a)} L${x+111*s*Math.cos(a)} ${y+111*s*Math.sin(a)}" stroke="var(--chart-1)" stroke-width="${13*s}"/>`)}
+ svg.innerHTML=`<title>Hollow supported wheel concept</title><desc>Illustrative end view: fixed printed hub at the centre, purchased steel bearings around it, rotating PETG spokes and pulley, and a replaceable TPU tyre. No long output shaft. Exact dimensions remain to be designed.</desc>
+ <circle cx="${x}" cy="${y}" r="${115*s}" fill="none" stroke="var(--chart-2)" stroke-width="${16*s}"/>
+ <circle cx="${x}" cy="${y}" r="${107*s}" fill="none" stroke="var(--chart-1)" stroke-width="${9*s}"/>
+ ${path.join('')}
+ <circle cx="${x}" cy="${y}" r="${63*s}" fill="none" stroke="var(--chart-1)" stroke-width="${5*s}" stroke-dasharray="${4*s} ${3*s}"/>
+ <circle cx="${x}" cy="${y}" r="${42*s}" fill="none" stroke="var(--chart-1)" stroke-width="${8*s}"/>
+ <circle cx="${x}" cy="${y}" r="${34*s}" fill="none" stroke="var(--muted-foreground)" stroke-width="${8*s}"/>
+ <circle cx="${x}" cy="${y}" r="${25*s}" fill="none" stroke="var(--chart-3)" stroke-width="${10*s}"/>
+ <text x="${x}" y="${y+4}" text-anchor="middle" fill="var(--foreground)" font-size="12" font-family="inherit">open</text>`;
+}
+new ResizeObserver(draw).observe(svg);draw();
+console.log(JSON.stringify({petg_g:p,tpu_g:t,filament_usd_per_wheel:total,bearings_included:false,geometry_qualified:false}));
+})();
+</script></body></html>

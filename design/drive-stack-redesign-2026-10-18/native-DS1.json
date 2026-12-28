@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "revision": "DS1",
+  "run_complete": false,
+  "created_at_utc": "2026-10-18T23:25:46.551372+00:00",
+  "owner": "Roller-300 /root",
+  "status": "INTERRUPTED BEFORE NATIVE SAVE; code-review counterexamples retained",
+  "output_budget_bytes": 67108864,
+  "owned_native_helper_budget_bytes": 268435456,
+  "release_condition": "Retain native study, sources and evidence while referenced; release exclusive runtime only after closed/no consumers.",
+  "inputs": {
+    "NM1": {
+      "path": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final2.limo",
+      "sha256": "9d8365d85b70d7030a7da85fae603c1d7e9c99178b50b5ee0602002419e78c10",
+      "bytes": 2113984
+    },
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+      "bytes": 5887308
+    },
+    "authoring_tool": {
+      "path": "tools/design_drive_stack.py",
+      "sha256": "378863f364c306ed1f12b1be2dc615ecad949871b434b4c65834a8dbfcc8da62",
+      "bytes": 15206
+    },
+    "README.md": {
+      "path": "README.md",
+      "sha256": "3cf84829640b5669ca91f69b21f2f7c45632e173ba919ce186841df08e8d388d",
+      "bytes": 6902
+    },
+    "PLAN.md": {
+      "path": "PLAN.md",
+      "sha256": "e208ffc9d0b6997fdc3f66a1c0340ed649d1170df70b9d4bdf0e2cfed2b5fd91",
+      "bytes": 43081
+    },
+    "parameters.json": {
+      "path": "parameters.json",
+      "sha256": "010f77a5e4d98e68fdca154e20a9feb1054ddb6e75fdeff2786a7eca85d15c80",
+      "bytes": 63403
+    },
+    "test-record.json": {
+      "path": "test-record.json",
+      "sha256": "700a64df6b357f5c128c5d7934abfc44b457469b2161f1d2471d2f8c269057f3",
+      "bytes": 59822
+    }
+  },
+  "native_runtime": {
+    "path": "C:\\Users\\jeffg\\AppData\\Local\\limo-cad\\bevy\\Limo-CAD.exe",
+    "sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+    "manifest_sha256": "ea89b27952a6b4ae46aab2752acc2c125d1e708fac7a6eaa81761d685c5be153",
+    "all_payloads_verified": true
+  },
+  "architecture": "Two fixed outer-ring wheel bearings in an outboard housing support a short printed rotating30mm hub. Purchased REX input shafts/608 bearings/servo horn remain unchanged.",
+  "bearing": {
+    "designation": "6906-2RS",
+    "ID_OD_width_mm": [
+      30,
+      47,
+      9
+    ],
+    "Y_intervals_mm": [
+      [
+        94,
+        103
+      ],
+      [
+        119,
+        128
+      ]
+    ],
+    "centers_Y_mm": [
+      98.5,
+      123.5
+    ],
+    "span_mm": 25,
+    "nominal_rotating_journal_D_mm": 30,
+    "journal_fit": "NOMINAL ONLY; rotating-inner-ring fit requires received-bearing coupons, not inherited0.2mm clearance",
+    "outer_locating_seat_Y_mm": [
+      93.9,
+      103.1
+    ],
+    "outer_floating_seat_Y_mm": [
+      118.6,
+      128.4
+    ],
+    "outer_seats_D_mm": 47.2,
+    "axial_float_is_nominal_not_measured": true
+  },
+  "belt": {
+    "teeth": [
+      24,
+      48
+    ],
+    "pitch_mm": 3,
+    "width_mm": 9,
+    "pitch_length_mm": 210,
+    "center_distance_mm": 49.6723,
+    "band_Y_mm": [
+      68,
+      77
+    ],
+    "status": "RETAINED CANDIDATE; capacity and flexible installation unqualified"
+  },
+  "parts": {
+    "wheel-pulley": 235
+  },
+  "exports": {},
+  "native_pair_checks": [],
+  "native_Common_checks": [],
+  "physical_fit_qualified": false,
+  "strength_qualified": false,
+  "print_release": false,
+  "error": "Native CAD helper write pipe closed: [Errno 22] Invalid argument",
+  "interrupted_owned_helper_pid": 21676,
+  "helper_closed": true,
+  "author_archive": "design/drive-stack-redesign-2026-10-18/authoring/DS1-interrupted-author.py",
+  "counterexamples": [
+    "43mm pulley fill exceeds estimated42.4965mm tooth-root",
+    "frame housing aperture must precede support subtraction",
+    "0.4mm round-journal/hex-socket overlap",
+    "0.2mm flange/wheel overlap",
+    "male-hex tip requires axial clearance"
+  ]
+}

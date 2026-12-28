@@ -1,0 +1,676 @@
+{
+  "schema_version": 1,
+  "record_kind": "Final2 mechanical analysis overlay; earlier rejected audit preserved",
+  "run_complete": true,
+  "status": "MECHANICAL REVIEW COMPLETE; physical fit and strength HOLD",
+  "created_at_utc": "2026-10-18T15:47:08.019434+00:00",
+  "owner": "Roller-300 /root/wheel_belt_review",
+  "output_budget_bytes": 524288,
+  "inputs": {
+    "frozen_original_audit": {
+      "path": "design/wheel-mount-review-2026-10-18/mechanical-audit.json",
+      "sha256": "052edd035b7c7aa9b8b60b749768a012ec836831c8aebd9688cd8120f812f765",
+      "bytes": 53930
+    },
+    "frozen_pre_relief_chassis_findings": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-chassis.json",
+      "sha256": "5bf3773fa987316a06bb95155e5a0dd274d6b5146a5444bf1279a0f4524324f0",
+      "bytes": 212902
+    },
+    "final2_native_source": {
+      "path": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final2.limo",
+      "sha256": "9d8365d85b70d7030a7da85fae603c1d7e9c99178b50b5ee0602002419e78c10",
+      "bytes": 2113984
+    },
+    "final2_native_proof": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-final2.json",
+      "sha256": "78624c9a982cb56717393aefa6fb075d591c85e665bc909d155181053f17d25c",
+      "bytes": 137101
+    },
+    "final2_export_handoff": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-final2-export-handoff.json",
+      "sha256": "f44208932686aac9572720e429e0a5d21cd979667f7d2300184c437b546038d7",
+      "bytes": 2855
+    },
+    "hardware_Common_proof": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-hardware-common.json",
+      "sha256": "943f00064d0f8d9c2a68f0009ffdc54e43ef1baf1d706e891b02eedc9afa1f80",
+      "bytes": 93479
+    },
+    "lineage_validator": {
+      "path": "tools/finalize_wheel_assembly_review.py",
+      "sha256": "712bc211df9dd419a34cca12358474b8512b74cb8788ddbd75007d01bb2f48d2",
+      "bytes": 19481
+    }
+  },
+  "historical_preservation": {
+    "original_audit_unchanged": true,
+    "original_rejected_export_findings_remain_valid_for_their_source": true,
+    "original_NOTRUN_checkpoint_not_rewritten": true,
+    "selected_current_candidate": "NM1-final2 stator137 with frame96; canonical S31 and original R2 remain unchanged",
+    "no_blanket_historical_claim_superseded": true
+  },
+  "qualified_scope": {
+    "geometric_section_analysis_complete": true,
+    "final_support_native_mesh_closed": true,
+    "full_chassis_clearance_qualified_by_this_record": false,
+    "strength_qualified": false,
+    "physical_fit_qualified": false,
+    "FEA_performed": false,
+    "physical_release": "HOLD",
+    "chassis_and_containment_closure": "Separate fresh native boundary/Common proof; no clearance result is used to infer capacity."
+  },
+  "native_lineage": {
+    "all_11_geometry_table_prefixes_identical": true,
+    "all_940_history_entries_identical": true,
+    "all_source_component_definitions_and_occurrences_identical": true,
+    "all_17_source_named_views_preserved": true,
+    "appended_features_active_and_ok": true,
+    "exclusively_four_new_tool_cuts_on_stator137": [
+      {
+        "origin_mm": [
+          23.2,
+          29.9,
+          83.8
+        ],
+        "size_mm": [
+          3.9,
+          68.2,
+          64.2
+        ],
+        "new_tool_body_id": 231,
+        "target_body_id": 137,
+        "native_cut_feature_id": 944
+      },
+      {
+        "origin_mm": [
+          -27.1,
+          29.9,
+          83.8
+        ],
+        "size_mm": [
+          3.9,
+          68.2,
+          64.2
+        ],
+        "new_tool_body_id": 232,
+        "target_body_id": 137,
+        "native_cut_feature_id": 948
+      },
+      {
+        "origin_mm": [
+          19.7,
+          29.9,
+          98.8
+        ],
+        "size_mm": [
+          7.4,
+          14.3,
+          10.4
+        ],
+        "new_tool_body_id": 233,
+        "target_body_id": 137,
+        "native_cut_feature_id": 952
+      },
+      {
+        "origin_mm": [
+          -27.1,
+          29.9,
+          98.8
+        ],
+        "size_mm": [
+          7.4,
+          14.3,
+          10.4
+        ],
+        "new_tool_body_id": 234,
+        "target_body_id": 137,
+        "native_cut_feature_id": 956
+      }
+    ],
+    "rotor1_and_fixed_cap71_geometry_and_poses_unchanged": true
+  },
+  "final_mount_geometry": {
+    "bearing_centers_Y_mm": [
+      72.5,
+      140.5
+    ],
+    "bearing_center_span_mm": 68,
+    "journal_OD_ID_mm": [
+      24.8,
+      12
+    ],
+    "journal_axial_M3_passage_diameter_mm": 3.4,
+    "journal_passage_radius_mm": 9.25,
+    "root_and_upper_legs_Y_mm": [
+      30,
+      61
+    ],
+    "upper_leg_X_intervals_before_local_relief_mm": [
+      [
+        -21,
+        -12
+      ],
+      [
+        12,
+        21
+      ]
+    ],
+    "local_relief_Y_mm": [
+      30,
+      44.2
+    ],
+    "local_relief_Z_mm": [
+      98.8,
+      109.2
+    ],
+    "local_upper_leg_remaining_X_width_mm": 7.7,
+    "lower_web_remaining_width_above_Z83_8_mm": 5.2,
+    "lower_web_width_before_local_relief_mm": 8,
+    "floorbar_X_inner_edges_mm": [
+      -11.8,
+      11.8
+    ],
+    "floorbar_outer_edges_mm": [
+      -26,
+      26
+    ],
+    "four_M4_axes_XY_mm": [
+      [
+        -19,
+        57.5
+      ],
+      [
+        19,
+        57.5
+      ],
+      [
+        -19,
+        92.5
+      ],
+      [
+        19,
+        92.5
+      ]
+    ],
+    "axial_bolt_row_separation_mm": 35,
+    "foot_bar_Y_mm": [
+      30,
+      98
+    ],
+    "journal_datums_preserved": "All four native cuts lie outside absoluteX19.7; the unchanged journal/inner-stop radial envelope is within absoluteX13.75. Geometry/history prefix and source component poses are checked exactly."
+  },
+  "actual_Z100_section_screen": {
+    "source_body_id": 137,
+    "arguments": {
+      "body_id": 137,
+      "plane": "xy",
+      "offset_mm": 100,
+      "include_cutaway": false,
+      "deflection_mm": 0.01
+    },
+    "native_section_segments": [
+      {
+        "points": [
+          [
+            -19.700000000000003,
+            30.0
+          ],
+          [
+            -19.700000000000003,
+            44.2
+          ]
+        ]
+      },
+      {
+        "points": [
+          [
+            -19.700000000000003,
+            44.2
+          ],
+          [
+            -21.0,
+            44.2
+          ]
+        ]
+      },
+      {
+        "points": [
+          [
+            -21.0,
+            44.2
+          ],
+          [
+            -21.0,
+            61.0
+          ]
+        ]
+      },
+      {
+        "points": [
+          [
+            -12.0,
+            61.0
+          ],
+          [
+            -21.000000000000007,
+            61.0
+          ]
+        ]
+      },
+      {
+        "points": [
+          [
+            -12.0,
+            30.0
+          ],
+          [
+            -12.0,
+            61.0
+          ]
+        ]
+      },
+      {
+        "points": [
+          [
+            -19.700000000000003,
+            30.0
+          ],
+          [
+            -11.999999999999998,
+            30.0
+          ]
+        ]
+      },
+      {
+        "points": [
+          [
+            12.0,
+            61.0
+          ],
+          [
+            12.0,
+            30.0
+          ]
+        ]
+      },
+      {
+        "points": [
+          [
+            21.000000000000313,
+            61.0
+          ],
+          [
+            12.0,
+            61.0
+          ]
+        ]
+      },
+      {
+        "points": [
+          [
+            21.0,
+            44.2
+          ],
+          [
+            21.0,
+            61.0
+          ]
+        ]
+      },
+      {
+        "points": [
+          [
+            21.0,
+            44.2
+          ],
+          [
+            19.7,
+            44.2
+          ]
+        ]
+      },
+      {
+        "points": [
+          [
+            19.7,
+            44.2
+          ],
+          [
+            19.7,
+            30.0
+          ]
+        ]
+      },
+      {
+        "points": [
+          [
+            12.0,
+            30.0
+          ],
+          [
+            19.699999999999996,
+            30.0
+          ]
+        ]
+      }
+    ],
+    "expected_two_relief_polygons_XY_mm": [
+      [
+        [
+          -19.7,
+          30
+        ],
+        [
+          -12,
+          30
+        ],
+        [
+          -12,
+          61
+        ],
+        [
+          -21,
+          61
+        ],
+        [
+          -21,
+          44.2
+        ],
+        [
+          -19.7,
+          44.2
+        ]
+      ],
+      [
+        [
+          12,
+          30
+        ],
+        [
+          19.7,
+          30
+        ],
+        [
+          19.7,
+          44.2
+        ],
+        [
+          21,
+          44.2
+        ],
+        [
+          21,
+          61
+        ],
+        [
+          12,
+          61
+        ]
+      ]
+    ],
+    "all_12_native_segments_match_expected_undirected_edges": true,
+    "coordinate_comparison_tolerance_mm": 1e-06,
+    "area_total_mm2": 521.08,
+    "centroid_Y_mm": 46.095163890381514,
+    "Ixx_total_mm4": 41276.468746337094,
+    "minimum_Sxx_total_mm3": 2564.5261537848614,
+    "old_two_6x9_legs_Sxx_total_mm3": 162,
+    "old_two_9x31_unrelieved_legs_Sxx_total_mm3": 2883,
+    "gross_section_modulus_ratio_vs_original_legs": 15.830408356696676,
+    "gross_section_modulus_ratio_vs_unrelieved_NM1": 0.8895338722805625,
+    "gross_section_modulus_loss_from_clearance_relief_percent": 11.046612771943753,
+    "meaning": "A geometric section/demand comparison at one plane. The15.83 ratio is not a strength multiplier. Other sections, stress concentrations, infill, layers, welds, creep and loading paths are not resolved by it.",
+    "load_formula_ASCII": "Mx = Fz*(Ycontact-Ycentroid) - Fy*(Zcontact-100); adverse signs maximize magnitude. Bending demand = abs(Mx)/Sxx. Direct normal demand = Fz/A.",
+    "load_cases": [
+      {
+        "radial_Fz_N": 200,
+        "contact_Y_mm": 129,
+        "side_contact_case": "radial_only",
+        "side_Fy_magnitude_N": 0,
+        "side_contact_Z_mm": null,
+        "Z100_adverse_Mx_Nmm": 16580.967221923696,
+        "gross_bending_demand_MPa": 6.465509114599062,
+        "direct_radial_normal_demand_MPa": 0.3838182236892607,
+        "notch_layer_creep_and_belt_excluded": true
+      },
+      {
+        "radial_Fz_N": 200,
+        "contact_Y_mm": 129,
+        "side_contact_case": "ground_side",
+        "side_Fy_magnitude_N": 150,
+        "side_contact_Z_mm": 0,
+        "Z100_adverse_Mx_Nmm": 31580.967221923696,
+        "gross_bending_demand_MPa": 12.314542854365067,
+        "direct_radial_normal_demand_MPa": 0.3838182236892607,
+        "notch_layer_creep_and_belt_excluded": true
+      },
+      {
+        "radial_Fz_N": 200,
+        "contact_Y_mm": 129,
+        "side_contact_case": "upper_rim_side",
+        "side_Fy_magnitude_N": 150,
+        "side_contact_Z_mm": 246,
+        "Z100_adverse_Mx_Nmm": 38480.967221923696,
+        "gross_bending_demand_MPa": 15.00509837465743,
+        "direct_radial_normal_demand_MPa": 0.3838182236892607,
+        "notch_layer_creep_and_belt_excluded": true
+      },
+      {
+        "radial_Fz_N": 200,
+        "contact_Y_mm": 146.65,
+        "side_contact_case": "radial_only",
+        "side_Fy_magnitude_N": 0,
+        "side_contact_Z_mm": null,
+        "Z100_adverse_Mx_Nmm": 20110.9672219237,
+        "gross_bending_demand_MPa": 7.84198172135733,
+        "direct_radial_normal_demand_MPa": 0.3838182236892607,
+        "notch_layer_creep_and_belt_excluded": true
+      },
+      {
+        "radial_Fz_N": 200,
+        "contact_Y_mm": 146.65,
+        "side_contact_case": "ground_side",
+        "side_Fy_magnitude_N": 150,
+        "side_contact_Z_mm": 0,
+        "Z100_adverse_Mx_Nmm": 35110.967221923696,
+        "gross_bending_demand_MPa": 13.691015461123335,
+        "direct_radial_normal_demand_MPa": 0.3838182236892607,
+        "notch_layer_creep_and_belt_excluded": true
+      },
+      {
+        "radial_Fz_N": 200,
+        "contact_Y_mm": 146.65,
+        "side_contact_case": "upper_rim_side",
+        "side_Fy_magnitude_N": 150,
+        "side_contact_Z_mm": 246,
+        "Z100_adverse_Mx_Nmm": 42010.967221923696,
+        "gross_bending_demand_MPa": 16.3815709814157,
+        "direct_radial_normal_demand_MPa": 0.3838182236892607,
+        "notch_layer_creep_and_belt_excluded": true
+      },
+      {
+        "radial_Fz_N": 500,
+        "contact_Y_mm": 129,
+        "side_contact_case": "radial_only",
+        "side_Fy_magnitude_N": 0,
+        "side_contact_Z_mm": null,
+        "Z100_adverse_Mx_Nmm": 41452.41805480924,
+        "gross_bending_demand_MPa": 16.163772786497653,
+        "direct_radial_normal_demand_MPa": 0.9595455592231519,
+        "notch_layer_creep_and_belt_excluded": true
+      },
+      {
+        "radial_Fz_N": 500,
+        "contact_Y_mm": 129,
+        "side_contact_case": "ground_side",
+        "side_Fy_magnitude_N": 150,
+        "side_contact_Z_mm": 0,
+        "Z100_adverse_Mx_Nmm": 56452.41805480924,
+        "gross_bending_demand_MPa": 22.01280652626366,
+        "direct_radial_normal_demand_MPa": 0.9595455592231519,
+        "notch_layer_creep_and_belt_excluded": true
+      },
+      {
+        "radial_Fz_N": 500,
+        "contact_Y_mm": 129,
+        "side_contact_case": "upper_rim_side",
+        "side_Fy_magnitude_N": 150,
+        "side_contact_Z_mm": 246,
+        "Z100_adverse_Mx_Nmm": 63352.41805480924,
+        "gross_bending_demand_MPa": 24.703362046556023,
+        "direct_radial_normal_demand_MPa": 0.9595455592231519,
+        "notch_layer_creep_and_belt_excluded": true
+      },
+      {
+        "radial_Fz_N": 500,
+        "contact_Y_mm": 146.65,
+        "side_contact_case": "radial_only",
+        "side_Fy_magnitude_N": 0,
+        "side_contact_Z_mm": null,
+        "Z100_adverse_Mx_Nmm": 50277.41805480925,
+        "gross_bending_demand_MPa": 19.604954303393324,
+        "direct_radial_normal_demand_MPa": 0.9595455592231519,
+        "notch_layer_creep_and_belt_excluded": true
+      },
+      {
+        "radial_Fz_N": 500,
+        "contact_Y_mm": 146.65,
+        "side_contact_case": "ground_side",
+        "side_Fy_magnitude_N": 150,
+        "side_contact_Z_mm": 0,
+        "Z100_adverse_Mx_Nmm": 65277.41805480925,
+        "gross_bending_demand_MPa": 25.45398804315933,
+        "direct_radial_normal_demand_MPa": 0.9595455592231519,
+        "notch_layer_creep_and_belt_excluded": true
+      },
+      {
+        "radial_Fz_N": 500,
+        "contact_Y_mm": 146.65,
+        "side_contact_case": "upper_rim_side",
+        "side_Fy_magnitude_N": 150,
+        "side_contact_Z_mm": 246,
+        "Z100_adverse_Mx_Nmm": 72177.41805480924,
+        "gross_bending_demand_MPa": 28.14454356345169,
+        "direct_radial_normal_demand_MPa": 0.9595455592231519,
+        "notch_layer_creep_and_belt_excluded": true
+      }
+    ]
+  },
+  "stationary_journal_remaining_gate": {
+    "load_path": "The two bearings stabilize the rotor, but both still transfer bending into the same stationary printed journal. Deleting the rotating8mm shaft did not eliminate the required support stiffness.",
+    "net_area_mm2": 342.716342580063,
+    "net_Ixx_Izz_mm4": 16365.6773276974,
+    "net_Sxx_mm3": 1319.8126877175,
+    "minimum_nominal_outer_and_inner_ligament_mm": [
+      1.45,
+      1.55
+    ],
+    "loads_used_for_adverse_screen": {
+      "radial_force_N": 500,
+      "radial_contact_Y_mm": 146.65,
+      "side_force_N": 150,
+      "side_contact_radius_mm": 123,
+      "side_couple_Nmm": 18450
+    },
+    "gross_bending_demand_first_plain_journal_Y69_MPa": 43.3963101059,
+    "conservative_plain_section_at_root_Y61_MPa": 46.4270432513,
+    "actual_D27_5_inner_stop_root_screen_MPa": 32.56669,
+    "direct_axial_150N_over_net_area_MPa": 0.4376797408339465,
+    "adverse_bearing_reactions_N": [
+      -316.544117647059,
+      816.544117647059
+    ],
+    "journal_screen_scope": "Inherited transparent annular-minus-three-bores section calculation; no credit for M3 tie preload or composite reinforcement. No material allowable, stress concentration, nonlinear response, fatigue, impact or creep capacity established.",
+    "remaining_conclusion": "A major unresolved bending/fit/creep gate. It must not be called strength-qualified because the legs or bearing span increased.",
+    "center_bore_12_to_8_net_I_increase_percent": 4.991,
+    "unselected_fallback": "An engineered metal stationary sleeve/core or equivalent support; dimensional interfaces, retention, material, source and rated capacity remain unselected."
+  },
+  "belt_load_gate": {
+    "output_torque_target_Nm": 7,
+    "pulley_teeth": 48,
+    "pitch_mm": 3,
+    "pitch_radius_mm": 22.91831180523293,
+    "tight_minus_slack_tension_N": 305.4326190990077,
+    "pretension_and_vector_sum_known": false,
+    "interpretation": "Drive torque goes primarily through belt and rotor; the fixed journal sees bearing-resultant forces. Unknown tight/slack sum and routing can add bending. A500N wheel-only fixture does not qualify simultaneous drive and side load."
+  },
+  "four_bolt_and_washer_gate": {
+    "bolt_per_module": "4 x M4x25",
+    "wide_washers_per_bolt": 2,
+    "nut": "M4 DIN985 receiving envelope, actual supplier fit unconfirmed",
+    "nominal_washer_OD_ID_thickness_mm": [
+      12,
+      4.3,
+      1
+    ],
+    "washer_drawing_max_thickness_mm": 1.1,
+    "washer_pocket_nominal_Z_mm": [
+      54.5,
+      55.8
+    ],
+    "nominal_foot_floor_Z_mm": [
+      50,
+      54.5
+    ],
+    "nominal_floor_thickness_mm": 4.5,
+    "bare_nut_minus_D4_4_hole_reference_contact_area_mm2": 27.22994,
+    "OD12_minus_D4_4_hole_reference_contact_area_mm2": 97.89203,
+    "outer_row_washer_Y_overhang_mm": 0.5,
+    "unsupported_outer_circle_segment_reference_area_mm2": 1.612426,
+    "contact_pressure_reference_at_650N_before_preload_MPa": {
+      "bare_nut": 23.870783409732084,
+      "wide_washer_full_reference_annulus": 6.639968544936702
+    },
+    "adverse_500N_edge_plus_upper_rim_150N_per_bolt_row_reactions_N": [
+      -806.785714285714,
+      1056.785714285714
+    ],
+    "row_reaction_scope": "Coordinate-aware root audit: bolt rowsY57.5/92.5 and baseZ50. Upper rim atZ246 produces29.4Nm about the base; ground atZ0 produces7.5Nm. The separate18.45Nm bearing-axis couple is not reused as the ground-foot moment.",
+    "limits": "Washer reference area is not guaranteed uniform supported contact area. The0.5mm outer overhang, print texture, local bending and preload/creep prevent a pull-through or clamp rating. No compression limiter is adopted."
+  },
+  "bearing_capture_and_service": {
+    "nominal_inner_stack_mm": 75,
+    "nominal_stop_separation_mm": 75.1,
+    "nominal_inner_stack_gap_mm": 0.1,
+    "physical_endplay_measured": false,
+    "outer_ring_float_qualified": false,
+    "reason": "The inboard outer ring nominally touches its outboard shoulder atY76. Its open inboard mouth proves only one-sided motion, and the inner-stack0.1mm gap does not establish bidirectional float or prevent both axial paths engaging. Actual seals/race abutments, receiving fits and clamp creep remain unknown.",
+    "journal_bore_nominal_diametral_clearance_mm": 0.2,
+    "anti_loosening_for_plain_M3_tie_nuts_qualified": false,
+    "service": "Bench assemble complete modules before chassis attachment. Whole-module removal is the planned long-tie service route;90mm tie withdrawal between both deep roots is not qualified. Do not use cap tightening to remove unexplained bearing bind."
+  },
+  "frame_scope": {
+    "base_frame": "Hash-bound inherited R2 frame96, whose raw import matches retained source-s31-frame.step SHA9602c7c71cfd4bf11328ebd4b7a05e295a330c844fd27257064b1c1e0789ffa0. Inherited frame operations include two earlierD10 pad joins and cuts.",
+    "new_material": "EightD14 pads boundedZ43.5..50; all other NM1 frame modifications are17cuts. Fresh retained39 source scene bounds and explicit0.2mm allowance provide a separate positiveZ-gap certificate.",
+    "fresh_whole_frame_to_retained39_equivalence_or_clearance_claim": false
+  },
+  "load_and_mass_limits": {
+    "design_gross_vehicle_mass_kg": 3,
+    "assumed_screen_targets": {
+      "repeated_radial_N": 200,
+      "brief_radial_N": 500,
+      "side_N": 150,
+      "drive_torque_Nm": 7
+    },
+    "targets_are_tested_capacity": false,
+    "rider_or_payload_mass_assumed": false,
+    "historical_pre_NM1_mass_estimate_kg": 2.37973521,
+    "current_NM1_mass_sliced_or_weighed": false,
+    "drop_survival_rating": false,
+    "reason": "Support/frame and hardware changed. Historical mass evidence is preserved, not relabeled as the current assembled mass. A brief500N fixture target does not establish a0.3m drop rating."
+  },
+  "recommendation": {
+    "adopted_geometric_improvements": [
+      "Continuous deeper root and upper support, longer lower webs and two35mm-separated M4 rows",
+      "Wide steel washers beneath both bolt heads and M4 nylocs, with receiving channels and room for M4x25 tips",
+      "Four local clearance cuts restore carrier/cradle nominal fit while preserving journal/bearing datums"
+    ],
+    "before_claiming_very_strong": [
+      "Resolve actual journal support stiffness/material and bearing-seat fits; metal stationary reinforcement is the preferred engineering direction if rough handling is required.",
+      "Measure printed/received fits and axial stack, then fixture the complete support/frame/wheel load path for deflection, combined belt/side loads, repeated handling and creep."
+    ],
+    "no_unqualified_capacity_claim": true
+  },
+  "saved_CAD_or_GUI_modified_by_this_review": false
+}

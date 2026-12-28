@@ -1,0 +1,51 @@
+# Roller-300 DS10 wheel-to-servo review
+
+Keep DS10 for the unpowered fit trial. Every exported print definition generated local X2D toolpaths. The housing needs the bore-protected slicer setup, and the first physical checks should focus on the bearing stack, support cleanup, and the real belt and servo interfaces. The design divides wheel loads, belt loads, and torque at sensible interfaces. The review found one print setup to change and no reason from these checks to change the native geometry.
+
+The [selected native model](../../design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo) is the same hash-bound DS10 used in the [previous assembly certificate](../../design/drive-stack-redesign-2026-10-18/native-DS10-acceptance.json). The four new native views were built in a separate review scene from that model's exact STEP export payloads. Exploded offsets illustrate the parts. The checked removal motions are called out below.
+
+## 1. Tread, wheel and retaining ring
+
+![Native CAD view of the separable rim, tread, ring and hub](wheel-native-review.png)
+
+The 246 mm TPU sleeve has six axial keys. The inboard rim shoulder locates it and the screw-on outer ring traps it axially. Remove that ring and line up the keys before sliding the skin toward the outside of the wheel. The native check confirmed that the actual imported tread is contained by a tube-and-key envelope and that the envelope clears the PETG core through 40 mm of continuous withdrawal. The retained evidence contains the seated check, positive controls and continuous sweep. [Native tread sweep](native-review-r2.json)
+
+The approximately 244 mm PETG core and 246 mm TPU sleeve both fit centred on the 256 mm main nozzle bed with a 3 mm brim in the tested setup. The core took 250.71 g and 6 h 13 min with supports. The sleeve took 63.54 g and 1 h 14 min and generated no supports. The brim leaves about 3 mm per edge on the core and 2 mm per edge on the sleeve in the square-bed arithmetic. Use separate plates and materials. On the printed parts, check the six key pockets for support scarring, start all six M3 ring screws into their captured nuts, and check that the retainer does not pinch or buckle the sleeve. [Print evidence](slicer-review.json)
+
+## 2. Wheel pilot, rotating hub and 6906 cartridge
+
+![Native exploded review of pulley, cartridge and short hub](bearing-native-review.png)
+
+The 48 mm pilot centres the wheel. The broad drive keys carry torque and six M4 screws keep the wheel seated. The output pulley and hub clamp the two bearing inner rings and nominal 16 mm spacer with the M6 tie. Open the centre before pulling the hub, and keep the spacer supported during work. Load the captivated cap nuts on the bench, engage their screws, and use the two bearings from their respective ends with the spacer inside. The printed journal is nominally 30.00 mm against a 30 mm bearing bore. Measure journal roundness, actual bearing bore and shoulder contact before committing to the complete hub. Torque on the M6 tie should not be used to force a hard fit or conceal drag.
+
+The 47.2 mm nominal seats accept 47 mm outer rings in CAD. The bearing width is 9 mm and the bearing centres are 25 mm apart. The 33.5 mm clamp lands must land on the actual inner ring faces clear of seals. The material of the printed hub, spacer and housing can creep. Check rotation and endplay by hand after clamping and again after a dwell. The C47 and C30 coupons check local diameter repeatability. They cannot check the far seat, shoulder step, two-seat coaxiality or a complete bridge in the full housing. [Parts and stack register](../../design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json)
+
+**Print setup finding.** With automatic supports and no blocker, 5,731 support path segments entered the audited outboard seat volume. Flipping the part moved the problem to the inboard seat, where 5,482 segments entered the audited volume. A central square in each seat had read clean. The full circular check caught support nearer the wall. With a slicer-only bore blocker, there were zero interior support segments in the three audited circular regions and external support remained enabled. This setup produced about 53 g and 1 h 45 min. The unsliced review placement preserves the exact native mesh. Check the resulting printed ledge, shoulders and cleanup on the first housing trial. [Automatic support comparison](housing-support-full-radius.json) · [Protected-slice evidence](housing-bore-blocker-verified-placement.json) · [Unsliced housing placement](housing-bore-protected-HOLD-unsliced.3mf)
+
+## 3. Cartridge supports, rails and frame
+
+Install the rails into the upright open frame first. The vertical keyed wells let the joint nuts and inner washers drop in before the cartridge covers the mouths. Slide the bare cartridge in from outboard, then engage both external M4 × 18 joints with their outer washers. The wheel comes off to reach those lower drivers during service. The relieved caps are handed. Match the actual left or right export to the chassis side rather than mirroring one cap at the printer.
+
+The frame generated in-bed toolpaths at approximately 160 × 210 mm and 160 mm high, with an estimate of 430.92 g and 11 h 58 min. The rails also sliced, but the nut wells, reliefs, mounting pad faces and driver passages need clean extrusion and accessible support removal. Pair the CJ1/CJ2 coupons and confirm nut placement, washer seating and screw start by hand before the full frame. Width is budgeted at 298.0 mm nominal including locating allowance. The remaining 2.0 mm is allocated to fit variation, play and runout. Measure both outward limits while rotating the wheels. [Receiving plan](../../design/drive-stack-redesign-2026-10-18/DS10-receiving-fit-plan.md) · [Coupon slice results](coupon-slicer-review.json)
+
+## 4. Belt plane and printed pulleys
+
+![Native view of 48T pulley, belt band and independently supported 24T input](drive-native-review.png)
+
+The 24T input and 48T wheel pulley form a 2:1 reduction. The 3 mm-pitch, 9 mm-wide, 210 mm closed belt is a coherent nominal match. Ideal pitch-circle length at the left-side nominal 49.672 mm centre distance is 210.000 mm. The −2 to +1 mm carrier travel spans about 206.11 to 211.95 mm of ideal pitch path. The 24T pulley has about 10.22 teeth under the nominal wrap. These calculations use ideal pitch circles and do not predict real belt tension or tooth shape. The shown solid belt band represents its envelope.
+
+Print both pulleys with the shaft axis vertical. The local slices generated their toolpaths, including supports in the chosen setup. Inspect the REX or hex bore, both tooth grooves and the retaining shoulders before using them. Handle the closed belt with one pulley free and thread the purchased input shaft after the belt has been staged. The 48T pulley needs the global X +1 service position and a 16 mm inward slide after releasing the belt and shaft retention. Move the carrier back to nominal before extracting the bare cartridge. Check that the real belt seats without levering, tracks by hand at the received tension, and clears the usable flange space through both axial travel limits. [Native pulley service evidence](../../design/drive-stack-redesign-2026-10-18/native-DS10-pulley-input-service.r2.json)
+
+## 5. Input bearings, 48 mm REX shaft and servo horn
+
+![Native exploded view of the servo source and input retention](servo-native-review.png)
+
+The two 608 bearings react belt pull into the carrier. The purchased 48 mm 8 mm REX shaft and metal 25T horn provide the torque path through the printed adapter. Fit the horn to the received servo with the supplied centre screw, and check screw depth and driver access before the adapter covers that interface. Trial the clip, bearing retainers, spacer, shim, washer and M4 end screw in the correct sequence. Verify the usable tapped depth against the nominal 6.5 mm end screw engagement. With the belt off first, turn the shaft by hand, then measure the nominal 0.2 mm shaft endplay and 0.4 mm pulley endplay. Check horn/adapter alignment so the belt cannot side-load the servo spline. Verify the real servo case, ears and boot against the printed bridge before bolting down the carrier.
+
+The existing roof-trial print project and the Dec 5 carrier slice both had zero support centreline segments in the two measured nut-pocket boxes. This covers those boxes only. The received 608 seats, bore roofs, clip pliers and servo centre driver still need the bench trial. All six printed input pieces generated local toolpaths. [Pocket audit](support-review.json) · [Input stack register](../../design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json)
+
+## First article decision
+
+All **19 print definitions** generated in-bed X2D 0.4 mm main-nozzle toolpaths, including both handed front caps. A single left-drive fixture uses 18 printed pieces including its frame and tread. The independent provisional plates total about 1.01 kg and 31 h 13 min. This sum uses the original full-part support settings, including the rejected automatic housing recipe, so it is a sizing estimate. The four small receiving coupons also sliced individually. Run the receiving measurements, coupon fits and input roof trial first. Then use the protected housing placement for a full cartridge fit check before committing to the frame and wheel. Measure assembled fit, service and width. Strength, fatigue, noise and child use remain separate tests. All new toolpaths were generated locally. Physical prints and printer submissions remain at zero.
+
+The slicer results verify in-bed placement, positive extrusion and mesh preservation within 0.0001 mm across export. They do not measure printer accuracy, feature strength, bridge sag or assembly effort. The native view scene and boolean review used a fresh installed runtime whose manifest and 64 payloads were verified. Prior DS10 geometry and process evidence remain individually bound. The initial square-based support counts were superseded by the measured bearing-axis and full radial audit. Temporary scratch documents and sliced toolpaths were removed after their owning processes closed. [Local slice ledger](slicer-review.json) · [Native capture receipts](native-review.json)

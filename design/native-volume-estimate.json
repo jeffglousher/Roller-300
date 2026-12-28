@@ -1,0 +1,2955 @@
+{
+  "schema_version": 1,
+  "record_kind": "Partial native chassis occupancy estimate",
+  "checked_at_utc": "2026-10-13T23:27:56.611651+00:00",
+  "revision": "S31",
+  "source": "Roller-300.nbcad",
+  "source_sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "application_executable": "C:\\Users\\jeffg\\AppData\\Local\\limo-cad\\bevy\\Limo-CAD.exe",
+  "application_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+  "source_features": 2818,
+  "source_errors": 0,
+  "source_active_bodies": 75,
+  "nominal_region": {
+    "diameter_mm": 152,
+    "length_Y_mm": 210,
+    "center_XZ_mm": [
+      0,
+      123
+    ],
+    "Y_bounds_mm": [
+      -105,
+      105
+    ],
+    "definition": "Nominal cylindrical reference region. End walls and intruding structure are subtracted natively; outer skin outside the region is not counted twice."
+  },
+  "method": "Exact native B-rep cylinder intersections. The sum is an upper bound on occupied union volume. Sum minus full-body pairwise overlaps is a conservative lower bound; full-body overlaps can extend beyond the cylinder. Bounds handle triple overlaps without assuming the sum is a union.",
+  "gross_volume_mm3": 3810626.225098275,
+  "summed_clipped_volume_mm3": 623900.676404809,
+  "partial_occupied_upper_bound_mm3": 623900.676404809,
+  "partial_free_lower_bound_mm3": 3186725.548693466,
+  "partial_occupied_lower_bound_mm3": 192870.2528416693,
+  "pairwise_overlap_bound_complete": false,
+  "included_positive_volume_body_ids": [
+    1,
+    2,
+    3,
+    5,
+    9,
+    10,
+    11,
+    12,
+    18,
+    19,
+    20,
+    22,
+    26,
+    27,
+    28,
+    29,
+    32,
+    224,
+    227,
+    301,
+    309,
+    357,
+    358,
+    367,
+    368,
+    377,
+    378,
+    381,
+    382,
+    383,
+    384,
+    387,
+    412,
+    437,
+    440,
+    445,
+    446,
+    447,
+    448,
+    449,
+    450,
+    451,
+    452,
+    453,
+    454,
+    455,
+    456,
+    461,
+    505,
+    541,
+    558,
+    575,
+    663,
+    664,
+    689
+  ],
+  "excluded_body_ids": {
+    "373": "Alternative one-drive fixture, not installed in full chassis",
+    "540": "Pi datum sheet inside conservative Pi663 allocation; avoid duplicate counting",
+    "825": "Retired UART packing proposal, superseded by grouped GPIO interface",
+    "826": "Unselected I2C connector reservation; separate planning allowance",
+    "827": "Unselected distributor reservation; separate planning allowance",
+    "828": "Unselected USB data reservation; separate planning allowance",
+    "829": "Unselected USB power reservation; separate planning allowance"
+  },
+  "per_occurrence": [
+    {
+      "body_id": 1,
+      "occurrence_id": 2,
+      "name": "S01 REF L output shaft HOLD",
+      "inside_nominal_cylinder_mm3": 5227.610175573415,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 1,
+            "closest_point_a": [
+              4.0,
+              31.0,
+              123.0
+            ],
+            "closest_point_b": [
+              4.0,
+              31.0,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 2,
+            "overlap_volume_mm3": 5227.610175573415
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 2,
+      "occurrence_id": 4,
+      "name": "S01 REF L wheel bearings 608",
+      "inside_nominal_cylinder_mm3": 2309.070600388549,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 2,
+            "closest_point_a": [
+              11.0,
+              98.0,
+              123.0
+            ],
+            "closest_point_b": [
+              11.0,
+              98.0,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 4,
+            "overlap_volume_mm3": 2309.070600388549
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 3,
+      "occurrence_id": 6,
+      "name": "S01 REF L output collars",
+      "inside_nominal_cylinder_mm3": 2664.8559684076013,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 3,
+            "closest_point_a": [
+              10.5,
+              94.8,
+              123.0
+            ],
+            "closest_point_b": [
+              10.5,
+              94.8,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 6,
+            "overlap_volume_mm3": 2664.8559684076013
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 4,
+      "occurrence_id": 8,
+      "name": "S01 REF L HyperHub envelope",
+      "inside_nominal_cylinder_mm3": 0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": []
+      }
+    },
+    {
+      "body_id": 5,
+      "occurrence_id": 10,
+      "name": "S01 REF L input bearings 608",
+      "inside_nominal_cylinder_mm3": 4618.141200777098,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 5,
+            "closest_point_a": [
+              60.672255240905,
+              61.0,
+              123.0
+            ],
+            "closest_point_b": [
+              60.672255240905,
+              61.0,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 10,
+            "overlap_volume_mm3": 4618.141200777098
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 9,
+      "occurrence_id": 18,
+      "name": "S01 REF L output pulley prototype",
+      "inside_nominal_cylinder_mm3": 20214.081998987487,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 9,
+            "closest_point_a": [
+              -22.53731180523,
+              78.75,
+              121.864938
+            ],
+            "closest_point_b": [
+              -22.53731180523,
+              78.75,
+              121.864938
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 18,
+            "overlap_volume_mm3": 20214.081998987487
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 10,
+      "occurrence_id": 20,
+      "name": "S01 REF L input pulley prototype",
+      "inside_nominal_cylinder_mm3": 5164.085091971751,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 10,
+            "closest_point_a": [
+              62.750411143521,
+              79.5,
+              123.0
+            ],
+            "closest_point_b": [
+              62.750411143521,
+              79.5,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 20,
+            "overlap_volume_mm3": 5164.085091971751
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 11,
+      "occurrence_id": 22,
+      "name": "S01 REF L accepted 210-3M-09 belt envelope",
+      "inside_nominal_cylinder_mm3": 5139.379386101384,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 11,
+            "closest_point_a": [
+              -24.51831180523,
+              77.0,
+              123.0
+            ],
+            "closest_point_b": [
+              -24.51831180523,
+              77.0,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 22,
+            "overlap_volume_mm3": 5139.379386101384
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 12,
+      "occurrence_id": 24,
+      "name": "S01 REF L owned INJORA partial case",
+      "inside_nominal_cylinder_mm3": 31087.784952818878,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 12,
+            "closest_point_a": [
+              59.672255240905,
+              27.9,
+              133.5
+            ],
+            "closest_point_b": [
+              59.672255240905,
+              27.9,
+              133.5
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 24,
+            "overlap_volume_mm3": 31087.784952818878
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 13,
+      "occurrence_id": 26,
+      "name": "S05 â€” Print preparation / LEFT wheel with hub bolt pattern â€” prototype",
+      "inside_nominal_cylinder_mm3": 0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": []
+      }
+    },
+    {
+      "body_id": 14,
+      "occurrence_id": 28,
+      "name": "S01 REF L tread allowance",
+      "inside_nominal_cylinder_mm3": 0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": []
+      }
+    },
+    {
+      "body_id": 18,
+      "occurrence_id": 49,
+      "name": "S01 REF R output shaft HOLD",
+      "inside_nominal_cylinder_mm3": 5227.610175573414,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 18,
+            "closest_point_a": [
+              4.0,
+              -1.0,
+              123.0
+            ],
+            "closest_point_b": [
+              4.0,
+              -1.0,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 49,
+            "overlap_volume_mm3": 5227.610175573414
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 19,
+      "occurrence_id": 50,
+      "name": "S01 REF R wheel bearings 608",
+      "inside_nominal_cylinder_mm3": 2309.070600388549,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 19,
+            "closest_point_a": [
+              11.0,
+              -98.0,
+              123.0
+            ],
+            "closest_point_b": [
+              11.0,
+              -98.0,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 50,
+            "overlap_volume_mm3": 2309.070600388549
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 20,
+      "occurrence_id": 51,
+      "name": "S01 REF R output collars",
+      "inside_nominal_cylinder_mm3": 2664.8559684076013,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 20,
+            "closest_point_a": [
+              10.5,
+              -94.8,
+              123.0
+            ],
+            "closest_point_b": [
+              10.5,
+              -94.8,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 51,
+            "overlap_volume_mm3": 2664.8559684076013
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 21,
+      "occurrence_id": 52,
+      "name": "S01 REF R HyperHub envelope",
+      "inside_nominal_cylinder_mm3": 0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": []
+      }
+    },
+    {
+      "body_id": 22,
+      "occurrence_id": 53,
+      "name": "S01 REF R input bearings 608",
+      "inside_nominal_cylinder_mm3": 4618.141200777098,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 22,
+            "closest_point_a": [
+              60.672255240905,
+              -61.0,
+              123.0
+            ],
+            "closest_point_b": [
+              60.672255240905,
+              -61.0,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 53,
+            "overlap_volume_mm3": 4618.141200777098
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 26,
+      "occurrence_id": 57,
+      "name": "S01 REF R output pulley prototype",
+      "inside_nominal_cylinder_mm3": 20214.081998987487,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 26,
+            "closest_point_a": [
+              -22.53731180523,
+              -78.75,
+              121.864938
+            ],
+            "closest_point_b": [
+              -22.53731180523,
+              -78.75,
+              121.864938
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 57,
+            "overlap_volume_mm3": 20214.081998987487
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 27,
+      "occurrence_id": 58,
+      "name": "S01 REF R input pulley prototype",
+      "inside_nominal_cylinder_mm3": 5164.085091971739,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 27,
+            "closest_point_a": [
+              57.6723,
+              -62.75,
+              123.0
+            ],
+            "closest_point_b": [
+              57.6723,
+              -62.75,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 58,
+            "overlap_volume_mm3": 5164.085091971739
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 28,
+      "occurrence_id": 59,
+      "name": "S01 REF R accepted 210-3M-09 belt envelope",
+      "inside_nominal_cylinder_mm3": 5139.379386101384,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 28,
+            "closest_point_a": [
+              -24.51831180523,
+              -77.0,
+              123.0
+            ],
+            "closest_point_b": [
+              -24.51831180523,
+              -77.0,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 59,
+            "overlap_volume_mm3": 5139.379386101384
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 29,
+      "occurrence_id": 60,
+      "name": "S01 REF R owned INJORA partial case",
+      "inside_nominal_cylinder_mm3": 31087.784952818874,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 29,
+            "closest_point_a": [
+              59.672255240905,
+              -25.2,
+              133.5
+            ],
+            "closest_point_b": [
+              59.672255240905,
+              -25.2,
+              133.5
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 60,
+            "overlap_volume_mm3": 31087.784952818874
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 30,
+      "occurrence_id": 61,
+      "name": "S05 â€” Print preparation / RIGHT wheel with hub bolt pattern â€” prototype",
+      "inside_nominal_cylinder_mm3": 0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": []
+      }
+    },
+    {
+      "body_id": 31,
+      "occurrence_id": 62,
+      "name": "S01 REF R tread allowance",
+      "inside_nominal_cylinder_mm3": 0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": []
+      }
+    },
+    {
+      "body_id": 32,
+      "occurrence_id": 86,
+      "name": "S02 â€” Primary barrel shell / P01 single shell-first housing - native new structure",
+      "inside_nominal_cylinder_mm3": 192870.2528416693,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 32,
+            "body_b": 881,
+            "closest_point_a": [
+              -6.0,
+              -100.0,
+              167.0
+            ],
+            "closest_point_b": [
+              -6.0,
+              -100.0,
+              167.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 86,
+            "occurrence_b": 331,
+            "overlap_volume_mm3": 192870.2528416693
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 224,
+      "occurrence_id": 136,
+      "name": "S02 METAL LEFT inboard 3 mm 1522-0010-0030 - received fit HOLD",
+      "inside_nominal_cylinder_mm3": 84.82300164692444,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 224,
+            "closest_point_a": [
+              5.0,
+              97.8,
+              123.0
+            ],
+            "closest_point_b": [
+              5.0,
+              97.8,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 136,
+            "overlap_volume_mm3": 84.82300164692444
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 227,
+      "occurrence_id": 144,
+      "name": "S02 METAL RIGHT inboard 3 mm 1522-0010-0030 - received fit HOLD",
+      "inside_nominal_cylinder_mm3": 84.82300164692444,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 227,
+            "closest_point_a": [
+              5.0,
+              -97.8,
+              123.0
+            ],
+            "closest_point_b": [
+              5.0,
+              -97.8,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 144,
+            "overlap_volume_mm3": 84.82300164692444
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 301,
+      "occurrence_id": 149,
+      "name": "Body301",
+      "inside_nominal_cylinder_mm3": 4853.449392834961,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 301,
+            "closest_point_a": [
+              55.1723,
+              53.8,
+              123.0
+            ],
+            "closest_point_b": [
+              55.1723,
+              53.8,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 149,
+            "overlap_volume_mm3": 4853.449392834961
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 309,
+      "occurrence_id": 152,
+      "name": "Body309",
+      "inside_nominal_cylinder_mm3": 4853.449392834961,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 309,
+            "closest_point_a": [
+              55.1723,
+              -52.8,
+              123.0
+            ],
+            "closest_point_b": [
+              55.1723,
+              -52.8,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 152,
+            "overlap_volume_mm3": 4853.449392834961
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 357,
+      "occurrence_id": 169,
+      "name": "Body357",
+      "inside_nominal_cylinder_mm3": 2309.070600388498,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 357,
+            "closest_point_a": [
+              11.0,
+              15.0,
+              123.0
+            ],
+            "closest_point_b": [
+              11.0,
+              15.0,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 169,
+            "overlap_volume_mm3": 2309.070600388498
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 358,
+      "occurrence_id": 170,
+      "name": "Body358",
+      "inside_nominal_cylinder_mm3": 2309.070600388498,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 358,
+            "closest_point_a": [
+              11.0,
+              -8.0,
+              123.0
+            ],
+            "closest_point_b": [
+              11.0,
+              -8.0,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 170,
+            "overlap_volume_mm3": 2309.070600388498
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 367,
+      "occurrence_id": 173,
+      "name": "Body367",
+      "inside_nominal_cylinder_mm3": 2510.0215094053306,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 367,
+            "closest_point_a": [
+              61.60158578572862,
+              18.19999999999998,
+              133.8
+            ],
+            "closest_point_b": [
+              61.60158578572862,
+              18.19999999999998,
+              133.8
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 173,
+            "overlap_volume_mm3": 2510.0215094053306
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 368,
+      "occurrence_id": 174,
+      "name": "Body368",
+      "inside_nominal_cylinder_mm3": 2510.0215094053297,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 368,
+            "closest_point_a": [
+              61.60158578572862,
+              -25.200000000000017,
+              133.8
+            ],
+            "closest_point_b": [
+              61.60158578572862,
+              -25.200000000000017,
+              133.8
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 174,
+            "overlap_volume_mm3": 2510.0215094053297
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 373,
+      "occurrence_id": 179,
+      "name": "Body373",
+      "inside_nominal_cylinder_mm3": 75002.28373226353,
+      "included": false,
+      "exclusion": "Alternative one-drive fixture, not installed in full chassis",
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 373,
+            "closest_point_a": [
+              50.4,
+              90.0,
+              83.0
+            ],
+            "closest_point_b": [
+              50.4,
+              90.0,
+              83.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 179,
+            "overlap_volume_mm3": 75002.28373226353
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 374,
+      "occurrence_id": 180,
+      "name": "Body374",
+      "inside_nominal_cylinder_mm3": 0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": []
+      }
+    },
+    {
+      "body_id": 376,
+      "occurrence_id": 182,
+      "name": "Body376",
+      "inside_nominal_cylinder_mm3": 0.0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 376,
+            "closest_point_a": [
+              22.0,
+              105.0,
+              123.0
+            ],
+            "closest_point_b": [
+              22.0,
+              105.0,
+              123.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 182,
+            "overlap_volume_mm3": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 377,
+      "occurrence_id": 183,
+      "name": "Body377",
+      "inside_nominal_cylinder_mm3": 3095.7211455990077,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 377,
+            "closest_point_a": [
+              68.31443562373094,
+              65.7,
+              108.85786437626905
+            ],
+            "closest_point_b": [
+              68.31443562373094,
+              65.7,
+              108.85786437626905
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 183,
+            "overlap_volume_mm3": 3095.7211455990077
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 378,
+      "occurrence_id": 184,
+      "name": "Body378",
+      "inside_nominal_cylinder_mm3": 3095.7211455990096,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 378,
+            "closest_point_a": [
+              68.31443562373094,
+              92.7,
+              108.85786437626905
+            ],
+            "closest_point_b": [
+              68.31443562373094,
+              92.7,
+              108.85786437626905
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 184,
+            "overlap_volume_mm3": 3095.7211455990096
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 380,
+      "occurrence_id": 186,
+      "name": "Body380",
+      "inside_nominal_cylinder_mm3": 0.0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 380,
+            "closest_point_a": [
+              22.0,
+              -105.0,
+              123.0
+            ],
+            "closest_point_b": [
+              22.0,
+              -105.0,
+              123.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 186,
+            "overlap_volume_mm3": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 381,
+      "occurrence_id": 187,
+      "name": "Body381",
+      "inside_nominal_cylinder_mm3": 3095.7211455990064,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 381,
+            "closest_point_a": [
+              68.31443562373094,
+              -62.5,
+              108.85786437626905
+            ],
+            "closest_point_b": [
+              68.31443562373094,
+              -62.5,
+              108.85786437626905
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 187,
+            "overlap_volume_mm3": 3095.7211455990064
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 382,
+      "occurrence_id": 188,
+      "name": "Body382",
+      "inside_nominal_cylinder_mm3": 3095.721145599007,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 382,
+            "closest_point_a": [
+              68.31443562373094,
+              -89.5,
+              108.85786437626905
+            ],
+            "closest_point_b": [
+              68.31443562373094,
+              -89.5,
+              108.85786437626905
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 188,
+            "overlap_volume_mm3": 3095.721145599007
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 383,
+      "occurrence_id": 189,
+      "name": "Body383",
+      "inside_nominal_cylinder_mm3": 5263.625393754168,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 383,
+            "closest_point_a": [
+              22.0,
+              19.5,
+              123.0
+            ],
+            "closest_point_b": [
+              22.0,
+              19.5,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 189,
+            "overlap_volume_mm3": 5263.625393754168
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 384,
+      "occurrence_id": 190,
+      "name": "Body384",
+      "inside_nominal_cylinder_mm3": 5263.625393754168,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 384,
+            "closest_point_a": [
+              22.0,
+              -15.0,
+              123.0
+            ],
+            "closest_point_b": [
+              22.0,
+              -15.0,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 190,
+            "overlap_volume_mm3": 5263.625393754168
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 387,
+      "occurrence_id": 193,
+      "name": "Body387",
+      "inside_nominal_cylinder_mm3": 4129.859764635062,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 387,
+            "closest_point_a": [
+              -2.398047346426509,
+              67.24999987554119,
+              119.79853644026723
+            ],
+            "closest_point_b": [
+              -2.398047346426509,
+              67.24999987554119,
+              119.79853644026723
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 193,
+            "overlap_volume_mm3": 4129.859764635062
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 412,
+      "occurrence_id": 218,
+      "name": "Body412",
+      "inside_nominal_cylinder_mm3": 4129.859764635064,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 412,
+            "closest_point_a": [
+              -2.398047346426509,
+              -67.24999987554119,
+              119.79853644026723
+            ],
+            "closest_point_b": [
+              -2.398047346426509,
+              -67.24999987554119,
+              119.79853644026723
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 218,
+            "overlap_volume_mm3": 4129.859764635064
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 437,
+      "occurrence_id": 243,
+      "name": "Body437",
+      "inside_nominal_cylinder_mm3": 41233.15197938657,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 437,
+            "closest_point_a": [
+              35.6723,
+              25.2,
+              84.0
+            ],
+            "closest_point_b": [
+              35.6723,
+              25.2,
+              84.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 243,
+            "overlap_volume_mm3": 41233.15197938657
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 440,
+      "occurrence_id": 244,
+      "name": "Body440",
+      "inside_nominal_cylinder_mm3": 41233.15197938656,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 440,
+            "closest_point_a": [
+              35.6723,
+              -20.2,
+              84.0
+            ],
+            "closest_point_b": [
+              35.6723,
+              -20.2,
+              84.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 244,
+            "overlap_volume_mm3": 41233.15197938656
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 445,
+      "occurrence_id": 247,
+      "name": "Body445",
+      "inside_nominal_cylinder_mm3": 1657.5968452716145,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 445,
+            "closest_point_a": [
+              54.52658805284565,
+              43.6,
+              127.85428805284566
+            ],
+            "closest_point_b": [
+              54.52658805284565,
+              43.6,
+              127.85428805284566
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 247,
+            "overlap_volume_mm3": 1657.5968452716145
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 446,
+      "occurrence_id": 248,
+      "name": "Body446",
+      "inside_nominal_cylinder_mm3": 1657.5968452716118,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 446,
+            "closest_point_a": [
+              44.818011947154346,
+              -43.6,
+              127.85428805284566
+            ],
+            "closest_point_b": [
+              44.818011947154346,
+              -43.6,
+              127.85428805284566
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 248,
+            "overlap_volume_mm3": 1657.5968452716118
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 447,
+      "occurrence_id": 249,
+      "name": "Body447",
+      "inside_nominal_cylinder_mm3": 1778.7384792742625,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 447,
+            "closest_point_a": [
+              50.17228335743157,
+              47.03750000000002,
+              121.06350402987988
+            ],
+            "closest_point_b": [
+              50.17228335743157,
+              47.03750000000002,
+              121.06350402987988
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 249,
+            "overlap_volume_mm3": 1778.7384792742625
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 448,
+      "occurrence_id": 250,
+      "name": "Body448",
+      "inside_nominal_cylinder_mm3": 1778.7384792742623,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 448,
+            "closest_point_a": [
+              49.17231664256843,
+              -47.03750000000002,
+              121.06350402987988
+            ],
+            "closest_point_b": [
+              49.17231664256843,
+              -47.03750000000002,
+              121.06350402987988
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 250,
+            "overlap_volume_mm3": 1778.7384792742623
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 449,
+      "occurrence_id": 251,
+      "name": "Body449",
+      "inside_nominal_cylinder_mm3": 160.59821645151015,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 449,
+            "closest_point_a": [
+              49.6723,
+              93.9,
+              127.025
+            ],
+            "closest_point_b": [
+              49.6723,
+              93.9,
+              127.025
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 251,
+            "overlap_volume_mm3": 160.59821645151015
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 450,
+      "occurrence_id": 252,
+      "name": "Body450",
+      "inside_nominal_cylinder_mm3": 160.5982164515102,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 450,
+            "closest_point_a": [
+              49.6723,
+              -93.9,
+              127.025
+            ],
+            "closest_point_b": [
+              49.6723,
+              -93.9,
+              127.025
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 252,
+            "overlap_volume_mm3": 160.5982164515102
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 451,
+      "occurrence_id": 253,
+      "name": "Body451",
+      "inside_nominal_cylinder_mm3": 22.38384765682728,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 451,
+            "closest_point_a": [
+              49.6723,
+              94.5,
+              119.0
+            ],
+            "closest_point_b": [
+              49.6723,
+              94.5,
+              119.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 253,
+            "overlap_volume_mm3": 22.38384765682728
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 452,
+      "occurrence_id": 254,
+      "name": "Body452",
+      "inside_nominal_cylinder_mm3": 22.38384765682728,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 452,
+            "closest_point_a": [
+              49.6723,
+              -94.5,
+              119.0
+            ],
+            "closest_point_b": [
+              49.6723,
+              -94.5,
+              119.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 254,
+            "overlap_volume_mm3": 22.38384765682728
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 453,
+      "occurrence_id": 255,
+      "name": "Body453",
+      "inside_nominal_cylinder_mm3": 119.67995388620716,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 453,
+            "closest_point_a": [
+              49.6723,
+              96.0,
+              120.925
+            ],
+            "closest_point_b": [
+              49.6723,
+              96.0,
+              120.925
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 255,
+            "overlap_volume_mm3": 119.67995388620716
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 454,
+      "occurrence_id": 256,
+      "name": "Body454",
+      "inside_nominal_cylinder_mm3": 119.67995388620716,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 454,
+            "closest_point_a": [
+              49.6723,
+              -96.0,
+              120.925
+            ],
+            "closest_point_b": [
+              49.6723,
+              -96.0,
+              120.925
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 256,
+            "overlap_volume_mm3": 119.67995388620716
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 455,
+      "occurrence_id": 257,
+      "name": "Body455",
+      "inside_nominal_cylinder_mm3": 146.31206755397847,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 455,
+            "closest_point_a": [
+              51.115675672974064,
+              98.2,
+              123.0
+            ],
+            "closest_point_b": [
+              51.115675672974064,
+              98.2,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 257,
+            "overlap_volume_mm3": 146.31206755397847
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 456,
+      "occurrence_id": 258,
+      "name": "Body456",
+      "inside_nominal_cylinder_mm3": 146.3120675539784,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 456,
+            "closest_point_a": [
+              48.228924327025936,
+              -98.2,
+              123.0
+            ],
+            "closest_point_b": [
+              48.228924327025936,
+              -98.2,
+              123.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 258,
+            "overlap_volume_mm3": 146.3120675539784
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 457,
+      "occurrence_id": 259,
+      "name": "Body457",
+      "inside_nominal_cylinder_mm3": 0.0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 457,
+            "closest_point_a": [
+              0.0,
+              105.0,
+              118.875
+            ],
+            "closest_point_b": [
+              0.0,
+              105.0,
+              118.875
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 259,
+            "overlap_volume_mm3": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 458,
+      "occurrence_id": 260,
+      "name": "Body458",
+      "inside_nominal_cylinder_mm3": 0.0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 458,
+            "closest_point_a": [
+              0.0,
+              -105.0,
+              118.875
+            ],
+            "closest_point_b": [
+              0.0,
+              -105.0,
+              118.875
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 260,
+            "overlap_volume_mm3": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 459,
+      "occurrence_id": 261,
+      "name": "Body459",
+      "inside_nominal_cylinder_mm3": 0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": []
+      }
+    },
+    {
+      "body_id": 460,
+      "occurrence_id": 262,
+      "name": "Body460",
+      "inside_nominal_cylinder_mm3": 0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": []
+      }
+    },
+    {
+      "body_id": 461,
+      "occurrence_id": 265,
+      "name": "S22 flush curved service hatch (BOM P03)",
+      "inside_nominal_cylinder_mm3": 5404.266657712071,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 461,
+            "closest_point_a": [
+              75.4,
+              100.5,
+              122.5
+            ],
+            "closest_point_b": [
+              75.4,
+              100.5,
+              122.5
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 265,
+            "overlap_volume_mm3": 5404.266657712071
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 505,
+      "occurrence_id": 269,
+      "name": "P08 S24 removable open electronics ladder",
+      "inside_nominal_cylinder_mm3": 10227.3063783317,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 505,
+            "closest_point_a": [
+              2.0,
+              62.7,
+              150.0
+            ],
+            "closest_point_b": [
+              2.0,
+              62.7,
+              150.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 269,
+            "overlap_volume_mm3": 10227.3063783317
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 540,
+      "occurrence_id": 272,
+      "name": "REF E03 Pi Zero2W XY datum only height unknown",
+      "inside_nominal_cylinder_mm3": 389.3716814692746,
+      "included": false,
+      "exclusion": "Pi datum sheet inside conservative Pi663 allocation; avoid duplicate counting",
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 540,
+            "closest_point_a": [
+              -7.0,
+              -57.0,
+              158.5
+            ],
+            "closest_point_b": [
+              -7.0,
+              -57.0,
+              158.5
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 272,
+            "overlap_volume_mm3": 389.3716814692746
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 541,
+      "occurrence_id": 273,
+      "name": "REF E02 original Pixracer XY datum only height unknown",
+      "inside_nominal_cylinder_mm3": 258.57168146927705,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 541,
+            "closest_point_a": [
+              -14.0,
+              19.0,
+              158.0
+            ],
+            "closest_point_b": [
+              -14.0,
+              19.0,
+              158.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 273,
+            "overlap_volume_mm3": 258.57168146927705
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 558,
+      "occurrence_id": 275,
+      "name": "P09 S25 removable input guard L",
+      "inside_nominal_cylinder_mm3": 19186.211812749854,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 558,
+            "closest_point_a": [
+              -17.700000000000003,
+              64.3,
+              156.0
+            ],
+            "closest_point_b": [
+              -17.700000000000003,
+              64.3,
+              156.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 275,
+            "overlap_volume_mm3": 19186.211812749854
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 575,
+      "occurrence_id": 277,
+      "name": "P09 S25 removable input guard R",
+      "inside_nominal_cylinder_mm3": 19376.016812749862,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 575,
+            "closest_point_a": [
+              -17.700000000000003,
+              -99.7,
+              156.0
+            ],
+            "closest_point_b": [
+              -17.700000000000003,
+              -99.7,
+              156.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 277,
+            "overlap_volume_mm3": 19376.016812749862
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 663,
+      "occurrence_id": 281,
+      "name": "REF E03 Pi bare allocation; header case plugs excluded",
+      "inside_nominal_cylinder_mm3": 20280.000000000004,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 663,
+            "closest_point_a": [
+              -7.0,
+              -57.0,
+              153.3
+            ],
+            "closest_point_b": [
+              -7.0,
+              -57.0,
+              153.3
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 281,
+            "overlap_volume_mm3": 20280.000000000004
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 664,
+      "occurrence_id": 283,
+      "name": "P11 S25 independent rear battery cradle HOLD",
+      "inside_nominal_cylinder_mm3": 10526.524783386756,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 664,
+            "closest_point_a": [
+              -66.0,
+              20.0,
+              99.0
+            ],
+            "closest_point_b": [
+              -66.0,
+              20.0,
+              99.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 283,
+            "overlap_volume_mm3": 10526.524783386756
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 689,
+      "occurrence_id": 285,
+      "name": "REF E01 3S candidate max body only; no leads or selection",
+      "inside_nominal_cylinder_mm3": 52000.0,
+      "included": true,
+      "exclusion": null,
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 689,
+            "closest_point_a": [
+              -60.0,
+              -32.5,
+              102.0
+            ],
+            "closest_point_b": [
+              -60.0,
+              -32.5,
+              102.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 285,
+            "overlap_volume_mm3": 52000.0
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 825,
+      "occurrence_id": 286,
+      "name": "HOLD R_UART3 packing proposal; unselected/unmounted",
+      "inside_nominal_cylinder_mm3": 239.99999999999997,
+      "included": false,
+      "exclusion": "Retired UART packing proposal, superseded by grouped GPIO interface",
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 825,
+            "closest_point_a": [
+              -15.0,
+              -33.0,
+              164.0
+            ],
+            "closest_point_b": [
+              -15.0,
+              -33.0,
+              164.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 286,
+            "overlap_volume_mm3": 239.99999999999997
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 826,
+      "occurrence_id": 287,
+      "name": "HOLD R_I2C4 packing proposal; unselected/unmounted",
+      "inside_nominal_cylinder_mm3": 300.0,
+      "included": false,
+      "exclusion": "Unselected I2C connector reservation; separate planning allowance",
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 826,
+            "closest_point_a": [
+              -15.75,
+              -49.0,
+              164.0
+            ],
+            "closest_point_b": [
+              -15.75,
+              -49.0,
+              164.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 287,
+            "overlap_volume_mm3": 300.0
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 827,
+      "occurrence_id": 288,
+      "name": "HOLD R_MUX packing proposal; unselected/unmounted",
+      "inside_nominal_cylinder_mm3": 2730.0,
+      "included": false,
+      "exclusion": "Unselected distributor reservation; separate planning allowance",
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 827,
+            "closest_point_a": [
+              -47.0,
+              -61.5,
+              132.0
+            ],
+            "closest_point_b": [
+              -47.0,
+              -61.5,
+              132.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 288,
+            "overlap_volume_mm3": 2730.0
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 828,
+      "occurrence_id": 289,
+      "name": "HOLD R_USB_DATA packing proposal; unselected/unmounted",
+      "inside_nominal_cylinder_mm3": 1820.0000000000005,
+      "included": false,
+      "exclusion": "Unselected USB data reservation; separate planning allowance",
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 828,
+            "closest_point_a": [
+              23.0,
+              -20.6,
+              155.0
+            ],
+            "closest_point_b": [
+              23.0,
+              -20.6,
+              155.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 289,
+            "overlap_volume_mm3": 1820.0000000000005
+          }
+        ]
+      }
+    },
+    {
+      "body_id": 829,
+      "occurrence_id": 290,
+      "name": "HOLD R_USB_PWR packing proposal; unselected/unmounted",
+      "inside_nominal_cylinder_mm3": 1820.0,
+      "included": false,
+      "exclusion": "Unselected USB power reservation; separate planning allowance",
+      "native_query": {
+        "_disclosure": {
+          "active_focus": "assembly",
+          "advertised": true,
+          "mode": "dynamic",
+          "pack": "document",
+          "state": "soft"
+        },
+        "exact": true,
+        "pairs": [
+          {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 829,
+            "closest_point_a": [
+              23.0,
+              -8.0,
+              155.0
+            ],
+            "closest_point_b": [
+              23.0,
+              -8.0,
+              155.0
+            ],
+            "interfering": true,
+            "minimum_clearance_mm": 0.0,
+            "occurrence_a": 331,
+            "occurrence_b": 290,
+            "overlap_volume_mm3": 1820.0
+          }
+        ]
+      }
+    }
+  ],
+  "gross_native_query": {
+    "_disclosure": {
+      "active_focus": "assembly",
+      "advertised": true,
+      "mode": "dynamic",
+      "pack": "document",
+      "state": "soft"
+    },
+    "exact": true,
+    "pairs": [
+      {
+        "below_clearance": true,
+        "body_a": 882,
+        "body_b": 881,
+        "closest_point_a": [
+          76.0,
+          105.0,
+          123.0
+        ],
+        "closest_point_b": [
+          76.0,
+          105.0,
+          123.0
+        ],
+        "interfering": true,
+        "minimum_clearance_mm": 0.0,
+        "occurrence_a": 332,
+        "occurrence_b": 331,
+        "overlap_volume_mm3": 3810626.225098275
+      }
+    ]
+  },
+  "temporary_analysis_bodies_saved": false,
+  "canonical_unchanged": true,
+  "complete_cabling_included": false,
+  "complete_populated_equipment_included": false,
+  "physical_fit_qualified": false,
+  "pairwise_bound_limitation": "Native CAD response timed out after 90s during tools/call (request 89). The operation outcome is unknown; stopping this helper does not cancel a routed desktop operation. Inspect its state before retrying; no automatic retry occurred.",
+  "partial_free_upper_bound_mm3": 3617755.972256606,
+  "partial_free_percent_bounds": [
+    83.62734523014734,
+    94.93862054558512
+  ]
+}

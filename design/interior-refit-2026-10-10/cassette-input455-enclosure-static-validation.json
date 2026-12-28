@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "record_kind": "Isolated exact native static semantic pair proof",
+  "source": "Roller-300.nbcad",
+  "source_sha256": "6d5f23d2cdf6bca129a64fd365f4c606f9b20ed3f1b906123fca6e27ebf2c0fc",
+  "checked_at_utc": "2026-10-12T03:59:44.032880+00:00",
+  "canonical_semantic_body_pair": [
+    505,
+    455
+  ],
+  "canonical_occurrence_pair": [
+    269,
+    257
+  ],
+  "static_only": true,
+  "continuous_service_qualified": false,
+  "physical_fit": false,
+  "shared_desktop_modified": false,
+  "native_query_timeout_seconds": 360.0,
+  "numeric_margin_mm": 0.01,
+  "native_scenes": [
+    {
+      "phase": "verified_finite_enclosure_static_pair",
+      "native_executable_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+      "semantic_native_correspondence": [
+        {
+          "semantic_body": 505,
+          "canonical_occurrence": 269,
+          "STEP_sha256": "50bc9a2d8a91eb865d22cfa8ca12be00f0ef4e370a691ca33cfa5add7acc040a",
+          "STEP_bytes": 2402094,
+          "native_body": 1,
+          "native_occurrence": 1,
+          "native_metrics": {
+            "bbox_max": [
+              24.100000381469727,
+              80.0,
+              158.5
+            ],
+            "bbox_min": [
+              -52.0,
+              -80.0,
+              150.0
+            ],
+            "id": 1,
+            "name": "Body1",
+            "triangle_count": 6760,
+            "vertex_count": 20280
+          }
+        },
+        {
+          "semantic_body": 455,
+          "canonical_occurrence": 257,
+          "STEP_sha256": "9e4f2685a8295011fa9a52dffc597b31f9269cd0a08a8eee8e9b44e9054b4da7",
+          "STEP_bytes": 552606,
+          "native_body": 2,
+          "native_occurrence": 2,
+          "native_metrics": {
+            "bbox_max": [
+              53.4723014831543,
+              98.19999694824219,
+              126.80000305175781
+            ],
+            "bbox_min": [
+              45.87229919433594,
+              88.0,
+              119.19999694824219
+            ],
+            "id": 2,
+            "name": "Body2",
+            "triangle_count": 5376,
+            "vertex_count": 16128
+          }
+        }
+      ],
+      "owned_native_helper_closed": true
+    }
+  ],
+  "direct_native_query_timed_out": false,
+  "direct_native_query_separately_pending": true,
+  "direct_native_query_error": "Direct query intentionally left to its separately owned pending scene; no direct distance claimed here",
+  "verified_native_source_enclosures": [
+    {
+      "source_body": 455,
+      "source_STEP_sha256": "9e4f2685a8295011fa9a52dffc597b31f9269cd0a08a8eee8e9b44e9054b4da7",
+      "source_native_body": 2,
+      "source_native_occurrence": 2,
+      "source_native_metrics": {
+        "bbox_max": [
+          53.4723014831543,
+          98.19999694824219,
+          126.80000305175781
+        ],
+        "bbox_min": [
+          45.87229919433594,
+          88.0,
+          119.19999694824219
+        ],
+        "id": 2,
+        "name": "Body2",
+        "triangle_count": 5376,
+        "vertex_count": 16128
+      },
+      "native_enclosure_bounds_xyz_mm": [
+        [
+          45.772299194335936,
+          87.9,
+          119.0999969482422
+        ],
+        [
+          53.5723014831543,
+          98.29999694824218,
+          126.9000030517578
+        ]
+      ],
+      "native_enclosure_body": 4,
+      "native_enclosure_occurrence": 4,
+      "native_enclosure_metrics": {
+        "bbox_max": [
+          53.57229995727539,
+          98.29999542236328,
+          126.9000015258789
+        ],
+        "bbox_min": [
+          45.772300720214844,
+          87.9000015258789,
+          119.0999984741211
+        ],
+        "id": 4,
+        "name": "Body4",
+        "triangle_count": 12,
+        "vertex_count": 36
+      },
+      "native_literal_enclosure_operations": [
+        {
+          "tool": "construction_plane_offset",
+          "arguments": {
+            "reference": {
+              "type": "origin_plane",
+              "plane": "xy"
+            },
+            "distance": 119.0999969482422,
+            "name": "Native verified source body 455 enclosure floor"
+          }
+        },
+        {
+          "tool": "sketch_begin",
+          "arguments": {
+            "plane": {
+              "type": "datum_plane",
+              "datum_id": 1
+            },
+            "name": "Native verified source body 455 enclosure"
+          }
+        },
+        {
+          "tool": "sketch_set_grid_snap",
+          "arguments": {
+            "enabled": false
+          }
+        },
+        {
+          "tool": "sketch_add_rectangle_locked",
+          "arguments": {
+            "mode": "two_point",
+            "anchor": {
+              "x": 45.772299194335936,
+              "y": 87.9
+            },
+            "corner_hint": {
+              "x": 53.5723014831543,
+              "y": 98.29999694824218
+            },
+            "width_mm": 7.800002288818362,
+            "height_mm": 10.399996948242176,
+            "ctrl_held": true
+          }
+        },
+        {
+          "tool": "sketch_finish",
+          "arguments": {}
+        },
+        {
+          "tool": "solid_extrude",
+          "arguments": {
+            "sketch_name": "Native verified source body 455 enclosure",
+            "profile_indices": [
+              0
+            ],
+            "operation": "new_body",
+            "extent": {
+              "type": "distance",
+              "distance": 7.800006103515614
+            },
+            "taper_angle_deg": 0,
+            "flip": false,
+            "target_body_ids": []
+          }
+        }
+      ],
+      "native_source_clone_minus_enclosure_topology_counts": {
+        "faces": 0,
+        "edges": 0,
+        "mesh_positions": 0,
+        "mesh_indices": 0
+      },
+      "native_source_containment_verified": true,
+      "source_geometry_retained": true,
+      "native_source_pose_neutral": true,
+      "validated_cache_reuse_count": 0
+    }
+  ],
+  "native_left_vs_verified_right_enclosure_pair": {
+    "below_clearance": true,
+    "body_a": 1,
+    "body_b": 4,
+    "closest_point_a": [
+      22.5,
+      62.7,
+      150.0
+    ],
+    "closest_point_b": [
+      45.77230033874512,
+      87.89999847412109,
+      126.9000030517578
+    ],
+    "interfering": false,
+    "minimum_clearance_mm": 41.35516588240531,
+    "occurrence_a": 1,
+    "occurrence_b": 4,
+    "overlap_volume_mm3": 0.0
+  },
+  "distance_basis": "verified_native_enclosure",
+  "verified_positive_clearance_lower_bound_mm": 41.34516588240531,
+  "direct_native_distance_or_query_requires_anomaly_review": true,
+  "all_owned_native_helpers_closed": true,
+  "canonical_saved_source_unchanged": true,
+  "positively_clear_static_pair": true,
+  "inspection_complete": true
+}

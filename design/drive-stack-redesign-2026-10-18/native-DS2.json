@@ -1,0 +1,2740 @@
+{
+  "schema_version": 1,
+  "revision": "DS1",
+  "run_complete": false,
+  "created_at_utc": "2026-10-18T23:29:33.109868+00:00",
+  "owner": "Roller-300 /root",
+  "status": "INCOMPLETE NATIVE AUTHORING; no clearance claim",
+  "output_budget_bytes": 67108864,
+  "owned_native_helper_budget_bytes": 268435456,
+  "release_condition": "Retain native study, sources and evidence while referenced; release exclusive runtime only after closed/no consumers.",
+  "inputs": {
+    "NM1": {
+      "path": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final2.limo",
+      "sha256": "9d8365d85b70d7030a7da85fae603c1d7e9c99178b50b5ee0602002419e78c10",
+      "bytes": 2113984
+    },
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+      "bytes": 5887308
+    },
+    "authoring_tool": {
+      "path": "tools/design_drive_stack.py",
+      "sha256": "427d8db4124bc5048a70758bc36f7307576bdf03684c23f1e55863fc55f2cef8",
+      "bytes": 15677
+    },
+    "README.md": {
+      "path": "README.md",
+      "sha256": "3cf84829640b5669ca91f69b21f2f7c45632e173ba919ce186841df08e8d388d",
+      "bytes": 6902
+    },
+    "PLAN.md": {
+      "path": "PLAN.md",
+      "sha256": "e208ffc9d0b6997fdc3f66a1c0340ed649d1170df70b9d4bdf0e2cfed2b5fd91",
+      "bytes": 43081
+    },
+    "parameters.json": {
+      "path": "parameters.json",
+      "sha256": "010f77a5e4d98e68fdca154e20a9feb1054ddb6e75fdeff2786a7eca85d15c80",
+      "bytes": 63403
+    },
+    "test-record.json": {
+      "path": "test-record.json",
+      "sha256": "700a64df6b357f5c128c5d7934abfc44b457469b2161f1d2471d2f8c269057f3",
+      "bytes": 59822
+    }
+  },
+  "native_runtime": {
+    "path": "C:\\Users\\jeffg\\AppData\\Local\\limo-cad\\bevy\\Limo-CAD.exe",
+    "sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+    "manifest_sha256": "ea89b27952a6b4ae46aab2752acc2c125d1e708fac7a6eaa81761d685c5be153",
+    "all_payloads_verified": true
+  },
+  "architecture": "Two fixed outer-ring wheel bearings in an outboard housing support a short printed rotating30mm hub. Purchased REX input shafts/608 bearings/servo horn remain unchanged.",
+  "bearing": {
+    "designation": "6906-2RS",
+    "ID_OD_width_mm": [
+      30,
+      47,
+      9
+    ],
+    "Y_intervals_mm": [
+      [
+        94,
+        103
+      ],
+      [
+        119,
+        128
+      ]
+    ],
+    "centers_Y_mm": [
+      98.5,
+      123.5
+    ],
+    "span_mm": 25,
+    "nominal_rotating_journal_D_mm": 30,
+    "journal_fit": "NOMINAL ONLY; rotating-inner-ring fit requires received-bearing coupons, not inherited0.2mm clearance",
+    "outer_locating_seat_Y_mm": [
+      93.9,
+      103.1
+    ],
+    "outer_floating_seat_Y_mm": [
+      118.6,
+      128.4
+    ],
+    "outer_seats_D_mm": 47.2,
+    "axial_float_is_nominal_not_measured": true
+  },
+  "belt": {
+    "teeth": [
+      24,
+      48
+    ],
+    "pitch_mm": 3,
+    "width_mm": 9,
+    "pitch_length_mm": 210,
+    "center_distance_mm": 49.6723,
+    "band_Y_mm": [
+      68,
+      77
+    ],
+    "status": "RETAINED CANDIDATE; capacity and flexible installation unqualified"
+  },
+  "parts": {
+    "wheel-pulley": 235,
+    "wheel-core": 1,
+    "rotating-hub": 247,
+    "tread": 41,
+    "tread-ring": 48,
+    "inner-spacer": 290,
+    "bearing-housing": 137,
+    "inboard-housing-cap": 297,
+    "outboard-housing-cap": 298,
+    "bearing-reference-1": 329,
+    "bearing-reference-2": 330,
+    "candidate-frame": 96
+  },
+  "exports": {
+    "wheel-pulley": {
+      "body_id": 235,
+      "STL": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/wheel-pulley.stl",
+        "sha256": "8a686d952a538e1fb57e7c60891fc92cacf2d7d0aee8f1eec616d0f04c0aa5be",
+        "bytes": 348084
+      },
+      "STEP": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/wheel-pulley.step",
+        "sha256": "86e619fb613314e31a6e98f7360fac97f8a7fb1c4ad048959e7b4e9a00e057f1",
+        "bytes": 5288138
+      },
+      "mesh_review": {
+        "triangle_count": 6960,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -24.537311553955078,
+          65.25,
+          98.4776382446289
+        ],
+        "bbox_max_mm": [
+          24.537311553955078,
+          94.0,
+          147.52236938476562
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 28761.9470009728,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "serialization": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 6960,
+        "retained_triangle_count": 6960,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "11d57df6443bee749ed49925e2168ebdcd14ed17d41e95de33f6a05543fa0c71",
+        "retained_vertex_payload_sha256": "11d57df6443bee749ed49925e2168ebdcd14ed17d41e95de33f6a05543fa0c71",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      }
+    },
+    "wheel-core": {
+      "body_id": 1,
+      "STL": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/wheel-core.stl",
+        "sha256": "2cd09c29598ddd4634f58b8d2bf920711aff3c032ded9787ff58599a7d57c4dd",
+        "bytes": 961884
+      },
+      "STEP": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/wheel-core.step",
+        "sha256": "88407986f9e10624c9501bb07ba1a9a2864423baaf293097660670f91de01217",
+        "bytes": 8337038
+      },
+      "mesh_review": {
+        "triangle_count": 19236,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -121.98509979248047,
+          111.0,
+          1.0037254095077515
+        ],
+        "bbox_max_mm": [
+          122.0,
+          146.8000030517578,
+          244.99627685546875
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 225578.07185682066,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "serialization": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 19236,
+        "retained_triangle_count": 19236,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "daad302b9f671ccdac7d100411708b030e1f563ffcb1e72d21ab884fbbc24c26",
+        "retained_vertex_payload_sha256": "daad302b9f671ccdac7d100411708b030e1f563ffcb1e72d21ab884fbbc24c26",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      }
+    },
+    "rotating-hub": {
+      "body_id": 247,
+      "STL": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/rotating-hub.stl",
+        "sha256": "87094999e8921c02299482f26442ba1b51639d8712edd6a1f7a6d7fb63f8f5c7",
+        "bytes": 239884
+      },
+      "STEP": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/rotating-hub.step",
+        "sha256": "b8aa66bdf42d69b97a32befe7538c4dc78a1442d351ce4ca586c989b6839d10d",
+        "bytes": 326388
+      },
+      "mesh_review": {
+        "triangle_count": 4796,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -39.985076904296875,
+          78.5,
+          83.00373077392578
+        ],
+        "bbox_max_mm": [
+          40.0,
+          146.60000610351562,
+          162.9962615966797
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 74939.125980796,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "serialization": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 4796,
+        "retained_triangle_count": 4796,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "6d7effd92587481e7478729d027de807a9129796462b40892b05287e8dda2c6b",
+        "retained_vertex_payload_sha256": "6d7effd92587481e7478729d027de807a9129796462b40892b05287e8dda2c6b",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      }
+    },
+    "inner-spacer": {
+      "body_id": 290,
+      "STL": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/inner-spacer.stl",
+        "sha256": "b2ac53616d6accc73492a4f06f28d685854a09f7a7d7b3c1eb46e8747a07d376",
+        "bytes": 33684
+      },
+      "STEP": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/inner-spacer.step",
+        "sha256": "54a21cf037a379e8f19d7b660476cc55fda298a783c3c11a6a7acd36746e33c2",
+        "bytes": 9520
+      },
+      "mesh_review": {
+        "triangle_count": 672,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -17.75,
+          103.0,
+          105.25
+        ],
+        "bbox_max_mm": [
+          17.75,
+          119.0,
+          140.75
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 4295.700704222165,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "serialization": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 672,
+        "retained_triangle_count": 672,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "517a2c4c49c2e19ddd17ac2436cb6c2c9abfac6df76b986521475e0249f44fb7",
+        "retained_vertex_payload_sha256": "517a2c4c49c2e19ddd17ac2436cb6c2c9abfac6df76b986521475e0249f44fb7",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      }
+    },
+    "bearing-housing": {
+      "body_id": 137,
+      "STL": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/bearing-housing.stl",
+        "sha256": "32d2954440d27ac24e8b92eddb9e473b3d74f5b1dc86fddd869cd6fe625593ac",
+        "bytes": 501884
+      },
+      "STEP": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/bearing-housing.step",
+        "sha256": "009c44f39657ae2a5a9d4302bd62b3ce10a0ed935e5d9d9bc3843ef6b9d73adf",
+        "bytes": 905188
+      },
+      "mesh_review": {
+        "triangle_count": 10036,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -30.0,
+          30.0,
+          47.9216423034668
+        ],
+        "bbox_max_mm": [
+          30.0,
+          128.39999389648438,
+          153.0
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 101703.55166268688,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "serialization": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 10036,
+        "retained_triangle_count": 10036,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "9030634b8831d644f5aed214bc0942d6dbea8e210bbf1762e290b49a238aaa51",
+        "retained_vertex_payload_sha256": "9030634b8831d644f5aed214bc0942d6dbea8e210bbf1762e290b49a238aaa51",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      }
+    },
+    "inboard-housing-cap": {
+      "body_id": 297,
+      "STL": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/inboard-housing-cap.stl",
+        "sha256": "93bc96505cb0e1e1adc86b710b88a2b725347465f6a4ba953d1bfa8952fc3d64",
+        "bytes": 138284
+      },
+      "STEP": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/inboard-housing-cap.step",
+        "sha256": "3dfc25886bf7baa9e49410712508e8ec8a2291c99ef7169e1aaf748755d8ba8c",
+        "bytes": 37959
+      },
+      "mesh_review": {
+        "triangle_count": 2764,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -30.0,
+          90.30000305175781,
+          93.0
+        ],
+        "bbox_max_mm": [
+          30.0,
+          93.9000015258789,
+          153.0
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 5201.039677511744,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "serialization": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 2764,
+        "retained_triangle_count": 2764,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "2867d19e20b4588464e2661d7b611129e82cc75afc6fbfde12d22e8fdce832be",
+        "retained_vertex_payload_sha256": "2867d19e20b4588464e2661d7b611129e82cc75afc6fbfde12d22e8fdce832be",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      }
+    },
+    "outboard-housing-cap": {
+      "body_id": 298,
+      "STL": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/outboard-housing-cap.stl",
+        "sha256": "fd078695ba9aa6a0a2ef34fb35e3313a58efde42351a2242d41950ef51c3d627",
+        "bytes": 138284
+      },
+      "STEP": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/outboard-housing-cap.step",
+        "sha256": "b0c422fab591e116a4622e227ad4a4772b6923e41e80aaeabc3ab79f3161cdb8",
+        "bytes": 38009
+      },
+      "mesh_review": {
+        "triangle_count": 2764,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -30.0,
+          128.39999389648438,
+          93.0
+        ],
+        "bbox_max_mm": [
+          30.0,
+          132.0,
+          153.0
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 5201.050435949863,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "serialization": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 2764,
+        "retained_triangle_count": 2764,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "a51df59de4b9ca91fc3a19df058ae2ac198b26dd37237e755ab2ca5ca432ab98",
+        "retained_vertex_payload_sha256": "a51df59de4b9ca91fc3a19df058ae2ac198b26dd37237e755ab2ca5ca432ab98",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      }
+    },
+    "candidate-frame": {
+      "body_id": 96,
+      "STL": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/candidate-frame.stl",
+        "sha256": "7a03b48636cbb52c207b89cc62b74bfdd970dd4a4c5afa3174dd6f471f88d1a1",
+        "bytes": 1674684
+      },
+      "STEP": {
+        "path": "design/drive-stack-redesign-2026-10-18/native/candidate-frame.step",
+        "sha256": "b096420b13e46b031adab802d0072b210099145c6706acbf658c9a0463323595",
+        "bytes": 3374442
+      },
+      "mesh_review": {
+        "triangle_count": 33492,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -79.9903564453125,
+          -105.0,
+          43.00581741333008
+        ],
+        "bbox_max_mm": [
+          80.0,
+          105.0,
+          202.99998474121094
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 435307.32451972447,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "serialization": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 33492,
+        "retained_triangle_count": 33492,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "bb0a3e3f83571e731b580489b5533ef6917750aa59d8f66a1b05019ee4315f18",
+        "retained_vertex_payload_sha256": "bb0a3e3f83571e731b580489b5533ef6917750aa59d8f66a1b05019ee4315f18",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      }
+    }
+  },
+  "native_pair_checks": [
+    {
+      "first": "wheel-pulley",
+      "second": "wheel-core",
+      "result": {
+        "stationary": {
+          "body_id": 1,
+          "occurrence_id": 1,
+          "name": "Body1"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 235,
+          "closest_point_a": [
+            40.5,
+            132.0,
+            123.0
+          ],
+          "closest_point_b": [
+            19.0,
+            93.79999999999998,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 43.83480352414051,
+          "occurrence_a": 1,
+          "occurrence_b": 235,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "rotating-hub",
+      "result": {
+        "stationary": {
+          "body_id": 247,
+          "occurrence_id": 247,
+          "name": "Body247"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 247,
+          "body_b": 235,
+          "closest_point_a": [
+            15.0,
+            94.0,
+            123.0
+          ],
+          "closest_point_b": [
+            15.0,
+            94.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 247,
+          "occurrence_b": 235,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "tread",
+      "result": {
+        "stationary": {
+          "body_id": 41,
+          "occurrence_id": 41,
+          "name": "Body41"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 235,
+          "closest_point_a": [
+            -2.5757174171303632e-14,
+            113.10000000000002,
+            2.799999999999968
+          ],
+          "closest_point_b": [
+            -4.507431054293873e-15,
+            79.75,
+            98.462688194767
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 101.30929085058888,
+          "occurrence_a": 41,
+          "occurrence_b": 235,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "tread-ring",
+      "result": {
+        "stationary": {
+          "body_id": 48,
+          "occurrence_id": 48,
+          "name": "Body48"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 48,
+          "body_b": 235,
+          "closest_point_a": [
+            110.0,
+            146.8,
+            123.0
+          ],
+          "closest_point_b": [
+            19.0,
+            93.79999999999998,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 105.30906893520616,
+          "occurrence_a": 48,
+          "occurrence_b": 235,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "inner-spacer",
+      "result": {
+        "stationary": {
+          "body_id": 290,
+          "occurrence_id": 290,
+          "name": "Body290"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 235,
+          "body_b": 290,
+          "closest_point_a": [
+            17.75,
+            94.0,
+            123.0
+          ],
+          "closest_point_b": [
+            17.75,
+            103.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 9.0,
+          "occurrence_a": 235,
+          "occurrence_b": 290,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "bearing-housing",
+      "result": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 235,
+          "closest_point_a": [
+            20.0,
+            90.0,
+            113.00000000000001
+          ],
+          "closest_point_b": [
+            16.99411662899841,
+            90.0,
+            114.50294168550082
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 3.3606797749978914,
+          "occurrence_a": 137,
+          "occurrence_b": 235,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "inboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 297,
+          "occurrence_id": 297,
+          "name": "Body297"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 297,
+          "body_b": 235,
+          "closest_point_a": [
+            20.5,
+            90.29999999999998,
+            123.0
+          ],
+          "closest_point_b": [
+            19.0,
+            90.29999999999998,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 1.4999999999999816,
+          "occurrence_a": 297,
+          "occurrence_b": 235,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "outboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 298,
+          "occurrence_id": 298,
+          "name": "Body298"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 298,
+          "body_b": 235,
+          "closest_point_a": [
+            20.5,
+            128.39999999999998,
+            123.0
+          ],
+          "closest_point_b": [
+            17.75,
+            94.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 34.50974500050672,
+          "occurrence_a": 298,
+          "occurrence_b": 235,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "bearing-reference-1",
+      "result": {
+        "stationary": {
+          "body_id": 329,
+          "occurrence_id": 329,
+          "name": "Body329"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 235,
+          "body_b": 329,
+          "closest_point_a": [
+            17.75,
+            94.0,
+            123.0
+          ],
+          "closest_point_b": [
+            17.75,
+            94.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 235,
+          "occurrence_b": 329,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "bearing-reference-2",
+      "result": {
+        "stationary": {
+          "body_id": 330,
+          "occurrence_id": 330,
+          "name": "Body330"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 235,
+          "body_b": 330,
+          "closest_point_a": [
+            17.75,
+            94.0,
+            123.0
+          ],
+          "closest_point_b": [
+            17.75,
+            119.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 25.0,
+          "occurrence_a": 235,
+          "occurrence_b": 330,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-core",
+      "second": "rotating-hub",
+      "result": {
+        "stationary": {
+          "body_id": 247,
+          "occurrence_id": 247,
+          "name": "Body247"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 247,
+          "closest_point_a": [
+            -30.8,
+            138.0,
+            123.0
+          ],
+          "closest_point_b": [
+            -30.8,
+            138.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 247,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-core",
+      "second": "tread",
+      "result": {
+        "stationary": {
+          "body_id": 41,
+          "occurrence_id": 41,
+          "name": "Body41"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 1,
+          "closest_point_a": [
+            121.0,
+            111.35,
+            123.0
+          ],
+          "closest_point_b": [
+            121.0,
+            111.19999999999999,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.15000000000000568,
+          "occurrence_a": 41,
+          "occurrence_b": 1,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-core",
+      "second": "tread-ring",
+      "result": {
+        "stationary": {
+          "body_id": 48,
+          "occurrence_id": 48,
+          "name": "Body48"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 48,
+          "closest_point_a": [
+            -55.80000000000005,
+            146.8,
+            222.59292143521043
+          ],
+          "closest_point_b": [
+            -55.80000000000005,
+            146.8,
+            222.59292143521043
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 48,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-core",
+      "second": "inner-spacer",
+      "result": {
+        "stationary": {
+          "body_id": 290,
+          "occurrence_id": 290,
+          "name": "Body290"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 290,
+          "closest_point_a": [
+            24.15,
+            138.0,
+            123.0
+          ],
+          "closest_point_b": [
+            17.75,
+            119.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 20.048940121612414,
+          "occurrence_a": 1,
+          "occurrence_b": 290,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-core",
+      "second": "bearing-housing",
+      "result": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 137,
+          "closest_point_a": [
+            -20.243455417638515,
+            138.0,
+            106.46269330410533
+          ],
+          "closest_point_b": [
+            -20.243455417638515,
+            128.4,
+            106.46269330410533
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 9.599999999999994,
+          "occurrence_a": 1,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-core",
+      "second": "inboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 297,
+          "occurrence_id": 297,
+          "name": "Body297"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 297,
+          "closest_point_a": [
+            40.5,
+            132.0,
+            123.0
+          ],
+          "closest_point_b": [
+            30.0,
+            93.9,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 39.520374492152776,
+          "occurrence_a": 1,
+          "occurrence_b": 297,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-core",
+      "second": "outboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 298,
+          "occurrence_id": 298,
+          "name": "Body298"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 298,
+          "closest_point_a": [
+            -20.243455417638515,
+            138.0,
+            106.46269330410533
+          ],
+          "closest_point_b": [
+            -20.243455417638515,
+            132.0,
+            106.46269330410533
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 6.0,
+          "occurrence_a": 1,
+          "occurrence_b": 298,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-core",
+      "second": "bearing-reference-1",
+      "result": {
+        "stationary": {
+          "body_id": 329,
+          "occurrence_id": 329,
+          "name": "Body329"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 329,
+          "closest_point_a": [
+            40.5,
+            132.0,
+            123.0
+          ],
+          "closest_point_b": [
+            23.5,
+            103.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 33.61547262794322,
+          "occurrence_a": 1,
+          "occurrence_b": 329,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "wheel-core",
+      "second": "bearing-reference-2",
+      "result": {
+        "stationary": {
+          "body_id": 330,
+          "occurrence_id": 330,
+          "name": "Body330"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 330,
+          "closest_point_a": [
+            24.15,
+            138.0,
+            123.0
+          ],
+          "closest_point_b": [
+            23.5,
+            128.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 10.021102733731453,
+          "occurrence_a": 1,
+          "occurrence_b": 330,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "rotating-hub",
+      "second": "tread",
+      "result": {
+        "stationary": {
+          "body_id": 41,
+          "occurrence_id": 41,
+          "name": "Body41"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 247,
+          "closest_point_a": [
+            -104.09625353488953,
+            133.0,
+            183.1
+          ],
+          "closest_point_b": [
+            -34.64101615137755,
+            133.0,
+            143.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 80.19999999999999,
+          "occurrence_a": 41,
+          "occurrence_b": 247,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "rotating-hub",
+      "second": "tread-ring",
+      "result": {
+        "stationary": {
+          "body_id": 48,
+          "occurrence_id": 48,
+          "name": "Body48"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 48,
+          "body_b": 247,
+          "closest_point_a": [
+            110.0,
+            146.8,
+            123.0
+          ],
+          "closest_point_b": [
+            40.0,
+            138.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 70.55097447944996,
+          "occurrence_a": 48,
+          "occurrence_b": 247,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "rotating-hub",
+      "second": "inner-spacer",
+      "result": {
+        "stationary": {
+          "body_id": 290,
+          "occurrence_id": 290,
+          "name": "Body290"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 247,
+          "body_b": 290,
+          "closest_point_a": [
+            15.0,
+            119.0,
+            123.0
+          ],
+          "closest_point_b": [
+            15.15,
+            119.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.14999999999999813,
+          "occurrence_a": 247,
+          "occurrence_b": 290,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "rotating-hub",
+      "second": "bearing-housing",
+      "result": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 247,
+          "body_b": 137,
+          "closest_point_a": [
+            28.727608007996768,
+            133.0,
+            123.0
+          ],
+          "closest_point_b": [
+            28.727608007996768,
+            128.4,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 4.599999999999994,
+          "occurrence_a": 247,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "rotating-hub",
+      "second": "inboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 297,
+          "occurrence_id": 297,
+          "name": "Body297"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 247,
+          "body_b": 297,
+          "closest_point_a": [
+            15.0,
+            94.0,
+            123.0
+          ],
+          "closest_point_b": [
+            20.5,
+            93.9,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 5.500909015790026,
+          "occurrence_a": 247,
+          "occurrence_b": 297,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "rotating-hub",
+      "second": "outboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 298,
+          "occurrence_id": 298,
+          "name": "Body298"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 247,
+          "body_b": 298,
+          "closest_point_a": [
+            28.727608007996768,
+            133.0,
+            123.0
+          ],
+          "closest_point_b": [
+            28.727608007996768,
+            132.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 1.0,
+          "occurrence_a": 247,
+          "occurrence_b": 298,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "rotating-hub",
+      "second": "bearing-reference-1",
+      "result": {
+        "stationary": {
+          "body_id": 329,
+          "occurrence_id": 329,
+          "name": "Body329"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 247,
+          "body_b": 329,
+          "closest_point_a": [
+            15.0,
+            94.0,
+            123.0
+          ],
+          "closest_point_b": [
+            15.0,
+            94.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 247,
+          "occurrence_b": 329,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "rotating-hub",
+      "second": "bearing-reference-2",
+      "result": {
+        "stationary": {
+          "body_id": 330,
+          "occurrence_id": 330,
+          "name": "Body330"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 247,
+          "body_b": 330,
+          "closest_point_a": [
+            15.0,
+            128.0,
+            123.0
+          ],
+          "closest_point_b": [
+            15.0,
+            128.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 247,
+          "occurrence_b": 330,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread",
+      "second": "tread-ring",
+      "result": {
+        "stationary": {
+          "body_id": 48,
+          "occurrence_id": 48,
+          "name": "Body48"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 48,
+          "closest_point_a": [
+            121.0,
+            146.65,
+            123.0
+          ],
+          "closest_point_b": [
+            121.0,
+            146.8,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.15000000000000568,
+          "occurrence_a": 41,
+          "occurrence_b": 48,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread",
+      "second": "inner-spacer",
+      "result": {
+        "stationary": {
+          "body_id": 290,
+          "occurrence_id": 290,
+          "name": "Body290"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 290,
+          "closest_point_a": [
+            104.0962535348895,
+            113.1,
+            183.10000000000008
+          ],
+          "closest_point_b": [
+            15.37195091717378,
+            113.1,
+            131.875
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 102.44999999999997,
+          "occurrence_a": 41,
+          "occurrence_b": 290,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread",
+      "second": "bearing-housing",
+      "result": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 137,
+          "closest_point_a": [
+            37.689203062773636,
+            111.35,
+            8.019462636092129
+          ],
+          "closest_point_b": [
+            23.928500306749374,
+            97.47090381383218,
+            50.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 46.30714597820747,
+          "occurrence_a": 41,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread",
+      "second": "inboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 297,
+          "occurrence_id": 297,
+          "name": "Body297"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 297,
+          "closest_point_a": [
+            104.0962535348895,
+            113.1,
+            183.10000000000008
+          ],
+          "closest_point_b": [
+            25.980762113533153,
+            93.9,
+            138.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 92.22082194385385,
+          "occurrence_a": 41,
+          "occurrence_b": 297,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread",
+      "second": "outboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 298,
+          "occurrence_id": 298,
+          "name": "Body298"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 298,
+          "closest_point_a": [
+            104.09625353488951,
+            132.0,
+            183.10000000000005
+          ],
+          "closest_point_b": [
+            25.980762113533153,
+            132.0,
+            138.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 90.19999999999999,
+          "occurrence_a": 41,
+          "occurrence_b": 298,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread",
+      "second": "bearing-reference-1",
+      "result": {
+        "stationary": {
+          "body_id": 329,
+          "occurrence_id": 329,
+          "name": "Body329"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 329,
+          "closest_point_a": [
+            -1.9984014443252818e-14,
+            113.1,
+            243.2
+          ],
+          "closest_point_b": [
+            1.43895998899814e-15,
+            103.0,
+            146.5
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 97.2260253224413,
+          "occurrence_a": 41,
+          "occurrence_b": 329,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread",
+      "second": "bearing-reference-2",
+      "result": {
+        "stationary": {
+          "body_id": 330,
+          "occurrence_id": 330,
+          "name": "Body330"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 330,
+          "closest_point_a": [
+            -2.531308496145357e-14,
+            128.0,
+            243.2
+          ],
+          "closest_point_b": [
+            -3.779088226740096e-15,
+            128.0,
+            146.5
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 96.69999999999999,
+          "occurrence_a": 41,
+          "occurrence_b": 330,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread-ring",
+      "second": "inner-spacer",
+      "result": {
+        "stationary": {
+          "body_id": 290,
+          "occurrence_id": 290,
+          "name": "Body290"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 48,
+          "body_b": 290,
+          "closest_point_a": [
+            110.0,
+            146.8,
+            123.0
+          ],
+          "closest_point_b": [
+            17.75,
+            119.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 96.34782042163694,
+          "occurrence_a": 48,
+          "occurrence_b": 290,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread-ring",
+      "second": "bearing-housing",
+      "result": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 48,
+          "body_b": 137,
+          "closest_point_a": [
+            -43.97469939006549,
+            146.8,
+            22.17229639849286
+          ],
+          "closest_point_b": [
+            -28.0,
+            111.0,
+            58.80000000000001
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 53.65090578660176,
+          "occurrence_a": 48,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread-ring",
+      "second": "inboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 297,
+          "occurrence_id": 297,
+          "name": "Body297"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 48,
+          "body_b": 297,
+          "closest_point_a": [
+            110.0,
+            146.8,
+            123.0
+          ],
+          "closest_point_b": [
+            30.0,
+            93.9,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 95.90834166014966,
+          "occurrence_a": 48,
+          "occurrence_b": 297,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread-ring",
+      "second": "outboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 298,
+          "occurrence_id": 298,
+          "name": "Body298"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 48,
+          "body_b": 298,
+          "closest_point_a": [
+            110.0,
+            146.8,
+            123.0
+          ],
+          "closest_point_b": [
+            30.0,
+            132.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 81.35748275358573,
+          "occurrence_a": 48,
+          "occurrence_b": 298,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread-ring",
+      "second": "bearing-reference-1",
+      "result": {
+        "stationary": {
+          "body_id": 329,
+          "occurrence_id": 329,
+          "name": "Body329"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 48,
+          "body_b": 329,
+          "closest_point_a": [
+            110.0,
+            146.8,
+            123.0
+          ],
+          "closest_point_b": [
+            23.5,
+            103.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 96.95715548632809,
+          "occurrence_a": 48,
+          "occurrence_b": 329,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "tread-ring",
+      "second": "bearing-reference-2",
+      "result": {
+        "stationary": {
+          "body_id": 330,
+          "occurrence_id": 330,
+          "name": "Body330"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 48,
+          "body_b": 330,
+          "closest_point_a": [
+            110.0,
+            146.8,
+            123.0
+          ],
+          "closest_point_b": [
+            23.5,
+            128.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 88.51943289470398,
+          "occurrence_a": 48,
+          "occurrence_b": 330,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "inner-spacer",
+      "second": "bearing-housing",
+      "result": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 290,
+          "closest_point_a": [
+            20.5,
+            118.6,
+            123.0
+          ],
+          "closest_point_b": [
+            17.75,
+            118.6,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 2.7499999999999836,
+          "occurrence_a": 137,
+          "occurrence_b": 290,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "inner-spacer",
+      "second": "inboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 297,
+          "occurrence_id": 297,
+          "name": "Body297"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 297,
+          "body_b": 290,
+          "closest_point_a": [
+            20.5,
+            93.9,
+            123.0
+          ],
+          "closest_point_b": [
+            17.75,
+            103.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 9.506445182085672,
+          "occurrence_a": 297,
+          "occurrence_b": 290,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "inner-spacer",
+      "second": "outboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 298,
+          "occurrence_id": 298,
+          "name": "Body298"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 298,
+          "body_b": 290,
+          "closest_point_a": [
+            20.5,
+            128.39999999999998,
+            123.0
+          ],
+          "closest_point_b": [
+            17.75,
+            119.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 9.794003267305948,
+          "occurrence_a": 298,
+          "occurrence_b": 290,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "inner-spacer",
+      "second": "bearing-reference-1",
+      "result": {
+        "stationary": {
+          "body_id": 329,
+          "occurrence_id": 329,
+          "name": "Body329"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 329,
+          "body_b": 290,
+          "closest_point_a": [
+            17.75,
+            103.0,
+            123.0
+          ],
+          "closest_point_b": [
+            17.75,
+            103.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 329,
+          "occurrence_b": 290,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "inner-spacer",
+      "second": "bearing-reference-2",
+      "result": {
+        "stationary": {
+          "body_id": 330,
+          "occurrence_id": 330,
+          "name": "Body330"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 330,
+          "body_b": 290,
+          "closest_point_a": [
+            17.75,
+            119.0,
+            123.0
+          ],
+          "closest_point_b": [
+            17.75,
+            119.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 330,
+          "occurrence_b": 290,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "first": "bearing-housing",
+      "second": "inboard-housing-cap",
+      "result": {
+        "stationary": {
+          "body_id": 297,
+          "occurrence_id": 297,
+          "name": "Body297"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 297,
+          "closest_point_a": [
+            30.0,
+            93.9,
+            123.0
+          ],
+          "closest_point_b": [
+            30.0,
+            93.9,
+            123.0
+          ],
+          "interfering": true,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 137,
+          "occurrence_b": 297,
+          "overlap_volume_mm3": 434.98878735117404
+        }
+      }
+    }
+  ],
+  "native_Common_checks": [
+    {
+      "first": "wheel-pulley",
+      "second": "wheel-core",
+      "scratch_body_id": 331,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 331,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "c8d1530751a9409062854a58457c94581bc75f5b2d5e6094e9eaab40ce1c5c5d",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "rotating-hub",
+      "scratch_body_id": 332,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 332,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "018ae75d45d863c0eecd5665ea08700cc10f4443865ae94ec690b7539b6d8dc5",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "tread",
+      "scratch_body_id": 333,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 333,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "c9179d1833d1f9d1ff9545e6f06e93b1a8a2a362e96c6eda2914e556449696d4",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "tread-ring",
+      "scratch_body_id": 334,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 334,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "d869df38070245e5217ddc41488a77219f3a2fc739a7a57b582bff9084e52d38",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "inner-spacer",
+      "scratch_body_id": 335,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 335,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "b4dc7dc9e6f8a2451a51ff8dae902e989f7037dc5313fb149cca8c3f90ec788d",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "bearing-housing",
+      "scratch_body_id": 336,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 336,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "da5e4ae3f9bc8a317f7029c06a1c2a06447691add50cee01674342db9708e3f3",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "inboard-housing-cap",
+      "scratch_body_id": 337,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 337,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "503097e93c38d0314c96215c47b5b8b48a27ef0fba32798c4bf26aee5143b765",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "outboard-housing-cap",
+      "scratch_body_id": 338,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 338,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "1c7223f8cdd3940910b0f4b3e6d8ebcc0e8db72c7114ef0b3d7ba8a6280679f9",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "bearing-reference-1",
+      "scratch_body_id": 339,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 339,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "5b9df5cd4cc958a57c184e9df277623a767d9c4c9c44d63d936c71747bbb5695",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-pulley",
+      "second": "bearing-reference-2",
+      "scratch_body_id": 340,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 340,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "4cd784c83f3566318ab6b5acf154d9a00980b532a46ad13ca71c388baf0e00fe",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-core",
+      "second": "rotating-hub",
+      "scratch_body_id": 341,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 341,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "c45cd4b55188eb7c6c8de9ad38fdf42b9a58da65e6c6173f6057a04ab7687235",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-core",
+      "second": "tread",
+      "scratch_body_id": 342,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 342,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "eb64d9d6cfa55b960e6233e913957b300c0c7f19128bd015a9afbc523141d75a",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-core",
+      "second": "tread-ring",
+      "scratch_body_id": 343,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 343,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "3595548068c79bf724614ab26e001b1a2bec4cb024c6ee24977f1e3084a5478f",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-core",
+      "second": "inner-spacer",
+      "scratch_body_id": 344,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 344,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "27297ec21161ed8910e771df2439ea87f0c63d62b92848d79608459817d87ef0",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-core",
+      "second": "bearing-housing",
+      "scratch_body_id": 345,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 345,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "efaf6bdf3d942c3c64a3b78cbfe08eafba84448cc2d58fd0bb1056ac94ca10a1",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-core",
+      "second": "inboard-housing-cap",
+      "scratch_body_id": 346,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 346,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "f09b15acf1abdbd00ac2481e7212b5ea7a8f1a4c992e7aba9312362ee92bc894",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-core",
+      "second": "outboard-housing-cap",
+      "scratch_body_id": 347,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 347,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "d5be4e06b0551be5c312551a789a359ca1632f1ebe4f503476473233d1e7f107",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-core",
+      "second": "bearing-reference-1",
+      "scratch_body_id": 348,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 348,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "635c6226fe6657561ba6f08a648d8b8d50ab034654517c9c603a250a3b79ffa5",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "wheel-core",
+      "second": "bearing-reference-2",
+      "scratch_body_id": 349,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 349,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "7f5d8425f45843daa8e6f4349bf8e848ec656a220cdaec0244cd5067bc88e9f7",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "rotating-hub",
+      "second": "tread",
+      "scratch_body_id": 350,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 350,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "9a366f0239f5877af315e1ac63a1da90d1e58ed24b9c43244cdd898c5fa4b3e0",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "rotating-hub",
+      "second": "tread-ring",
+      "scratch_body_id": 351,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 351,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "f6663dd822a500e1d95dc72401373f5e2b46dac6fa0be184e682e88aad1582d3",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "rotating-hub",
+      "second": "inner-spacer",
+      "scratch_body_id": 352,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 352,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "7ebfb5922ca76661f759ef60bd84f7a94c5e35cf56f31ad6fd755f4a73159818",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "rotating-hub",
+      "second": "bearing-housing",
+      "scratch_body_id": 353,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 353,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "b48233344d95fe253b4ddb945b1dd7daf0a87eb245539f486578eb188ffca80f",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "rotating-hub",
+      "second": "inboard-housing-cap",
+      "scratch_body_id": 354,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 354,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "f5b10ff02dd44b158846fc19d1f36280ca16a170ad53e6e8ebc0462058d7ec3f",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "rotating-hub",
+      "second": "outboard-housing-cap",
+      "scratch_body_id": 355,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 355,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "eb0564ad8b9e54666954959c18c21faf50e8455f044604a109562d00ad0cfb45",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "rotating-hub",
+      "second": "bearing-reference-1",
+      "scratch_body_id": 356,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 356,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "0bf556057b1dc8e1be5e9ba80f791e0f20912c915c46e2e1d7cca632e12977cb",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "rotating-hub",
+      "second": "bearing-reference-2",
+      "scratch_body_id": 357,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 357,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "338fa7faac7df1f877e8562c99cae289d4242539e7d0fa09ea8fe4146f6e30af",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread",
+      "second": "tread-ring",
+      "scratch_body_id": 358,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 358,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "b9e73d51fcb8f1d8239653a29a1eb7972155b5608f8e32fab7bf707349ca1f06",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread",
+      "second": "inner-spacer",
+      "scratch_body_id": 359,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 359,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "e99c2f537ae65485d4958a44eda7358efa45d53283fccf7e8ff0ef2e2a74fb4c",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread",
+      "second": "bearing-housing",
+      "scratch_body_id": 360,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 360,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "0ef39b9b9b4597155f91e9e463157cb6e1de81d22846dfce4d8ac7762440b892",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread",
+      "second": "inboard-housing-cap",
+      "scratch_body_id": 361,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 361,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "f633c7c463e4b4e27179bc2f80611d7d38bc870f0f9e2d5b973596081d96a831",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread",
+      "second": "outboard-housing-cap",
+      "scratch_body_id": 362,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 362,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "f935bbde2691602eeb5bda351b9b923d9300408d18fee6d4a4272f5be2a11d4c",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread",
+      "second": "bearing-reference-1",
+      "scratch_body_id": 363,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 363,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "f3941a091c38335d034bd3f4ea4de1c709da8c28d7d46d8d383f69547093399e",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread",
+      "second": "bearing-reference-2",
+      "scratch_body_id": 364,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 364,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "f45ab0efe536aa0bb171fb3b04a01fe10d5cc8decab84cd9ee71501bd1280e58",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread-ring",
+      "second": "inner-spacer",
+      "scratch_body_id": 365,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 365,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "8aea8b6fc09c009c571bb087a071fa800a4e2f230080b403d60b22e410bd59ec",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread-ring",
+      "second": "bearing-housing",
+      "scratch_body_id": 366,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 366,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "479a48a6707fc6854607af91562156323c4f78c8e0cadb6b6794e07307a22609",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread-ring",
+      "second": "inboard-housing-cap",
+      "scratch_body_id": 367,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 367,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "b41659600494a3fd18c75e4ad1af410789b01c97bf3be0f119cff99363e57820",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread-ring",
+      "second": "outboard-housing-cap",
+      "scratch_body_id": 368,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 368,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "0c8322e3d94a870f4de1a2f0f35540215f5a0f9c7e3135ecac57a340298f6d37",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread-ring",
+      "second": "bearing-reference-1",
+      "scratch_body_id": 369,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 369,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "b89f69801db8a9ef0357b9fba4836172d7a45e12f1d8633e00a63041a2f3c9eb",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "tread-ring",
+      "second": "bearing-reference-2",
+      "scratch_body_id": 370,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 370,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "e761ab199163143d0f0d995ed9c35611409ba3d9bc47b3a12685b51fb5b1678a",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "inner-spacer",
+      "second": "bearing-housing",
+      "scratch_body_id": 371,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 371,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "c238911ed38db54fa975ccd98cbcbaca8ff645bd1af318b663ddb3815d628693",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "inner-spacer",
+      "second": "inboard-housing-cap",
+      "scratch_body_id": 372,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 372,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "0dc0fa2dcf74675dc57a5d7be609a55d2fc4ced6f6432300798ad7a19f36b876",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "inner-spacer",
+      "second": "outboard-housing-cap",
+      "scratch_body_id": 373,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 373,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "4324947401970d6a287ebab961682c451c20977483185867823cc28d9bc998cf",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "inner-spacer",
+      "second": "bearing-reference-1",
+      "scratch_body_id": 374,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 374,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "1f0c1a83dd5cac6d5848b37ae6c2da46560855a5a58a0e40ddc9a0d928438752",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    },
+    {
+      "first": "inner-spacer",
+      "second": "bearing-reference-2",
+      "scratch_body_id": 375,
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 375,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "277683f5821f3a97709a3a8f9cb39f33be3a2f3d872ca545738670dd56f850a2",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete"
+    }
+  ],
+  "physical_fit_qualified": false,
+  "strength_qualified": false,
+  "print_release": false,
+  "native_project": {
+    "path": "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS2-6906-rotating-hub.limo",
+    "sha256": "306c05ea55e40f45c3b54bc2cb3d6c56752cca4f0517902e4e40232b86ca338b",
+    "bytes": 2156946
+  },
+  "source_views_preserved": 19,
+  "native_feature_count": 1350,
+  "native_error_count": 0,
+  "new_views": [
+    "20 DS1 complete6906 wheel support",
+    "21 DS1 stationary housing and rotating axle",
+    "22 DS1 wheel drive coupling",
+    "23 DS1 printed support only"
+  ],
+  "error": "Native CAD helper write pipe closed: [Errno 22] Invalid argument"
+}

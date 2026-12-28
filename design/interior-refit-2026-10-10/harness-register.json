@@ -1,0 +1,1750 @@
+{
+  "schema_version": 1,
+  "record_kind": "Nominal harness interface and service register",
+  "checked_date_local": "2026-10-13",
+  "time_zone": "America/Chicago",
+  "revision": "S31",
+  "canonical_model": "Roller-300.nbcad",
+  "canonical_sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "scope": {
+    "purpose": "Track authored anchors, equipment datums, logical branches and an explicit minimal connected-harness proposal with native-authoring targets kept separate from installed/qualified values.",
+    "units": "mm; coordinates are native assembly coordinates",
+    "nominal_anchor_geometry_authored": true,
+    "actual_harness_paths_positioned": false,
+    "electrical_design_released": false,
+    "complete_mated_equipment_qualified": false,
+    "physical_measurements": null,
+    "physical_fit_results": null,
+    "powered_test": null,
+    "knowledge_format": "Supporting JSON register; dated component facts remain in the existing Google OKF v0.2 knowledge records. This file does not define another OKF schema.",
+    "proposed_topology_documented": true,
+    "proposed_routes_are_native_authoring_targets_only": true
+  },
+  "evidence": {
+    "authored_geometry": "design/interior-refit-2026-10-10/parts.json",
+    "source_register": "design/interior-refit-2026-10-10/equipment-interface-research.json",
+    "assembly_and_service": "design/interior-refit-2026-10-10/README.md",
+    "source_bound_validation": "design/interior-refit-2026-10-10/validation-summary.json",
+    "bom": "parts-sources.json",
+    "source_date_scope": "Source IDs resolve to46 dated equipment-interface research sources. Interior anchors and HOLD equipment coordinates are unchanged from S29; strict S30 fixture and S31 hood transfers record current applicability separately from supplier facts and received interfaces.",
+    "cradle_service_certificate": "design/interior-refit-2026-10-10/cradle-service-clearance.json",
+    "single_hood_geometry": "design/interior-refit-2026-10-10/single-hood-validation.json",
+    "assembly_document": "output/pdf/Roller-300-assembly-guide.pdf",
+    "single_hood_native_images": "design/interior-refit-2026-10-10/single-hood-native-images.json"
+  },
+  "anchor_system": {
+    "bom_ids": [
+      "P08",
+      "H02"
+    ],
+    "native_carrier_body_id": 505,
+    "slot_axis": "Z, through local3mm cassette anchor mouths atZ150..153; heads remain accessible above the slot.",
+    "tie_candidate": {
+      "model": "HellermannTyton T18R",
+      "source_id": "tie-t18r",
+      "tail_width_thickness_mm": [
+        2.5,
+        1
+      ],
+      "head_length_width_height_mm": [
+        4.8,
+        4.45,
+        3.7
+      ],
+      "selected": false,
+      "handling": "Keep the wider head outside the slot and accessible for removal; do not use this candidate tie to qualify battery retention.",
+      "actual_bundle_diameter_mm": null,
+      "physical_retention_qualified": false
+    },
+    "anchors": [
+      {
+        "id": "A01",
+        "center_xy_mm": [
+          -11.5,
+          -40
+        ],
+        "nominal_alignment": "Rear Pi GPIO pigtail restraint; actual loom uninspected",
+        "actual_branch_assignment": null,
+        "slot_xy_mm": [
+          3.5,
+          8
+        ],
+        "mouth_z_bounds_mm": [
+          150,
+          153
+        ],
+        "top_accessible_head_required": true,
+        "actual_installed_head_or_loop_handling_qualified": false
+      },
+      {
+        "id": "A02",
+        "center_xy_mm": [
+          -11.5,
+          -15
+        ],
+        "nominal_alignment": "Rear Pi GPIO pigtail restraint; actual loom uninspected",
+        "actual_branch_assignment": null,
+        "slot_xy_mm": [
+          3.5,
+          8
+        ],
+        "mouth_z_bounds_mm": [
+          150,
+          153
+        ],
+        "top_accessible_head_required": true,
+        "actual_installed_head_or_loop_handling_qualified": false
+      },
+      {
+        "id": "A03",
+        "center_xy_mm": [
+          -26,
+          -68
+        ],
+        "nominal_alignment": "Rear USB bundle restraint; Pi-side disconnects remain reachable and cables parked before input-drive lift; actual rear approach/bends uninspected",
+        "actual_branch_assignment": null,
+        "slot_xy_mm": [
+          3.5,
+          8
+        ],
+        "mouth_z_bounds_mm": [
+          150,
+          153
+        ],
+        "top_accessible_head_required": true,
+        "actual_installed_head_or_loop_handling_qualified": false,
+        "native_pad_xy_mm": [
+          6,
+          11
+        ]
+      },
+      {
+        "id": "A04",
+        "center_xy_mm": [
+          7.5,
+          60
+        ],
+        "nominal_alignment": "Pixracer-end reachable branch restraint; exact port mapping unknown",
+        "actual_branch_assignment": null,
+        "slot_xy_mm": [
+          8,
+          3.5
+        ],
+        "mouth_z_bounds_mm": [
+          150,
+          153
+        ],
+        "top_accessible_head_required": true,
+        "actual_installed_head_or_loop_handling_qualified": false,
+        "native_pad_xy_mm": [
+          11,
+          5.4
+        ]
+      },
+      {
+        "id": "A05",
+        "center_xy_mm": [
+          17,
+          60
+        ],
+        "nominal_alignment": "Pixracer-end reachable branch restraint; exact port mapping unknown",
+        "actual_branch_assignment": null,
+        "slot_xy_mm": [
+          8,
+          3.5
+        ],
+        "mouth_z_bounds_mm": [
+          150,
+          153
+        ],
+        "top_accessible_head_required": true,
+        "actual_installed_head_or_loop_handling_qualified": false,
+        "native_pad_xy_mm": [
+          11,
+          5.4
+        ]
+      }
+    ],
+    "other_existing_slots": "Five current selected-location tie reservations; no actual branch, cable diameter or restraint handling is inferred from a slot.",
+    "current_carrier_geometry": {
+      "revision": "S29",
+      "rear_rail_X_mm": -17,
+      "dogleg_thickness_mm": 3,
+      "chassis_attachment_axes_XY_mm": [
+        [
+          -48,
+          -75
+        ],
+        [
+          -48,
+          75
+        ]
+      ],
+      "chassis_attachment_screw_quantity": 2,
+      "scope": "Two native chassis mounts and eight top board screw/nut cells. Published nut dimensions and nominal fits are separately qualified; actual board accessories, solder/plug stacks, loom and PETG handling remain open.",
+      "main_front_rail_max_X_mm": 22.5,
+      "individual_board_screw_quantity_each": 4,
+      "board_retained_nut_cell_quantity": 8,
+      "negative_return_polygon_XY_mm": [
+        [
+          -52,
+          -68
+        ],
+        [
+          -19,
+          -68
+        ],
+        [
+          -19,
+          -58
+        ],
+        [
+          -25.2,
+          -58
+        ],
+        [
+          -25.2,
+          -65
+        ],
+        [
+          -52,
+          -65
+        ]
+      ],
+      "mux_lift_negative_strip_relief_bounds_XYZ_mm": [
+        [
+          -47.5,
+          -62,
+          150
+        ],
+        [
+          -24.5,
+          -57.9,
+          157.1
+        ]
+      ]
+    },
+    "slot_nominal_short_long_mm": [
+      3.5,
+      8
+    ],
+    "slot_orientation_defined_per_anchor": true
+  },
+  "equipment_interfaces": [
+    {
+      "bom_id": "E03",
+      "equipment": "Raspberry Pi Zero 2 W",
+      "knowledge_record": "knowledge/components/e03-pi.md",
+      "source_ids": [
+        "pi-mechanical",
+        "pi-product-brief",
+        "pi-manufacturer-height",
+        "pi-standard-configuration"
+      ],
+      "native_reference_body_id": 540,
+      "board_min_xy_mm": [
+        -7,
+        -57
+      ],
+      "board_datum_z_mm": 158.5,
+      "nominal_port_edge_projection": {
+        "edge_x_mm": 23,
+        "mini_hdmi_center_y_mm": -44.6,
+        "usb_data_center_y_mm": -15.6,
+        "usb_power_center_y_mm": -3,
+        "scope": "Plan projections used to face anchors toward board ports; these are not connector protrusion, mated plug or strain-relief bounds."
+      },
+      "other_edges": {
+        "csi": "+Y",
+        "gpio": "-X",
+        "micro_sd": "-Y"
+      },
+      "installed_header": null,
+      "installed_case": null,
+      "connected_ports": null,
+      "complete_mated_envelope_mm": null,
+      "service_gate": "Unplug the grouped GPIO loom, regulated USB power and every other fitted Pi plug before its four top screws. The common GPIO plug releases UART and any fitted I2C branch together; cassette and Pixracer remain installed. Header/socket/wire exit, case, CSI/USB grips and actual screw stack remain unqualified.",
+      "candidate_USB_spacing_review": {
+        "port_center_pitch_mm": 12.6,
+        "port_center_pitch_basis": "Difference between official Pi USB centres at native Y-15.6 and Y-3; source pi-mechanical.",
+        "anchor_offset_scope": "A03 is a rear USB bundle keeper at(−26,−68), separate from the rigid +X plug reservations. Lead exit, rear approach, bends/slack and parked cables remain actual-fit gates; no8mm port-to-tie center offset is used.",
+        "orientation_assumption": "Conditional comparisons only: the quoted adapter dimension is assumed to run along the Pi connector edge. Neither comparison qualifies an installed/mated orientation, extraction or cable bend.",
+        "comparisons": [
+          {
+            "candidate": "Adafruit4106 straight MicroB DIY ribbon adapter",
+            "assumed_along_edge_width_mm": 17,
+            "two_adapter_overlap_mm": 4.4,
+            "source_id": "microb-straight-ffc"
+          },
+          {
+            "candidate": "Adafruit1826 MicroB slim DIY shell",
+            "assumed_along_edge_width_mm": 10,
+            "two_adapter_gap_mm": 2.6,
+            "source_id": "microb-slim-shell"
+          }
+        ],
+        "source_ids": [
+          "pi-mechanical",
+          "microb-straight-ffc",
+          "microb-slim-shell"
+        ],
+        "selected_plugs": null,
+        "mated_orientation_qualified": false
+      },
+      "header_configuration_requirement": {
+        "gpio_header_required": true,
+        "confirmed_by": "User installation-design instruction",
+        "confirmed_date_local": "2026-10-13",
+        "nominal_header_rows": 2,
+        "nominal_header_positions_per_row": 20,
+        "nominal_pitch_mm": 2.54,
+        "exact_header_part": null,
+        "orientation": null,
+        "mated_socket_part": null,
+        "complete_header_socket_wire_envelope_mm": null,
+        "physical_measurement": false
+      }
+    },
+    {
+      "bom_id": "E02",
+      "equipment": "Original Pixracer",
+      "knowledge_record": "knowledge/components/e02-pixracer.md",
+      "source_ids": [
+        "pixracer-manufacturer-page",
+        "pixracer-manufacturer-stl"
+      ],
+      "native_reference_body_id": 541,
+      "board_xy_bounds_mm": [
+        [
+          -14,
+          22
+        ],
+        [
+          19,
+          55
+        ]
+      ],
+      "board_datum_z_mm": 158,
+      "owned_revision": null,
+      "installed_case_or_grommets": null,
+      "connected_ports": null,
+      "complete_mated_envelope_mm": null,
+      "service_gate": "Resolve owned revision, mounting pattern, grommets and connected ports; A04/A05 do not establish plug locations."
+    },
+    {
+      "bom_id": "E01",
+      "equipment": "3S battery, pack unselected",
+      "knowledge_record": "knowledge/components/e01-battery.md",
+      "source_ids": [
+        "battery-tattu-850-45c",
+        "battery-tattu-850-75c"
+      ],
+      "cradle_bom_id": "P11",
+      "cradle_body_id": 664,
+      "unselected_reference_body_id": 689,
+      "selected_pack": null,
+      "actual_body_mm": null,
+      "actual_lead_exit": null,
+      "actual_mated_connectors": null,
+      "candidate_lead_space_scope": "Nominal end-region projections of the unselected pack allocation, not vacant lead reservations. The proposed fixed mux occupies part of the negative-Y region. Actual battery lead exit, route, plug envelope, disconnect reach and pack/cradle removal remain unqualified.",
+      "service_gate": "Open the single structural hood and detach every fixed-connected battery lead before pack or cradle movement. The current S29 nominal rigid cradle/pack lift Z+0.13671875..140 mm is certified with the cassette and boards retained; no P08 chassis screw release is needed for that scoped path. Initial seat release, actual straps, mated leads, disconnect reach, fastener handling and hands remain unqualified. B01 is a fixed-loom anchor, not a selected disconnect.",
+      "candidate_body_origin_mm": [
+        -60,
+        -32.5,
+        102
+      ],
+      "candidate_max_body_xyz_mm": [
+        32,
+        65,
+        25
+      ],
+      "candidate_body_allocation_scope": "Conservative flat body allocation covering both unselected manufacturer Tattu 850 mAh 3S candidates. Actual wrapped pack, lead exit, plugs, strap closure and complete service fit remain unknown.",
+      "current_rigid_service_scope": {
+        "revision": "S29",
+        "record": "design/interior-refit-2026-10-10/cradle-service-clearance.json",
+        "moving_body_ids": [
+          664,
+          689
+        ],
+        "removed_occurrence_ids": [
+          265
+        ],
+        "cassette_and_boards_retained": true,
+        "stationary_occurrence_count": 68,
+        "certified_Z_translation_mm": [
+          0.13671875,
+          140
+        ],
+        "unresolved_initial_Z_translation_mm": [
+          0,
+          0.13671875
+        ],
+        "cassette_chassis_screws_to_release_for_rigid_path": 0,
+        "physical_handling_qualified": false,
+        "scope": "Hatch removed; nominal rigid cradle and unselected pack allocation only. Initial seat release, actual straps, leads, mated connectors, fastener handling and hands excluded.",
+        "source_sha256": "6d5f23d2cdf6bca129a64fd365f4c606f9b20ed3f1b906123fca6e27ebf2c0fc",
+        "features": 2688,
+        "native_named_views": 37,
+        "native_active_body_count": 76,
+        "excluded_planning_occurrence_ids": [
+          286,
+          287,
+          288,
+          289,
+          290
+        ],
+        "excluded_planning_body_ids": [
+          825,
+          826,
+          827,
+          828,
+          829
+        ],
+        "sample_record_count": 446,
+        "terminal_interval_count": 257,
+        "sample_record_scope": "Mixed retained native S28 witnesses and freshly checked changed S29 geometry with explicit source-bound transfer; counts describe records, not a new whole-model query run.",
+        "record_sha256": "f896fae54d7d677850ef85de4a4f3302e3bf574c10509f8ee487b330630a0b85",
+        "hood_transfer": {
+          "path": "design/interior-refit-2026-10-10/hood-source-transfer-validation.json",
+          "sha256": "94e69c5dc4df3398f7491f59ff7556953cdddf71accf224e76499f69cd9e3ec2"
+        },
+        "current_scope_transfer": {
+          "moving_occurrence_ids": [
+            283,
+            285
+          ],
+          "donor_removed_occurrence_ids": [
+            265
+          ],
+          "donor_stationary_occurrence_ids": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            49,
+            50,
+            51,
+            52,
+            53,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            86,
+            136,
+            144,
+            149,
+            152,
+            169,
+            170,
+            173,
+            174,
+            179,
+            180,
+            182,
+            183,
+            184,
+            186,
+            187,
+            188,
+            189,
+            190,
+            193,
+            218,
+            243,
+            244,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            269,
+            272,
+            273,
+            275,
+            277,
+            279,
+            281
+          ],
+          "removed_occurrence_ids": [
+            265
+          ],
+          "stationary_occurrence_ids": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            49,
+            50,
+            51,
+            52,
+            53,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            86,
+            136,
+            144,
+            149,
+            152,
+            169,
+            170,
+            173,
+            174,
+            179,
+            180,
+            182,
+            183,
+            184,
+            186,
+            187,
+            188,
+            189,
+            190,
+            193,
+            218,
+            243,
+            244,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            269,
+            272,
+            273,
+            275,
+            277,
+            281
+          ],
+          "consumed_obstacle_occurrence_ids": [
+            279
+          ],
+          "native_minima_are_exact_current_group_minima": false,
+          "continuous_or_physical_handling_promoted": false
+        }
+      },
+      "nominal_end_region_y_intervals_mm": [
+        [
+          -55,
+          -35
+        ],
+        [
+          35,
+          55
+        ]
+      ]
+    },
+    {
+      "bom_id": "S02",
+      "equipment": "TOPDON TC002C Duo",
+      "knowledge_record": "knowledge/components/s02-thermal-camera.md",
+      "source_ids": [
+        "thermal-sell-sheet",
+        "thermal-global-product",
+        "thermal-us-product"
+      ],
+      "complete_optical_and_mated_pose": null,
+      "acquisition_host_and_protocol": null,
+      "service_gate": "Establish lens axis, body orientation, complete mated connector and Pi/Linux acquisition compatibility before assigning an installed route."
+    },
+    {
+      "bom_id": "S01",
+      "equipment": "Four owned TOF400C modules without headers",
+      "knowledge_record": "knowledge/components/s01-tof.md",
+      "source_ids": [
+        "tof-supplier-reference"
+      ],
+      "complete_optical_and_wired_poses": null,
+      "owned_board_revision": null,
+      "electrical_protocol": null,
+      "service_gate": "Measure total hood/PCB/solder depth and qualify actual pads, wiring and protocol before choosing connectors or assigning four sensor routes."
+    },
+    {
+      "bom_id": "S03",
+      "equipment": "Visible camera, unselected",
+      "knowledge_record": "knowledge/components/s03-visible-camera.md",
+      "source_ids": [
+        "camera-standard-mechanical",
+        "camera-product",
+        "camera-cable"
+      ],
+      "candidate": "Camera Module 3 Standard with proposed 200 mm Zero mini 22-to-standard 15 CSI cable",
+      "selected_camera": null,
+      "complete_optical_and_connected_pose": null,
+      "service_gate": "Select camera and cable, then qualify lens/window, ribbon exits, bends and slack while maintaining the fixed optical registration and removable cassette."
+    }
+  ],
+  "branch_field_contract": {
+    "scope": "Each logical branch below is an interface requirement, not a released pinout or an installed wire route. Null is unknown/unselected.",
+    "actual_connector_part_numbers": null,
+    "pinout": null,
+    "voltage_or_signal_levels": null,
+    "wire_gauge": null,
+    "wire_count": null,
+    "bundle_diameter_mm": null,
+    "minimum_bend_radius_mm": null,
+    "cut_length_mm": null,
+    "route_polyline_xyz_mm": null,
+    "disconnect_location_xyz_mm": null,
+    "service_slack_mm": null,
+    "physical_handling_qualified": false
+  },
+  "logical_branches": [
+    {
+      "id": "L01",
+      "role": "Battery to power/protection assembly",
+      "bom_ids": [
+        "E01",
+        "E04"
+      ],
+      "quantity": 1,
+      "anchor_candidates": [
+        "B01"
+      ],
+      "required_decision": "Select pack, accessible battery/actuator disconnect, protection and charge approach; B01 is only a nominal fixed power-loom anchor and E04 has no complete positioned hardware envelope."
+    },
+    {
+      "id": "L02",
+      "role": "Power/protection assembly to Pi",
+      "bom_ids": [
+        "E04",
+        "E03"
+      ],
+      "quantity": 1,
+      "anchor_candidates": [
+        "A03"
+      ],
+      "required_decision": "Choose regulated supply and actual input connector; do not connect 3S pack voltage directly to the board.",
+      "proposal_reference": "proposed_topology.port_assignments.L02",
+      "proposal_is_installed_or_qualified": false
+    },
+    {
+      "id": "L03",
+      "role": "Power/protection assembly to Pixracer",
+      "bom_ids": [
+        "E04",
+        "E02"
+      ],
+      "quantity": 1,
+      "anchor_candidates": [
+        "A04",
+        "A05"
+      ],
+      "required_decision": "Select supported power interface and confirm owned board revision and plugged envelope.",
+      "proposal_reference": "proposed_topology.port_assignments.L03",
+      "proposal_is_installed_or_qualified": false
+    },
+    {
+      "id": "L04",
+      "role": "Pi to Pixracer telemetry",
+      "bom_ids": [
+        "E03",
+        "E02"
+      ],
+      "quantity": 1,
+      "anchor_candidates": [
+        "A01",
+        "A02",
+        "A04",
+        "A05"
+      ],
+      "required_decision": "Choose actual telemetry ports, protocol and connectors; USB versus GPIO/serial remains unselected.",
+      "proposal_reference": "proposed_topology.port_assignments.L04",
+      "proposal_is_installed_or_qualified": false
+    },
+    {
+      "id": "L05",
+      "role": "Actuator power and control",
+      "bom_ids": [
+        "E04",
+        "E02",
+        "M01"
+      ],
+      "quantity": 2,
+      "first_article_connected_quantity": 0,
+      "anchor_candidates": [
+        "A04",
+        "A05"
+      ],
+      "required_decision": "Qualify servo leads, power branch and control interface; unpowered first article has no electrical operation.",
+      "proposal_reference": "proposed_topology.port_assignments.L05",
+      "proposal_is_installed_or_qualified": false
+    },
+    {
+      "id": "L06",
+      "role": "Thermal camera acquisition",
+      "bom_ids": [
+        "S02",
+        "E03"
+      ],
+      "quantity": 1,
+      "anchor_candidates": [
+        "A03"
+      ],
+      "required_decision": "Confirm acquisition host/software and complete mated extension before allocating a Pi port; no USB hub is selected.",
+      "proposal_reference": "proposed_topology.port_assignments.L06",
+      "proposal_is_installed_or_qualified": false
+    },
+    {
+      "id": "L07",
+      "role": "Distance sensor power and data",
+      "bom_ids": [
+        "S01",
+        "E03",
+        "E02",
+        "E04"
+      ],
+      "quantity": 4,
+      "anchor_candidates": [
+        "A01"
+      ],
+      "required_decision": "Identify owned board protocol, supply and controller endpoints; these BOM references do not specify a multi-drop bus or selected host.",
+      "proposal_reference": "proposed_topology.port_assignments.L07",
+      "proposal_is_installed_or_qualified": false
+    },
+    {
+      "id": "L08",
+      "role": "Visible camera acquisition",
+      "bom_ids": [
+        "S03",
+        "E03"
+      ],
+      "quantity": 1,
+      "anchor_candidates": [],
+      "required_decision": "Select camera and complete CSI cable route; proposed ribbon is not assigned to a cable-tie slot.",
+      "proposal_reference": "proposed_topology.port_assignments.L08",
+      "proposal_is_installed_or_qualified": false
+    },
+    {
+      "id": "L09",
+      "role": "Optional bench display/console",
+      "bom_ids": [
+        "E03"
+      ],
+      "quantity": null,
+      "anchor_candidates": [],
+      "required_decision": "Decide whether HDMI is needed during maintenance; no permanently installed console plug is assumed.",
+      "proposal_reference": "proposed_topology.port_assignments.L09",
+      "proposal_is_installed_or_qualified": false
+    },
+    {
+      "id": "L10",
+      "role": "Future wheel motion readers",
+      "bom_ids": [
+        "S04",
+        "E03",
+        "E02"
+      ],
+      "quantity": null,
+      "anchor_candidates": [],
+      "required_decision": "Deferred hardware and control choice; do not reactivate retired clutch comparison readers.",
+      "proposal_reference": "proposed_topology.port_assignments.L 10",
+      "proposal_is_installed_or_qualified": false
+    }
+  ],
+  "service_rules": [
+    "Bench-mount boards and qualify complete plugs before installing the cassette; all five new anchors travel with carrier body 505.",
+    "Use the rigid USB_DATA/USB_PWR packing reservations to plan +X plug bodies, and rear A03 at(−26,−68) for a separately inspected USB bundle. Keep Pi-side disconnects reachable; actual rear approach, bends/slack, extraction and parked cable envelopes remain unqualified.",
+    "Provide reachable fixed-side disconnects and verified slack for cassette removal; no cable can be assumed to pass the nominal bare-body lift checks.",
+    "Keep equipment and fixed-loom restraints off the structural hood. Keep fixed looms clear of the one exterior hood seam and internal-guard seams; any future attachment to a removable part requires its own reachable disconnect and handling qualification.",
+    "Open the single structural hood first and detach every fixed-connected battery lead before pack/cradle movement. Frequent pack swap targets hatch, leads and straps only, with cassette and cradle installed. The S29 rigid cradle/pack certificate retains cassette and boards; initial seating release and actual harness/strap/hand access remain open. Disconnect cassette boundary branches before cassette removal. Keep B01 on the fixed side.",
+    "Reserve driver corridors, nut-loading spaces, the single-hood release path, guard +X36 then lift, cassette/cradle lift and wheel/shaft/belt service before selecting final routes.",
+    "Wheel removal is required for the inspected axial retainer driver paths; actual flexible belt release may also require hub and uncut shaft withdrawal.",
+    "Secure strain relief to the retained mechanical carrier or fixed optical/power module, then qualify insertion, extraction and maintenance cycles with real hardware.",
+    "Do not use catalog plug shells, candidate tie dimensions or nominal empty corridors as proof of a complete installed harness.",
+    "T01 is the current engineering proposal; actual installed port and route fields remain null until native/received qualification. It avoids two devices claiming the sole Pi USB data port.",
+    "Do not apply raw VL53L1X XSHUT address assignment to TOF400C modules based on the chip name: supplier six-pad connection drawing exposes RXD/TXD instead of XSHUT.",
+    "Separate sensor power from the mux connector V+ when aggregate current is not qualified; the PCA9546 candidate 500 mA regulator is not an accepted four-sensor supply.",
+    "Use individual Pi removal for card replacement. Unplug and park both Pi USB leads for right input-module lift. Nominal packing checks do not qualify in-place card changes or fully plugged drive service."
+  ],
+  "remaining_gates": [
+    "Native-place/inspect the documented T01 candidate disconnects, mux, conservative USB shells and partial lead routes, then replace planning assumptions with actual mated datums.",
+    "Confirm actual Pi/Pixracer accessory/revision/port stacks and independent board hardware/connector extraction with neighboring board retained.",
+    "Identify owned ToF protocol/pad order/logic/current; four isolated mux channels remove address conflict but do not validate device transactions or power.",
+    "Resolve TOPDON lens/mated extension and Pi/Linux USB 2 acquisition before releasing its reserved single USB host path.",
+    "Select exact pack, power/protection/regulators and visible camera/cable; no purchase/installation choice is implied by the proposal.",
+    "Check complete installed/disconnected equipment, bend/slack, strain relief and individual/whole-module service with actual hardware.",
+    "Follow receiving-fit then roof/bearing print gates; no physical print or powered test has occurred."
+  ],
+  "fixed_frame_anchor_system": {
+    "native_frame_body_id": 32,
+    "role": "Fixed power-loom strain relief; separate from cassette-mounted A01 through A05",
+    "keeper_bounds_mm": {
+      "X": [
+        -66,
+        -58
+      ],
+      "Y": [
+        43,
+        57
+      ],
+      "Z": [
+        94.8,
+        99
+      ]
+    },
+    "slot_xy_mm": [
+      3.5,
+      8
+    ],
+    "slot_axis": "Z, through the fixed rear-frame keeper",
+    "tie_candidate_reference": "anchor_system.tie_candidate",
+    "anchors": [
+      {
+        "id": "B01",
+        "name": "Fixed power loom",
+        "center_xy_mm": [
+          -62,
+          49
+        ],
+        "nominal_alignment": "Positive-Y battery lead-space region; retain the fixed-side power loom before the removable cassette interface",
+        "actual_branch_assignment": null,
+        "disconnect_housing": null,
+        "disconnect_location_xyz_mm": null
+      }
+    ],
+    "qualification": {
+      "native_geometry_authored": true,
+      "root_connection_freshly_verified": true,
+      "final_source_interference_and_service_proof_pending": false,
+      "complete_mated_harness_qualified": false,
+      "physical_handling_qualified": false,
+      "verification_scope": "Frame32 is one closed native solid. Fresh installed subset has no overlap; rigid cradle/pack lift is certified Z+0.13671875..140 mm against 68 retained active occurrences with only hatch265 removed and cassette/boards retained. Initial seating release, actual loom/connectors/straps, fingers and loads remain unqualified."
+    },
+    "handling": "Keep the candidate tie head outside the slot and accessible. The fixed loom must disconnect from battery/cassette branches before cassette or cradle service; B01 does not define a selected connector or cable route."
+  },
+  "service_boundary_contract": {
+    "status": "Logical endpoint ownership and required disconnects; connectors and installed cable paths unselected",
+    "revision": "S31",
+    "units": "mm",
+    "module_ownership": {
+      "P08": "Pi E03, Pixracer E02 and their internal telemetry branch move as one bench-built cassette",
+      "P11": "Battery E01 moves with removable cradle; pack lead and optional balance lead detach from fixed hardware before movement",
+      "fixed_chassis": "Power/protection E04 and front optical devices are intended fixed modules; complete mounts/envelopes remain open",
+      "hatch": "One structural sealing and bracing hood integrates the roof and front skin; no electrical endpoints or loom restraints.",
+      "P09": "Internal guards are reachable after removing the single hood; fixed looms must not bridge their service seams."
+    },
+    "branches": [
+      {
+        "branch_id": "L01",
+        "ownership": "P11 to fixed E04",
+        "disconnect_before": [
+          "battery removal",
+          "cradle removal"
+        ],
+        "requirement": "Reach battery disconnect with cassette installed; detach every fixed-connected pack lead including any balance/charge lead. B01 restrains fixed side only."
+      },
+      {
+        "branch_id": "L02",
+        "ownership": "fixed E04 to P08 Pi",
+        "disconnect_before": [
+          "individual Pi removal",
+          "cassette lift"
+        ],
+        "requirement": "Disconnect fixed power feed at a reachable service interface; Pi-side pigtail travels with cassette."
+      },
+      {
+        "branch_id": "L03",
+        "ownership": "fixed E04 to P08 Pixracer",
+        "disconnect_before": [
+          "individual Pixracer removal",
+          "cassette lift"
+        ],
+        "requirement": "Disconnect fixed power feed; verify all other grounds/monitor leads cross the same declared boundary."
+      },
+      {
+        "branch_id": "L04",
+        "ownership": "internal P08 Pi to Pixracer",
+        "disconnect_before": [
+          "individual Pi removal",
+          "individual Pixracer removal"
+        ],
+        "requirement": "Leave the GPIO-to-TELEM2 UART link connected for whole-cassette removal. For Pi replacement unplug C_GPIO10; for Pixracer replacement unplug its TELEM2 GH6. Required plugs must be grippable before board screws are loosened."
+      },
+      {
+        "branch_id": "L05",
+        "ownership": "fixed E04 and P08 Pixracer to input-drive modules",
+        "disconnect_before": [
+          "individual Pixracer removal",
+          "cassette lift",
+          "input-drive removal"
+        ],
+        "requirement": "Identify every power/control detach point on both removable boundaries; first unpowered article has zero connected actuators."
+      },
+      {
+        "branch_id": "L06",
+        "ownership": "fixed thermal sensor to P08 Pi, conditional on acquisition compatibility",
+        "disconnect_before": [
+          "individual Pi removal",
+          "cassette lift"
+        ],
+        "requirement": "Reach actual data disconnect before cassette movement; fixed camera and cable stay independently supported."
+      },
+      {
+        "branch_id": "L07",
+        "ownership": "T01 proposal: fixed optical distributor to removableP08 Pi; one individually replaceable ToF per isolated channel",
+        "disconnect_before": [
+          "individual Pi removal",
+          "cassette lift",
+          "individual distributor replacement"
+        ],
+        "requirement": "For Pi replacement unplug C_GPIO10; this also releases the internal UART branch. For whole-cassette replacement leave C_GPIO10/internal UART attached and unplug reachable C_I2C4 plus every independent logic-power crossing. Actual distributor, header mating and wire geometry remain unqualified."
+      },
+      {
+        "branch_id": "L08",
+        "ownership": "fixed visible camera to P08 Pi, camera unselected",
+        "disconnect_before": [
+          "individual Pi removal",
+          "cassette lift"
+        ],
+        "requirement": "Reach CSI latch before motion; release ribbon safely without treating a tie slot as FFC retention."
+      },
+      {
+        "branch_id": "L09",
+        "ownership": "optional external bench console to P08 Pi",
+        "disconnect_before": [
+          "individual Pi removal",
+          "cassette lift"
+        ],
+        "requirement": "Remove any temporary console lead before movement; no installed HDMI plug assumed."
+      },
+      {
+        "branch_id": "L10",
+        "ownership": "deferred wheel-reader interface",
+        "disconnect_before": null,
+        "requirement": "No route or board connection allocated."
+      }
+    ],
+    "disconnect_locations": null,
+    "connector_models": null,
+    "installed_routes": null,
+    "service_loop_lengths_mm": null,
+    "acceptance": [
+      "Disconnect all fixed-to-removable branches before loosening or moving a module; labels distinguish endpoints and ownership.",
+      "Keep required latch/grip access reachable before module movement. Below-part wires are allowed only as separately replaceable branches with reachable connectors and retention ties from the declared open-service state; no hidden disconnect may force disturbance of an unrelated board.",
+      "Restrain fixed and removable sides independently; slack must not pull on a board connector or drag into a belt or driver corridor.",
+      "Qualify disconnected pigtails and all installed heads/straps through the declared cassette/cradle movement scopes. The S29 cradle certificate retains cassette and boards for rigid Z+0.13671875..140 mm only; initial seat release and actual harness or physical handling remain open.",
+      "Route and close the assembled chassis with actual plugs and wire bundles before releasing the harness."
+    ],
+    "physical_handling_qualified": false,
+    "current_geometry_transfer": {
+      "path": "design/interior-refit-2026-10-10/hood-source-transfer-validation.json",
+      "sha256": "94e69c5dc4df3398f7491f59ff7556953cdddf71accf224e76499f69cd9e3ec2"
+    },
+    "single_hood_evidence": {
+      "path": "design/interior-refit-2026-10-10/single-hood-validation.json",
+      "sha256": "d2462c96ab9cb0bf4deae8a868114ada56e4975fe66cfbd3a144912f0172488c"
+    },
+    "individual_board_disconnects": {
+      "Pi": {
+        "required_branch_ids": [
+          "L02",
+          "L04"
+        ],
+        "conditional_branch_ids": [
+          "L06",
+          "L07",
+          "L08",
+          "L09"
+        ],
+        "shared_GPIO_disconnect": "C_GPIO10 releases L04 and fitted L07 together"
+      },
+      "Pixracer": {
+        "required_branch_ids": [
+          "L03",
+          "L04"
+        ],
+        "conditional_branch_ids": [
+          "L05"
+        ],
+        "extra_actual_ports_must_be_audited": true
+      }
+    }
+  },
+  "port_resource_constraints": {
+    "source_ids": [
+      "pi-product-brief",
+      "pi-mechanical"
+    ],
+    "pi_usb_data_port_count": 1,
+    "pi_usb_power_port_is_additional_data_port": false,
+    "competing_conditional_branches": [
+      "L04",
+      "L06"
+    ],
+    "constraint": "A02 is a mechanical anchor candidate, not two simultaneous USB data ports. USB telemetry and thermal acquisition cannot both claim the single OTG/data port without a selected compatible hub/topology.",
+    "alternatives": [
+      "Keep telemetry on a qualified GPIO/UART interface, with actual header, electrical interface and harness geometry declared.",
+      "Select a compatible USB host/hub topology with its own power, envelope, retention and service disconnects.",
+      "Confirm thermal acquisition host/software before reserving the Pi USB port."
+    ],
+    "selected_topology": null,
+    "electrical_or_software_compatibility_qualified": false,
+    "proposed_topology_id": "T01_UART_CSI_USB_SINGLE_HOST_I2C4"
+  },
+  "proposed_topology": {
+    "id": "T01_UART_CSI_USB_SINGLE_HOST_I2C4",
+    "status": "Engineering proposal chosen for continued fit development; not an actual installed/user-selected configuration or electrical release.",
+    "checked_date_local": "2026-10-13",
+    "source_revision_for_coordinates": "S29",
+    "units": "mm, native assembly coordinates",
+    "electrical_and_software_qualified": false,
+    "native_connector_and_route_inspected": false,
+    "purchased": false,
+    "powered": false,
+    "architecture": [
+      "E03 Pi: USB power is a regulated 5 V input; UART GPIO14/15 talks to E02 TELEM2 on the same cassette. No USB port is consumed by telemetry.",
+      "S02 thermal: reserve the sole USB OTG host path conditionally. Its Windows/mobile support does not establish Pi/Linux acquisition.",
+      "S03 visible: retain Camera 3 Standard plus mini 22-to15 CSI cable as a proposal; no second USB camera.",
+      "S01 four ToF: one module per downstream channel on fixed PCA9546; Pi GPIO2/3 supplies I2C signals. No required XSHUT connection is presumed.",
+      "E04: separate regulated logic and actuator feeds; sensor rail is externally distributed until actual current/logic/board pullups are known."
+    ],
+    "Pi_configuration_proposal": {
+      "case": null,
+      "added_GPIO_header": true,
+      "GPIO_attachment": "Removable grouped C_GPIO10 header socket proposal; six UART/I2C conductors in the first ten physical positions. Exact socket, positive orientation guide and mated height/wire exit remain unselected.",
+      "UART_setup": "Use primary PL011 via disable-bt proposal; disable serial console, enable UART and verify actual OS mapping. No changes applied.",
+      "configuration_requirement": {
+        "gpio_header_required": true,
+        "confirmed_by": "User installation-design instruction",
+        "confirmed_date_local": "2026-10-13",
+        "nominal_header_rows": 2,
+        "nominal_header_positions_per_row": 20,
+        "nominal_pitch_mm": 2.54,
+        "exact_header_part": null,
+        "orientation": null,
+        "mated_socket_part": null,
+        "complete_header_socket_wire_envelope_mm": null,
+        "physical_measurement": false
+      }
+    },
+    "port_assignments": {
+      "L02": "Pi USB PWR IN; regulated 5 V only, exact supply/cable not released.",
+      "L03": "Pixracer POWER GH6; pins 1/2 regulated 5 V,5/6 ground, 3/4 monitoring only if selected compatible module. No unregulated 3S connection.",
+      "L04": "Pi C_GPIO10 physical8/10/6 UART to Pixracer TELEM2 GH6; TX/RX crossed, common ground. No telemetry +5V wire. Settings and actual electrical compatibility remain unqualified.",
+      "L05": "Pixracer servo output channels1/2 are candidates; servo power comes from separately qualified E04 branch and no backfeed to board power is assumed.",
+      "L06": "Pi sole MicroB USB OTG/data port; thermal connection remains conditional.",
+      "L07": "Pi C_GPIO10 physical3/5/9 I2C/ground, split on P08 to reachable C_I2C4 fixed-distributor boundary. Independent mux logic power; sensor protocol, pullups, supply and complete hardware remain unqualified.",
+      "L08": "Pi mini 22 CSI → proposed Camera 3 Standard15 CSI; official 200 mm cable initial candidate.",
+      "L09": "Mini-HDMI temporarily for bench only; no permanent plug.",
+      "L10": "No wheel-reader port allocated."
+    },
+    "L04_candidate_pin_map": [
+      {
+        "signal": "Pi TX",
+        "Pi_GPIO": 14,
+        "Pi_physical_pin": 8,
+        "Pixracer_TELEM2_pin": 3
+      },
+      {
+        "signal": "Pi RX",
+        "Pi_GPIO": 15,
+        "Pi_physical_pin": 10,
+        "Pixracer_TELEM2_pin": 2
+      },
+      {
+        "signal": "common ground",
+        "Pi_physical_pin": 6,
+        "Pixracer_TELEM2_pin": 6
+      }
+    ],
+    "L07_candidate_Pi_pin_map": [
+      {
+        "signal": "SDA",
+        "Pi_GPIO": 2,
+        "Pi_physical_pin": 3
+      },
+      {
+        "signal": "SCL",
+        "Pi_GPIO": 3,
+        "Pi_physical_pin": 5
+      },
+      {
+        "signal": "ground",
+        "Pi_physical_pin": 9
+      }
+    ],
+    "connector_proposals": [
+      {
+        "id": "C_I2C4",
+        "branch_id": "L07",
+        "parts": [
+          "510470400",
+          "510210400"
+        ],
+        "wire_count": 3,
+        "proposed_pin_order": [
+          "GND",
+          "SDA",
+          "SCL",
+          "NC"
+        ],
+        "mated_housing_axial_width_height_mm": [
+          9,
+          6.75,
+          3.3
+        ],
+        "source_ids": [
+          "molex-picoblade-wtw-plug",
+          "molex-picoblade-wtw-receptacle"
+        ],
+        "boundary": "Pi/P08 to fixed optical distributor",
+        "exact_terminal_and_wire_build_selected": false
+      },
+      {
+        "id": "C_TELEM2",
+        "branch_id": "L04",
+        "parts": [
+          "GHR-06V-S",
+          "SSHL-002T-P0.2"
+        ],
+        "populated_cavities": [
+          2,
+          3,
+          6
+        ],
+        "source_ids": [
+          "jst-gh-drawing",
+          "px4-original-pixracer-ports"
+        ],
+        "native_port_datum_XYZ_mm": null
+      },
+      {
+        "id": "C_TOF_SH4",
+        "branch_id": "L07",
+        "quantity": 4,
+        "parts": [
+          "SHR-04V-S-B",
+          "SSH-003T-P0.2-H"
+        ],
+        "wire_count_to_mux": 3,
+        "unpopulated_mux_Vplus_cavity": true,
+        "supplier_housing_width_depth_height_mm": [
+          7,
+          5,
+          2.8
+        ],
+        "source_id": "jst-sh-drawing",
+        "power": "Separate E04 regulated sensor lead splices on fixed side of each replaceable sensor pigtail; all grounds common.",
+        "owned_ToF_pad_order_qualified": false
+      },
+      {
+        "id": "C_GPIO10",
+        "branch_ids": [
+          "L04",
+          "L07"
+        ],
+        "status": "Proposed grouped header loom; exact socket, orientation guide and wire build unselected",
+        "pitch_mm": 2.54,
+        "rows": 2,
+        "positions_per_row": 5,
+        "physical_pin_range": [
+          1,
+          10
+        ],
+        "wire_count": 6,
+        "proposed_pin_map": [
+          {
+            "physical_pin": 1,
+            "signal": "NC"
+          },
+          {
+            "physical_pin": 2,
+            "signal": "NC"
+          },
+          {
+            "physical_pin": 3,
+            "signal": "I2C SDA"
+          },
+          {
+            "physical_pin": 4,
+            "signal": "NC"
+          },
+          {
+            "physical_pin": 5,
+            "signal": "I2C SCL"
+          },
+          {
+            "physical_pin": 6,
+            "signal": "UART ground"
+          },
+          {
+            "physical_pin": 7,
+            "signal": "NC"
+          },
+          {
+            "physical_pin": 8,
+            "signal": "Pi UART TX"
+          },
+          {
+            "physical_pin": 9,
+            "signal": "I2C ground"
+          },
+          {
+            "physical_pin": 10,
+            "signal": "Pi UART RX"
+          }
+        ],
+        "parts": null,
+        "selected": false,
+        "installed": false,
+        "native_mated_envelope_positioned": false,
+        "source_ids": [
+          "pi-gpio-header-2026-10-13"
+        ],
+        "orientation_requirement": "Locate pin1 positively and prevent reversal or one-row/one-column offset. A plain unshrouded header is not inherently keyed.",
+        "power_requirement": "GPIO loom supplies no Pi power; pins1/2/4 remain unwired. Pi uses its separately regulated USB power input.",
+        "ownership": "Pi-end socket and split UART/I2C loom belong to P08. UART remains internal; reachable C_I2C4 detaches the fixed optical branch before whole-cassette movement.",
+        "wired_header_physical_pins": [
+          3,
+          5,
+          6,
+          8,
+          9,
+          10
+        ],
+        "socket_contact_numbering": "Unassigned: map selected socket contact/cavity numbers and mating view to Pi physical pins using its actual drawing before manufacture."
+      }
+    ],
+    "packing_reservations": [
+      {
+        "id": "R_UART3",
+        "role": "Pi UART inline plug pair",
+        "center_XYZ_mm": [
+          -12,
+          -28,
+          166
+        ],
+        "bounds_XYZ_mm": [
+          [
+            -15,
+            -33,
+            164
+          ],
+          [
+            -9,
+            -23,
+            168
+          ]
+        ],
+        "long_axis": "Y",
+        "planning_shape_XYZ_mm": [
+          6,
+          10,
+          4
+        ],
+        "basis": "Round-up of catalog 9 x 5.5 x 3.3, with lead/bend and housing grip checked separately.",
+        "native_geometry_authored": true,
+        "native_current_canonical_binding_pending": false,
+        "native_body_id": 825,
+        "native_occurrence_id": 286,
+        "native_component_id": 286,
+        "native_reference_only": true,
+        "selected": false,
+        "mounted": false,
+        "electrical_qualified": false,
+        "physical_fit": false
+      },
+      {
+        "id": "R_I2C4",
+        "role": "Pi/fixed optics inline plug pair",
+        "center_XYZ_mm": [
+          -12,
+          -44,
+          166
+        ],
+        "bounds_XYZ_mm": [
+          [
+            -15.75,
+            -49,
+            164
+          ],
+          [
+            -8.25,
+            -39,
+            168
+          ]
+        ],
+        "long_axis": "Y",
+        "planning_shape_XYZ_mm": [
+          7.5,
+          10,
+          4
+        ],
+        "basis": "Round-up of catalog 9 x 6.75 x 3.3, with lead/bend and housing grip checked separately.",
+        "native_geometry_authored": true,
+        "native_current_canonical_binding_pending": false,
+        "native_body_id": 826,
+        "native_occurrence_id": 287,
+        "native_component_id": 287,
+        "native_reference_only": true,
+        "selected": false,
+        "mounted": false,
+        "electrical_qualified": false,
+        "physical_fit": false
+      },
+      {
+        "id": "R_MUX",
+        "role": "Fixed optical distributor candidate",
+        "body_bounds_XYZ_mm": [
+          [
+            -47,
+            -61.5,
+            132
+          ],
+          [
+            -26,
+            -35.5,
+            137
+          ]
+        ],
+        "body_XYZ_mm": [
+          21,
+          26,
+          5
+        ],
+        "source_id": "optical-mux-5664-product",
+        "basis": "Rounded26x21x5 sourced allocation, rotated−90deg and placed2mm farther−Y to clear the complete actual cradle lift. Its fixed mount and real cable handling remain unselected/unqualified.",
+        "native_geometry_authored": true,
+        "source_ids": [
+          "optical-mux-5664-product",
+          "optical-mux-5664-pcb",
+          "optical-mux-5664-step"
+        ],
+        "manufacturer_product_XYZ_mm": [
+          25.3,
+          20.3,
+          4.8
+        ],
+        "manufacturer_PCB_XY_mm": [
+          25.4,
+          20.32
+        ],
+        "proposed_heading_Z_degrees": -90,
+        "proposed_STEP_translation_XYZ_mm": [
+          -47,
+          -36.1,
+          132
+        ],
+        "native_prototype_inspected": true,
+        "native_current_canonical_binding_pending": false,
+        "native_body_id": 827,
+        "native_occurrence_id": 288,
+        "native_component_id": 288,
+        "native_reference_only": true,
+        "selected": false,
+        "mounted": false,
+        "electrical_qualified": false,
+        "physical_fit": false
+      },
+      {
+        "id": "R_USB_DATA",
+        "role": "Pi data shell packing target",
+        "bounds_XYZ_mm": [
+          [
+            23,
+            -20.6,
+            155
+          ],
+          [
+            49,
+            -10.6,
+            162
+          ]
+        ],
+        "body_XYZ_mm": [
+          26,
+          10,
+          7
+        ],
+        "source_id": "microb-slim-shell",
+        "basis": "Whole unmated shell allocated outsidePCB edge conservatively; chosen Z and insertion orientation are planning assumptions. This is not actual OTG1099 shell geometry.",
+        "native_geometry_authored": true,
+        "native_current_canonical_binding_pending": false,
+        "native_body_id": 828,
+        "native_occurrence_id": 289,
+        "native_component_id": 289,
+        "native_reference_only": true,
+        "selected": false,
+        "mounted": false,
+        "electrical_qualified": false,
+        "physical_fit": false
+      },
+      {
+        "id": "R_USB_PWR",
+        "role": "Pi power shell packing target",
+        "bounds_XYZ_mm": [
+          [
+            23,
+            -8,
+            155
+          ],
+          [
+            49,
+            2,
+            162
+          ]
+        ],
+        "body_XYZ_mm": [
+          26,
+          10,
+          7
+        ],
+        "source_id": "microb-slim-shell",
+        "basis": "Whole unmated shell outsidePCB edge; source cannot locate true mounted connector Z or bend.12.6 mm pitch gives 2.6 mm nominal two-shell plan gap.",
+        "native_geometry_authored": true,
+        "native_current_canonical_binding_pending": false,
+        "native_body_id": 829,
+        "native_occurrence_id": 290,
+        "native_component_id": 290,
+        "native_reference_only": true,
+        "selected": false,
+        "mounted": false,
+        "electrical_qualified": false,
+        "physical_fit": false
+      }
+    ],
+    "route_authoring_targets": [
+      {
+        "branch_id": "L04",
+        "scope": "Partial internal cassette route between proposed inline disconnect and Pixracer approach; actual GPIO solder and TELEM2 port endpoints absent.",
+        "polyline_XYZ_mm": [
+          [
+            -12,
+            -28,
+            166
+          ],
+          [
+            -12,
+            -12,
+            166
+          ],
+          [
+            -12,
+            12,
+            166
+          ],
+          [
+            0,
+            12,
+            166
+          ]
+        ],
+        "planning_bundle_diameter_mm": 3,
+        "wire_count": 3,
+        "actual_wire_gauge": null,
+        "service_slack_mm": null,
+        "qualified": false
+      },
+      {
+        "branch_id": "L07",
+        "scope": "Partial fixed mux-pigtail approach to the Pi I2C disconnect: JP1 is near Y-56.96, so approach +Y before rising. Actual solder Z, strain relief, power and GPIO endpoints are absent. This polyline is uninspected planning geometry.",
+        "polyline_XYZ_mm": [
+          [
+            -37.5,
+            -52,
+            138
+          ],
+          [
+            -21,
+            -50,
+            140
+          ],
+          [
+            -21,
+            -44,
+            166
+          ],
+          [
+            -12,
+            -44,
+            166
+          ]
+        ],
+        "planning_bundle_diameter_mm": 3,
+        "wire_count_to_Pi": 3,
+        "actual_wire_gauge": null,
+        "service_slack_mm": null,
+        "qualified": false
+      },
+      {
+        "branch_id": "L02",
+        "scope": "Pi power lead approach after conservative plug packing reservation, keep on connector-facing side of P08; fixed supply endpoint unplaced.",
+        "polyline_XYZ_mm": [
+          [
+            49,
+            -3,
+            158.5
+          ],
+          [
+            55,
+            -3,
+            158.5
+          ],
+          [
+            55,
+            12,
+            145
+          ]
+        ],
+        "planning_bundle_diameter_mm": 4,
+        "service_slack_mm": null,
+        "qualified": false
+      },
+      {
+        "branch_id": "L06",
+        "scope": "Conditional thermal USB approach after plug packing reservation; actual OTG/adapter and camera endpoints unqualified.",
+        "polyline_XYZ_mm": [
+          [
+            49,
+            -15.6,
+            158.5
+          ],
+          [
+            58,
+            -15.6,
+            158.5
+          ],
+          [
+            58,
+            -35,
+            145
+          ]
+        ],
+        "planning_bundle_diameter_mm": 4.2,
+        "diameter_basis": "OTG1099 drawing OD4.0 +/-0.1 with0.1 planning margin; does not qualify camera extensionOD.",
+        "service_slack_mm": null,
+        "qualified": false
+      }
+    ],
+    "service_disconnects": {
+      "individual_Pi": [
+        "C_GPIO10 (UART and any fitted I2C branch together)",
+        "USB regulated power",
+        "conditional thermal USB",
+        "CSI latch if fitted",
+        "temporary HDMI if fitted",
+        "any other actual attached leads"
+      ],
+      "individual_Pixracer": [
+        "TELEM2 GH6",
+        "POWER GH6",
+        "servo control branches1/2",
+        "any extra actual plugs"
+      ],
+      "cassette": [
+        "L02 regulated Pi power",
+        "L03 regulated Pixracer power",
+        "L05 both actuator control crossings",
+        "L06 conditional thermal USB",
+        "C_I2C4 L07 fixed optics",
+        "L08 CSI",
+        "L09 if temporarily connected"
+      ],
+      "battery": [
+        "L01 main",
+        "any balance/charge lead crossing fixed boundary"
+      ],
+      "individual_ToF": [
+        "its labeled SH data/ground connector",
+        "its separately supplied power disconnect if present"
+      ],
+      "internal_L04_for_whole_cassette": "Retained; both boards and their link travel together.",
+      "individual_distributor": [
+        "Reachable C_I2C4",
+        "Separate mux logic-power disconnect, unselected",
+        "Four sensor SH data/ground branches, unplugged after raising on verified service loops"
+      ]
+    },
+    "installation_order": [
+      "Bench-wire each ToF with short strain-relieved pigtail and label1..4; confirm actual pads before soldering. Keep every owned module individually replaceable.",
+      "Install fixed optical supports/distributor and fixed power loom while interior is open; park connector housings and both-sided restraint where hatch-open reach exists.",
+      "Bench-preload and center the eight retained nuts, verify the selected hardware stack, install microSD, and fasten each board from above. Fit the grouped Pi header loom, Pixracer telemetry lead and board-side power pigtails; label and independently restrain them while the cassette is off the chassis. No Pi pad-soldered UART/I2C pigtails are assumed.",
+      "Install P08 using existing two chassis screws; leave board mounting nuts captive and all required disconnects reachable with both boards mounted.",
+      "Connect fixed/removable interfaces without burying latches under boards or battery. Fit routed leads outside tool, belt, shaft and cover travel volumes.",
+      "Replace Pi, Pixracer, one ToF and battery independently in the unpowered assembly, then remove/reinstall P08 retaining its internal UART link.",
+      "Close covers only after installed/disconnected plug, hand and lead movement fit evidence is recorded. Powered release remains a separate later task."
+    ],
+    "native_proof_requirements": [
+      "Author separate assembly references for actual connector bodies and planning lead envelopes; distinguish intentional electrical contact from mechanical overlap.",
+      "Check each packing reservation against all installed active chassis occurrences, exact board fastener/driver volumes and hatch closure.",
+      "Inspect inline-connector grip and axial extraction travel from hatch-open state with the neighboring board installed; catalog body size is insufficient.",
+      "Include disconnected pigtails with the individual board during vertical removal and check fixed-side connectors stay restrained.",
+      "Check full Pixracer port courtyards on every edge until actual board heading/receptacles are registered; the Pi CSI/Pixracer gap is only 11 mm between nominal boards.",
+      "Check whole-cassette travel with all actual plugs, soldered pigtails and slack retained; current bare-waypoint certificate cannot qualify them.",
+      "Keep fixed loom out of guard/panel seams, battery/cradle lift and shaft/drive corridors; verify bend radius and cut lengths from selected physical cable.",
+      "The user-required GPIO header, complete grouped socket, wire exit, orientation guide, grip and extraction envelope are not represented by the five retained S29 packing boxes. Check them before changing or releasing any mount."
+    ],
+    "gates_cannot_be_sourced_as_received_facts": [
+      "Owned Pixracer revision/heading, case/grommets and populated connector datums.",
+      "Pi GPIO header required by user; exact header/socket/case/heatsink, solder/contact planes and actual cable stack remain unmeasured.",
+      "Owned ToF total depth, rear component/solder space, pad order, MCU firmware/protocol, SDA/SCL pullups and current.",
+      "TOPDON actual lens center/protrusion, integrated plug datum, supplied extension/adapter lengths and mated envelopes; Pi/Linux USB 2/radiometric acquisition.",
+      "Exact3S pack body/lead exit/connector/current needs and selected power/protection/regulator dimensions.",
+      "Selected visible camera and length/contact orientation/bend/service loop of actual CSI ribbon.",
+      "Actual connector extraction force, wire/loom flex, finger/driver handling and printed fit."
+    ],
+    "source_ids": [
+      "px4-original-pixracer-ports",
+      "px4-pi-companion-uart",
+      "pi-gpio-functions",
+      "pi-uart-configuration",
+      "tof-supplier-interface-review",
+      "tof-supplier-pinout-image",
+      "tof-exact-dimension-image-current",
+      "tof-st-multiple-sensor-architecture",
+      "optical-mux-5664-product",
+      "optical-mux-5664-pinouts",
+      "optical-mux-5664-step",
+      "molex-picoblade-wtw-plug",
+      "molex-picoblade-wtw-receptacle",
+      "jst-sh-drawing",
+      "thermal-user-manual-current",
+      "microb-otg-1099-product",
+      "microb-otg-1099-drawing",
+      "jst-gh-drawing",
+      "microb-slim-shell",
+      "pi-mechanical",
+      "pi-product-brief",
+      "camera-cable",
+      "camera-standard-mechanical",
+      "pi-gpio-pinout-image",
+      "optical-mux-5664-pcb",
+      "optical-mux-5664-downloads",
+      "optical-mux-5664-CAD-license"
+    ],
+    "upstream_mux_pigtail_proposal": {
+      "source_id": "optical-mux-5664-pcb",
+      "JP1_to_C_I2C4": [
+        {
+          "pad": 2,
+          "signal": "GND",
+          "cavity": 1
+        },
+        {
+          "pad": 4,
+          "signal": "SDA",
+          "cavity": 2
+        },
+        {
+          "pad": 3,
+          "signal": "SCL",
+          "cavity": 3
+        }
+      ],
+      "C_I2C4_cavity4": "NC",
+      "mux_logic_power": "Separate selected regulated 3.3 V E04 lead to JP1 pad 1; disconnect and strain relief are unselected.",
+      "RESET_pad5": "NC",
+      "upstream_SH": "Unused and unplugged.",
+      "actual_solder_height_or_route_qualified": false
+    },
+    "distributor_service_order_proposal": [
+      "Disconnect reachable above-cassette C_I2C4 and the separate logic-power crossing.",
+      "Undo the two top-access M2.5 screws; retain P08, Pi and Pixracer.",
+      "Raise the distributor on four verified, labeled sensor branch loops; unplug SH branches in the hatch. Comfortable in-place finger withdrawal beside P08 remains unqualified.",
+      "Reinstall on locating pins with checked print clearance and the two screws. Reconnect and restrain slack clear of battery and service paths."
+    ],
+    "USB_drive_service_dependency": "Before right input-drive lift, unplug both Pi USB DATA/PWR plugs and park the cables clear. Static plug reservations do not qualify fully plugged drive service.",
+    "microSD_service_contract": "Fit the card before fastening the Pi. Replace it after disconnecting and lifting the individual Pi using its four top screws, retaining P08, Pixracer and guards. The expanded in-place grip/ejection zone collides with guard575 and is not adopted. The inserted card and socket datum remain unknown.",
+    "native_prototype_evidence": "design/interior-refit-2026-10-10/mux-service-validation.json",
+    "native_prototype_scope": "Five canonical HOLD packing boxes are adopted as references only; distributor, port, driver and rigid lift reservations have explicit exact-pair/conservative-transfer scopes. The actual manufacturer module containment, fixed mount, soldered pigtails, flexible routes and comfortable hand use remain unqualified. Pi/Pix support planes are158.5/158.0.",
+    "board_support_plane_native_confirmation": {
+      "Pi_support_Z_mm": 158.5,
+      "Pixracer_support_Z_mm": 158.0,
+      "Pi540_native_display_Z_bounds_mm": [
+        158.5,
+        158.7
+      ],
+      "Pix541_native_display_Z_bounds_mm": [
+        158.0,
+        158.2
+      ],
+      "Pi_material_section_Z_mm": 158.6,
+      "Pix_material_section_Z_mm": 158.1,
+      "both_no_material_section_Z_mm": 156.8,
+      "basis": "Current native thin Pi540/Pix541 visualization references and material sections confirm intended supportplanes158.5/158.0. Their0.2mm display thickness is not a received PCB thickness or contact/solder datum.",
+      "actual_PCB_thickness_or_contact_Z_qualified": false
+    },
+    "source_sha256": "6d5f23d2cdf6bca129a64fd365f4c606f9b20ed3f1b906123fca6e27ebf2c0fc",
+    "source_features": 2688,
+    "native_packing_reservations_inspected": true,
+    "native_actual_connectors_or_harness_routes_inspected": false,
+    "whole_cassette_service_status": "Whole-cassette rigid lift is separately qualified in cassette-service-validation.json. Do not use a fully connected or guard-retained fallback unless that exact proof scope passes; individual board service is separate.",
+    "retired_connector_proposals": [
+      {
+        "id": "C_UART3",
+        "branch_id": "L04",
+        "parts": [
+          "510470300",
+          "510210300"
+        ],
+        "wire_count": 3,
+        "proposed_pin_order": [
+          "GND",
+          "Pi_TX",
+          "Pi_RX"
+        ],
+        "mated_housing_axial_width_height_mm": [
+          9,
+          5.5,
+          3.3
+        ],
+        "source_ids": [
+          "molex-picoblade-wtw-plug",
+          "molex-picoblade-wtw-receptacle"
+        ],
+        "travels_with": "P08 except Pi-side pigtail when individual Pi removed",
+        "exact_terminal_and_wire_build_selected": false,
+        "status": "Superseded for the GPIO-header installation; original native R_UART3 is retained HOLD source evidence only."
+      }
+    ]
+  },
+  "source_features": 2818,
+  "source_feature_errors": 0,
+  "source_named_views": 40,
+  "source_active_body_count": 75,
+  "updated_at_utc": "2026-10-13T11:29:06.693556+00:00",
+  "current_geometry_transfer": "design/interior-refit-2026-10-10/hood-source-transfer-validation.json"
+}

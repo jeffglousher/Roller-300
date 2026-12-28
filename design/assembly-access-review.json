@@ -1,0 +1,666 @@
+{
+  "schema_version": 1,
+  "record_kind": "current_assembly_and_service_access_review",
+  "status": "open",
+  "checked_date_local": "2026-10-14",
+  "time_zone": "America/Chicago",
+  "revision": "S31",
+  "canonical_model": "Roller-300.nbcad",
+  "canonical_sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "purpose": "Define installation order and identify service dependencies without promoting nominal CAD scopes to complete connected-equipment or physical qualification.",
+  "scope": {
+    "method": "Read-only review of the current assembly, harness and installation contracts and their retained native evidence; dependency graph checked by topological traversal.",
+    "native_geometry_authored_or_changed": false,
+    "new_native_queries_performed": false,
+    "complete_connected_equipment_access_qualified": false,
+    "physical_assembly_demonstrated": false,
+    "physical_print_or_fit_test_performed": false,
+    "powered_test_performed": false,
+    "existing_native_scope": "Retain each original certificate's moving bodies, obstacle set, removed-cover state, donor binding and interval/waypoint limits. Current S31 applicability uses the explicit hood transfer. This review creates no new geometric certificate."
+  },
+  "counting_contract": {
+    "hood_required": "Declared current service prerequisite, separate from internal prerequisite removal count; null means the complete target operation is not yet defined.",
+    "unrelated_prerequisite_removals": "Components removed before the target can be accessed, excluding the single hood and the target itself. A guard or wheel counts; the target's own screws, straps and electrical disconnects are listed separately.",
+    "count_is_qualification": false,
+    "unknown_count": "Null is unresolved, not zero. A minimum count with an unknown upper bound must not be presented as a complete service count.",
+    "intended_requirement": "Routine battery and individual electronics service should need the hood and no unrelated module teardown. Other targets should normally require at most one additional prerequisite component; documented drivetrain overhaul exceptions may require more.",
+    "overall_compliance_fraction": null,
+    "overall_compliance_fraction_basis": "Individual fixed equipment and loom targets are not yet fully defined; a percentage over only registered targets would omit unresolved service work."
+  },
+  "installation_dependency_review": {
+    "stage_count": 18,
+    "cycle_detected": false,
+    "missing_dependency_ids": [],
+    "result": "The registered installation dependency graph is acyclic. This verifies logical ordering only, not physical handling.",
+    "stage_ids": [
+      "PRINT01",
+      "PRINT02",
+      "PRINT03",
+      "PRINT04",
+      "DRIVE01",
+      "DRIVE02",
+      "DRIVE03",
+      "DRIVE04",
+      "DRIVE05",
+      "DRIVE06",
+      "DRIVE07",
+      "DRIVE08",
+      "DRIVE09",
+      "INTERIOR01",
+      "INTERIOR02",
+      "INTERIOR03",
+      "INTERIOR05",
+      "INTERIOR06"
+    ],
+    "one_valid_topological_order": [
+      "PRINT01",
+      "INTERIOR01",
+      "PRINT02",
+      "DRIVE02",
+      "PRINT03",
+      "PRINT04",
+      "DRIVE01",
+      "DRIVE03",
+      "DRIVE05",
+      "DRIVE04",
+      "DRIVE06",
+      "DRIVE07",
+      "DRIVE08",
+      "DRIVE09",
+      "INTERIOR02",
+      "INTERIOR03",
+      "INTERIOR05",
+      "INTERIOR06"
+    ],
+    "profile_contract": "First-article print stages qualify the mechanical interfaces. Full-vehicle installation reuses that qualification, not fixture373 as the full frame. Use the applicable selected profile and separately qualified full-frame/hood parts.",
+    "aggregate_gates_are_stage_prerequisites": false,
+    "ordered_phases": [
+      {
+        "order": 1,
+        "id": "QUALIFY_MECHANICAL_INTERFACES",
+        "source_stage_ids": [
+          "PRINT01",
+          "PRINT02",
+          "PRINT03",
+          "PRINT04"
+        ],
+        "action": "Pass the receiving-fit gate, then carrier trial; print remaining fixture pieces and selected wheel only after their prerequisites pass. Record actual fits.",
+        "acceptance": "Do not substitute nominal CAD or slicer estimates for received/PETG fits."
+      },
+      {
+        "order": 2,
+        "id": "PREPARE_FIXED_SUPPORT",
+        "source_stage_ids": [
+          "DRIVE01"
+        ],
+        "action": "Load fixed-frame nuts and install stationary output bearings/retainers while shaft and wheel are absent.",
+        "acceptance": "Required nut ports and retainer tools are reachable; bearings rotate freely without unintended preload."
+      },
+      {
+        "order": 3,
+        "id": "BENCH_BUILD_INPUT_DRIVES",
+        "source_stage_ids": [
+          "DRIVE02",
+          "DRIVE03",
+          "DRIVE04"
+        ],
+        "action": "Fit metal horn and its center screw before input-shaft insertion. Load servo/bridge nuts, bearings and input pulley; preload the closed belt before final input-cap closure. Fit the keyed shaft, E-clip and end retention on the bench.",
+        "acceptance": "Actual horn/clip hardware seats and retained input assembly turns freely; flexible belt handling remains a separate gate."
+      },
+      {
+        "order": 4,
+        "id": "BENCH_BUILD_OUTPUT_AND_THREAD_UNCUT_SHAFT",
+        "source_stage_ids": [
+          "DRIVE05",
+          "DRIVE06",
+          "DRIVE07"
+        ],
+        "action": "Bench-bolt output pulley/hub, offer carrier at reduced center distance, and place output pulley inside the preloaded belt before threading the stock shaft through bearings/hub/collar/spacers. Keep both D8x150 shafts uncut.",
+        "acceptance": "Clamps remain reachable; actual axial stops, projection, center gap and free rotation pass."
+      },
+      {
+        "order": 5,
+        "id": "ADJUST_DRIVE_AND_INSTALL_WHEELS",
+        "source_stage_ids": [
+          "DRIVE08",
+          "DRIVE09"
+        ],
+        "action": "Adjust and secure the three carrier screws, hand-check belt seating/tracking and complete axial-cap work before attaching the open-face wheels.",
+        "acceptance": "Unpowered forward and reverse mechanical handling is recorded with actual tools and hardware."
+      },
+      {
+        "order": 6,
+        "id": "BENCH_BUILD_CONTROL_CASSETTE",
+        "source_stage_ids": [
+          "INTERIOR01"
+        ],
+        "may_run_in_parallel_with_phase_ids": [
+          "QUALIFY_MECHANICAL_INTERFACES",
+          "PREPARE_FIXED_SUPPORT",
+          "BENCH_BUILD_INPUT_DRIVES",
+          "BENCH_BUILD_OUTPUT_AND_THREAD_UNCUT_SHAFT",
+          "ADJUST_DRIVE_AND_INSTALL_WHEELS"
+        ],
+        "action": "Preload/center eight retained nuts, install microSD, mount Pi and Pixracer with their own four top screws each, fit actual header/ports and label/retain internal loom. Use no added board subplate.",
+        "acceptance": "Either board disconnects and lifts with the other board attached before chassis installation."
+      },
+      {
+        "order": 7,
+        "id": "INSTALL_FIXED_EQUIPMENT_AND_LOOM",
+        "source_stage_ids": [
+          "INTERIOR02"
+        ],
+        "action": "With cassette and guards absent, prepare fixed seats/retained hardware/anchors/straps, install the empty cradle and independent mounts, then fit selected power/optical units and fixed loom. Route any under-mount branch before its mount only if both disconnects and replaceable ties remain reachable afterward. Dry-fit the isolated selected pack and straps/leads, then remove the pack and park fixed-side leads before fitting guards/cassette.",
+        "acceptance": "Full mated envelopes and actual installation sub-order are defined; no fixed-to-removable disconnect or branch tie is hidden under an installed module.",
+        "suborder_status": "Explicit ordered installation_substeps now recorded in INTERIOR02. Complete connected-equipment access and physical pack handling remain unqualified."
+      },
+      {
+        "order": 8,
+        "id": "INSTALL_GUARDS_THEN_CASSETTE",
+        "source_stage_ids": [
+          "INTERIOR03",
+          "INTERIOR05"
+        ],
+        "action": "With the trial pack removed, fit two screws per guard after drive/loom checks. Seat the bench-built cassette using two chassis screws, then connect accessible selected boundary plugs while upstream battery isolation remains open; keep internal GPIO/UART telemetry with P08.",
+        "acceptance": "Both guard reverse paths, required disconnects and their detached tails remain accessible with neighboring equipment installed."
+      },
+      {
+        "order": 9,
+        "id": "INSTALL_ISOLATED_PACK_AND_DEMONSTRATE_TARGET_SERVICE",
+        "source_stage_ids": [
+          "INTERIOR05"
+        ],
+        "action": "After P08 and its boundary connections are installed, seat the selected isolated pack and close its straps with cassette, boards and guards retained. Repeat the pack-only swap in this same installed state before hood closure. Then demonstrate either board replacement, whole-cassette removal, each fixed equipment replacement and target guard/drive service while retaining declared neighbors; do not energize the chassis.",
+        "acceptance": "Record actual prerequisite removals, tools, loose-part control, connector grip and reverse installation. No operation is accepted on bare-body volume alone."
+      },
+      {
+        "order": 10,
+        "id": "CLOSE_SINGLE_HOOD_LAST",
+        "source_stage_ids": [
+          "INTERIOR06"
+        ],
+        "action": "Inspect loom, straps and sealing lands, seat the one-piece roof/front hood, and install its two rear top and two front screws.",
+        "acceptance": "No pinched equipment or wiring; complete initial hood release, actual fastener stacks, gasket continuity/compression and physical bracing remain separate gates."
+      }
+    ]
+  },
+  "service_targets": [
+    {
+      "id": "HATCH",
+      "source_service_operation_id": "SERVICE_HATCH",
+      "hood_required": false,
+      "unrelated_prerequisite_removal_ids": [],
+      "unrelated_prerequisite_removal_count": 0,
+      "target_screws_to_release": 4,
+      "target_fastener_role_ids": [
+        "F_HATCH",
+        "F_HATCH_FRONT"
+      ],
+      "required_disconnect_branch_ids": [],
+      "nominal_evidence": "Single-hood closed pairs and full-scope endpoints pass. Later diagonal and Z2..145 lift have positive native distance bounds.",
+      "unqualified": [
+        "Initial X0..0.8 sliding contact and initial diagonal interval",
+        "Actual gasket adhesion, screw release, tools/hands, seal and bracing"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "BATTERY",
+      "source_service_operation_id": "SERVICE_BATTERY",
+      "hood_required": true,
+      "unrelated_prerequisite_removal_ids": [],
+      "unrelated_prerequisite_removal_count": 0,
+      "target_screws_to_release": 0,
+      "target_strap_releases": 2,
+      "required_disconnect_branch_ids": [
+        "L01"
+      ],
+      "disconnect_requirement": "Disconnect every fixed-connected pack lead, including any fitted balance/charge lead; keep cradle, cassette and boards installed.",
+      "nominal_evidence": "Retained positive-clearance certificate coversZ+0.15625..140. Fresh S31 filled-prism queries separately prove no penetration overZ+0..140 for allocation689 with stationary cradle664 and cassette/boards/guards retained, permitting intentional support contact.",
+      "unqualified": [
+        "Actual pack seating and release force",
+        "Selected pack, leads, straps, connector grip and hand access"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "BATTERY_CRADLE",
+      "source_service_operation_id": "SERVICE_CRADLE",
+      "hood_required": true,
+      "unrelated_prerequisite_removal_ids": [],
+      "unrelated_prerequisite_removal_count": 0,
+      "target_screws_to_release": 2,
+      "target_fastener_role_ids": [
+        "F_CRADLE_CHASSIS"
+      ],
+      "target_strap_releases": 2,
+      "required_disconnect_branch_ids": [
+        "L01"
+      ],
+      "nominal_evidence": "Rigid cradle/pack lift certified Z+0.13671875..140 with cassette/boards retained.",
+      "unqualified": [
+        "Initial seat release",
+        "Complete pack/distributor/straps/leads, actual tool handles and hand handling"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "PI_BOARD",
+      "source_service_operation_id": "SERVICE_PI_BOARD",
+      "hood_required": true,
+      "unrelated_prerequisite_removal_ids": [],
+      "unrelated_prerequisite_removal_count": 0,
+      "target_screws_to_release": 4,
+      "target_fastener_role_ids": [
+        "F_PI_BOARD"
+      ],
+      "required_disconnect_branch_ids": [
+        "L02",
+        "L04"
+      ],
+      "conditional_disconnect_branch_ids": [
+        "L06",
+        "L07",
+        "L08",
+        "L09"
+      ],
+      "disconnect_requirement": "Unplug power, grouped GPIO and every fitted lead before loosening board screws; C_GPIO10 releases L04 and fitted L07 together.",
+      "nominal_evidence": "Retained-nut geometry and conservative nominal PCB swept prism Z+0.2..40 retain neighboring board/cassette/guards/cradle in the declared scope.",
+      "unqualified": [
+        "Initial seating release",
+        "Complete GPIO header/socket/case, real PCB/screw stack, plug grip, detached tails and PETG retention/forces"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "PIXRACER_BOARD",
+      "source_service_operation_id": "SERVICE_PIXRACER_BOARD",
+      "hood_required": true,
+      "unrelated_prerequisite_removal_ids": [],
+      "unrelated_prerequisite_removal_count": 0,
+      "target_screws_to_release": 4,
+      "target_fastener_role_ids": [
+        "F_PIXRACER_BOARD"
+      ],
+      "required_disconnect_branch_ids": [
+        "L03",
+        "L04"
+      ],
+      "conditional_disconnect_branch_ids": [
+        "L05"
+      ],
+      "disconnect_requirement": "Disconnect POWER, TELEM2, fitted control leads and every extra actual port before loosening board screws; center retained nuts for replacement.",
+      "nominal_evidence": "Retained-nut geometry and conservative nominal PCB swept prism Z+0.2..40 retain neighboring board/cassette/guards/cradle in the declared scope.",
+      "unqualified": [
+        "Initial seating release",
+        "Actual revision/case/grommets, PCB/screw stack, plug grip, detached tails, nut centering and PETG retention/forces"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "CASSETTE",
+      "source_service_operation_id": "SERVICE_CASSETTE",
+      "hood_required": true,
+      "unrelated_prerequisite_removal_ids": [],
+      "unrelated_prerequisite_removal_count": 0,
+      "target_screws_to_release": 2,
+      "target_fastener_role_ids": [
+        "F_CASSETTE_CHASSIS"
+      ],
+      "board_screws_to_release": 0,
+      "required_disconnect_branch_ids": [
+        "L02",
+        "L03",
+        "L05",
+        "L06",
+        "L08",
+        "L09"
+      ],
+      "conditional_disconnect_branch_ids": [
+        "L07"
+      ],
+      "branch_population_contract": "Release every fitted fixed-to-removable crossing; presence/selection remains unresolved for conditional equipment. Retain internal L04 and the Pi GPIO-side loom with P08 during whole-cassette removal.",
+      "internal_branch_ids_to_keep": [
+        "L04"
+      ],
+      "nominal_evidence": "Seven rigid Z waypoints through0..80 cover the declared 1820 pairs via retained witnesses, fresh donor queries and conservative P08 bounds.",
+      "unqualified": [
+        "Continuous complete route and initial seat",
+        "Complete plugged equipment, required connector reach and disconnected-tail handling"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "GUARD",
+      "source_service_operation_id": "SERVICE_GUARD",
+      "hood_required": true,
+      "unrelated_prerequisite_removal_ids": [],
+      "unrelated_prerequisite_removal_count": 0,
+      "target_screws_to_release": 2,
+      "target_fastener_role_ids": [
+        "F_GUARD_CHASSIS"
+      ],
+      "required_disconnect_branch_ids": [],
+      "nominal_evidence": "Retained target route is X+36 then Z+100; both guard waypoint records pass with P08/board references retained.",
+      "unqualified": [
+        "Intervening travel",
+        "Actual loose-nut control, keeper retention, tools/hands and complete nearby loom"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "WHEEL",
+      "source_service_operation_id": "SERVICE_WHEEL",
+      "hood_required": false,
+      "unrelated_prerequisite_removal_ids": [],
+      "unrelated_prerequisite_removal_count": 0,
+      "target_screws_to_release": 4,
+      "target_fastener_role_ids": [
+        "F_WHEEL_HUB"
+      ],
+      "required_disconnect_branch_ids": [],
+      "nominal_evidence": "Open wheel faces expose mounting bolts; checked wheel/retainer clearance minimum is23.8mm.",
+      "unqualified": [
+        "Received hub/bolt/tool handling and physical removal",
+        "Finished tread attachment/replacement"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "INPUT_DRIVE",
+      "source_service_operation_id": "SERVICE_INPUT_DRIVE",
+      "hood_required": true,
+      "unrelated_prerequisite_removal_ids": [
+        "TARGET_SIDE_GUARD"
+      ],
+      "unrelated_prerequisite_removal_count": null,
+      "minimum_unrelated_prerequisite_removal_count": 1,
+      "conditional_prerequisite_removal_ids": [
+        "TARGET_SIDE_WHEEL",
+        "TARGET_SIDE_HUB",
+        "TARGET_SIDE_UNCUT_OUTPUT_SHAFT"
+      ],
+      "conditional_prerequisite_basis": "Actual closed-belt release may require these removals; no complete belt-handling sequence is qualified.",
+      "target_screws_to_release": 3,
+      "target_fastener_role_ids": [
+        "F_CARRIER_MOUNTS"
+      ],
+      "required_disconnect_branch_ids": [
+        "L05"
+      ],
+      "right_side_additional_connector_actions": [
+        "Unplug and park both Pi USB DATA and power leads outside the drive-lift corridor"
+      ],
+      "nominal_evidence": "Retained cassette/board subset and added-material lift bounds pass; full-chassis collision scout samples four poses. These are not a continuous complete-drive certificate.",
+      "unqualified": [
+        "Flexible closed-belt release",
+        "All-fixed-obstacle continuous route",
+        "Actual clamps, plugs/leads, tools/hands and reverse installation"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "OUTPUT_SHAFT",
+      "source_service_operation_id": "SERVICE_OUTPUT_SHAFT",
+      "hood_required": true,
+      "unrelated_prerequisite_removal_ids": [
+        "TARGET_SIDE_GUARD",
+        "TARGET_SIDE_WHEEL"
+      ],
+      "unrelated_prerequisite_removal_count": 2,
+      "count_scope": "Registered prerequisite components only; complete hub/collar/belt handling may add actions not yet qualified.",
+      "target_screws_to_release": null,
+      "required_disconnect_branch_ids": [],
+      "additional_release_requirements": [
+        "Actual hub clamps",
+        "Actual collar",
+        "Belt release"
+      ],
+      "nominal_evidence": "Uncut150mm shaft workspace arithmetic is a proposed allocation, not a complete withdrawal path certificate.",
+      "unqualified": [
+        "Full shaft/hub/collar/spacer/belt withdrawal and reinstallation",
+        "Actual grip/tools and mirrored external workspace"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "MICROSD",
+      "source_service_operation_id": "SERVICE_PI_BOARD",
+      "hood_required": true,
+      "unrelated_prerequisite_removal_ids": [
+        "PI_BOARD"
+      ],
+      "unrelated_prerequisite_removal_count": 1,
+      "target_screws_to_release": 0,
+      "prerequisite_board_screws_to_release": 4,
+      "required_disconnect_branch_ids": [
+        "L02",
+        "L04"
+      ],
+      "conditional_disconnect_branch_ids": [
+        "L06",
+        "L07",
+        "L08",
+        "L09"
+      ],
+      "nominal_evidence": "Expanded in-place card/grip courtyard collides with right guard; current contract installs the card before Pi fastening and removes Pi for replacement.",
+      "unqualified": [
+        "Actual slot/card datum and ejection/grip handling",
+        "Complete Pi connected removal"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "POWER_MODULE",
+      "source_service_operation_id": null,
+      "hood_required": null,
+      "intended_hood_required": true,
+      "unrelated_prerequisite_removal_ids": null,
+      "unrelated_prerequisite_removal_count": null,
+      "target_screws_to_release": null,
+      "required_disconnect_branch_ids": null,
+      "relevant_branch_ids": [
+        "L01",
+        "L02",
+        "L03",
+        "L05"
+      ],
+      "nominal_evidence": "Independent accessible fixed power module is an architecture requirement; available RC/drone regulators are unidentified and none is selected.",
+      "required_definition": [
+        "Exact regulator/protection parts and full wired envelope",
+        "Independent attachment and release sequence",
+        "Every battery, logic, actuator and monitor crossing with reachable disconnect/retention",
+        "Complete module removal with boards and pack/cradle retained where feasible"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "THERMAL_CAMERA",
+      "source_service_operation_id": null,
+      "hood_required": null,
+      "intended_hood_required": true,
+      "unrelated_prerequisite_removal_ids": null,
+      "unrelated_prerequisite_removal_count": null,
+      "target_screws_to_release": null,
+      "required_disconnect_branch_ids": null,
+      "relevant_branch_ids": [
+        "L06"
+      ],
+      "required_definition": [
+        "Lens/aperture and complete mated connector geometry",
+        "Supported acquisition interface",
+        "Independent attachment, reachable connector grip and removal with neighboring optics/boards retained"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "VISIBLE_CAMERA",
+      "source_service_operation_id": null,
+      "hood_required": null,
+      "intended_hood_required": true,
+      "unrelated_prerequisite_removal_ids": null,
+      "unrelated_prerequisite_removal_count": null,
+      "target_screws_to_release": null,
+      "required_disconnect_branch_ids": null,
+      "relevant_branch_ids": [
+        "L08"
+      ],
+      "required_definition": [
+        "Selected camera/lens and correct Pi cable",
+        "Independent attachment and accessible camera/CSI latches",
+        "Ribbon bend/retention and replacement sequence without unrelated board removal"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "INDIVIDUAL_TOF_SENSOR",
+      "source_service_operation_id": null,
+      "hood_required": null,
+      "intended_hood_required": true,
+      "unrelated_prerequisite_removal_ids": null,
+      "unrelated_prerequisite_removal_count": null,
+      "target_screws_to_release": null,
+      "required_disconnect_branch_ids": null,
+      "relevant_branch_ids": [
+        "L07"
+      ],
+      "required_definition": [
+        "Selected sensor total depth, actual pad/connector/protocol and wired envelope",
+        "Per-sensor independent mount/release",
+        "Reachable distributor/sensor disconnects and branch restraint without disturbing other sensors"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "TOF_DISTRIBUTOR",
+      "source_service_operation_id": null,
+      "hood_required": null,
+      "intended_hood_required": true,
+      "unrelated_prerequisite_removal_ids": null,
+      "unrelated_prerequisite_removal_count": null,
+      "target_screws_to_release": null,
+      "proposed_target_screws_to_release": 2,
+      "proposal_mount_authored": false,
+      "required_disconnect_branch_ids": null,
+      "relevant_branch_ids": [
+        "L07"
+      ],
+      "nominal_evidence": "Candidate rigid lift and narrow planning grips do not qualify comfortable in-place finger access; recorded rigid grip clearances are0.18/0.39mm. Proposed replacement lifts on four sensor loops before unplugging SH ports.",
+      "required_definition": [
+        "Selected distributor and exact holes/support/solder/connector envelope",
+        "Reachable upstream and independent power disconnects before movement",
+        "Verified sensor loops or a relocation/orientation giving direct connector access",
+        "Independent authored mount and complete reverse service with P08/cradle retained"
+      ],
+      "complete_connected_service_qualified": false
+    },
+    {
+      "id": "INDIVIDUAL_HARNESS_BRANCH",
+      "source_service_operation_id": null,
+      "hood_required": null,
+      "intended_hood_required": true,
+      "unrelated_prerequisite_removal_ids": null,
+      "unrelated_prerequisite_removal_count": null,
+      "target_screws_to_release": null,
+      "required_disconnect_branch_ids": null,
+      "required_definition": [
+        "Per-branch endpoint/port ownership, selected connectors and actual cut/service-loop lengths",
+        "Reach both disconnects and all replaceable ties in the declared installed service state",
+        "Qualify disconnected pigtails and branch extraction without pulling a loom or disturbing unrelated boards",
+        "No fixed loom bridges the hood or guard service seams"
+      ],
+      "complete_connected_service_qualified": false
+    }
+  ],
+  "ranked_actionable_gaps": [
+    {
+      "rank": 1,
+      "id": "SELECT_CONNECTED_INTERFACES",
+      "action": "Complete M_COMPONENT_SELECTION for exact Pi header/socket, Pixracer ports/stack, pack/leads, regulator/protection and optics so full mated and extraction envelopes can replace bare/reference packing assumptions.",
+      "acceptance": "BOM and dated OKF identify real interfaces; native service tests retain the intended neighbors and include selected plugs, stack and detached tails."
+    },
+    {
+      "rank": 2,
+      "id": "REGISTER_EACH_FIXED_SERVICE_TARGET",
+      "action": "Add individual power, thermal/visible camera, ToF, distributor and harness-branch service operations with actual attachments, prerequisite removals, disconnects and reverse order.",
+      "current_requirement_status": "The assembly architecture now explicitly requires these individual target definitions; complete authored operations remain open after exact component selection.",
+      "acceptance": "No target is silently covered by a generic fixed-equipment module; unknown counts remain null until determined."
+    },
+    {
+      "rank": 3,
+      "id": "RESERVE_REACH_AND_RELEASE_CORRIDORS",
+      "action": "Reserve screw/tool approach, nut-centering, connector grip/latch, strap release and removed-plug corridors before final packing. Keep fixed and removable sides independently restrained.",
+      "acceptance": "Every required release is reachable before target movement, and nominal free-space reporting distinguishes packing space from service reserve."
+    },
+    {
+      "rank": 4,
+      "id": "RESOLVE_DISTRIBUTOR_SERVICE",
+      "action": "Reorient or relocate the selected distributor for direct plug reach, or validate actual sensor loops permitting lift before unplugging; current tiny rigid grip gaps are insufficient access evidence.",
+      "acceptance": "Complete connector release and distributor replacement retain cassette/cradle without cable pulling or hidden latches."
+    },
+    {
+      "rank": 5,
+      "id": "VALIDATE_EXPLICIT_INTERIOR_INSTALLATION_SUBORDER",
+      "logical_suborder_documented": true,
+      "physical_suborder_demonstrated": false,
+      "action": "Follow INTERIOR02 empty mount/cradle, fixed-equipment, fixed-loom and isolated pack trial/removal substeps; fit guards and cassette/boundaries, then perform final isolated pack installation and retained-P08 pack swap in INTERIOR05. Verify accessible ties and every reverse release in this completed installed state.",
+      "acceptance": "No late wire insertion, blind fastener or selected battery lead forces removal of an already installed unrelated module."
+    },
+    {
+      "rank": 6,
+      "id": "QUALIFY_LOOSE_PART_CONTROL_AND_INITIAL_RELEASE",
+      "action": "Test guard nuts, board nut centering/captivity, exact screw stacks and initial hood/cradle/pack release with actual PETG, hardware and tool handles.",
+      "acceptance": "Declared service state permits release/reinstallation without a hidden loose nut or unregistered neighboring-module removal."
+    },
+    {
+      "rank": 7,
+      "id": "QUALIFY_REVERSE_BELT_AND_SHAFT_HANDLING",
+      "action": "Demonstrate closed-belt release/reinstallation and both stock output-shaft withdrawals; record any wheel/hub/shaft prerequisite removals as explicit overhaul exceptions.",
+      "acceptance": "No shaft cutting; true handling workspace, complete obstacle set and final prerequisite count are recorded."
+    },
+    {
+      "rank": 8,
+      "id": "COMPLETE_EXTERNAL_AND_WEAR_SERVICE",
+      "action": "Define finished tread attachment/replacement and output-bearing/retainer overhaul access after actual hardware fits pass.",
+      "acceptance": "Wear-part replacement has a declared order, reachable fasteners and explicit exceptions rather than assuming wheel-face access proves every repair."
+    }
+  ],
+  "sources": [
+    "PLAN.md",
+    "design/component-selection-milestone.json",
+    "design/interior-refit-2026-10-10/assembly-register.json",
+    "design/interior-refit-2026-10-10/electronics-installation-proposal.json",
+    "design/interior-refit-2026-10-10/harness-register.json",
+    "design/interior-refit-2026-10-10/validation-summary.json",
+    "design/interior-refit-2026-10-10/hood-source-transfer-validation.json",
+    "design/interior-refit-2026-10-10/single-hood-validation.json",
+    "design/interior-refit-2026-10-10/board-retention-validation.json",
+    "design/interior-refit-2026-10-10/drive-board-service-validation.json",
+    "design/interior-refit-2026-10-10/pack-service-validation.json",
+    "design/interior-refit-2026-10-10/cradle-service-clearance.json",
+    "design/interior-refit-2026-10-10/service-access-validation.json",
+    "design/interior-refit-2026-10-10/mux-service-validation.json"
+  ],
+  "supplementary_native_body_review": {
+    "path": "design/battery-corridor-review.json",
+    "sha256": "cf14ca9b9fda135297e52f7dffa0dafa65768d6af0d004767b639ef087c65a71",
+    "scope": "Separate fresh S31 filled-prism proof; this logical review does not itself author geometry or qualify physical service"
+  },
+  "current_positioning_direction": {
+    "source": "User direction: position components first; consider a small number of smaller hatches for access while preserving strength.",
+    "saved_architecture": "S31 single structural hood; unchanged",
+    "comparison": "One main opening versus two service openings, with no decision to cut additional hatches",
+    "prior_one_hatch_only_preference_superseded": true,
+    "evidence": "design/positioning-allowance-review.json",
+    "next_positioning_basis": "Rear1300-size bay, central independently serviceable Pi/Pixracer cassette, front distributor proposal. Move the old rear distributor out of both battery corridors.",
+    "opening_gates": [
+      "Complete installed and disconnected envelopes and reachable retention",
+      "Independent routine battery and board access",
+      "Whole-cassette and drive-overhaul installation route",
+      "Continuous fixed perimeter and bearing/carrier supports",
+      "Native closure, seal and screw access; physical fit and stiffness later"
+    ],
+    "existing_access_counts_apply_to_saved_single_hood_only": true,
+    "complete_connected_equipment_or_physical_service_qualified": false
+  }
+}

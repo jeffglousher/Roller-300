@@ -1,0 +1,420 @@
+{
+  "schema": "roller300.wheel-assembly-final-overlay.v1",
+  "owner": "/root/tpu_print_review",
+  "run_complete": true,
+  "status": "PASS21 receiving Commons and exact final2 transfer; physical release HOLD",
+  "physical_release": "HOLD",
+  "inputs": {
+    "Roller-300-NM1-wheel-mount-final.limo": {
+      "path": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final.limo",
+      "sha256": "42e201c00810e80b10591972a0899b14702d8f99b01cbb3a3e8f94acd3e2218a",
+      "bytes": 2113096
+    },
+    "Roller-300-NM1-wheel-mount-final2.limo": {
+      "path": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final2.limo",
+      "sha256": "9d8365d85b70d7030a7da85fae603c1d7e9c99178b50b5ee0602002419e78c10",
+      "bytes": 2113984
+    },
+    "native-NM1-final2.json": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-final2.json",
+      "sha256": "78624c9a982cb56717393aefa6fb075d591c85e665bc909d155181053f17d25c",
+      "bytes": 137101
+    },
+    "native-final-nut-common.json": {
+      "path": "design/wheel-mount-review-2026-10-18/native-final-nut-common.json",
+      "sha256": "b52342db1850f473300302d57d807f8e175faf53c703b6950c00e6405b430f0c",
+      "bytes": 55327
+    },
+    "native-NM1-hardware-common.json": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-hardware-common.json",
+      "sha256": "943f00064d0f8d9c2a68f0009ffdc54e43ef1baf1d706e891b02eedc9afa1f80",
+      "bytes": 93479
+    },
+    "assembly-audit.json": {
+      "path": "design/wheel-mount-review-2026-10-18/assembly-audit.json",
+      "sha256": "5e10dbd846b30d28f7b96a1f191d5dd6d4bce7b5c01e3e9ca4b493bf4365084f",
+      "bytes": 25725
+    },
+    "native-NM1-final.json": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-final.json",
+      "sha256": "bedca26a6380676fdcbbd126b4042d92213d17fbf7bcff5f09a44ddb9d789327",
+      "bytes": 159010
+    }
+  },
+  "checker": {
+    "path": "tools/finalize_wheel_assembly_review.py",
+    "sha256": "712bc211df9dd419a34cca12358474b8512b74cb8788ddbd75007d01bb2f48d2",
+    "bytes": 19481
+  },
+  "native_receiving_proof_transfer": {
+    "all_11_geometry_table_prefixes_identical": true,
+    "all_940_history_entries_identical": true,
+    "all_source_component_definitions_and_occurrences_identical": true,
+    "all_17_source_named_views_preserved": true,
+    "appended_features_active_and_ok": true,
+    "exclusively_four_new_tool_cuts_on_stator137": [
+      {
+        "origin_mm": [
+          23.2,
+          29.9,
+          83.8
+        ],
+        "size_mm": [
+          3.9,
+          68.2,
+          64.2
+        ],
+        "new_tool_body_id": 231,
+        "target_body_id": 137,
+        "native_cut_feature_id": 944
+      },
+      {
+        "origin_mm": [
+          -27.1,
+          29.9,
+          83.8
+        ],
+        "size_mm": [
+          3.9,
+          68.2,
+          64.2
+        ],
+        "new_tool_body_id": 232,
+        "target_body_id": 137,
+        "native_cut_feature_id": 948
+      },
+      {
+        "origin_mm": [
+          19.7,
+          29.9,
+          98.8
+        ],
+        "size_mm": [
+          7.4,
+          14.3,
+          10.4
+        ],
+        "new_tool_body_id": 233,
+        "target_body_id": 137,
+        "native_cut_feature_id": 952
+      },
+      {
+        "origin_mm": [
+          -27.1,
+          29.9,
+          98.8
+        ],
+        "size_mm": [
+          7.4,
+          14.3,
+          10.4
+        ],
+        "new_tool_body_id": 234,
+        "target_body_id": 137,
+        "native_cut_feature_id": 956
+      }
+    ],
+    "rotor1_and_fixed_cap71_geometry_and_poses_unchanged": true,
+    "transfer": "All21 rotor1/cap71 empty receiving Commons transfer exactly; no mutation of either target occurs. No rerun of21 Commons against final2 is claimed."
+  },
+  "historical_audit_erratum": {
+    "frozen_audit_preserved": true,
+    "stale_snapshot_pin_locations": [
+      {
+        "json_pointer": "/inputs/rejected_NM1_clean_rebuild",
+        "captured_in_progress_pin": {
+          "path": "design/wheel-mount-review-2026-10-18/native-NM1-final.json",
+          "sha256": "0e76b7774e4973d29ab975bb3324a954f33af3d628287cfe428dd3a32f3a3820",
+          "bytes": 117353
+        }
+      },
+      {
+        "json_pointer": "/candidate_disposition/evidence",
+        "captured_in_progress_pin": {
+          "path": "design/wheel-mount-review-2026-10-18/native-NM1-final.json",
+          "sha256": "0e76b7774e4973d29ab975bb3324a954f33af3d628287cfe428dd3a32f3a3820",
+          "bytes": 117353
+        }
+      }
+    ],
+    "completed_rejection_record": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-final.json",
+      "sha256": "bedca26a6380676fdcbbd126b4042d92213d17fbf7bcff5f09a44ddb9d789327",
+      "bytes": 159010
+    },
+    "explanation": "Two old pins captured an in-progress rejection record that was later completed. They do not validate against its current bytes. The frozen rejection audit is preserved; only the explicitly supported conclusions below are superseded.",
+    "blanket_historical_binding_validity_claim": false
+  },
+  "native_ledger_replay": {
+    "method": "Fresh installed CAD replay of source42e201 plus losslessly retained native geometry/history suffix; no new witness geometry or project saved.",
+    "complete": true,
+    "owned_process_id": 31816,
+    "executable_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+    "replay_error_count": 0,
+    "all_feature_states_ok": true,
+    "replayed_feature_count": 1045,
+    "all21_empty_display_meshes": [
+      {
+        "role": "flange-entry",
+        "cell": 1,
+        "leg": "A",
+        "scratch_body_id": 240,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 1,
+        "leg": "B",
+        "scratch_body_id": 241,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 1,
+        "leg": "C",
+        "scratch_body_id": 242,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 2,
+        "leg": "A",
+        "scratch_body_id": 246,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 2,
+        "leg": "B",
+        "scratch_body_id": 247,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 2,
+        "leg": "C",
+        "scratch_body_id": 248,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 3,
+        "leg": "A",
+        "scratch_body_id": 252,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 3,
+        "leg": "B",
+        "scratch_body_id": 253,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 3,
+        "leg": "C",
+        "scratch_body_id": 254,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 4,
+        "leg": "A",
+        "scratch_body_id": 258,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 4,
+        "leg": "B",
+        "scratch_body_id": 259,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 4,
+        "leg": "C",
+        "scratch_body_id": 260,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 5,
+        "leg": "A",
+        "scratch_body_id": 264,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 5,
+        "leg": "B",
+        "scratch_body_id": 265,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 5,
+        "leg": "C",
+        "scratch_body_id": 266,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 6,
+        "leg": "A",
+        "scratch_body_id": 270,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 6,
+        "leg": "B",
+        "scratch_body_id": 271,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "flange-entry",
+        "cell": 6,
+        "leg": "C",
+        "scratch_body_id": 272,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "fixed-cap-seated-nut",
+        "cell": 1,
+        "leg": "loaded",
+        "scratch_body_id": 276,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "fixed-cap-seated-nut",
+        "cell": 2,
+        "leg": "loaded",
+        "scratch_body_id": 278,
+        "triangle_count": 0,
+        "vertex_count": 0
+      },
+      {
+        "role": "fixed-cap-seated-nut",
+        "cell": 3,
+        "leg": "loaded",
+        "scratch_body_id": 280,
+        "triangle_count": 0,
+        "vertex_count": 0
+      }
+    ],
+    "reconstructed_native_geometry_sha256": "8e4115a4ac5c2855be01bfb7a9dc459bb29883388b795601b82e7b0220fb17ac",
+    "reconstructed_history_sha256": "d1b4b42d3c0f50d726bce6c0d8861a109740f93990f69fc7641486c7ad586ba1",
+    "owned_helper_closed": true
+  },
+  "superseded_findings": [
+    "Three conservative seated M3 envelope findings are resolved geometrically by true receiving cuts on rotor1/cap71.",
+    "Six flange insertion routes are proved continuously with three full envelope legs per nut: advance atR110, radial moveR110to115, then advance to loaded floorY143.5.",
+    "The localized floorbar correction has a closed connected native export; final2 is the source-bound four-cut stator revision, not the rejected rebuild."
+  ],
+  "assembly_sequence": [
+    "With the wheel off the chassis and the tread/ring absent, insert six plain M3 flange nuts through the three-leg route, then load the other required nuts before obstructing their mouths.",
+    "Bench assemble both bearing references, inner spacer, rotor, outer bearing retainer and fixed end cap; seat the cap on journal hard stopY144.1 rather than adjusting bearing preload with tie torque.",
+    "Install the three M3x90 ties and verify actual thread engagement/free rotation. The plain tie nuts still require a qualified anti-loosening choice.",
+    "Install keyed TPU tread and removable ring with ISO7380 M3x8 button heads; verify all six screws engage without bottoming or rubbing.",
+    "Insert the four M4x25 floor bolts through underside wide washers/frame, slide upper wide washers and M4 nylocs into their channels, then tighten while checking full seating and accessible tools.",
+    "Fit belt and remaining chassis only after the bench assembly passes; plan to remove the complete module to withdraw the long tie screws."
+  ],
+  "axial_stack": {
+    "bearing_reference_Y_mm": [
+      [
+        69,
+        76
+      ],
+      [
+        137,
+        144
+      ]
+    ],
+    "bearing_spacing_center_mm": 68,
+    "inner_spacer_length_mm": 61,
+    "inner_stack_length_mm": 75,
+    "journal_stop_to_cap_stop_mm": 75.1,
+    "nominal_inner_stack_freedom_mm": 0.1,
+    "measured_endplay": false,
+    "inboard_outer_race_limit": "FaceY76 nominally touches shoulderY76. The open inboard mouth permits one-sided motion; a proven bidirectional locating/floating arrangement is not established.",
+    "remaining_gate": "Measure received race/seal faces, printed fits, stop lengths, temperature drift and endplay. The0.1mm nominal arithmetic is not a preload or free-rotation qualification."
+  },
+  "M4_stack_corrections_and_limits": {
+    "bolt": "M4x25",
+    "wide_washers_per_bolt": 2,
+    "axes_XY_mm": [
+      [
+        -19,
+        57.5
+      ],
+      [
+        19,
+        57.5
+      ],
+      [
+        -19,
+        92.5
+      ],
+      [
+        19,
+        92.5
+      ]
+    ],
+    "nominal_tip_Z_mm": 67.5,
+    "tip_with_max_bottom_washer_Z_mm": 67.4,
+    "nut_top_with_max_top_washer_Z_mm": 60.6,
+    "projection_with_both_max_washers_mm": 6.8,
+    "before_supplier_screw_length_tolerance": true,
+    "erratum": "The frozen audit's legacy tip_with_max_washer_Z_mm62.4 scalar is superseded by67.4; its later explicit bottom-washer scalar67.4 was correct.",
+    "nominal_PETG_floor_Z_mm": [
+      50,
+      54.5
+    ],
+    "outer_row_washer_overhang_mm": 0.5,
+    "limits": "Wide washers spread load and nylocs resist rotation; neither prevents PETG clamp creep. The outer-row washer extends0.5mm past footY98; no full annular contact-area claim or compression sleeve is made."
+  },
+  "remaining_qualification_gates": [
+    "Received hardware and small printed fit gate: actual bearing/shaft faces, M3/M4 nut and washer dimensions, screw lengths and tool clearance.",
+    "Plain M3 tie-nut anti-loosening and long-term PETG clamp retention. No drop-in nyloc/washer solution is qualified within the width.",
+    "Physical axial endplay, alignment, no rubbing, runout, tread retention, screw engagement and repeated assembly/service.",
+    "Final print orientation, supports and layer strength for the revised mount; no new slice or mass estimate is provided by this audit.",
+    "Fixture deflection/proof/creep, belt resultant and repeated/impact load tests. No child-use, silence, powered or strength rating follows from geometric fit."
+  ],
+  "qualification": {
+    "continuous_flange_route_geometrically_qualified": true,
+    "fixed_cap_seated_envelopes_geometrically_qualified": true,
+    "physical_print_occurred": false,
+    "physical_hardware_fit_qualified": false,
+    "axial_endplay_measured": false,
+    "strength_qualified": false,
+    "powered_test_occurred": false,
+    "off_screw_nut_captivity_claim": false,
+    "physical_release": "HOLD"
+  },
+  "source_saved": false,
+  "GUI_touched": false,
+  "new_mesh_saved": false,
+  "scope_limit": "This overlay qualifies the stated receiving envelopes and their exact transfer only. Whole-chassis collision/travel, positive washer-floor material and final2 export records are independent gates owned by the parent review.",
+  "source_files_unchanged": true
+}

@@ -1,0 +1,1675 @@
+{
+  "schema": "roller300.continuous-nut-entry.v1",
+  "owner": "Roller-300",
+  "source": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final.limo",
+  "source_sha256": "42e201c00810e80b10591972a0899b14702d8f99b01cbb3a3e8f94acd3e2218a",
+  "helper": "tools/verify_wheel_nut_entry.py",
+  "helper_sha256": "e7e9d432f6f9b533a1aa2b7b6b5d042846cff420055b3e91f4b89d26294af68c",
+  "shared_helpers": [
+    {
+      "path": "tools/inspect_wheel_nut_envelopes.py",
+      "sha256": "8fc466d1d9ccc53dc343a67c146b5760d9c4bcb3cfb6f6b5352e82bb6e71df50"
+    },
+    {
+      "path": "tools/design_indoor_wheel.py",
+      "sha256": "f634f44761b02e648827e014a1f06ab97323cbb34dfc0d09866fb141d9015137"
+    },
+    {
+      "path": "tools/design_organic_wheel.py",
+      "sha256": "5170cc967c129299f8c60db4868ba628c72bcd64bea1f4c3fd2da9aea41c72c7"
+    },
+    {
+      "path": "tools/native_cad_client.py",
+      "sha256": "555989635907b61b652ecced8d4f057f9792b0848356251107c7b6e6925fc469"
+    },
+    {
+      "path": "tools/check_battery_corridors.py",
+      "sha256": "9930561f9b0bccf04e25c0cf06bd7e04eb2fe7ed8c8a43298863dc943f1d02d7"
+    }
+  ],
+  "run_complete": false,
+  "gui_touched": false,
+  "source_saved": false,
+  "record_budget_bytes": 524288,
+  "scope": "Bench insertion into final rotor1; no installed-chassis tool-access claim.",
+  "additional_scope": "Three seated fixed-end-cap71 plain M3 nut envelopes after targeted cell2/3 repairs.",
+  "hardware": {
+    "standard": "M3 DIN934",
+    "AF_mm": 5.5,
+    "height_mm": 2.4,
+    "model": "Conservative full sharp regular hex outer envelope; no thread/chamfer geometry.",
+    "dimension_source": "https://eshop.wuerth.de/Sechskantmutter-DIN-934-Stahl-I6I-I8I-blank-MU-6KT-DIN934-I6I-SW55-M3/03103.sku/de/DE/EUR/"
+  },
+  "continuous_path": {
+    "nut_global_hex_orientation": "Vertices0/60/120/180/240/300degrees; unchanged under60degree rotations.",
+    "A": "At centerR110, advance from nutY100..102.4 to137.1..139.5; covered by oneY100..139.5 hex prism.",
+    "B": "AtY137.1..139.5, translate centerR110\u2192115 radially outward; exact Minkowski hex+5mm segment via3support strips.",
+    "C": "At centerR115, advance nutY137.1..139.5 to loaded141.1..143.5; covered by oneY137.1..143.5 hex prism.",
+    "junctions": "A ends at B start pose; B ends at C start pose. Entire swept material, not endpoint samples, is queried.",
+    "radial_strip_derivation": "For line segment centered at origin with lengthL5 alongX, each original hex support slab of full widthAF5.5 gainsL*abs(sin(theta)); theta0,+60,-60. Slabs are longer than the bounded hull. Translate midpoint toR112.5 and rotate by cell anglei*60."
+  },
+  "rows": [
+    {
+      "role": "flange-entry",
+      "cell": 1,
+      "leg": "A",
+      "witness_body_id": 231,
+      "witness_native_metrics": {
+        "bbox_max": [
+          113.17542266845703,
+          139.5,
+          125.75
+        ],
+        "bbox_min": [
+          106.82457733154297,
+          100.0,
+          120.25
+        ],
+        "id": 231,
+        "name": "Body231",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        106.82457351945706,
+        100,
+        120.25
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        113.17542648054294,
+        139.5,
+        125.75
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 231,
+          "occurrence_id": 231,
+          "name": "Body231"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 231,
+          "closest_point_a": [
+            111.50703087140276,
+            139.8,
+            122.99999999999997
+          ],
+          "closest_point_b": [
+            111.50703087140276,
+            139.5,
+            122.99999999999997
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.30000000000001137,
+          "occurrence_a": 1,
+          "occurrence_b": 231,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 1,
+      "leg": "B",
+      "witness_body_id": 234,
+      "witness_native_metrics": {
+        "bbox_max": [
+          118.17542266845703,
+          139.5,
+          125.75
+        ],
+        "bbox_min": [
+          106.82457733154297,
+          137.10000610351562,
+          120.25
+        ],
+        "id": 234,
+        "name": "Body234",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        106.82457351945706,
+        137.1,
+        120.25
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        118.17542648054294,
+        139.5,
+        125.75
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 234,
+          "occurrence_id": 234,
+          "name": "Body234"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 234,
+          "closest_point_a": [
+            117.6,
+            137.0,
+            123.0
+          ],
+          "closest_point_b": [
+            117.6,
+            137.1,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.09999999999999432,
+          "occurrence_a": 1,
+          "occurrence_b": 234,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 1,
+      "leg": "C",
+      "witness_body_id": 237,
+      "witness_native_metrics": {
+        "bbox_max": [
+          118.17542266845703,
+          143.5,
+          125.75
+        ],
+        "bbox_min": [
+          111.82457733154297,
+          137.10000610351562,
+          120.25
+        ],
+        "id": 237,
+        "name": "Body237",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        111.82457351945706,
+        137.1,
+        120.25
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        118.17542648054294,
+        143.5,
+        125.75
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 237,
+          "occurrence_id": 237,
+          "name": "Body237"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 237,
+          "closest_point_a": [
+            116.7,
+            143.5,
+            123.0
+          ],
+          "closest_point_b": [
+            116.7,
+            143.5,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 237,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 2,
+      "leg": "A",
+      "witness_body_id": 240,
+      "witness_native_metrics": {
+        "bbox_max": [
+          58.1754264831543,
+          139.5,
+          30.487205505371094
+        ],
+        "bbox_min": [
+          51.8245735168457,
+          100.0,
+          24.987205505371094
+        ],
+        "id": 240,
+        "name": "Body240",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        51.824573519457076,
+        100,
+        24.987205583711756
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        58.17542648054295,
+        139.5,
+        30.487205583711756
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 240,
+          "occurrence_id": 240,
+          "name": "Body240"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 240,
+          "closest_point_a": [
+            55.7535154357014,
+            139.8,
+            26.43207856478955
+          ],
+          "closest_point_b": [
+            55.7535154357014,
+            139.5,
+            26.43207856478955
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.30000000000001137,
+          "occurrence_a": 1,
+          "occurrence_b": 240,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 2,
+      "leg": "B",
+      "witness_body_id": 243,
+      "witness_native_metrics": {
+        "bbox_max": [
+          60.6754264831543,
+          139.5,
+          30.487205505371094
+        ],
+        "bbox_min": [
+          51.8245735168457,
+          137.10000610351562,
+          20.65707778930664
+        ],
+        "id": 243,
+        "name": "Body243",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        51.824573519457076,
+        137.1,
+        20.657078564789558
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        60.67542648054295,
+        139.5,
+        30.487205583711756
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 243,
+          "occurrence_id": 243,
+          "name": "Body243"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 243,
+          "closest_point_a": [
+            59.08771324027148,
+            137.0,
+            20.657078564789558
+          ],
+          "closest_point_b": [
+            59.08771324027148,
+            137.1,
+            20.657078564789558
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.09999999999999432,
+          "occurrence_a": 1,
+          "occurrence_b": 243,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 2,
+      "leg": "C",
+      "witness_body_id": 246,
+      "witness_native_metrics": {
+        "bbox_max": [
+          60.6754264831543,
+          143.5,
+          26.15707778930664
+        ],
+        "bbox_min": [
+          54.3245735168457,
+          137.10000610351562,
+          20.65707778930664
+        ],
+        "id": 246,
+        "name": "Body246",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        54.324573519457076,
+        137.1,
+        20.657078564789558
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        60.67542648054295,
+        143.5,
+        26.157078564789558
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 246,
+          "occurrence_id": 246,
+          "name": "Body246"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 246,
+          "closest_point_a": [
+            59.20000000000002,
+            143.5,
+            23.407078564789558
+          ],
+          "closest_point_b": [
+            59.20000000000002,
+            143.5,
+            23.407078564789558
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 246,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 3,
+      "leg": "A",
+      "witness_body_id": 249,
+      "witness_native_metrics": {
+        "bbox_max": [
+          -51.8245735168457,
+          139.5,
+          30.487205505371094
+        ],
+        "bbox_min": [
+          -58.1754264831543,
+          100.0,
+          24.987205505371094
+        ],
+        "id": 249,
+        "name": "Body249",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        -58.17542648054292,
+        100,
+        24.98720558371174
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        -51.82457351945704,
+        139.5,
+        30.48720558371174
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 249,
+          "occurrence_id": 249,
+          "name": "Body249"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 249,
+          "closest_point_a": [
+            -55.75351543570136,
+            139.8,
+            26.432078564789535
+          ],
+          "closest_point_b": [
+            -55.75351543570136,
+            139.5,
+            26.432078564789535
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.30000000000001137,
+          "occurrence_a": 1,
+          "occurrence_b": 249,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 3,
+      "leg": "B",
+      "witness_body_id": 252,
+      "witness_native_metrics": {
+        "bbox_max": [
+          -51.8245735168457,
+          139.5,
+          30.487205505371094
+        ],
+        "bbox_min": [
+          -60.6754264831543,
+          137.10000610351562,
+          20.65707778930664
+        ],
+        "id": 252,
+        "name": "Body252",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        -60.67542648054291,
+        137.1,
+        20.657078564789543
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        -51.82457351945704,
+        139.5,
+        30.48720558371174
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 252,
+          "occurrence_id": 252,
+          "name": "Body252"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 252,
+          "closest_point_a": [
+            -59.08771324027144,
+            137.0,
+            20.657078564789543
+          ],
+          "closest_point_b": [
+            -59.08771324027144,
+            137.1,
+            20.657078564789543
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.09999999999999432,
+          "occurrence_a": 1,
+          "occurrence_b": 252,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 3,
+      "leg": "C",
+      "witness_body_id": 255,
+      "witness_native_metrics": {
+        "bbox_max": [
+          -54.3245735168457,
+          143.5,
+          26.15707778930664
+        ],
+        "bbox_min": [
+          -60.6754264831543,
+          137.10000610351562,
+          20.65707778930664
+        ],
+        "id": 255,
+        "name": "Body255",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        -60.67542648054291,
+        137.1,
+        20.657078564789543
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        -54.32457351945703,
+        143.5,
+        26.157078564789543
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 255,
+          "occurrence_id": 255,
+          "name": "Body255"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 255,
+          "closest_point_a": [
+            -55.79999999999997,
+            143.5,
+            23.407078564789543
+          ],
+          "closest_point_b": [
+            -55.79999999999997,
+            143.5,
+            23.407078564789543
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 255,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 4,
+      "leg": "A",
+      "witness_body_id": 258,
+      "witness_native_metrics": {
+        "bbox_max": [
+          -106.82457733154297,
+          139.5,
+          125.75
+        ],
+        "bbox_min": [
+          -113.17542266845703,
+          100.0,
+          120.25
+        ],
+        "id": 258,
+        "name": "Body258",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        -113.17542648054294,
+        100,
+        120.24999999999999
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        -106.82457351945706,
+        139.5,
+        125.74999999999999
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 258,
+          "occurrence_id": 258,
+          "name": "Body258"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 258,
+          "closest_point_a": [
+            -111.50703087140276,
+            139.8,
+            122.99999999999996
+          ],
+          "closest_point_b": [
+            -111.50703087140276,
+            139.5,
+            122.99999999999996
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.30000000000001137,
+          "occurrence_a": 1,
+          "occurrence_b": 258,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 4,
+      "leg": "B",
+      "witness_body_id": 261,
+      "witness_native_metrics": {
+        "bbox_max": [
+          -106.82457733154297,
+          139.5,
+          125.75
+        ],
+        "bbox_min": [
+          -118.17542266845703,
+          137.10000610351562,
+          120.25
+        ],
+        "id": 261,
+        "name": "Body261",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        -118.17542648054294,
+        137.1,
+        120.24999999999999
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        -106.82457351945706,
+        139.5,
+        125.74999999999999
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 261,
+          "occurrence_id": 261,
+          "name": "Body261"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 261,
+          "closest_point_a": [
+            -118.17542648054294,
+            137.0,
+            122.99999999999999
+          ],
+          "closest_point_b": [
+            -118.17542648054294,
+            137.1,
+            122.99999999999999
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.09999999999999432,
+          "occurrence_a": 1,
+          "occurrence_b": 261,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 4,
+      "leg": "C",
+      "witness_body_id": 264,
+      "witness_native_metrics": {
+        "bbox_max": [
+          -111.82457733154297,
+          143.5,
+          125.75
+        ],
+        "bbox_min": [
+          -118.17542266845703,
+          137.10000610351562,
+          120.25
+        ],
+        "id": 264,
+        "name": "Body264",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        -118.17542648054294,
+        137.1,
+        120.24999999999999
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        -111.82457351945706,
+        143.5,
+        125.74999999999999
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 264,
+          "occurrence_id": 264,
+          "name": "Body264"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 264,
+          "closest_point_a": [
+            -113.3,
+            143.5,
+            122.99999999999999
+          ],
+          "closest_point_b": [
+            -113.3,
+            143.5,
+            122.99999999999999
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 264,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 5,
+      "leg": "A",
+      "witness_body_id": 267,
+      "witness_native_metrics": {
+        "bbox_max": [
+          -51.8245735168457,
+          139.5,
+          221.01278686523438
+        ],
+        "bbox_min": [
+          -58.1754264831543,
+          100.0,
+          215.51278686523438
+        ],
+        "id": 267,
+        "name": "Body267",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        -58.17542648054299,
+        100,
+        215.51279441628822
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        -51.82457351945711,
+        139.5,
+        221.01279441628822
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 267,
+          "occurrence_id": 267,
+          "name": "Body267"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 267,
+          "closest_point_a": [
+            -55.75351543570143,
+            139.8,
+            219.56792143521042
+          ],
+          "closest_point_b": [
+            -55.75351543570143,
+            139.5,
+            219.56792143521042
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.30000000000001137,
+          "occurrence_a": 1,
+          "occurrence_b": 267,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 5,
+      "leg": "B",
+      "witness_body_id": 270,
+      "witness_native_metrics": {
+        "bbox_max": [
+          -51.8245735168457,
+          139.5,
+          225.34292602539062
+        ],
+        "bbox_min": [
+          -60.6754264831543,
+          137.10000610351562,
+          215.51278686523438
+        ],
+        "id": 270,
+        "name": "Body270",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        -60.67542648054299,
+        137.1,
+        215.51279441628822
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        -51.82457351945711,
+        139.5,
+        225.34292143521043
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 270,
+          "occurrence_id": 270,
+          "name": "Body270"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 270,
+          "closest_point_a": [
+            -59.08771324027153,
+            137.0,
+            225.3429214352104
+          ],
+          "closest_point_b": [
+            -59.08771324027153,
+            137.10000000000002,
+            225.3429214352104
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.10000000000002274,
+          "occurrence_a": 1,
+          "occurrence_b": 270,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 5,
+      "leg": "C",
+      "witness_body_id": 273,
+      "witness_native_metrics": {
+        "bbox_max": [
+          -54.3245735168457,
+          143.5,
+          225.34292602539062
+        ],
+        "bbox_min": [
+          -60.6754264831543,
+          137.10000610351562,
+          219.84292602539062
+        ],
+        "id": 273,
+        "name": "Body273",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        -60.67542648054299,
+        137.1,
+        219.84292143521043
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        -54.32457351945711,
+        143.5,
+        225.34292143521043
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 273,
+          "occurrence_id": 273,
+          "name": "Body273"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 273,
+          "closest_point_a": [
+            -55.80000000000005,
+            143.5,
+            222.59292143521043
+          ],
+          "closest_point_b": [
+            -55.80000000000005,
+            143.5,
+            222.59292143521043
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 273,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 6,
+      "leg": "A",
+      "witness_body_id": 276,
+      "witness_native_metrics": {
+        "bbox_max": [
+          58.1754264831543,
+          139.5,
+          221.01278686523438
+        ],
+        "bbox_min": [
+          51.8245735168457,
+          100.0,
+          215.51278686523438
+        ],
+        "id": 276,
+        "name": "Body276",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        51.824573519457076,
+        100,
+        215.51279441628824
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        58.17542648054295,
+        139.5,
+        221.01279441628824
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 276,
+          "occurrence_id": 276,
+          "name": "Body276"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 276,
+          "closest_point_a": [
+            55.753515435701395,
+            139.8,
+            219.56792143521042
+          ],
+          "closest_point_b": [
+            55.753515435701395,
+            139.5,
+            219.56792143521042
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.30000000000001137,
+          "occurrence_a": 1,
+          "occurrence_b": 276,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 6,
+      "leg": "B",
+      "witness_body_id": 279,
+      "witness_native_metrics": {
+        "bbox_max": [
+          60.6754264831543,
+          139.5,
+          225.34292602539062
+        ],
+        "bbox_min": [
+          51.8245735168457,
+          137.10000610351562,
+          215.51278686523438
+        ],
+        "id": 279,
+        "name": "Body279",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        51.824573519457076,
+        137.1,
+        215.51279441628824
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        60.67542648054295,
+        139.5,
+        225.34292143521043
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 279,
+          "occurrence_id": 279,
+          "name": "Body279"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 279,
+          "closest_point_a": [
+            59.08771324027148,
+            137.0,
+            225.34292143521043
+          ],
+          "closest_point_b": [
+            59.08771324027148,
+            137.1,
+            225.34292143521043
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.09999999999999432,
+          "occurrence_a": 1,
+          "occurrence_b": 279,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "flange-entry",
+      "cell": 6,
+      "leg": "C",
+      "witness_body_id": 282,
+      "witness_native_metrics": {
+        "bbox_max": [
+          60.6754264831543,
+          143.5,
+          225.34292602539062
+        ],
+        "bbox_min": [
+          54.3245735168457,
+          137.10000610351562,
+          219.84292602539062
+        ],
+        "id": 282,
+        "name": "Body282",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "independent_path_hull_bbox_min_mm": [
+        54.324573519457076,
+        137.1,
+        219.84292143521043
+      ],
+      "independent_path_hull_bbox_max_mm": [
+        60.67542648054295,
+        143.5,
+        225.34292143521043
+      ],
+      "native_hull_extrema_tolerance_mm": 0.002,
+      "rotor_native_metrics": {
+        "bbox_max": [
+          122.0,
+          146.8000030517578,
+          244.92567443847656
+        ],
+        "bbox_min": [
+          -122.0,
+          65.25,
+          1.0743191242218018
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 20182,
+        "vertex_count": 60546
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 282,
+          "occurrence_id": 282,
+          "name": "Body282"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 282,
+          "closest_point_a": [
+            59.20000000000002,
+            143.5,
+            222.59292143521043
+          ],
+          "closest_point_b": [
+            59.20000000000002,
+            143.5,
+            222.59292143521043
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 282,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_sweep_no_penetration": true
+    },
+    {
+      "role": "fixed-cap-seated-nut",
+      "cell": 1,
+      "target_body_id": 71,
+      "witness_body_id": 285,
+      "witness_native_metrics": {
+        "bbox_max": [
+          7.800426483154297,
+          147.6999969482422,
+          117.73926544189453
+        ],
+        "bbox_min": [
+          1.4495735168457031,
+          145.3000030517578,
+          112.23926544189453
+        ],
+        "id": 285,
+        "name": "Body285",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "target_native_metrics": {
+        "bbox_max": [
+          13.75,
+          145.89999389648438,
+          136.75
+        ],
+        "bbox_min": [
+          -13.75,
+          144.10000610351562,
+          109.25
+        ],
+        "id": 71,
+        "name": "Body71",
+        "triangle_count": 804,
+        "vertex_count": 2412
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 285,
+          "occurrence_id": 285,
+          "name": "Body285"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 71,
+          "body_b": 285,
+          "closest_point_a": [
+            6.325000000000001,
+            145.3,
+            114.98926501499395
+          ],
+          "closest_point_b": [
+            6.325000000000001,
+            145.3,
+            114.98926501499395
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 71,
+          "occurrence_b": 285,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_envelope_no_penetration": true
+    },
+    {
+      "role": "fixed-cap-seated-nut",
+      "cell": 2,
+      "target_body_id": 71,
+      "witness_body_id": 288,
+      "witness_native_metrics": {
+        "bbox_max": [
+          -6.074573516845703,
+          147.6999969482422,
+          125.75
+        ],
+        "bbox_min": [
+          -12.425426483154297,
+          145.3000030517578,
+          120.25
+        ],
+        "id": 288,
+        "name": "Body288",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "target_native_metrics": {
+        "bbox_max": [
+          13.75,
+          145.89999389648438,
+          136.75
+        ],
+        "bbox_min": [
+          -13.75,
+          144.10000610351562,
+          109.25
+        ],
+        "id": 71,
+        "name": "Body71",
+        "triangle_count": 804,
+        "vertex_count": 2412
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 288,
+          "occurrence_id": 288,
+          "name": "Body288"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 71,
+          "body_b": 288,
+          "closest_point_a": [
+            -7.55,
+            145.3,
+            123.0
+          ],
+          "closest_point_b": [
+            -7.55,
+            145.3,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 71,
+          "occurrence_b": 288,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_envelope_no_penetration": true
+    },
+    {
+      "role": "fixed-cap-seated-nut",
+      "cell": 3,
+      "target_body_id": 71,
+      "witness_body_id": 291,
+      "witness_native_metrics": {
+        "bbox_max": [
+          7.800426483154297,
+          147.6999969482422,
+          133.7607421875
+        ],
+        "bbox_min": [
+          1.4495735168457031,
+          145.3000030517578,
+          128.2607421875
+        ],
+        "id": 291,
+        "name": "Body291",
+        "triangle_count": 20,
+        "vertex_count": 60
+      },
+      "target_native_metrics": {
+        "bbox_max": [
+          13.75,
+          145.89999389648438,
+          136.75
+        ],
+        "bbox_min": [
+          -13.75,
+          144.10000610351562,
+          109.25
+        ],
+        "id": 71,
+        "name": "Body71",
+        "triangle_count": 804,
+        "vertex_count": 2412
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 291,
+          "occurrence_id": 291,
+          "name": "Body291"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 71,
+          "body_b": 291,
+          "closest_point_a": [
+            6.325000000000001,
+            145.3,
+            131.01073498500605
+          ],
+          "closest_point_b": [
+            6.325000000000001,
+            145.3,
+            131.01073498500605
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 71,
+          "occurrence_b": 291,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "entire_envelope_no_penetration": true
+    }
+  ],
+  "physical_fit_qualified": false,
+  "release": "HOLD pending printed and received-hardware assembly",
+  "owned_native_process_id": 41620,
+  "native_executable_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+  "source_active_body_ids": [
+    1,
+    41,
+    48,
+    61,
+    70,
+    71,
+    75,
+    85,
+    86,
+    96,
+    137
+  ]
+}

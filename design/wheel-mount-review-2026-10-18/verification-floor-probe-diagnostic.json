@@ -1,0 +1,90 @@
+{
+  "source": {
+    "path": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final.limo",
+    "sha256": "42e201c00810e80b10591972a0899b14702d8f99b01cbb3a3e8f94acd3e2218a",
+    "bytes": 2113096
+  },
+  "helper": {
+    "path": "tools/diagnose_wheel_floor_probe.py",
+    "sha256": "672226bb518187dde7dd3b698fb7a56e190d127beac81a632c72918c3110dea2",
+    "bytes": 2505
+  },
+  "run_complete": true,
+  "method": "Temporary native annular witness; inspect actual bounds before interpreting overlap",
+  "physical_fit_qualified": false,
+  "bodies": [
+    {
+      "bbox_max": [
+        26.0,
+        144.10000610351562,
+        145.0
+      ],
+      "bbox_min": [
+        -26.0,
+        30.0,
+        47.9216423034668
+      ],
+      "id": 137,
+      "name": "Body137",
+      "triangle_count": 3644,
+      "vertex_count": 10932
+    },
+    {
+      "bbox_max": [
+        -13.0,
+        63.5,
+        54.499000549316406
+      ],
+      "bbox_min": [
+        -25.0,
+        51.5,
+        50.000999450683594
+      ],
+      "id": 231,
+      "name": "Body231",
+      "triangle_count": 288,
+      "vertex_count": 864
+    }
+  ],
+  "occurrences": {
+    "137": {
+      "body_id": 137,
+      "occurrence_id": 137,
+      "name": "Body137"
+    },
+    "231": {
+      "body_id": 231,
+      "occurrence_id": 231,
+      "name": "Body231"
+    }
+  },
+  "query": {
+    "stationary": {
+      "body_id": 231,
+      "occurrence_id": 231,
+      "name": "Body231"
+    },
+    "exact": true,
+    "pair": {
+      "below_clearance": true,
+      "body_a": 137,
+      "body_b": 231,
+      "closest_point_a": [
+        -13.0,
+        57.5,
+        54.5
+      ],
+      "closest_point_b": [
+        -13.0,
+        57.5,
+        54.499
+      ],
+      "interfering": false,
+      "minimum_clearance_mm": 0.0009999999999976694,
+      "occurrence_a": 137,
+      "occurrence_b": 231,
+      "overlap_volume_mm3": 0.0
+    }
+  },
+  "saved_source_unchanged": true
+}

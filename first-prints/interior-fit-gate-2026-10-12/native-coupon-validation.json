@@ -1,0 +1,1109 @@
+{
+  "schema_version": 1,
+  "revision": "S29",
+  "source": "Roller-300.nbcad",
+  "source_sha256": "6d5f23d2cdf6bca129a64fd365f4c606f9b20ed3f1b906123fca6e27ebf2c0fc",
+  "source_features": 2688,
+  "source_feature_errors": 0,
+  "source_named_views": 37,
+  "created_at_utc": "2026-10-12T11:41:11.113651+00:00",
+  "native_executable_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+  "source_solids": [
+    {
+      "source_body": 32,
+      "path": "first-prints/interior-fit-gate-2026-10-12/native-source/S29-body-32.step",
+      "sha256": "780a8ce714c9e69bb18a347b51bcd2e938147084e85f9a978bc6c8cf35e0d2e3",
+      "manifold_solid_brep_count": 1,
+      "closed_shell_count": 1,
+      "native_operation": "solid_export_step",
+      "bytes": 3148626
+    },
+    {
+      "source_body": 505,
+      "path": "first-prints/interior-fit-gate-2026-10-12/native-source/S29-body-505.step",
+      "sha256": "9f50dc7b07e33ae6038db0fd5aa0e286c67029996d0dd76688ee67835c1d4c82",
+      "manifold_solid_brep_count": 1,
+      "closed_shell_count": 1,
+      "native_operation": "solid_export_step",
+      "bytes": 2402094
+    },
+    {
+      "source_body": 558,
+      "path": "first-prints/interior-fit-gate-2026-10-12/native-source/S29-body-558.step",
+      "sha256": "a9dfd73001d5b8fed0dd80f3b60b63029e58382346c62251ef92391e56f0ed6f",
+      "manifold_solid_brep_count": 1,
+      "closed_shell_count": 1,
+      "native_operation": "solid_export_step",
+      "bytes": 92049
+    }
+  ],
+  "coupons": [
+    {
+      "id": "C01",
+      "name": "Pi retained nut cell",
+      "source_body": 505,
+      "source_STEP_sha256": "9f50dc7b07e33ae6038db0fd5aa0e286c67029996d0dd76688ee67835c1d4c82",
+      "crop_bounds_world_xyz_mm": [
+        [
+          -8.5,
+          -58.5,
+          149.9
+        ],
+        [
+          5,
+          -48.5,
+          159
+        ]
+      ],
+      "native_literal_crop_operations": [
+        {
+          "tool": "construction_plane_offset",
+          "arguments": {
+            "reference": {
+              "type": "origin_plane",
+              "plane": "xy"
+            },
+            "distance": 149.9,
+            "name": "C01-Pi-retained-nut-cell crop floor"
+          }
+        },
+        {
+          "tool": "sketch_begin",
+          "arguments": {
+            "plane": {
+              "type": "datum_plane",
+              "datum_id": 1
+            },
+            "name": "C01-Pi-retained-nut-cell crop"
+          }
+        },
+        {
+          "tool": "sketch_set_grid_snap",
+          "arguments": {
+            "enabled": false
+          }
+        },
+        {
+          "tool": "sketch_add_rectangle_locked",
+          "arguments": {
+            "mode": "two_point",
+            "anchor": {
+              "x": -8.5,
+              "y": -58.5
+            },
+            "corner_hint": {
+              "x": 5,
+              "y": -48.5
+            },
+            "width_mm": 13.5,
+            "height_mm": 10.0,
+            "ctrl_held": true
+          }
+        },
+        {
+          "tool": "sketch_finish",
+          "arguments": {}
+        },
+        {
+          "tool": "solid_extrude",
+          "arguments": {
+            "sketch_name": "C01-Pi-retained-nut-cell crop",
+            "profile_indices": [
+              0
+            ],
+            "operation": "new_body",
+            "extent": {
+              "type": "distance",
+              "distance": 9.099999999999994
+            },
+            "taper_angle_deg": 0,
+            "flip": false,
+            "target_body_ids": []
+          }
+        },
+        {
+          "tool": "solid_combine",
+          "arguments": {
+            "target_body_id": 1,
+            "tool_body_ids": [
+              2
+            ],
+            "operation": "intersect",
+            "keep_tools": false
+          }
+        }
+      ],
+      "native_crop_body_id": 1,
+      "native_metrics": {
+        "bbox_max": [
+          5.0,
+          -49.0,
+          158.5
+        ],
+        "bbox_min": [
+          -8.5,
+          -58.0,
+          150.0
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 820,
+        "vertex_count": 2460
+      },
+      "native_closed_solid": {
+        "manifold_solid_brep_count": 1,
+        "closed_shell_count": 1,
+        "native_operation": "solid_export_step",
+        "bytes": 236225
+      },
+      "STEP": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C01-Pi-retained-nut-cell.step",
+        "sha256": "da3dfeb17d2a471b0b3fb4f1a751503127b6836e5a8b53095c7a957faf5f9dd2"
+      },
+      "STL": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C01-Pi-retained-nut-cell.stl",
+        "sha256": "4298b1fc22b9f92a7b984e360e57b76d893cc58de06da4f2f5f0e651b5dd03b4",
+        "triangle_count": 1590,
+        "ordered_float32_vertex_payload_sha256": "f25e4b4cdb8f1b748645648edbe9dbef972312cea1422326c898d34f3a98e81c"
+      },
+      "fit_targets": [
+        "DIN934 M2.5 nut insertion/removal",
+        "0.6 mm arm and keeper survival",
+        "D2.9 screw channel",
+        "short post crown unsupported roof"
+      ],
+      "physical_fit_qualified": false,
+      "native_export_geometry_proof": {
+        "source_intersect_crop_minus_exported_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_minus_current_source_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_has_no_missing_or_added_material_in_crop": true
+      },
+      "print_placement": {
+        "native_body": 1,
+        "native_occurrence": 1,
+        "translation": [
+          28.5,
+          78.0,
+          -150.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "C02",
+      "name": "Pixracer adaptable retained nut cell",
+      "source_body": 505,
+      "source_STEP_sha256": "9f50dc7b07e33ae6038db0fd5aa0e286c67029996d0dd76688ee67835c1d4c82",
+      "crop_bounds_world_xyz_mm": [
+        [
+          -16.25,
+          16.75,
+          149.9
+        ],
+        [
+          -2.75,
+          26.75,
+          158.5
+        ]
+      ],
+      "native_literal_crop_operations": [
+        {
+          "tool": "construction_plane_offset",
+          "arguments": {
+            "reference": {
+              "type": "origin_plane",
+              "plane": "xy"
+            },
+            "distance": 149.9,
+            "name": "C02-Pixracer-adaptive-nut-cell crop floor"
+          }
+        },
+        {
+          "tool": "sketch_begin",
+          "arguments": {
+            "plane": {
+              "type": "datum_plane",
+              "datum_id": 1
+            },
+            "name": "C02-Pixracer-adaptive-nut-cell crop"
+          }
+        },
+        {
+          "tool": "sketch_set_grid_snap",
+          "arguments": {
+            "enabled": false
+          }
+        },
+        {
+          "tool": "sketch_add_rectangle_locked",
+          "arguments": {
+            "mode": "two_point",
+            "anchor": {
+              "x": -16.25,
+              "y": 16.75
+            },
+            "corner_hint": {
+              "x": -2.75,
+              "y": 26.75
+            },
+            "width_mm": 13.5,
+            "height_mm": 10.0,
+            "ctrl_held": true
+          }
+        },
+        {
+          "tool": "sketch_finish",
+          "arguments": {}
+        },
+        {
+          "tool": "solid_extrude",
+          "arguments": {
+            "sketch_name": "C02-Pixracer-adaptive-nut-cell crop",
+            "profile_indices": [
+              0
+            ],
+            "operation": "new_body",
+            "extent": {
+              "type": "distance",
+              "distance": 8.599999999999994
+            },
+            "taper_angle_deg": 0,
+            "flip": false,
+            "target_body_ids": []
+          }
+        },
+        {
+          "tool": "solid_combine",
+          "arguments": {
+            "target_body_id": 1,
+            "tool_body_ids": [
+              2
+            ],
+            "operation": "intersect",
+            "keep_tools": false
+          }
+        }
+      ],
+      "native_crop_body_id": 1,
+      "native_metrics": {
+        "bbox_max": [
+          -2.75,
+          26.75,
+          158.0
+        ],
+        "bbox_min": [
+          -16.25,
+          16.75,
+          150.0
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 702,
+        "vertex_count": 2106
+      },
+      "native_closed_solid": {
+        "manifold_solid_brep_count": 1,
+        "closed_shell_count": 1,
+        "native_operation": "solid_export_step",
+        "bytes": 264250
+      },
+      "STEP": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C02-Pixracer-adaptive-nut-cell.step",
+        "sha256": "752ffe246a1aa857feba535c958a66b2fc647b25b24fd9901f2d345e28f8bce8"
+      },
+      "STL": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C02-Pixracer-adaptive-nut-cell.stl",
+        "sha256": "5907f2c4112883a8bf82ebef7f24b7758b2ec8aa5966c6466c21218ceac582a0",
+        "triangle_count": 1278,
+        "ordered_float32_vertex_payload_sha256": "fb2c6df4966db07960385fb9859bd6e490539c118e81368d82d377aa7813064c"
+      },
+      "fit_targets": [
+        "DIN934 M2.5 nut insertion/removal",
+        "0.6 mm arm and keeper survival",
+        "D3 adaptive screw channel",
+        "deliberate 30/30.5 mm pattern nut centering"
+      ],
+      "physical_fit_qualified": false,
+      "native_export_geometry_proof": {
+        "source_intersect_crop_minus_exported_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_minus_current_source_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_has_no_missing_or_added_material_in_crop": true
+      },
+      "print_placement": {
+        "native_body": 2,
+        "native_occurrence": 2,
+        "translation": [
+          61.25,
+          3.25,
+          -150.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "C03",
+      "name": "Cassette rotated end tie mouth",
+      "source_body": 505,
+      "source_STEP_sha256": "9f50dc7b07e33ae6038db0fd5aa0e286c67029996d0dd76688ee67835c1d4c82",
+      "crop_bounds_world_xyz_mm": [
+        [
+          1.8,
+          57.2,
+          149.9
+        ],
+        [
+          13.2,
+          62.8,
+          153.1
+        ]
+      ],
+      "native_literal_crop_operations": [
+        {
+          "tool": "construction_plane_offset",
+          "arguments": {
+            "reference": {
+              "type": "origin_plane",
+              "plane": "xy"
+            },
+            "distance": 149.9,
+            "name": "C03-cassette-end-tie-mouth crop floor"
+          }
+        },
+        {
+          "tool": "sketch_begin",
+          "arguments": {
+            "plane": {
+              "type": "datum_plane",
+              "datum_id": 1
+            },
+            "name": "C03-cassette-end-tie-mouth crop"
+          }
+        },
+        {
+          "tool": "sketch_set_grid_snap",
+          "arguments": {
+            "enabled": false
+          }
+        },
+        {
+          "tool": "sketch_add_rectangle_locked",
+          "arguments": {
+            "mode": "two_point",
+            "anchor": {
+              "x": 1.8,
+              "y": 57.2
+            },
+            "corner_hint": {
+              "x": 13.2,
+              "y": 62.8
+            },
+            "width_mm": 11.399999999999999,
+            "height_mm": 5.599999999999994,
+            "ctrl_held": true
+          }
+        },
+        {
+          "tool": "sketch_finish",
+          "arguments": {}
+        },
+        {
+          "tool": "solid_extrude",
+          "arguments": {
+            "sketch_name": "C03-cassette-end-tie-mouth crop",
+            "profile_indices": [
+              0
+            ],
+            "operation": "new_body",
+            "extent": {
+              "type": "distance",
+              "distance": 3.1999999999999886
+            },
+            "taper_angle_deg": 0,
+            "flip": false,
+            "target_body_ids": []
+          }
+        },
+        {
+          "tool": "solid_combine",
+          "arguments": {
+            "target_body_id": 1,
+            "tool_body_ids": [
+              2
+            ],
+            "operation": "intersect",
+            "keep_tools": false
+          }
+        }
+      ],
+      "native_crop_body_id": 1,
+      "native_metrics": {
+        "bbox_max": [
+          13.199999809265137,
+          62.70000076293945,
+          153.0
+        ],
+        "bbox_min": [
+          1.7999999523162842,
+          57.29999923706055,
+          150.0
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 64,
+        "vertex_count": 192
+      },
+      "native_closed_solid": {
+        "manifold_solid_brep_count": 1,
+        "closed_shell_count": 1,
+        "native_operation": "solid_export_step",
+        "bytes": 58884
+      },
+      "STEP": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C03-cassette-end-tie-mouth.step",
+        "sha256": "15262351c735a88836e737630bc0829c5f2578a4b528be3ffb89c64842b2a65b"
+      },
+      "STL": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C03-cassette-end-tie-mouth.stl",
+        "sha256": "b4b1908a1fe1358b30d994b97a5cfb2cc0381eb90eec0c61433c6515521d9437",
+        "triangle_count": 64,
+        "ordered_float32_vertex_payload_sha256": "2094e7d999a931400c5de8400dea374d009924aaed9583f15dd805170c07202d"
+      },
+      "fit_targets": [
+        "A04 8x3.5 mm mouth",
+        "tie threading and head seating",
+        "3 mm floor and 0.95 mm edge rails"
+      ],
+      "physical_fit_qualified": false,
+      "native_export_geometry_proof": {
+        "source_intersect_crop_minus_exported_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_minus_current_source_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_has_no_missing_or_added_material_in_crop": true
+      },
+      "print_placement": {
+        "native_body": 3,
+        "native_occurrence": 3,
+        "translation": [
+          68.20000004768372,
+          -37.29999923706055,
+          -150.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "C04",
+      "name": "Fixed power loom keeper mouth",
+      "source_body": 32,
+      "source_STEP_sha256": "780a8ce714c9e69bb18a347b51bcd2e938147084e85f9a978bc6c8cf35e0d2e3",
+      "crop_bounds_world_xyz_mm": [
+        [
+          -66.1,
+          42,
+          94.7
+        ],
+        [
+          -57.9,
+          57.1,
+          99.1
+        ]
+      ],
+      "native_literal_crop_operations": [
+        {
+          "tool": "construction_plane_offset",
+          "arguments": {
+            "reference": {
+              "type": "origin_plane",
+              "plane": "xy"
+            },
+            "distance": 94.7,
+            "name": "C04-fixed-power-loom-mouth crop floor"
+          }
+        },
+        {
+          "tool": "sketch_begin",
+          "arguments": {
+            "plane": {
+              "type": "datum_plane",
+              "datum_id": 1
+            },
+            "name": "C04-fixed-power-loom-mouth crop"
+          }
+        },
+        {
+          "tool": "sketch_set_grid_snap",
+          "arguments": {
+            "enabled": false
+          }
+        },
+        {
+          "tool": "sketch_add_rectangle_locked",
+          "arguments": {
+            "mode": "two_point",
+            "anchor": {
+              "x": -66.1,
+              "y": 42
+            },
+            "corner_hint": {
+              "x": -57.9,
+              "y": 57.1
+            },
+            "width_mm": 8.199999999999996,
+            "height_mm": 15.100000000000001,
+            "ctrl_held": true
+          }
+        },
+        {
+          "tool": "sketch_finish",
+          "arguments": {}
+        },
+        {
+          "tool": "solid_extrude",
+          "arguments": {
+            "sketch_name": "C04-fixed-power-loom-mouth crop",
+            "profile_indices": [
+              0
+            ],
+            "operation": "new_body",
+            "extent": {
+              "type": "distance",
+              "distance": 4.3999999999999915
+            },
+            "taper_angle_deg": 0,
+            "flip": false,
+            "target_body_ids": []
+          }
+        },
+        {
+          "tool": "solid_combine",
+          "arguments": {
+            "target_body_id": 1,
+            "tool_body_ids": [
+              2
+            ],
+            "operation": "intersect",
+            "keep_tools": false
+          }
+        }
+      ],
+      "native_crop_body_id": 1,
+      "native_metrics": {
+        "bbox_max": [
+          -58.0,
+          57.0,
+          99.0
+        ],
+        "bbox_min": [
+          -66.0999984741211,
+          42.0,
+          94.80000305175781
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 56,
+        "vertex_count": 168
+      },
+      "native_closed_solid": {
+        "manifold_solid_brep_count": 1,
+        "closed_shell_count": 1,
+        "native_operation": "solid_export_step",
+        "bytes": 50696
+      },
+      "STEP": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C04-fixed-power-loom-mouth.step",
+        "sha256": "d8d5e363ff6245d91bb979ee4da9b0b14bbc3b9caa9ccb7fa54137571b45e9cb"
+      },
+      "STL": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C04-fixed-power-loom-mouth.stl",
+        "sha256": "7c3dce9e2b60c85d661c560dd8b6df3bab67b30097d01a02f7ee648bbd76e55e",
+        "triangle_count": 56,
+        "ordered_float32_vertex_payload_sha256": "60683fb99c8189b41d980f0c27fc80b1ee77b94033feff00abdda7d3d5f93805"
+      },
+      "fit_targets": [
+        "B01 3.5x8 mm mouth",
+        "tie threading and head seating",
+        "keeper root and 4.2 mm depth"
+      ],
+      "physical_fit_qualified": false,
+      "native_export_geometry_proof": {
+        "source_intersect_crop_minus_exported_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_minus_current_source_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_has_no_missing_or_added_material_in_crop": true
+      },
+      "print_placement": {
+        "native_body": 4,
+        "native_occurrence": 4,
+        "translation": [
+          161.0999984741211,
+          -22.0,
+          -94.80000305175781
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "C05",
+      "name": "Fixed guard nut tab",
+      "source_body": 32,
+      "source_STEP_sha256": "780a8ce714c9e69bb18a347b51bcd2e938147084e85f9a978bc6c8cf35e0d2e3",
+      "crop_bounds_world_xyz_mm": [
+        [
+          -22.2,
+          62.8,
+          151.5
+        ],
+        [
+          -4.8,
+          71.2,
+          156.2
+        ]
+      ],
+      "native_literal_crop_operations": [
+        {
+          "tool": "construction_plane_offset",
+          "arguments": {
+            "reference": {
+              "type": "origin_plane",
+              "plane": "xy"
+            },
+            "distance": 151.5,
+            "name": "C05-fixed-guard-nut-tab crop floor"
+          }
+        },
+        {
+          "tool": "sketch_begin",
+          "arguments": {
+            "plane": {
+              "type": "datum_plane",
+              "datum_id": 1
+            },
+            "name": "C05-fixed-guard-nut-tab crop"
+          }
+        },
+        {
+          "tool": "sketch_set_grid_snap",
+          "arguments": {
+            "enabled": false
+          }
+        },
+        {
+          "tool": "sketch_add_rectangle_locked",
+          "arguments": {
+            "mode": "two_point",
+            "anchor": {
+              "x": -22.2,
+              "y": 62.8
+            },
+            "corner_hint": {
+              "x": -4.8,
+              "y": 71.2
+            },
+            "width_mm": 17.4,
+            "height_mm": 8.400000000000006,
+            "ctrl_held": true
+          }
+        },
+        {
+          "tool": "sketch_finish",
+          "arguments": {}
+        },
+        {
+          "tool": "solid_extrude",
+          "arguments": {
+            "sketch_name": "C05-fixed-guard-nut-tab crop",
+            "profile_indices": [
+              0
+            ],
+            "operation": "new_body",
+            "extent": {
+              "type": "distance",
+              "distance": 4.699999999999989
+            },
+            "taper_angle_deg": 0,
+            "flip": false,
+            "target_body_ids": []
+          }
+        },
+        {
+          "tool": "solid_combine",
+          "arguments": {
+            "target_body_id": 1,
+            "tool_body_ids": [
+              2
+            ],
+            "operation": "intersect",
+            "keep_tools": false
+          }
+        }
+      ],
+      "native_crop_body_id": 1,
+      "native_metrics": {
+        "bbox_max": [
+          -6.0,
+          71.19999694824219,
+          156.1999969482422
+        ],
+        "bbox_min": [
+          -22.0,
+          63.0,
+          151.8000030517578
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 362,
+        "vertex_count": 1086
+      },
+      "native_closed_solid": {
+        "manifold_solid_brep_count": 1,
+        "closed_shell_count": 1,
+        "native_operation": "solid_export_step",
+        "bytes": 74602
+      },
+      "STEP": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C05-fixed-guard-nut-tab.step",
+        "sha256": "58bc7de78ef839eaeb373adacafbcffb1643448bcd4f1025aadf9d7f5789cb08"
+      },
+      "STL": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C05-fixed-guard-nut-tab.stl",
+        "sha256": "451d7b18352eaf21206ae259283a9ee2aac793be00b75bb473adf38c501d6923",
+        "triangle_count": 746,
+        "ordered_float32_vertex_payload_sha256": "4aa35ca7898be510d4309707dc547f2114f824eca866005192058570c9a6af77"
+      },
+      "fit_targets": [
+        "L67 AF6 M3 nut cavity",
+        "2.8 mm nut channel roof and 0.7 mm floor",
+        "C06 mating tab and M3x10 screw trial"
+      ],
+      "physical_fit_qualified": false,
+      "native_export_geometry_proof": {
+        "source_intersect_crop_minus_exported_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_minus_current_source_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_has_no_missing_or_added_material_in_crop": true
+      },
+      "print_placement": {
+        "native_body": 5,
+        "native_occurrence": 5,
+        "translation": [
+          42.0,
+          -18.0,
+          -151.8000030517578
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "C06",
+      "name": "Guard head seat and keeper lip",
+      "source_body": 558,
+      "source_STEP_sha256": "a9dfd73001d5b8fed0dd80f3b60b63029e58382346c62251ef92391e56f0ed6f",
+      "crop_bounds_world_xyz_mm": [
+        [
+          -22.2,
+          62.8,
+          151.5
+        ],
+        [
+          -4.8,
+          71.2,
+          164
+        ]
+      ],
+      "native_literal_crop_operations": [
+        {
+          "tool": "construction_plane_offset",
+          "arguments": {
+            "reference": {
+              "type": "origin_plane",
+              "plane": "xy"
+            },
+            "distance": 151.5,
+            "name": "C06-guard-head-seat-keeper crop floor"
+          }
+        },
+        {
+          "tool": "sketch_begin",
+          "arguments": {
+            "plane": {
+              "type": "datum_plane",
+              "datum_id": 1
+            },
+            "name": "C06-guard-head-seat-keeper crop"
+          }
+        },
+        {
+          "tool": "sketch_set_grid_snap",
+          "arguments": {
+            "enabled": false
+          }
+        },
+        {
+          "tool": "sketch_add_rectangle_locked",
+          "arguments": {
+            "mode": "two_point",
+            "anchor": {
+              "x": -22.2,
+              "y": 62.8
+            },
+            "corner_hint": {
+              "x": -4.8,
+              "y": 71.2
+            },
+            "width_mm": 17.4,
+            "height_mm": 8.400000000000006,
+            "ctrl_held": true
+          }
+        },
+        {
+          "tool": "sketch_finish",
+          "arguments": {}
+        },
+        {
+          "tool": "solid_extrude",
+          "arguments": {
+            "sketch_name": "C06-guard-head-seat-keeper crop",
+            "profile_indices": [
+              0
+            ],
+            "operation": "new_body",
+            "extent": {
+              "type": "distance",
+              "distance": 12.5
+            },
+            "taper_angle_deg": 0,
+            "flip": false,
+            "target_body_ids": []
+          }
+        },
+        {
+          "tool": "solid_combine",
+          "arguments": {
+            "target_body_id": 1,
+            "tool_body_ids": [
+              2
+            ],
+            "operation": "intersect",
+            "keep_tools": false
+          }
+        }
+      ],
+      "native_crop_body_id": 1,
+      "native_metrics": {
+        "bbox_max": [
+          -4.800000190734863,
+          71.19999694824219,
+          163.6999969482422
+        ],
+        "bbox_min": [
+          -17.700000762939453,
+          63.20000076293945,
+          151.8000030517578
+        ],
+        "id": 1,
+        "name": "Body1",
+        "triangle_count": 308,
+        "vertex_count": 924
+      },
+      "native_closed_solid": {
+        "manifold_solid_brep_count": 1,
+        "closed_shell_count": 1,
+        "native_operation": "solid_export_step",
+        "bytes": 48134
+      },
+      "STEP": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C06-guard-head-seat-keeper.step",
+        "sha256": "dc7d2f25d27bdf77fdaf8c4c8bcc12feda4dc6d66a5a8968ddc2a0c84d073525"
+      },
+      "STL": {
+        "path": "first-prints/interior-fit-gate-2026-10-12/C06-guard-head-seat-keeper.stl",
+        "sha256": "4498e604d41db116845a5a116c9e637f99d04ad4f585ae5cfcda852bf05b492a",
+        "triangle_count": 660,
+        "ordered_float32_vertex_payload_sha256": "331625f007347dbf86509c2eaa7efab30e27c0be38be9b281b85024818d8a9f9"
+      },
+      "fit_targets": [
+        "D6.2 head seat",
+        "0.6 mm removable-guard nut keeper lip",
+        "TOP DOWN orientation matching saved guard layout",
+        "C05 mating tab"
+      ],
+      "physical_fit_qualified": false,
+      "native_export_geometry_proof": {
+        "source_intersect_crop_minus_exported_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_minus_current_source_counts": {
+          "faces": 0,
+          "edges": 0,
+          "mesh_positions": 0,
+          "mesh_indices": 0
+        },
+        "exported_has_no_missing_or_added_material_in_crop": true
+      },
+      "print_placement": {
+        "native_body": 6,
+        "native_occurrence": 6,
+        "translation": [
+          67.70000076293945,
+          116.19999694824219,
+          163.6999969482422
+        ],
+        "rotation": [
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "native_plate": {
+    "path": "first-prints/interior-fit-gate-2026-10-12/Roller-300-interior-fit-gate-unsliced.3mf",
+    "sha256": "0b87f147488b1be36ea7b06d8dc9a0fdb8eb2f378250fecc016356b6722420e5",
+    "zip_crc_verified": true,
+    "print_bed": {
+      "name": "Bambu X2D - main 0.4mm PETG",
+      "size_mm": [
+        256.0,
+        256.0,
+        261.0
+      ],
+      "margin_mm": 5.0,
+      "nozzle_mode": "main",
+      "origin_mm": [
+        0.0,
+        0.0
+      ],
+      "printable_regions": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            256.0,
+            0.0
+          ],
+          [
+            256.0,
+            256.0
+          ],
+          [
+            0.0,
+            256.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            256.0,
+            0.0
+          ],
+          [
+            256.0,
+            256.0
+          ],
+          [
+            0.0,
+            256.0
+          ]
+        ]
+      ],
+      "source": {
+        "repository": "bambulab/BambuStudio",
+        "revision": "da8b44ee34dd349f2ae0df3f1cbae366df482354",
+        "profile": "resources/profiles/BBL/machine/Bambu Lab X2D 0.4 nozzle.json",
+        "files": {
+          "resources/profiles/BBL/machine/Bambu Lab X2D 0.4 nozzle.json": "7bfa994c9e0233ffac9e7bb20ea65a45aacee2d6106db9af1ff58c06ae42eabb",
+          "resources/profiles/BBL/machine/fdm_bbl_3dp_002_common.json": "98b41984e0edd3e3a80b65ff3bb7d3d8677c5e1fb265599966a2ea1d65538703",
+          "resources/profiles/BBL/machine/fdm_machine_common.json": "26ef8ee697849323e67d8e1a9026c175cebe3397e38c5091dddb5cd3fc52e94c"
+        }
+      }
+    }
+  },
+  "status": "NATIVE EXACT-CROP FIT GATE; UNSLICED; PHYSICAL FIT OPEN",
+  "canonical_saved_file_unchanged": true,
+  "shared_desktop_modified": false,
+  "supports_or_toolpaths_qualified": false,
+  "physical_print": false,
+  "full_holder_geometry_or_service_release": false,
+  "scope": "Local current native interfaces only. Crop boundaries shorten surrounding structure and do not qualify full-holder strength, supports, installed access, complete board patterns or physical fit. C05/C06 are mating fixed-frame/guard crops; C06 is top-down matching guard print orientation. C01/C02/C03 are floor-down matching P08. C04/C05 floor-down are local trials, not a full-frame orientation qualification."
+}

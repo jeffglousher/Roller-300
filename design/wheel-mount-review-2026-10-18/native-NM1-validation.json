@@ -1,0 +1,5978 @@
+{
+  "schema_version": 1,
+  "revision": "NM1-final-validation",
+  "run_complete": true,
+  "status": "REJECTED final validation gate: Unqualified native separation",
+  "owner": "Roller-300",
+  "native_output_budget_bytes": 27262976,
+  "study_output_budget_bytes": 33554432,
+  "created_at_utc": "2026-10-18T15:04:52.226064+00:00",
+  "inputs": {
+    "candidate": {
+      "path": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final.limo",
+      "sha256": "42e201c00810e80b10591972a0899b14702d8f99b01cbb3a3e8f94acd3e2218a",
+      "bytes": 2113096
+    },
+    "R2_source": {
+      "path": "design/indoor-wheel-2026-10-18/native/NIW4-organic-light-R2-prototype.limo",
+      "sha256": "c20011493f53593442baf6e1f1297625723314ef2d7b7c03fa76b984d3af2319",
+      "bytes": 2076026
+    },
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+      "bytes": 5887308
+    },
+    "author_record": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-tangency-correction.json",
+      "sha256": "02bff2b9e71ba9672a45bfd9f6cbcb74f1ad29915ffcc4cfc881dd73c6a7b987",
+      "bytes": 199001
+    },
+    "validator": {
+      "path": "tools/validate_wheel_mount_final.py",
+      "sha256": "9bef2827c28e9e1bdb709baaa1b7e298deb472d6fab8309410692b1756ac8c6f",
+      "bytes": 11098
+    },
+    "native_client": {
+      "path": "tools/native_cad_client.py",
+      "sha256": "555989635907b61b652ecced8d4f057f9792b0848356251107c7b6e6925fc469",
+      "bytes": 17799
+    },
+    "export_helper": {
+      "path": "tools/refine_wheel_mount_tangency.py",
+      "sha256": "ce5caf36e3db234798ee996747b1c471bd2c5eff24d4effb70caace37558223b",
+      "bytes": 13884
+    },
+    "witness_helper": {
+      "path": "tools/rebuild_wheel_mount.py",
+      "sha256": "c2b42e0490d9bc30edbbdb004eb99800db1a1e079f64d3e924659514c321bf7f",
+      "bytes": 19142
+    },
+    "baseline_intended_contacts": {
+      "path": "design/indoor-wheel-2026-10-17/native-validation.json",
+      "sha256": "0a89d2e48b8eaf1d6e9e1c2f765dd8e93df54369e3949681c1d28762ba807845",
+      "bytes": 38291
+    },
+    "budget_reallocation": {
+      "path": "design/wheel-mount-review-2026-10-18/budget-reallocation.json",
+      "sha256": "0c905caf6f15c309bc2df3b8cc22396d8ca8d3dd11be30135d6cd822a933bc31",
+      "bytes": 1355
+    }
+  },
+  "native_project": {
+    "path": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final.limo",
+    "sha256": "42e201c00810e80b10591972a0899b14702d8f99b01cbb3a3e8f94acd3e2218a",
+    "bytes": 2113096
+  },
+  "parts": {
+    "wheel-core": 1,
+    "tread": 41,
+    "retaining-ring": 48,
+    "fixed-spindle": 137,
+    "inner-spacer": 70,
+    "fixed-end-cap": 71,
+    "bearing-retainer": 75,
+    "bearing-reference-1": 85,
+    "bearing-reference-2": 86
+  },
+  "candidate_frame_body_id": 96,
+  "native_error_count": 0,
+  "native_feature_count": 940,
+  "native_operation_suffix": [
+    {
+      "type": "move_copy",
+      "feature_id": 543,
+      "name": "MoveCopy153",
+      "body_ids": [
+        137
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 45.5,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        137
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 546,
+      "name": "MoveCopy154",
+      "body_ids": [
+        138
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 102.44999999999999,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        138
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 547,
+      "name": "Combine129",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        138
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 550,
+      "name": "MoveCopy155",
+      "body_ids": [
+        139
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 65.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        139
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 551,
+      "name": "Combine130",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        139
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 554,
+      "name": "MoveCopy156",
+      "body_ids": [
+        140
+      ],
+      "translation": {
+        "x": -21.0,
+        "y": 30.0,
+        "z": 58.8
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        140
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 555,
+      "name": "Combine131",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        140
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 558,
+      "name": "MoveCopy157",
+      "body_ids": [
+        141
+      ],
+      "translation": {
+        "x": -26.0,
+        "y": 30.0,
+        "z": 47.9
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        141
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 559,
+      "name": "Combine132",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        141
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 562,
+      "name": "MoveCopy158",
+      "body_ids": [
+        142
+      ],
+      "translation": {
+        "x": -22.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        142
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 563,
+      "name": "Combine133",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        142
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 566,
+      "name": "MoveCopy159",
+      "body_ids": [
+        143
+      ],
+      "translation": {
+        "x": -26.0,
+        "y": 52.0,
+        "z": 54.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        143
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 567,
+      "name": "Combine134",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        143
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 570,
+      "name": "MoveCopy160",
+      "body_ids": [
+        144
+      ],
+      "translation": {
+        "x": -26.0,
+        "y": 87.0,
+        "z": 54.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        144
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 571,
+      "name": "Combine135",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        144
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 574,
+      "name": "MoveCopy161",
+      "body_ids": [
+        145
+      ],
+      "translation": {
+        "x": 12.0,
+        "y": 30.0,
+        "z": 58.8
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        145
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 575,
+      "name": "Combine136",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        145
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 578,
+      "name": "MoveCopy162",
+      "body_ids": [
+        146
+      ],
+      "translation": {
+        "x": 11.8,
+        "y": 30.0,
+        "z": 47.9
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        146
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 579,
+      "name": "Combine137",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        146
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 582,
+      "name": "MoveCopy163",
+      "body_ids": [
+        147
+      ],
+      "translation": {
+        "x": 22.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        147
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 583,
+      "name": "Combine138",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        147
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 586,
+      "name": "MoveCopy164",
+      "body_ids": [
+        148
+      ],
+      "translation": {
+        "x": 12.0,
+        "y": 52.0,
+        "z": 54.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        148
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 587,
+      "name": "Combine139",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        148
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 590,
+      "name": "MoveCopy165",
+      "body_ids": [
+        149
+      ],
+      "translation": {
+        "x": 12.0,
+        "y": 87.0,
+        "z": 54.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        149
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 591,
+      "name": "Combine140",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        149
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 594,
+      "name": "MoveCopy166",
+      "body_ids": [
+        150
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": -100.8,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        150
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 595,
+      "name": "Combine141",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        150
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 598,
+      "name": "MoveCopy167",
+      "body_ids": [
+        151
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 46.75
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        151
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 599,
+      "name": "Combine142",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        151
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 602,
+      "name": "MoveCopy168",
+      "body_ids": [
+        152
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 46.75
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        152
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 603,
+      "name": "Combine143",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        152
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 606,
+      "name": "MoveCopy169",
+      "body_ids": [
+        153
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 46.75
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        153
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 607,
+      "name": "Combine144",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        153
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 610,
+      "name": "MoveCopy170",
+      "body_ids": [
+        154
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 46.75
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        154
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 611,
+      "name": "Combine145",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        154
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 614,
+      "name": "MoveCopy171",
+      "body_ids": [
+        155
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 46.75
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        155
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 615,
+      "name": "Combine146",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        155
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 618,
+      "name": "MoveCopy172",
+      "body_ids": [
+        156
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 46.75
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        156
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 619,
+      "name": "Combine147",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        156
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 622,
+      "name": "MoveCopy173",
+      "body_ids": [
+        157
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 46.75
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        157
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 623,
+      "name": "Combine148",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        157
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 626,
+      "name": "MoveCopy174",
+      "body_ids": [
+        158
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 46.75
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        158
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 627,
+      "name": "Combine149",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        158
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 630,
+      "name": "MoveCopy175",
+      "body_ids": [
+        159
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        159
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 631,
+      "name": "Combine150",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        159
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 634,
+      "name": "MoveCopy176",
+      "body_ids": [
+        160
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        160
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 635,
+      "name": "Combine151",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        160
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 638,
+      "name": "MoveCopy177",
+      "body_ids": [
+        161
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        161
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 639,
+      "name": "Combine152",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        161
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 642,
+      "name": "MoveCopy178",
+      "body_ids": [
+        162
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        162
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 643,
+      "name": "Combine153",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        162
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 646,
+      "name": "MoveCopy179",
+      "body_ids": [
+        163
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        163
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 647,
+      "name": "Combine154",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        163
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 650,
+      "name": "MoveCopy180",
+      "body_ids": [
+        164
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        164
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 651,
+      "name": "Combine155",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        164
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 654,
+      "name": "MoveCopy181",
+      "body_ids": [
+        165
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        165
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 655,
+      "name": "Combine156",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        165
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 658,
+      "name": "MoveCopy182",
+      "body_ids": [
+        166
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        166
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 659,
+      "name": "Combine157",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        166
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 662,
+      "name": "MoveCopy183",
+      "body_ids": [
+        167
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        167
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 663,
+      "name": "Combine158",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        167
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 666,
+      "name": "MoveCopy184",
+      "body_ids": [
+        168
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        168
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 667,
+      "name": "Combine159",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        168
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 670,
+      "name": "MoveCopy185",
+      "body_ids": [
+        169
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        169
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 671,
+      "name": "Combine160",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        169
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 674,
+      "name": "MoveCopy186",
+      "body_ids": [
+        170
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        170
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 675,
+      "name": "Combine161",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        170
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 678,
+      "name": "MoveCopy187",
+      "body_ids": [
+        171
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        171
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 679,
+      "name": "Combine162",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        171
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 682,
+      "name": "MoveCopy188",
+      "body_ids": [
+        172
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        172
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 683,
+      "name": "Combine163",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        172
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 686,
+      "name": "MoveCopy189",
+      "body_ids": [
+        173
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        173
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 687,
+      "name": "Combine164",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        173
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 690,
+      "name": "MoveCopy190",
+      "body_ids": [
+        174
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        174
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 691,
+      "name": "Combine165",
+      "target_body_id": 96,
+      "tool_body_ids": [
+        174
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 694,
+      "name": "MoveCopy191",
+      "body_ids": [
+        175
+      ],
+      "translation": {
+        "x": 21.0,
+        "y": 29.9,
+        "z": 98.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        175
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 695,
+      "name": "Combine166",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        175
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 698,
+      "name": "MoveCopy192",
+      "body_ids": [
+        176
+      ],
+      "translation": {
+        "x": -30.0,
+        "y": 29.9,
+        "z": 98.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        176
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 699,
+      "name": "Combine167",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        176
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 702,
+      "name": "MoveCopy193",
+      "body_ids": [
+        177
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 87.05,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        177
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 703,
+      "name": "Combine168",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        177
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 706,
+      "name": "MoveCopy194",
+      "body_ids": [
+        178
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 44.45,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        178
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 707,
+      "name": "Combine169",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        178
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 710,
+      "name": "MoveCopy195",
+      "body_ids": [
+        179
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 87.05,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        179
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 711,
+      "name": "Combine170",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        179
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 714,
+      "name": "MoveCopy196",
+      "body_ids": [
+        180
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 44.45,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        180
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 715,
+      "name": "Combine171",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        180
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 718,
+      "name": "MoveCopy197",
+      "body_ids": [
+        181
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 87.05,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        181
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 719,
+      "name": "Combine172",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        181
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 722,
+      "name": "MoveCopy198",
+      "body_ids": [
+        182
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 44.45,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        182
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 723,
+      "name": "Combine173",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        182
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "combine",
+      "feature_id": 724,
+      "name": "Combine174",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        96
+      ],
+      "operation": "cut",
+      "keep_tools": true
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 727,
+      "name": "MoveCopy199",
+      "body_ids": [
+        183
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        183
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 728,
+      "name": "Combine175",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        183
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 731,
+      "name": "MoveCopy200",
+      "body_ids": [
+        184
+      ],
+      "translation": {
+        "x": -26.1,
+        "y": 51.35,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        184
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 732,
+      "name": "Combine176",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        184
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 735,
+      "name": "MoveCopy201",
+      "body_ids": [
+        185
+      ],
+      "translation": {
+        "x": -26.1,
+        "y": 53.8,
+        "z": 55.3
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        185
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 736,
+      "name": "Combine177",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        185
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 739,
+      "name": "MoveCopy202",
+      "body_ids": [
+        186
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        186
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 740,
+      "name": "Combine178",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        186
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 743,
+      "name": "MoveCopy203",
+      "body_ids": [
+        187
+      ],
+      "translation": {
+        "x": -26.1,
+        "y": 86.35,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        187
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 744,
+      "name": "Combine179",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        187
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 747,
+      "name": "MoveCopy204",
+      "body_ids": [
+        188
+      ],
+      "translation": {
+        "x": -26.1,
+        "y": 88.8,
+        "z": 55.3
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        188
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 748,
+      "name": "Combine180",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        188
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 751,
+      "name": "MoveCopy205",
+      "body_ids": [
+        189
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        189
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 752,
+      "name": "Combine181",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        189
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 755,
+      "name": "MoveCopy206",
+      "body_ids": [
+        190
+      ],
+      "translation": {
+        "x": 12.85,
+        "y": 51.35,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        190
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 756,
+      "name": "Combine182",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        190
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 759,
+      "name": "MoveCopy207",
+      "body_ids": [
+        191
+      ],
+      "translation": {
+        "x": 14.6,
+        "y": 53.8,
+        "z": 55.3
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        191
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 760,
+      "name": "Combine183",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        191
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 763,
+      "name": "MoveCopy208",
+      "body_ids": [
+        192
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        192
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 764,
+      "name": "Combine184",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        192
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 767,
+      "name": "MoveCopy209",
+      "body_ids": [
+        193
+      ],
+      "translation": {
+        "x": 12.85,
+        "y": 86.35,
+        "z": 54.5
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        193
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 768,
+      "name": "Combine185",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        193
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 771,
+      "name": "MoveCopy210",
+      "body_ids": [
+        194
+      ],
+      "translation": {
+        "x": 14.6,
+        "y": 88.8,
+        "z": 55.3
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        194
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 772,
+      "name": "Combine186",
+      "target_body_id": 137,
+      "tool_body_ids": [
+        194
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 775,
+      "name": "MoveCopy211",
+      "body_ids": [
+        195
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 141.65,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        195
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 776,
+      "name": "Combine187",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        195
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 779,
+      "name": "MoveCopy212",
+      "body_ids": [
+        196
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        196
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 782,
+      "name": "MoveCopy213",
+      "body_ids": [
+        197
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        197
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 783,
+      "name": "MoveCopy214",
+      "body_ids": [
+        197
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        197
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 784,
+      "name": "Combine188",
+      "target_body_id": 196,
+      "tool_body_ids": [
+        197
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 787,
+      "name": "MoveCopy215",
+      "body_ids": [
+        198
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        198
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 788,
+      "name": "MoveCopy216",
+      "body_ids": [
+        198
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        -0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        198
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 789,
+      "name": "Combine189",
+      "target_body_id": 196,
+      "tool_body_ids": [
+        198
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 790,
+      "name": "MoveCopy217",
+      "body_ids": [
+        196
+      ],
+      "translation": {
+        "x": 115.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        196
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 791,
+      "name": "Combine190",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        196
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 794,
+      "name": "MoveCopy218",
+      "body_ids": [
+        199
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 143.5,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        199
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 795,
+      "name": "Combine191",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        199
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 798,
+      "name": "MoveCopy219",
+      "body_ids": [
+        200
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        200
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 801,
+      "name": "MoveCopy220",
+      "body_ids": [
+        201
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        201
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 802,
+      "name": "MoveCopy221",
+      "body_ids": [
+        201
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        201
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 803,
+      "name": "Combine192",
+      "target_body_id": 200,
+      "tool_body_ids": [
+        201
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 806,
+      "name": "MoveCopy222",
+      "body_ids": [
+        202
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        202
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 807,
+      "name": "MoveCopy223",
+      "body_ids": [
+        202
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        -0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        202
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 808,
+      "name": "Combine193",
+      "target_body_id": 200,
+      "tool_body_ids": [
+        202
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 809,
+      "name": "MoveCopy224",
+      "body_ids": [
+        200
+      ],
+      "translation": {
+        "x": 57.500000000000014,
+        "y": 0.0,
+        "z": -99.59292143521044
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        200
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 810,
+      "name": "Combine194",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        200
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 813,
+      "name": "MoveCopy225",
+      "body_ids": [
+        203
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 143.5,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        203
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 814,
+      "name": "Combine195",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        203
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 817,
+      "name": "MoveCopy226",
+      "body_ids": [
+        204
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        204
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 820,
+      "name": "MoveCopy227",
+      "body_ids": [
+        205
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        205
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 821,
+      "name": "MoveCopy228",
+      "body_ids": [
+        205
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        205
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 822,
+      "name": "Combine196",
+      "target_body_id": 204,
+      "tool_body_ids": [
+        205
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 825,
+      "name": "MoveCopy229",
+      "body_ids": [
+        206
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        206
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 826,
+      "name": "MoveCopy230",
+      "body_ids": [
+        206
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        -0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        206
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 827,
+      "name": "Combine197",
+      "target_body_id": 204,
+      "tool_body_ids": [
+        206
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 828,
+      "name": "MoveCopy231",
+      "body_ids": [
+        204
+      ],
+      "translation": {
+        "x": -57.49999999999997,
+        "y": 0.0,
+        "z": -99.59292143521046
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        204
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 829,
+      "name": "Combine198",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        204
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 832,
+      "name": "MoveCopy232",
+      "body_ids": [
+        207
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 143.5,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        207
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 833,
+      "name": "Combine199",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        207
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 836,
+      "name": "MoveCopy233",
+      "body_ids": [
+        208
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        208
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 839,
+      "name": "MoveCopy234",
+      "body_ids": [
+        209
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        209
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 840,
+      "name": "MoveCopy235",
+      "body_ids": [
+        209
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        209
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 841,
+      "name": "Combine200",
+      "target_body_id": 208,
+      "tool_body_ids": [
+        209
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 844,
+      "name": "MoveCopy236",
+      "body_ids": [
+        210
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        210
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 845,
+      "name": "MoveCopy237",
+      "body_ids": [
+        210
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        -0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        210
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 846,
+      "name": "Combine201",
+      "target_body_id": 208,
+      "tool_body_ids": [
+        210
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 847,
+      "name": "MoveCopy238",
+      "body_ids": [
+        208
+      ],
+      "translation": {
+        "x": -115.0,
+        "y": 0.0,
+        "z": -1.4210854715202004e-14
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        208
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 848,
+      "name": "Combine202",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        208
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 851,
+      "name": "MoveCopy239",
+      "body_ids": [
+        211
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 143.5,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        211
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 852,
+      "name": "Combine203",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        211
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 855,
+      "name": "MoveCopy240",
+      "body_ids": [
+        212
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        212
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 858,
+      "name": "MoveCopy241",
+      "body_ids": [
+        213
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        213
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 859,
+      "name": "MoveCopy242",
+      "body_ids": [
+        213
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        213
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 860,
+      "name": "Combine204",
+      "target_body_id": 212,
+      "tool_body_ids": [
+        213
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 863,
+      "name": "MoveCopy243",
+      "body_ids": [
+        214
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        214
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 864,
+      "name": "MoveCopy244",
+      "body_ids": [
+        214
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        -0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        214
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 865,
+      "name": "Combine205",
+      "target_body_id": 212,
+      "tool_body_ids": [
+        214
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 866,
+      "name": "MoveCopy245",
+      "body_ids": [
+        212
+      ],
+      "translation": {
+        "x": -57.50000000000005,
+        "y": 0.0,
+        "z": 99.59292143521043
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        212
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 867,
+      "name": "Combine206",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        212
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 870,
+      "name": "MoveCopy246",
+      "body_ids": [
+        215
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 143.5,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        215
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 871,
+      "name": "Combine207",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        215
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 874,
+      "name": "MoveCopy247",
+      "body_ids": [
+        216
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        216
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 877,
+      "name": "MoveCopy248",
+      "body_ids": [
+        217
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        217
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 878,
+      "name": "MoveCopy249",
+      "body_ids": [
+        217
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        217
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 879,
+      "name": "Combine208",
+      "target_body_id": 216,
+      "tool_body_ids": [
+        217
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 882,
+      "name": "MoveCopy250",
+      "body_ids": [
+        218
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 137.0,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        218
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 883,
+      "name": "MoveCopy251",
+      "body_ids": [
+        218
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        -0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        218
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 884,
+      "name": "Combine209",
+      "target_body_id": 216,
+      "tool_body_ids": [
+        218
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 885,
+      "name": "MoveCopy252",
+      "body_ids": [
+        216
+      ],
+      "translation": {
+        "x": 57.500000000000014,
+        "y": 0.0,
+        "z": 99.59292143521043
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        216
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 886,
+      "name": "Combine210",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        216
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 889,
+      "name": "MoveCopy253",
+      "body_ids": [
+        219
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 143.5,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        219
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 890,
+      "name": "Combine211",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        219
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 893,
+      "name": "MoveCopy254",
+      "body_ids": [
+        220
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 145.575,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        220
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 894,
+      "name": "Combine212",
+      "target_body_id": 71,
+      "tool_body_ids": [
+        220
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 897,
+      "name": "MoveCopy255",
+      "body_ids": [
+        221
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 145.3,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        221
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 900,
+      "name": "MoveCopy256",
+      "body_ids": [
+        222
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 145.3,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        222
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 901,
+      "name": "MoveCopy257",
+      "body_ids": [
+        222
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        222
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 902,
+      "name": "Combine213",
+      "target_body_id": 221,
+      "tool_body_ids": [
+        222
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 905,
+      "name": "MoveCopy258",
+      "body_ids": [
+        223
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 145.3,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        223
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 906,
+      "name": "MoveCopy259",
+      "body_ids": [
+        223
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        -0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        223
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 907,
+      "name": "Combine214",
+      "target_body_id": 221,
+      "tool_body_ids": [
+        223
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 908,
+      "name": "MoveCopy260",
+      "body_ids": [
+        221
+      ],
+      "translation": {
+        "x": -9.25,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        221
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 909,
+      "name": "Combine215",
+      "target_body_id": 71,
+      "tool_body_ids": [
+        221
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 912,
+      "name": "MoveCopy261",
+      "body_ids": [
+        224
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 145.05,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        224
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 913,
+      "name": "Combine216",
+      "target_body_id": 71,
+      "tool_body_ids": [
+        224
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 916,
+      "name": "MoveCopy262",
+      "body_ids": [
+        225
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 145.575,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        225
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 919,
+      "name": "MoveCopy263",
+      "body_ids": [
+        226
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 145.575,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        226
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 920,
+      "name": "Combine217",
+      "target_body_id": 225,
+      "tool_body_ids": [
+        226
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "combine",
+      "feature_id": 921,
+      "name": "Combine218",
+      "target_body_id": 71,
+      "tool_body_ids": [
+        225
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 924,
+      "name": "MoveCopy264",
+      "body_ids": [
+        227
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 145.3,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        227
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 927,
+      "name": "MoveCopy265",
+      "body_ids": [
+        228
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 145.3,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        228
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 928,
+      "name": "MoveCopy266",
+      "body_ids": [
+        228
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        228
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 929,
+      "name": "Combine219",
+      "target_body_id": 227,
+      "tool_body_ids": [
+        228
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 932,
+      "name": "MoveCopy267",
+      "body_ids": [
+        229
+      ],
+      "translation": {
+        "x": -10.0,
+        "y": 145.3,
+        "z": 119.975
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        229
+      ]
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 933,
+      "name": "MoveCopy268",
+      "body_ids": [
+        229
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        -0.49999999999999994,
+        0.0,
+        0.8660254037844387
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        229
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 934,
+      "name": "Combine220",
+      "target_body_id": 227,
+      "tool_body_ids": [
+        229
+      ],
+      "operation": "intersect",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 935,
+      "name": "MoveCopy269",
+      "body_ids": [
+        227
+      ],
+      "translation": {
+        "x": 4.625000000000001,
+        "y": 0.0,
+        "z": 8.010734985006053
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        227
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 936,
+      "name": "Combine221",
+      "target_body_id": 71,
+      "tool_body_ids": [
+        227
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 939,
+      "name": "MoveCopy270",
+      "body_ids": [
+        230
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 145.05,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        230
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 940,
+      "name": "Combine222",
+      "target_body_id": 71,
+      "tool_body_ids": [
+        230
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    }
+  ],
+  "source_view_objects_preserved": true,
+  "native_component_pairs": [
+    {
+      "changed_body_id": 137,
+      "other_name": "wheel-core",
+      "other_body_id": 1,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 1,
+          "occurrence_id": 1,
+          "name": "Body1"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 137,
+          "closest_point_a": [
+            18.5,
+            65.25,
+            123.0
+          ],
+          "closest_point_b": [
+            18.5,
+            61.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 4.25,
+          "occurrence_a": 1,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 137,
+      "other_name": "tread",
+      "other_body_id": 41,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 41,
+          "occurrence_id": 41,
+          "name": "Body41"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 137,
+          "closest_point_a": [
+            37.689203062773636,
+            111.35,
+            8.019462636092129
+          ],
+          "closest_point_b": [
+            23.928500306749374,
+            97.47090381383218,
+            50.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 46.30714597820747,
+          "occurrence_a": 41,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 137,
+      "other_name": "retaining-ring",
+      "other_body_id": 48,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 48,
+          "occurrence_id": 48,
+          "name": "Body48"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 48,
+          "body_b": 137,
+          "closest_point_a": [
+            -33.4864329068189,
+            146.8,
+            18.22090470338506
+          ],
+          "closest_point_b": [
+            -23.330127018922195,
+            98.0,
+            50.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 59.11430831160811,
+          "occurrence_a": 48,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 137,
+      "other_name": "inner-spacer",
+      "other_body_id": 70,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 70,
+          "occurrence_id": 70,
+          "name": "Body70"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 70,
+          "closest_point_a": [
+            12.4,
+            137.0,
+            123.0
+          ],
+          "closest_point_b": [
+            12.6,
+            137.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.19999999999998674,
+          "occurrence_a": 137,
+          "occurrence_b": 70,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 137,
+      "other_name": "fixed-end-cap",
+      "other_body_id": 71,
+      "intended_contact_allowed": true,
+      "native_query": {
+        "stationary": {
+          "body_id": 71,
+          "occurrence_id": 71,
+          "name": "Body71"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 71,
+          "closest_point_a": [
+            -7.55,
+            144.1,
+            123.0
+          ],
+          "closest_point_b": [
+            -7.55,
+            144.1,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 137,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 137,
+      "other_name": "bearing-retainer",
+      "other_body_id": 75,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 75,
+          "occurrence_id": 75,
+          "name": "Body75"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 75,
+          "body_b": 137,
+          "closest_point_a": [
+            17.5,
+            144.0,
+            123.0
+          ],
+          "closest_point_b": [
+            12.4,
+            144.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 5.1,
+          "occurrence_a": 75,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 137,
+      "other_name": "bearing-reference-1",
+      "other_body_id": 85,
+      "intended_contact_allowed": true,
+      "native_query": {
+        "stationary": {
+          "body_id": 85,
+          "occurrence_id": 85,
+          "name": "Body85"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 85,
+          "closest_point_a": [
+            13.75,
+            69.0,
+            123.0
+          ],
+          "closest_point_b": [
+            13.75,
+            69.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 137,
+          "occurrence_b": 85,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 137,
+      "other_name": "bearing-reference-2",
+      "other_body_id": 86,
+      "intended_contact_allowed": true,
+      "native_query": {
+        "stationary": {
+          "body_id": 86,
+          "occurrence_id": 86,
+          "name": "Body86"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 86,
+          "closest_point_a": [
+            12.4,
+            144.0,
+            123.0
+          ],
+          "closest_point_b": [
+            12.5,
+            144.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.09999999999999964,
+          "occurrence_a": 137,
+          "occurrence_b": 86,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 137,
+      "other_name": "candidate-frame",
+      "other_body_id": 96,
+      "intended_contact_allowed": true,
+      "native_query": {
+        "stationary": {
+          "body_id": 96,
+          "occurrence_id": 96,
+          "name": "Body96"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 96,
+          "body_b": 137,
+          "closest_point_a": [
+            21.2,
+            92.5,
+            50.0
+          ],
+          "closest_point_b": [
+            21.2,
+            92.5,
+            50.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 96,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 96,
+      "other_name": "wheel-core",
+      "other_body_id": 1,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 1,
+          "occurrence_id": 1,
+          "name": "Body1"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 96,
+          "closest_point_a": [
+            -3.652173913043478,
+            105.0,
+            102.32001872078013
+          ],
+          "closest_point_b": [
+            -4.0,
+            105.0,
+            100.35049669418775
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 1.9999999999999907,
+          "occurrence_a": 1,
+          "occurrence_b": 96,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 96,
+      "other_name": "tread",
+      "other_body_id": 41,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 41,
+          "occurrence_id": 41,
+          "name": "Body41"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 96,
+          "closest_point_a": [
+            34.144713658506646,
+            111.35,
+            6.917535651681703
+          ],
+          "closest_point_b": [
+            23.384279021731565,
+            97.9569311393497,
+            43.5
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 40.41581305472412,
+          "occurrence_a": 41,
+          "occurrence_b": 96,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 96,
+      "other_name": "retaining-ring",
+      "other_body_id": 48,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 48,
+          "occurrence_id": 48,
+          "name": "Body48"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 48,
+          "body_b": 96,
+          "closest_point_a": [
+            110.0,
+            146.8,
+            123.0
+          ],
+          "closest_point_b": [
+            80.0,
+            105.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 51.45133623143305,
+          "occurrence_a": 48,
+          "occurrence_b": 96,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 96,
+      "other_name": "fixed-spindle",
+      "other_body_id": 137,
+      "intended_contact_allowed": true,
+      "native_query": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 96,
+          "body_b": 137,
+          "closest_point_a": [
+            21.2,
+            92.5,
+            50.0
+          ],
+          "closest_point_b": [
+            21.2,
+            92.5,
+            50.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 96,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 96,
+      "other_name": "inner-spacer",
+      "other_body_id": 70,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 70,
+          "occurrence_id": 70,
+          "name": "Body70"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 96,
+          "body_b": 70,
+          "closest_point_a": [
+            -4.0,
+            105.0,
+            100.35049669418775
+          ],
+          "closest_point_b": [
+            -2.391304347826087,
+            105.0,
+            109.45953606717745
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 9.24999999999999,
+          "occurrence_a": 96,
+          "occurrence_b": 70,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 96,
+      "other_name": "fixed-end-cap",
+      "other_body_id": 71,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 71,
+          "occurrence_id": 71,
+          "name": "Body71"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 96,
+          "body_b": 71,
+          "closest_point_a": [
+            -4.0,
+            105.0,
+            100.35049669418775
+          ],
+          "closest_point_b": [
+            -2.391304347826087,
+            144.1,
+            109.45953606717745
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 40.17925459736653,
+          "occurrence_a": 96,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 96,
+      "other_name": "bearing-retainer",
+      "other_body_id": 75,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 75,
+          "occurrence_id": 75,
+          "name": "Body75"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 96,
+          "body_b": 75,
+          "closest_point_a": [
+            -4.0,
+            105.0,
+            100.35049669418775
+          ],
+          "closest_point_b": [
+            -4.0,
+            144.0,
+            100.35049669418775
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 39.0,
+          "occurrence_a": 96,
+          "occurrence_b": 75,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 96,
+      "other_name": "bearing-reference-1",
+      "other_body_id": 85,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 85,
+          "occurrence_id": 85,
+          "name": "Body85"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 96,
+          "body_b": 85,
+          "closest_point_a": [
+            -3.552713678800501e-15,
+            76.0,
+            96.0
+          ],
+          "closest_point_b": [
+            -3.398394867633905e-15,
+            76.0,
+            104.5
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 8.5,
+          "occurrence_a": 96,
+          "occurrence_b": 85,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 96,
+      "other_name": "bearing-reference-2",
+      "other_body_id": 86,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 86,
+          "occurrence_id": 86,
+          "name": "Body86"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 96,
+          "body_b": 86,
+          "closest_point_a": [
+            -4.0,
+            105.0,
+            100.35049669418775
+          ],
+          "closest_point_b": [
+            -3.217391304347826,
+            137.0,
+            104.78192125402059
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 32.31485726411305,
+          "occurrence_a": 96,
+          "occurrence_b": 86,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 1,
+      "other_name": "tread",
+      "other_body_id": 41,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 41,
+          "occurrence_id": 41,
+          "name": "Body41"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 1,
+          "closest_point_a": [
+            121.0,
+            111.35,
+            123.0
+          ],
+          "closest_point_b": [
+            121.0,
+            111.19999999999999,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.15000000000000568,
+          "occurrence_a": 41,
+          "occurrence_b": 1,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 1,
+      "other_name": "retaining-ring",
+      "other_body_id": 48,
+      "intended_contact_allowed": true,
+      "native_query": {
+        "stationary": {
+          "body_id": 48,
+          "occurrence_id": 48,
+          "name": "Body48"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 48,
+          "closest_point_a": [
+            -55.80000000000005,
+            146.8,
+            222.59292143521043
+          ],
+          "closest_point_b": [
+            -55.80000000000005,
+            146.8,
+            222.59292143521043
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 48,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 1,
+      "other_name": "fixed-spindle",
+      "other_body_id": 137,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 137,
+          "closest_point_a": [
+            18.5,
+            65.25,
+            123.0
+          ],
+          "closest_point_b": [
+            18.5,
+            61.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 4.25,
+          "occurrence_a": 1,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 1,
+      "other_name": "inner-spacer",
+      "other_body_id": 70,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 70,
+          "occurrence_id": 70,
+          "name": "Body70"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 70,
+          "closest_point_a": [
+            17.5,
+            137.0,
+            123.0
+          ],
+          "closest_point_b": [
+            13.75,
+            137.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 3.7499999999999734,
+          "occurrence_a": 1,
+          "occurrence_b": 70,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 1,
+      "other_name": "fixed-end-cap",
+      "other_body_id": 71,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 71,
+          "occurrence_id": 71,
+          "name": "Body71"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 71,
+          "closest_point_a": [
+            18.5,
+            144.0,
+            123.0
+          ],
+          "closest_point_b": [
+            13.75,
+            144.1,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 4.751052514969709,
+          "occurrence_a": 1,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 1,
+      "other_name": "bearing-retainer",
+      "other_body_id": 75,
+      "intended_contact_allowed": true,
+      "native_query": {
+        "stationary": {
+          "body_id": 75,
+          "occurrence_id": 75,
+          "name": "Body75"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 75,
+          "closest_point_a": [
+            26.7,
+            144.00000000000003,
+            123.0
+          ],
+          "closest_point_b": [
+            26.7,
+            144.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 75,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 1,
+      "other_name": "bearing-reference-1",
+      "other_body_id": 85,
+      "intended_contact_allowed": true,
+      "native_query": {
+        "stationary": {
+          "body_id": 85,
+          "occurrence_id": 85,
+          "name": "Body85"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 85,
+          "closest_point_a": [
+            18.5,
+            76.0,
+            123.0
+          ],
+          "closest_point_b": [
+            18.5,
+            76.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 85,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 1,
+      "other_name": "bearing-reference-2",
+      "other_body_id": 86,
+      "intended_contact_allowed": true,
+      "native_query": {
+        "stationary": {
+          "body_id": 86,
+          "occurrence_id": 86,
+          "name": "Body86"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 86,
+          "closest_point_a": [
+            18.5,
+            144.0,
+            123.0
+          ],
+          "closest_point_b": [
+            18.5,
+            144.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 86,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 1,
+      "other_name": "candidate-frame",
+      "other_body_id": 96,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 96,
+          "occurrence_id": 96,
+          "name": "Body96"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 96,
+          "closest_point_a": [
+            -3.652173913043478,
+            105.0,
+            102.32001872078013
+          ],
+          "closest_point_b": [
+            -4.0,
+            105.0,
+            100.35049669418775
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 1.9999999999999907,
+          "occurrence_a": 1,
+          "occurrence_b": 96,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 71,
+      "other_name": "wheel-core",
+      "other_body_id": 1,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 1,
+          "occurrence_id": 1,
+          "name": "Body1"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 71,
+          "closest_point_a": [
+            18.5,
+            144.0,
+            123.0
+          ],
+          "closest_point_b": [
+            13.75,
+            144.1,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 4.751052514969709,
+          "occurrence_a": 1,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 71,
+      "other_name": "tread",
+      "other_body_id": 41,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 41,
+          "occurrence_id": 41,
+          "name": "Body41"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 71,
+          "closest_point_a": [
+            -104.09625353488954,
+            145.1,
+            183.09999999999997
+          ],
+          "closest_point_b": [
+            -11.907849302036032,
+            145.1,
+            129.875
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 106.44999999999999,
+          "occurrence_a": 41,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 71,
+      "other_name": "retaining-ring",
+      "other_body_id": 48,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 48,
+          "occurrence_id": 48,
+          "name": "Body48"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 48,
+          "body_b": 71,
+          "closest_point_a": [
+            110.0,
+            146.8,
+            123.0
+          ],
+          "closest_point_b": [
+            13.75,
+            145.9,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 96.25420770023509,
+          "occurrence_a": 48,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 71,
+      "other_name": "fixed-spindle",
+      "other_body_id": 137,
+      "intended_contact_allowed": true,
+      "native_query": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 71,
+          "closest_point_a": [
+            -7.55,
+            144.1,
+            123.0
+          ],
+          "closest_point_b": [
+            -7.55,
+            144.1,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 137,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 71,
+      "other_name": "inner-spacer",
+      "other_body_id": 70,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 70,
+          "occurrence_id": 70,
+          "name": "Body70"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 70,
+          "body_b": 71,
+          "closest_point_a": [
+            13.75,
+            137.0,
+            123.0
+          ],
+          "closest_point_b": [
+            13.75,
+            144.1,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 7.099999999999994,
+          "occurrence_a": 70,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 71,
+      "other_name": "bearing-retainer",
+      "other_body_id": 75,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 75,
+          "occurrence_id": 75,
+          "name": "Body75"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 75,
+          "body_b": 71,
+          "closest_point_a": [
+            17.5,
+            145.9,
+            123.0
+          ],
+          "closest_point_b": [
+            13.75,
+            145.9,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 3.7499999999999787,
+          "occurrence_a": 75,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 71,
+      "other_name": "bearing-reference-1",
+      "other_body_id": 85,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 85,
+          "occurrence_id": 85,
+          "name": "Body85"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 85,
+          "body_b": 71,
+          "closest_point_a": [
+            12.5,
+            76.0,
+            123.0
+          ],
+          "closest_point_b": [
+            12.5,
+            144.1,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 68.1,
+          "occurrence_a": 85,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 71,
+      "other_name": "bearing-reference-2",
+      "other_body_id": 86,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 86,
+          "occurrence_id": 86,
+          "name": "Body86"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 86,
+          "body_b": 71,
+          "closest_point_a": [
+            12.5,
+            144.0,
+            123.0
+          ],
+          "closest_point_b": [
+            12.5,
+            144.1,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.09999999999999432,
+          "occurrence_a": 86,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "changed_body_id": 71,
+      "other_name": "candidate-frame",
+      "other_body_id": 96,
+      "intended_contact_allowed": false,
+      "native_query": {
+        "stationary": {
+          "body_id": 96,
+          "occurrence_id": 96,
+          "name": "Body96"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 96,
+          "body_b": 71,
+          "closest_point_a": [
+            -4.0,
+            105.0,
+            100.35049669418775
+          ],
+          "closest_point_b": [
+            -2.391304347826087,
+            144.1,
+            109.45953606717745
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 40.17925459736653,
+          "occurrence_a": 96,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    }
+  ],
+  "native_hardware_void_pairs": [
+    {
+      "witness": {
+        "role": "MaximumAF7 M4nut across washer tolerance",
+        "body_id": 231,
+        "target_body_id": 137
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 231,
+          "occurrence_id": 231,
+          "name": "Body231"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 231,
+          "closest_point_a": [
+            -21.02072594216368,
+            61.199999999999996,
+            60.6
+          ],
+          "closest_point_b": [
+            -21.02072594216368,
+            61.0,
+            60.6
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.19999999999999574,
+          "occurrence_a": 137,
+          "occurrence_b": 231,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": true
+    },
+    {
+      "witness": {
+        "role": "OD12 filled upperwasher maxthickness",
+        "body_id": 234,
+        "target_body_id": 137
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 234,
+          "occurrence_id": 234,
+          "name": "Body234"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 137,
+          "body_b": 234,
+          "closest_point_a": [
+            -16.8,
+            57.5,
+            54.5
+          ],
+          "closest_point_b": [
+            -16.8,
+            57.5,
+            54.50000000000001
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 7.105427357601002e-15,
+          "occurrence_a": 137,
+          "occurrence_b": 234,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "accepted": false
+    }
+  ],
+  "exports": {
+    "wheel-core": {
+      "body_id": 1,
+      "mesh_review": {
+        "triangle_count": 26492,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -121.98509979248047,
+          65.25,
+          1.0037254095077515
+        ],
+        "bbox_max_mm": [
+          122.0,
+          146.8000030517578,
+          244.99627685546875
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 225837.17530587828,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "STL_member": "wheel-core.stl",
+      "STL_sha256": "f22b566690728e56e6c25636bd035d289f8b7ca7475ef6d8396e669c8408ff86",
+      "STL_bytes": 1324684,
+      "native_ASCII_member": "wheel-core-native.stl",
+      "native_ASCII_sha256": "06e9a23c1cdd765f3020f52b9fc44390bdbc7b769d3d2a002d08691cb1be558f",
+      "serialization_geometry_proof": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 26492,
+        "retained_triangle_count": 26492,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "2edd6b86b3e9216cccef79f9c024d305e9346f322c2778acec121c7f0ddfa551",
+        "retained_vertex_payload_sha256": "2edd6b86b3e9216cccef79f9c024d305e9346f322c2778acec121c7f0ddfa551",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      }
+    },
+    "fixed-end-cap": {
+      "body_id": 71,
+      "mesh_review": {
+        "triangle_count": 1764,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -13.75,
+          144.10000610351562,
+          109.25
+        ],
+        "bbox_max_mm": [
+          13.75,
+          145.89999389648438,
+          136.75
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 888.3281305851419,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "STL_member": "fixed-end-cap.stl",
+      "STL_sha256": "afb8bc7d55bc149ef2833aaa69357be57f4ce5c5111232ca7537d3c6368cd0b1",
+      "STL_bytes": 88284,
+      "native_ASCII_member": "fixed-end-cap-native.stl",
+      "native_ASCII_sha256": "58adfc69163d55120766074147f8ad900e419d33a908d27499e20447f905364d",
+      "serialization_geometry_proof": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 1764,
+        "retained_triangle_count": 1764,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "f94a307b13c1d3eb7c7396d6f090231bf3278f40c07756a5be0c9b898bc5d740",
+        "retained_vertex_payload_sha256": "f94a307b13c1d3eb7c7396d6f090231bf3278f40c07756a5be0c9b898bc5d740",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      }
+    },
+    "fixed-spindle": {
+      "body_id": 137,
+      "mesh_review": {
+        "triangle_count": 8004,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -26.0,
+          30.0,
+          47.9216423034668
+        ],
+        "bbox_max_mm": [
+          26.0,
+          144.10000610351562,
+          144.98556518554688
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 131464.10132717932,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "STL_member": "fixed-spindle.stl",
+      "STL_sha256": "386fa91b8e88317a5c7a03dd0c2b55363ca57f60fca748d4a24dbd5f8e346c01",
+      "STL_bytes": 400284,
+      "native_ASCII_member": "fixed-spindle-native.stl",
+      "native_ASCII_sha256": "392c5ab59c4abb6836930dbbd42649b1cb1308c92908cacc7f6137367839ee35",
+      "serialization_geometry_proof": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 8004,
+        "retained_triangle_count": 8004,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "2123441c50507caf30e9daf226e846f29194e2bddb99bd7980c652221602da5c",
+        "retained_vertex_payload_sha256": "2123441c50507caf30e9daf226e846f29194e2bddb99bd7980c652221602da5c",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      },
+      "STEP_member": "fixed-spindle.step",
+      "STEP_sha256": "5df0dbb4df515e98e8a3f2f81349beea4ebf08efc915c7f7d01a92512b6604dc",
+      "STEP_bytes": 591250
+    },
+    "candidate-frame": {
+      "body_id": 96,
+      "mesh_review": {
+        "triangle_count": 33492,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -79.9903564453125,
+          -105.0,
+          43.00581741333008
+        ],
+        "bbox_max_mm": [
+          80.0,
+          105.0,
+          202.99998474121094
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 435821.4179502997,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "STL_member": "candidate-frame.stl",
+      "STL_sha256": "a7dcb221e6ba67b90583413391936abb69018c3f8f98f6cedde602610f02a79f",
+      "STL_bytes": 1674684,
+      "native_ASCII_member": "candidate-frame-native.stl",
+      "native_ASCII_sha256": "518ab8954d8b42d0107a269138cda3d14a9380c76bd2ffe4c1e4cb7bfeae31b5",
+      "serialization_geometry_proof": {
+        "current_encoding": "binary",
+        "retained_encoding": "ASCII",
+        "current_triangle_count": 33492,
+        "retained_triangle_count": 33492,
+        "ordered_float32_vertices_match": true,
+        "signed_zero_normalized": true,
+        "ordered_vertex_payload_sha256": "ec67a89646f8591bd9a128d27ca42c7adb335346f2ad830c49c6e3af57120795",
+        "retained_vertex_payload_sha256": "ec67a89646f8591bd9a128d27ca42c7adb335346f2ad830c49c6e3af57120795",
+        "facet_normals_match": false,
+        "whole_export_bytes_match": false
+      },
+      "STEP_member": "candidate-frame.step",
+      "STEP_sha256": "cb6598e01dd26b4e2b1e3bf696bc34746eeb1b851cbdfd5725fe447e3a4f378d",
+      "STEP_bytes": 3374053
+    }
+  },
+  "contact_policy": {
+    "allowed_body_pairs": [
+      [
+        86,
+        137
+      ],
+      [
+        1,
+        85
+      ],
+      [
+        1,
+        75
+      ],
+      [
+        71,
+        137
+      ],
+      [
+        85,
+        137
+      ],
+      [
+        1,
+        86
+      ],
+      [
+        96,
+        137
+      ],
+      [
+        1,
+        48
+      ]
+    ],
+    "rule": "Only explicit mating interfaces may have exactly zero distance; all positive intersection volumes fail.",
+    "rotor_flange_reason": "Original baseline exact_pairs[1] has body1/48 zero-volume axial mating face atY146.8; the prior19row stop omitted this role from its contact allowlist."
+  },
+  "physical_fit_qualified": false,
+  "strength_qualified": false,
+  "FEA_performed": false,
+  "silent_behavior_qualified": false,
+  "journal_cantilever_eliminated": false,
+  "full_chassis_screen_performed": false,
+  "input_travel_qualified": false,
+  "candidate_geometry_accepted": false,
+  "four_closed_export_gates_passed": true,
+  "native_export_archive": {
+    "path": "design/wheel-mount-review-2026-10-18/native/NM1-final-native-exports.zip",
+    "sha256": "1d7ce2868cb10c4285aff8f37df1b060a8d5f5c8d6f3b85f6baa27b04e5aca6f",
+    "bytes": 2049337
+  }
+}

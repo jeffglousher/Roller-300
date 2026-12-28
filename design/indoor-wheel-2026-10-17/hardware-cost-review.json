@@ -1,0 +1,590 @@
+{
+  "schema_version": 1,
+  "record_kind": "NIW3 shaftless versus S31 output hardware cost review",
+  "status": "partial_comparison_exact_M3x90_tie_price_unresolved",
+  "checked_date_local": "2026-10-17",
+  "checked_at_utc": "2026-10-17T17:36:11.093612+00:00",
+  "currency": "USD",
+  "baseline": {
+    "revision": "S31",
+    "canonical_model": "Roller-300.nbcad",
+    "canonical_model_sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+    "bom_inputs": "parts-sources.json",
+    "assembly_register": "design/interior-refit-2026-10-10/assembly-register.json",
+    "supplier_price_refresh_scope": "ServoCity offers below were opened on the review date and match the individually dated BOM prices. H08 remains the dated 2026-10-04 BOM offer; H04 and individual H11 nut prices remain unknown."
+  },
+  "scope": {
+    "vehicle_sides": 2,
+    "basis": "Replacement of both output shaft/wheel mounting assemblies; retained input-drive hardware cancels from the comparison.",
+    "physical_inventory_reconciled": false,
+    "ownership_of_removed_or_new_hardware": "Unconfirmed; no refund, resale, reuse or sunk-cost credit adopted.",
+    "purchases_made_by_this_review": false,
+    "excluded": [
+      "PETG and TPU material, supports, slicing, failed prints and print energy",
+      "Tax, shipping, discounts and actual checkout availability",
+      "Retained servo, metal horn, input shaft, input bearings, belt, carrier and electronics",
+      "Any later metal bearing-seat inserts or revised support hardware"
+    ],
+    "price_null_means": "Unknown, not zero",
+    "installed_allocation_definition": "Required pieces multiplied by pack price divided by pack quantity; unused stock remains inventory.",
+    "avoided_purchase_definition": "Reduction in whole packs required for a fresh S31 vehicle order, assuming no owned stock and no additional project demand. Shared packs still required by the input assembly receive no cash saving."
+  },
+  "offers": [
+    {
+      "id": "SC_608",
+      "bom_id": "M04",
+      "sku": "1600-0722-0008",
+      "pack_qty": 2,
+      "pack_price_usd": 3.99,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://www.servocity.com/8mm-id-x-22mm-od-non-flanged-ball-bearing-2-pack/"
+    },
+    {
+      "id": "SC_HYPER",
+      "bom_id": "M05",
+      "sku": "1310-0016-0008",
+      "pack_qty": 1,
+      "pack_price_usd": 7.99,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://www.servocity.com/1310-series-hyper-hub-8mm-bore/"
+    },
+    {
+      "id": "SC_COLLAR",
+      "bom_id": "M06",
+      "sku": "2910-0921-0008",
+      "pack_qty": 1,
+      "pack_price_usd": 4.99,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://www.servocity.com/2910-series-aluminum-clamping-collar-8mm-id-x-21mm-od-9mm-length/"
+    },
+    {
+      "id": "SC_SHAFT",
+      "bom_id": "M07",
+      "sku": "2100-0008-0150",
+      "pack_qty": 1,
+      "pack_price_usd": 4.29,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://www.servocity.com/8mm-x-150mm-stainless-steel-precision-shafting/"
+    },
+    {
+      "id": "SC_SPACER_3",
+      "bom_id": "M12",
+      "sku": "1522-0010-0030",
+      "pack_qty": 4,
+      "pack_price_usd": 2.99,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://www.servocity.com/1522-series-8mm-id-spacer-10mm-od-3mm-length-4-pack/"
+    },
+    {
+      "id": "SC_SONIC",
+      "bom_id": "M16",
+      "sku": "1309-0016-0008",
+      "pack_qty": 1,
+      "pack_price_usd": 7.99,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://www.servocity.com/1309-series-sonic-hub-8mm-bore/"
+    },
+    {
+      "id": "SC_SPACER_6",
+      "bom_id": "M18",
+      "sku": "1522-0010-0060",
+      "pack_qty": 4,
+      "pack_price_usd": 3.49,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://www.servocity.com/1522-series-8mm-id-spacer-10mm-od-6mm-length-4-pack/"
+    },
+    {
+      "id": "SC_SPACER_2",
+      "bom_id": "M20",
+      "sku": "1522-0010-0020",
+      "pack_qty": 4,
+      "pack_price_usd": 2.79,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://www.servocity.com/1522-series-8mm-id-spacer-10mm-od-2mm-length-4-pack/"
+    },
+    {
+      "id": "SC_M4X16",
+      "bom_id": "H14",
+      "sku": "2802-0004-0016",
+      "pack_qty": 25,
+      "pack_price_usd": 3.79,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://www.servocity.com/2802-series-zinc-plated-steel-button-head-screw-m4-x-0-7mm-16mm-length-25-pack/"
+    },
+    {
+      "id": "DATED_M3X12",
+      "bom_id": "H08",
+      "sku": "iexcell B08B1W1FHS",
+      "pack_qty": 100,
+      "pack_price_usd": 8.26,
+      "checked_date_local": "2026-10-04",
+      "source_kind": "dated_baseline_BOM_not_refreshed",
+      "url": "https://www.amazon.com/dp/B08B1W1FHS"
+    },
+    {
+      "id": "VXB_6805",
+      "sku": "kit962",
+      "pack_qty": 1,
+      "pack_price_usd": 7.77,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://vxb.com/products/premium-6805-2rs-bearing-25x37x7mm-sealed-ball-bea",
+      "scope": "Seller declares one 6805-2RS bearing per pack, 25x37x7mm and two rubber seals. Different VXB SKU 6805RS and its different price are not this offer. No NTN load rating or seal geometry is transferred to this seller's bearing."
+    },
+    {
+      "id": "SC_M4_NUT",
+      "bom_id": "H12",
+      "sku": "2811-0004-0007",
+      "pack_qty": 25,
+      "pack_price_usd": 2.49,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://www.servocity.com/2811-series-zinc-plated-steel-hex-nut-m4-x-0-7mm-7mm-hex-25-pack/"
+    },
+    {
+      "id": "BELMETRIC_M3X16",
+      "sku": "SB3X16",
+      "pack_qty": 1,
+      "pack_price_usd": 0.16,
+      "minimum_purchase_qty": 1,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_selected_SKU_HTML",
+      "url": "https://belmetric.com/button-socket-head-10-9-m3x0-5-coarse-iso-7380-1/?sku=SB3X16",
+      "specification": "M3x0.5x16 full-thread ISO7380-1 class10.9 black oxide; selected server HTML price USD0.16, instock=true, purchasable=true. Head dimensions not exposed in fetched HTML; actual head fit remains HOLD."
+    },
+    {
+      "id": "BELMETRIC_M3X8",
+      "sku": "SB3X8",
+      "pack_qty": 1,
+      "pack_price_usd": 0.13,
+      "minimum_purchase_qty": 1,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_selected_SKU_HTML",
+      "url": "https://belmetric.com/button-socket-head-10-9-m3x0-5-coarse-iso-7380-1/?sku=SB3X8",
+      "specification": "M3x0.5x8 full-thread ISO7380-1 class10.9 black oxide; selected server HTML price USD0.13, instock=true, purchasable=true. Head dimensions not exposed in fetched HTML; actual head fit remains HOLD."
+    },
+    {
+      "id": "BOLTDEPOT_M3_DIN934",
+      "sku": "4783",
+      "pack_qty": 1,
+      "pack_price_usd": 0.05,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_seller_page_opened",
+      "url": "https://boltdepot.com/Product-Details?product=4783",
+      "specification": "M3x0.5 DIN934 zinc-plated steel nuts, AF5.32..5.50 and H2.15..2.40mm. Alternative100packUSD2.30; receiving fit remains HOLD."
+    },
+    {
+      "id": "COLDHEADERS_M3X90",
+      "sku": "SHCS-AS-M M3-0.5x90",
+      "pack_qty": 100,
+      "pack_price_usd": null,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_manufacturer_page_opened",
+      "url": "https://products.coldheaders.com/item/alloy-steel-metric-head-screws/alloy-steel-metric-socket-head-cap-screws/m3-0-5-diameter-and-90-millimeter-mm-length-allo",
+      "specification": "M3x0.5x90 alloy steel ISO4762/DIN912; nominal90mm, headD5.20..5.50,H2.86..3.00mm, hex2.5mm. Catalogue100/box. Price and availability require quote; no contact made."
+    },
+    {
+      "id": "ACCU_M3X90",
+      "sku": "ZS601M3CX90L-54",
+      "pack_qty": 1,
+      "pack_price_usd": null,
+      "checked_date_local": "2026-10-17",
+      "source_kind": "primary_manufacturer_page_opened",
+      "url": "https://accu-components.com/us/metric-coarse-socket-cap-head-screws/704934-ZS601M3CX90L-54",
+      "specification": "M3x0.5x90 stainless303/A1,54mmthread+0/-0.81,headD5.5+0/-0.18,H3+0/-0.14. Standard language Derived From DIN912/ISO4762. Numeric price and active stock unresolved; generic stock templates are not evidence of availability."
+    }
+  ],
+  "removed_installed_hardware": [
+    {
+      "bom_id": "M04",
+      "item": "Output 608 bearings only",
+      "baseline_vehicle_qty": 8,
+      "removed_qty": 4,
+      "retained_input_qty": 4,
+      "offer_id": "SC_608",
+      "allocated_removed_usd": 7.98,
+      "baseline_packs": 4,
+      "new_retained_packs": 2,
+      "avoided_purchase_usd": 7.98
+    },
+    {
+      "bom_id": "M05",
+      "item": "Hyper Hub wheel clamp hubs",
+      "baseline_vehicle_qty": 2,
+      "removed_qty": 2,
+      "retained_input_qty": 0,
+      "offer_id": "SC_HYPER",
+      "allocated_removed_usd": 15.98,
+      "baseline_packs": 2,
+      "new_retained_packs": 0,
+      "avoided_purchase_usd": 15.98
+    },
+    {
+      "bom_id": "M06",
+      "item": "Output shaft clamp collars",
+      "baseline_vehicle_qty": 2,
+      "removed_qty": 2,
+      "retained_input_qty": 0,
+      "offer_id": "SC_COLLAR",
+      "allocated_removed_usd": 9.98,
+      "baseline_packs": 2,
+      "new_retained_packs": 0,
+      "avoided_purchase_usd": 9.98
+    },
+    {
+      "bom_id": "M07",
+      "item": "8x150mm output shafts",
+      "baseline_vehicle_qty": 2,
+      "removed_qty": 2,
+      "retained_input_qty": 0,
+      "offer_id": "SC_SHAFT",
+      "allocated_removed_usd": 8.58,
+      "baseline_packs": 2,
+      "new_retained_packs": 0,
+      "avoided_purchase_usd": 8.58
+    },
+    {
+      "bom_id": "M12",
+      "item": "3mm output inner-race spacers",
+      "baseline_vehicle_qty": 2,
+      "removed_qty": 2,
+      "retained_input_qty": 0,
+      "offer_id": "SC_SPACER_3",
+      "allocated_removed_usd": 1.495,
+      "baseline_packs": 1,
+      "new_retained_packs": 0,
+      "avoided_purchase_usd": 2.99
+    },
+    {
+      "bom_id": "M16",
+      "item": "Sonic Hub output pulley clamp hubs",
+      "baseline_vehicle_qty": 2,
+      "removed_qty": 2,
+      "retained_input_qty": 0,
+      "offer_id": "SC_SONIC",
+      "allocated_removed_usd": 15.98,
+      "baseline_packs": 2,
+      "new_retained_packs": 0,
+      "avoided_purchase_usd": 15.98
+    },
+    {
+      "bom_id": "M18",
+      "item": "6mm output mouth spacers only",
+      "baseline_vehicle_qty": 4,
+      "removed_qty": 2,
+      "retained_input_qty": 2,
+      "offer_id": "SC_SPACER_6",
+      "allocated_removed_usd": 1.745,
+      "baseline_packs": 1,
+      "new_retained_packs": 1,
+      "avoided_purchase_usd": 0,
+      "reason": "Two input spacers still require the same four-pack."
+    },
+    {
+      "bom_id": "M20",
+      "item": "2mm output mouth spacers",
+      "baseline_vehicle_qty": 2,
+      "removed_qty": 2,
+      "retained_input_qty": 0,
+      "offer_id": "SC_SPACER_2",
+      "allocated_removed_usd": 1.395,
+      "baseline_packs": 1,
+      "new_retained_packs": 0,
+      "avoided_purchase_usd": 2.79
+    },
+    {
+      "bom_id": "H14",
+      "item": "M4x16 output pulley-to-Sonic-Hub screws",
+      "baseline_vehicle_qty": 8,
+      "removed_qty": 8,
+      "retained_input_qty": 0,
+      "offer_id": "SC_M4X16",
+      "allocated_removed_usd": 1.2128,
+      "baseline_packs": 1,
+      "new_retained_packs": 0,
+      "avoided_purchase_usd": 3.79,
+      "avoided_purchase_scope": "Gross old output pack removed before new frame feet. NIW3 feet require the same SKU/pack, so its net pack reduction is zero."
+    },
+    {
+      "bom_id": "H08",
+      "item": "M3x12 output bearing-retainer screws only",
+      "baseline_vehicle_qty": 32,
+      "removed_qty": 16,
+      "retained_input_qty": 16,
+      "offer_id": "DATED_M3X12",
+      "allocated_removed_usd": 1.3216,
+      "baseline_packs": 1,
+      "new_retained_packs": 1,
+      "avoided_purchase_usd": 0,
+      "reason": "The input retainers still require the screw pack. Unit allocation uses the dated offer only."
+    },
+    {
+      "bom_id": "H04",
+      "item": "M4x10 wheel-to-Hyper-Hub screws",
+      "baseline_vehicle_qty": 8,
+      "removed_qty": 8,
+      "retained_input_qty": 0,
+      "offer_id": null,
+      "allocated_removed_usd": null,
+      "avoided_purchase_usd": null,
+      "reason": "Baseline source/price remains HOLD; unknown is not credited as zero cost.",
+      "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-10mm-length/?sku=2800-0004-0010"
+    },
+    {
+      "bom_id": "H11",
+      "item": "M3 nuts in old output retainers only",
+      "baseline_vehicle_qty": 56,
+      "removed_qty": 16,
+      "retained_other_qty": 40,
+      "offer_id": null,
+      "allocated_removed_usd": null,
+      "avoided_purchase_usd": 0,
+      "reason": "The shared H21 kit is still needed. Its cost cannot be allocated wholly to the 150 included nuts because it also supplies other hardware."
+    }
+  ],
+  "printed_output_parts_replaced": {
+    "old_output_bearing_retainers_qty": 4,
+    "old_rigid_output_pulleys_qty": 2,
+    "old_wheels_qty": 2,
+    "bom_rows_relevant": [
+      "P01",
+      "P02",
+      "P06",
+      "P07"
+    ],
+    "monetary_credit_in_this_record": null,
+    "reason": "Compare printed material separately. Existing P07 tread cost was unresolved; it cannot be silently treated as free or used to claim a final tread saving."
+  },
+  "retained_input_hardware": {
+    "unchanged_bom_ids": [
+      "M01",
+      "M03",
+      "M08",
+      "M11",
+      "M15",
+      "M19",
+      "H09",
+      "H12",
+      "H17",
+      "H19",
+      "H23",
+      "H24",
+      "H25",
+      "H26",
+      "H27"
+    ],
+    "partial_rows_retained": [
+      {
+        "bom_id": "M04",
+        "qty": 4
+      },
+      {
+        "bom_id": "M18",
+        "qty": 2
+      },
+      {
+        "bom_id": "H08",
+        "qty": 16
+      }
+    ],
+    "note": "Both servos, metal servo horns, REX input shafts, four input 608 bearings, input rear retention, belts and carrier mounts remain. Included clamp hardware leaves with the removed hubs/collars and is not counted again as separate savings."
+  },
+  "new_hardware": [
+    {
+      "item": "6805-2RS bearings",
+      "vehicle_qty": 4,
+      "per_side_qty": 2,
+      "offer_id": "VXB_6805",
+      "allocated_usd": 31.08,
+      "purchase_subtotal_usd": 31.08,
+      "fit_status": "Receiving fit, drag, seal contact and installed load qualification HOLD"
+    },
+    {
+      "item": "M3x90 DIN912 axial ties; nuts counted separately",
+      "vehicle_qty": 6,
+      "per_side_qty": 3,
+      "length_mm": 90,
+      "price_usd": null,
+      "status": "Exact90mm primary listings found; no public numeric price/active availability resolved. No100mm substitute and no quote contact. Actual underhead length must measure89.2..90.8mm; head, thread runout, nut, seat and length remain receiving HOLD.",
+      "nominal_geometry_mm": {
+        "head_underface_y": 59,
+        "fixed_cap_outer_y": 145.9,
+        "nut_recess_seat_y": 145.3,
+        "assumed_nut_max_height": 2.4,
+        "nut_outer_y": 147.7,
+        "tip_y": 149,
+        "nominal_projection": 1.3,
+        "illustrative_length_tolerance_plus_minus": 0.8,
+        "tip_y_range": [
+          148.2,
+          149.8
+        ],
+        "nut_projection_range": [
+          0.5,
+          2.1
+        ]
+      },
+      "counterexample": "The illustrative minimum projection is one M3 pitch and excludes seat, nut-height and end-thread/chamfer tolerance; this is not a completed tolerance stack.",
+      "offer_id": null,
+      "unpriced_exact_nominal_lead_offer_ids": [
+        "COLDHEADERS_M3X90",
+        "ACCU_M3X90"
+      ],
+      "receiving_length_gate_mm": [
+        89.2,
+        90.8
+      ]
+    },
+    {
+      "item": "M3x16 button-head bearing-cap screws",
+      "vehicle_qty": 6,
+      "per_side_qty": 3,
+      "length_mm": 16,
+      "status": "Exact ISO7380-1 nominal item priced by piece. Actual head pocket, thread runout and engagement remain receiving HOLD.",
+      "nominal_geometry_mm": {
+        "head_underface_y": 147,
+        "nut_y": [
+          133.4,
+          135.8
+        ],
+        "tip_y": 131,
+        "projection_past_nut": 2.4,
+        "assumed_head_height": 1.65,
+        "head_outer_y": 148.65
+      },
+      "offer_id": "BELMETRIC_M3X16",
+      "allocated_usd": 0.96,
+      "purchase_subtotal_usd": 0.96
+    },
+    {
+      "item": "M3x8 button-head tread-flange screws",
+      "vehicle_qty": 12,
+      "per_side_qty": 6,
+      "length_mm": 8,
+      "status": "Exact ISO7380-1 nominal item priced by piece. NIW3 shifted ring seat0.2mm inward; actual head and nut fit remain receiving HOLD.",
+      "nominal_geometry_mm": {
+        "head_underface_y": 148.0,
+        "nut_y": [
+          141.1,
+          143.5
+        ],
+        "tip_y": 140.0,
+        "projection_past_nut": 1.1
+      },
+      "offer_id": "BELMETRIC_M3X8",
+      "allocated_usd": 1.56,
+      "purchase_subtotal_usd": 1.56
+    },
+    {
+      "item": "M3 nuts for ties, bearing caps and tread flanges",
+      "vehicle_qty": 24,
+      "per_side_qty": 12,
+      "status": "24nuts individually priced as an explicit new standalone-source alternative. Existing H21 shared-kit stock is unconfirmed and its original mixed-kit per-nut allocation remains unknown. Actual AF,height,thread,seat fit receiving HOLD.",
+      "incremental_fresh_shared_kit_purchase_usd": 0,
+      "incremental_purchase_scope": "If retained H21 kit supplies all nuts:56-16+24=64 of150 still uses one kit, incremental kit cash0. Standalone alternative buys24DIN934nuts atUSD0.05each=USD1.20; do not count both scenarios.",
+      "offer_id": "BOLTDEPOT_M3_DIN934",
+      "allocated_usd": 1.2,
+      "standalone_purchase_subtotal_usd": 1.2
+    },
+    {
+      "item": "M4x16 button-head frame-foot screws",
+      "vehicle_qty": 4,
+      "per_side_qty": 2,
+      "length_mm": 16,
+      "offer_id": "SC_M4X16",
+      "allocated_usd": 0.6064,
+      "purchase_subtotal_usd": 3.79,
+      "status": "Same SKU as removed H14 output screws. One 25-pack remains required; no net whole-pack H14 saving. Foot engagement receiving HOLD."
+    },
+    {
+      "item": "M4 plain frame-foot nuts",
+      "vehicle_qty": 4,
+      "per_side_qty": 2,
+      "offer_id": "SC_M4_NUT",
+      "allocated_usd": 0.3984,
+      "incremental_fresh_shared_pack_purchase_usd": 0,
+      "status": "Retained carrier H12 nuts six plus foot nuts four need ten of the same 25-pack. Actual side entry, AF and height receiving HOLD."
+    },
+    {
+      "item": "Any additional frame-foot washers or revised bearing-seat inserts",
+      "vehicle_qty": null,
+      "price_usd": null,
+      "status": "Not selected; do not assume zero if later required."
+    }
+  ],
+  "arithmetic": {
+    "removed_shafts_bearings_hubs_collars_allocated_usd": 58.5,
+    "removed_output_spacers_allocated_usd": 4.635,
+    "removed_major_hardware_allocated_usd": 63.135,
+    "removed_priced_fasteners_allocated_usd": 2.5344,
+    "removed_all_priced_items_allocated_usd": 65.6694,
+    "removed_major_hardware_avoided_pack_purchases_usd": 64.28,
+    "removed_all_priced_items_avoided_pack_purchases_usd": 68.07,
+    "new_bearings_only_usd": 31.08,
+    "allocated_major_hardware_headroom_before_new_fasteners_usd": 32.055,
+    "allocated_all_priced_items_headroom_before_new_fasteners_usd": 34.5894,
+    "avoided_pack_purchase_headroom_before_new_fasteners_usd": 36.99,
+    "final_installed_net_delta_usd": null,
+    "final_purchase_net_delta_usd": null,
+    "interpretation": "Four new bearings cost less than the removed output shafts,hubs,collars,bearings and spacers. Exact short ISO7380-1 screws plus standalone DIN934nuts addUSD3.72; exact90mm tie price is unresolved. Priced allocation leavesUSD29.8646 before ties; fresh-order headroom isUSD29.48 using standalone nuts orUSD30.68 using retained H21kit nuts, excluding ties. These are headroom calculations, not final savings. Baseline unpriced items, printed material, any added washers/inserts, tax and shipping remain unresolved.",
+    "known_new_bearings_and_frame_hardware_allocated_usd": 32.0848,
+    "known_new_bearings_and_frame_screw_pack_purchase_usd": 34.87,
+    "allocated_priced_headroom_after_known_replacements_before_M3_usd": 33.5846,
+    "purchase_headroom_after_known_replacements_before_M3_usd": 33.2,
+    "H14_net_whole_pack_reduction": 0,
+    "known_new_M3_short_screws_and_standalone_nuts_usd": 3.72,
+    "known_new_hardware_allocated_excluding_M3x90_usd": 35.8048,
+    "allocated_priced_headroom_after_all_known_replacements_excluding_M3x90_usd": 29.8646,
+    "purchase_headroom_excluding_M3x90_with_standalone_nuts_usd": 29.48,
+    "purchase_headroom_excluding_M3x90_with_retained_H21_nuts_usd": 30.68
+  },
+  "bearing_abutment_counterexample": {
+    "primary_reference": "https://eshop.ntn-snr.com/en/product/6805JRLLU_5K-NTN/6805JRLLU-5K",
+    "reference_part": "NTN 6805JRLLU/5K, not the priced VXB kit962 bearing",
+    "checked_date_local": "2026-10-17",
+    "reference_boundary_dimensions_mm": [
+      25,
+      37,
+      7
+    ],
+    "reference_inner_shoulder_diameter_min_max_mm": [
+      27,
+      28
+    ],
+    "reference_outer_shoulder_opening_max_mm": 35,
+    "reference_fillet_radius_max_mm": 0.3,
+    "priced_bearing_seal_face_equivalence_demonstrated": false,
+    "status": "HOLD",
+    "required_action": "Measure the actual received VXB bearing inner/outer ring contact faces and seals, or obtain its manufacturer-specific abutment data. Common boundary dimensions do not establish identical seal clearance or justify importing NTN load ratings. Revise spacers/caps if necessary before physical assembly."
+  },
+  "validation": {
+    "readback_and_decimal_arithmetic_checked": true,
+    "full_net_final_claim_permitted": false,
+    "physical_print_fit_or_powered_test_performed": false,
+    "method": "JSON parse and Decimal recomputation of every priced removed row, gross pack reductions, known new allocation, headroom and provisional fastener arithmetic; no native or physical fit inferred."
+  },
+  "new_module_quantity_basis": {
+    "revision": "NIW3",
+    "source": "Final native NIW3 validation binding received2026-10-17; physical receiving dimensions remain separate gates.",
+    "per_side": {
+      "M3x90_DIN912_ties": 3,
+      "M3x16_button_head_bearing_cap_screws": 3,
+      "M3x8_button_head_tread_flange_screws": 6,
+      "M3_plain_nuts": 12,
+      "M4x16_frame_foot_screws": 2,
+      "M4_plain_frame_foot_nuts": 2
+    },
+    "project": "design/indoor-wheel-2026-10-17/native/Roller-300-indoor-wheel-NIW3.limo",
+    "project_sha256": "484a05579527256cdacbbc18d866fd8a47139aa6cd1d780153a16c45b92ee909"
+  },
+  "price_check_provenance": "Focused child-agent primary-source checks on2026-10-17. BelMetric SKU URLs were fetched through PowerShell because web reader rejected query URLs; family page explicitly claims ISO7380-1. No basket, quote, contact or purchase made."
+}

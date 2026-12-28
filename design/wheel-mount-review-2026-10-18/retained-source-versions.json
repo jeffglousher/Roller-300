@@ -1,0 +1,91 @@
+{
+  "schema": "roller300.retained-source-versions.v1",
+  "owner": "Roller-300",
+  "scope": "Exact historical bytes, never a substitute for current acceptance evidence. Only the allowlisted referring JSON fields may resolve an older source version.",
+  "versions": [
+    {
+      "original_path": "tools/check_current_state.py",
+      "captured_sha256": "687cc7dd66bd8d7f810f03417d50e9a31930191f4bbc6a024f7319b3289b9677",
+      "snapshot": {
+        "path": "design/wheel-mount-review-2026-10-18/authoring/check-current-state-baseline.py",
+        "sha256": "687cc7dd66bd8d7f810f03417d50e9a31930191f4bbc6a024f7319b3289b9677",
+        "bytes": 101817
+      },
+      "contexts": [
+        {
+          "document": "design/wheel-mount-review-2026-10-18/verification-baseline.json",
+          "json_pointer": "/checker"
+        },
+        {
+          "document": "design/interior-refit-2026-10-10/improvements.json",
+          "json_pointer": "/sources/30"
+        },
+        {
+          "document": "design/indoor-wheel-2026-10-17/verification-summary.json",
+          "json_pointer": "/inputs/2"
+        },
+        {
+          "document": "design/indoor-wheel-2026-10-17/verification-initial.json",
+          "json_pointer": "/inputs/2"
+        }
+      ]
+    },
+    {
+      "original_path": "design/wheel-mount-review-2026-10-18/native-NM1-final.json",
+      "captured_sha256": "0e76b7774e4973d29ab975bb3324a954f33af3d628287cfe428dd3a32f3a3820",
+      "snapshot": {
+        "archive": {
+          "path": "design/wheel-mount-review-2026-10-18/historical/native-NM1-in-progress-capture.zip",
+          "sha256": "61454c130f9f01a402ac26a849d4ceaa7f5cc4840e4537b1ca77ebf860fe37b5",
+          "bytes": 16678
+        },
+        "member": "native-NM1-final-in-progress.json",
+        "sha256": "0e76b7774e4973d29ab975bb3324a954f33af3d628287cfe428dd3a32f3a3820",
+        "bytes": 117353
+      },
+      "contexts": [
+        {
+          "document": "design/wheel-mount-review-2026-10-18/assembly-audit.json",
+          "json_pointer": "/inputs/rejected_NM1_clean_rebuild"
+        },
+        {
+          "document": "design/wheel-mount-review-2026-10-18/assembly-audit.json",
+          "json_pointer": "/candidate_disposition/evidence"
+        },
+        {
+          "document": "design/wheel-mount-review-2026-10-18/assembly-final.json",
+          "json_pointer": "/historical_audit_erratum/stale_snapshot_pin_locations/0/captured_in_progress_pin"
+        },
+        {
+          "document": "design/wheel-mount-review-2026-10-18/assembly-final.json",
+          "json_pointer": "/historical_audit_erratum/stale_snapshot_pin_locations/1/captured_in_progress_pin"
+        }
+      ]
+    }
+  ],
+  "exact_capture_recovery": {
+    "method": "Reverse only the enumerated rejection-finalizer metadata changes using frozen author initial key order and frozen native-client compaction of the raw replay error. Accept recovered bytes only after exact original SHA256 AND117353-byte match.",
+    "old_snapshot_exact_sha256_and_size_match": true,
+    "source_completed_record": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-final.json",
+      "sha256": "bedca26a6380676fdcbbd126b4042d92213d17fbf7bcff5f09a44ddb9d789327",
+      "bytes": 159010
+    },
+    "author": {
+      "path": "tools/rebuild_wheel_mount.py",
+      "sha256": "c2b42e0490d9bc30edbbdb004eb99800db1a1e079f64d3e924659514c321bf7f",
+      "bytes": 19142
+    },
+    "finalizer": {
+      "path": "tools/finalize_wheel_mount_rejection.py",
+      "sha256": "71a65da491eee60e29e8d950515444b98be8ff160bb93913c72ffdc80d6ea087",
+      "bytes": 6894
+    },
+    "raw_replay_error": {
+      "path": "design/wheel-mount-review-2026-10-18/verification-native-replay.json",
+      "sha256": "b2c1ce05932b00c7603e299d6c3b109e111c7a6a53d7cf0c3aaa53d79eda6975",
+      "bytes": 9857
+    }
+  },
+  "current_acceptance_claim": false
+}

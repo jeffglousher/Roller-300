@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "record_kind": "Current sealed wheel-bearing price comparison and preliminary packaging research",
+  "checked_at_utc": "2026-10-18T23:21:58Z",
+  "owner": "Roller-300 /root/wheel_belt_review",
+  "output_budget_bytes": 100000,
+  "status": "RESEARCH COMPLETE; no procurement, CAD change, receiving fit or strength qualification",
+  "inputs": {
+    "README": {"path": "README.md", "sha256": "3cf84829640b5669ca91f69b21f2f7c45632e173ba919ce186841df08e8d388d"},
+    "PLAN": {"path": "PLAN.md", "sha256": "e208ffc9d0b6997fdc3f66a1c0340ed649d1170df70b9d4bdf0e2cfed2b5fd91"},
+    "parameters": {"path": "parameters.json", "sha256": "010f77a5e4d98e68fdca154e20a9feb1054ddb6e75fdeff2786a7eca85d15c80"},
+    "test_record": {"path": "test-record.json", "sha256": "700a64df6b357f5c128c5d7934abfc44b457469b2161f1d2471d2f8c269057f3"},
+    "previous_mechanical_review": {"path": "design/wheel-mount-review-2026-10-18/mechanical-audit-final-overlay.json", "sha256": "6e4092bed3d33ecd564756553090b500ae5b56c7a3c3f0f4b646efe59a4dbd7a"}
+  },
+  "scope": {
+    "full_vehicle_wheel_bearing_quantity": 4,
+    "per_wheel_quantity": 2,
+    "input_drivetrain": "Approved purchased finished 48mm REX shafts, metal servo horns and input 608 bearings remain allowed. No reason to standardize input bearings to wheel bearings.",
+    "historical_models_and_evidence_changed": false,
+    "native_CAD_or_runtime_used": false,
+    "purchase_or_cart_action_taken": false
+  },
+  "sources": {
+    "QJZ_live_product_JSON": {
+      "retailer": "QJZ Bearings",
+      "method": "Read-only HTTPS GET of each public Shopify product .js endpoint with PowerShell Invoke-RestMethod; selected exact Double Rubber Seal (2RS) variant.",
+      "checked_date": "2026-10-18",
+      "currency": "USD",
+      "currency_check": "Live6906 HTML reports Shopify.currency.active USD, countryCode US and currencyCode USD.",
+      "price_unit": "Product variant price is integer US cents; SKU suffix x1 denotes one bearing.",
+      "stock_scope": "available=true is the seller's current online availability flag, not proof of four units on hand or a delivery promise. Quantity-four checkout was not attempted.",
+      "cache_warning": "Search/open HTML cache gave obsolete prices for some QJZ pages, including6205 at2.40USD. The live product JSON returned6.99USD; comparison uses live JSON only.",
+      "discount_scope": "No unverified bundle discount included. Tax, shipping and checkout adjustments excluded.",
+      "manufacturer_traceability": "QJZ seller variant metadata identifies the offered product. No independent batch certificate, precision class, clearance class, load-rating certificate or actual mass was obtained."
+    },
+    "LFD_manufacturer_reference": {
+      "url": "https://www.lfd.eu/media/files/kataloge/catalogs-gb/lfd-kugellagerkatalog-en.pdf",
+      "title": "LFD Deep Groove Ball Bearings Product Catalog, fourth edition2018",
+      "pdf_pages_zero_based": [34, 35, 36],
+      "printed_pages": [68, 69, 70, 71, 72, 73],
+      "table_legend": "Each compact reference row is [bore_mm, OD_mm, width_mm, dynamic_Cr_N, static_C0r_N, mass_g].",
+      "rows": {
+        "6805-2RS": [25, 37, 7, 4300, 2600, 22],
+        "6005-2RS": [25, 47, 12, 10100, 5850, 86],
+        "6205-2RS": [25, 52, 15, 14000, 7850, 142],
+        "6006-2RS": [30, 55, 13, 13200, 8250, 129],
+        "6007-2RS": [35, 62, 14, 15900, 10300, 164],
+        "6008-2RS": [40, 68, 15, 16800, 11600, 210],
+        "6206-2RS": [30, 62, 16, 19500, 11300, 210],
+        "6906-2RS": [30, 47, 9, 7250, 5000, 48],
+        "6807-2RS": [35, 47, 7, 4000, 3250, 29],
+        "6907-2RS": [35, 55, 10, 11200, 7450, 74]
+      },
+      "applicability": "LFD family references only; neither ratings nor masses are guaranteed for the QJZ or VXB offers."
+    },
+    "VXB_prior_baseline_rechecked": {
+      "url": "https://vxb.com/products/premium-6805-2rs-bearing-25x37x7mm-sealed-ball-bea",
+      "checked_date": "2026-10-18",
+      "product_id": "1111-4810",
+      "quantity_per_offer": 1,
+      "price_usd": 7.77,
+      "four_bearings_usd": 31.08,
+      "stock_scope": "Add-to-cart listing observed; no guaranteed quantity-four stock or delivery date.",
+      "purpose": "Connect current research to the previous study's7.77USD6805 baseline; kept separate from the same-retailer QJZ comparison."
+    }
+  },
+  "offers": [
+    {
+      "bearing": "6805-2RS",
+      "product_url": "https://qjz-bearings.com/products/6805",
+      "JSON_url": "https://qjz-bearings.com/products/6805.js",
+      "variant": {"id": 42458284687499, "title": "Double Rubber Seal (2RS)", "sku": "6805-2RS-x1", "price": 999, "available": true},
+      "quantity_per_offer": 1,
+      "unit_usd": 9.99,
+      "four_usd": 39.96,
+      "four_delta_vs_QJZ_6805_usd": 0,
+      "four_delta_vs_VXB_6805_usd": 8.88,
+      "LFD_reference_four_mass_g": 88,
+      "LFD_reference_four_mass_delta_g": 0
+    },
+    {
+      "bearing": "6005-2RS",
+      "product_url": "https://qjz-bearings.com/products/6005",
+      "JSON_url": "https://qjz-bearings.com/products/6005.js",
+      "variant": {"id": 42458284982411, "title": "Double Rubber Seal (2RS)", "sku": "6005-2RS-x1", "price": 799, "available": false},
+      "quantity_per_offer": 1,
+      "unit_usd": 7.99,
+      "four_usd": 31.96,
+      "four_delta_vs_QJZ_6805_usd": -8,
+      "four_delta_vs_VXB_6805_usd": 0.88,
+      "LFD_reference_four_mass_g": 344,
+      "LFD_reference_four_mass_delta_g": 256,
+      "availability": "OUT OF STOCK; price is a listing comparison, not an immediately buyable selection"
+    },
+    {
+      "bearing": "6205-2RS",
+      "product_url": "https://qjz-bearings.com/products/6205",
+      "JSON_url": "https://qjz-bearings.com/products/6205.js",
+      "variant": {"id": 42458285179019, "title": "Double Rubber Seal (2RS)", "sku": "6205-2RS-x1", "price": 699, "available": true},
+      "quantity_per_offer": 1,
+      "unit_usd": 6.99,
+      "four_usd": 27.96,
+      "four_delta_vs_QJZ_6805_usd": -12,
+      "four_delta_vs_VXB_6805_usd": -3.12,
+      "LFD_reference_four_mass_g": 568,
+      "LFD_reference_four_mass_delta_g": 480
+    },
+    {
+      "bearing": "6006-2RS",
+      "product_url": "https://qjz-bearings.com/products/6006",
+      "JSON_url": "https://qjz-bearings.com/products/6006.js",
+      "variant": {"id": 42458288128139, "title": "Double Rubber Seal (2RS)", "sku": "6006-2RS-x1", "price": 599, "available": true},
+      "quantity_per_offer": 1,
+      "unit_usd": 5.99,
+      "four_usd": 23.96,
+      "four_delta_vs_QJZ_6805_usd": -16,
+      "four_delta_vs_VXB_6805_usd": -7.12,
+      "LFD_reference_four_mass_g": 516,
+      "LFD_reference_four_mass_delta_g": 428
+    },
+    {
+      "bearing": "6007-2RS",
+      "product_url": "https://qjz-bearings.com/products/6007",
+      "JSON_url": "https://qjz-bearings.com/products/6007.js",
+      "variant": {"id": 42458289373323, "title": "Double Rubber Seal (2RS)", "sku": "6007-2RS-x1", "price": 399, "available": true},
+      "quantity_per_offer": 1,
+      "unit_usd": 3.99,
+      "four_usd": 15.96,
+      "four_delta_vs_QJZ_6805_usd": -24,
+      "four_delta_vs_VXB_6805_usd": -15.12,
+      "LFD_reference_four_mass_g": 656,
+      "LFD_reference_four_mass_delta_g": 568
+    },
+    {
+      "bearing": "6008-2RS",
+      "product_url": "https://qjz-bearings.com/products/6008",
+      "JSON_url": "https://qjz-bearings.com/products/6008.js",
+      "variant": {"id": 42458290323595, "title": "Double Rubber Seal (2RS)", "sku": "6008-2RS-x1", "price": 499, "available": true},
+      "quantity_per_offer": 1,
+      "unit_usd": 4.99,
+      "four_usd": 19.96,
+      "four_delta_vs_QJZ_6805_usd": -20,
+      "four_delta_vs_VXB_6805_usd": -11.12,
+      "LFD_reference_four_mass_g": 840,
+      "LFD_reference_four_mass_delta_g": 752
+    },
+    {
+      "bearing": "6206-2RS",
+      "product_url": "https://qjz-bearings.com/products/6206",
+      "JSON_url": "https://qjz-bearings.com/products/6206.js",
+      "variant": {"id": 42458288226443, "title": "Double Rubber Seal (2RS)", "sku": "6206-2RS-x1", "price": 399, "available": true},
+      "quantity_per_offer": 1,
+      "unit_usd": 3.99,
+      "four_usd": 15.96,
+      "four_delta_vs_QJZ_6805_usd": -24,
+      "four_delta_vs_VXB_6805_usd": -15.12,
+      "LFD_reference_four_mass_g": 840,
+      "LFD_reference_four_mass_delta_g": 752
+    },
+    {
+      "bearing": "6906-2RS",
+      "product_url": "https://qjz-bearings.com/products/6906",
+      "JSON_url": "https://qjz-bearings.com/products/6906.js",
+      "HTML_listing_confirmation": "Current product page also shows1.99USD, In stock,30mm bore,47mm OD and9mm width.",
+      "variant": {"id": 42458287931531, "title": "Double Rubber Seal (2RS)", "sku": "6906-2RS-x1", "price": 199, "available": true},
+      "quantity_per_offer": 1,
+      "unit_usd": 1.99,
+      "four_usd": 7.96,
+      "four_delta_vs_QJZ_6805_usd": -32,
+      "four_delta_vs_VXB_6805_usd": -23.12,
+      "LFD_reference_four_mass_g": 192,
+      "LFD_reference_four_mass_delta_g": 104
+    },
+    {
+      "bearing": "6807-2RS",
+      "product_url": "https://qjz-bearings.com/products/6807",
+      "JSON_url": "https://qjz-bearings.com/products/6807.js",
+      "variant": {"id": 42458289078411, "title": "Double Rubber Seal (2RS)", "sku": "6807-2RS-x1", "price": 1099, "available": true},
+      "quantity_per_offer": 1,
+      "unit_usd": 10.99,
+      "four_usd": 43.96,
+      "four_delta_vs_QJZ_6805_usd": 4,
+      "four_delta_vs_VXB_6805_usd": 12.88,
+      "LFD_reference_four_mass_g": 116,
+      "LFD_reference_four_mass_delta_g": 28
+    },
+    {
+      "bearing": "6907-2RS",
+      "product_url": "https://qjz-bearings.com/products/6907",
+      "JSON_url": "https://qjz-bearings.com/products/6907.js",
+      "variant": {"id": 42458289176715, "title": "Double Rubber Seal (2RS)", "sku": "6907-2RS-x1", "price": 1199, "available": true},
+      "quantity_per_offer": 1,
+      "unit_usd": 11.99,
+      "four_usd": 47.96,
+      "four_delta_vs_QJZ_6805_usd": 8,
+      "four_delta_vs_VXB_6805_usd": 16.88,
+      "LFD_reference_four_mass_g": 296,
+      "LFD_reference_four_mass_delta_g": 208
+    }
+  ],
+  "engineering_interpretation": {
+    "preferred_layout_study": "6906-2RS30x47x9 is the best observed cost/mass compromise for the proposed30mm printed rotating stub in a stationary outboard bearing housing. This is a prototype candidate, not a qualified fit or bearing batch selection.",
+    "economy_alternative": "6007 gives35mm bore for3.99USD each but its manufacturer-reference mass is656g per four,568g above four6805s. That mass penalty is substantial relative to the3kg design-mass target.",
+    "light35mm_alternative": "6807 keeps35mm bore at116g reference mass per four, but costs43.96USD.6907 is intermediate mass but the most expensive live offer here.",
+    "same_bore_counterexample": "6005 and6205 enlarge metal race capacity/envelope while retaining25mm journal diameter; they do not directly fix the weak printed-journal section.",
+    "old_architecture_constraint": "NM1 uses a rotating outer-race rotor surrounding a stationary24.8mm journal; its inboard6805 sits in the48T pulley belt plane.47mm or larger bearing OD cannot occupy that same plane inside a48T3M pulley whose pitch diameter is45.8366mm.",
+    "new_architecture_distinction": "Moving both bearings outboard of the belt plane and using stationary outer races around a rotating printed stub avoids that nesting constraint. A30mm or35mm stub may pass through the current48T pulley; the larger bearing OD lives beside it. Retaining48T/24T,210mm belt and49.6723mm centers remains a layout hypothesis until authored and checked.",
+    "journal_section_reason": "For a hollow circular printed section, increasing outside diameter increases bending section modulus rapidly. This is a demand comparison, not evidence of PETG material capacity or layer-joint strength.",
+    "bearing_rings_and_retention": "The proposed architecture reverses which ring rotates. Revisit race fits, anti-creep retention, locating versus floating axial stack and assembly access; do not carry the old printed race fits or hard stops over unchanged.",
+    "remaining_gates": [
+      "Native geometry/assembly and service access, including closed-belt installation and servo carrier travel",
+      "Actual bearing dimensions, seals, internal clearance, race abutments and fit coupons",
+      "Printed stub root, wheel coupling, housing/frame loads, print orientation and repeated-load/creep testing",
+      "Bearing reactions including wheel-side force, drive-belt tension vector and unknown pretension",
+      "Axial wheel loads and controlled retention without accidental bearing preload"
+    ]
+  },
+  "proposed_6906_gross_section_screen": {
+    "status": "ANALYTICAL ASSUMPTION ONLY; no native geometry or structural pass",
+    "assumptions": {
+      "stub_OD_mm": 29.8,
+      "stub_ID_mm": 8,
+      "notches_keyways_fastener_holes_or_layer_effects_included": false,
+      "bearing_centers_Y_mm": [98.5, 123.5],
+      "bearing_span_mm": 25,
+      "critical_section_Y_mm": 123.5,
+      "radial_force_N": 500,
+      "radial_force_Y_mm": 146.65,
+      "adverse_side_couple_Nmm": 18450,
+      "drive_torque_Nmm": 7000,
+      "belt_tension_resultant_included": false,
+      "direct_axial_side_force_included_in_radial_reactions": false
+    },
+    "formulas": {
+      "I": "pi*(D^4-d^4)/64",
+      "S": "I/(D/2)",
+      "bending_moment": "500*(146.65-123.5)+18450",
+      "bending_stress": "M/S",
+      "torsional_surface_shear": "T/(2*S)",
+      "outboard_radial_reaction": "(500*(146.65-98.5)+18450)/25",
+      "inboard_radial_reaction": "500-outboard_radial_reaction"
+    },
+    "I_mm4": 38509.9884014354,
+    "S_mm3": 2584.5629799621074,
+    "bending_moment_Nmm": 30025,
+    "nominal_bending_stress_MPa": 11.617051018985114,
+    "nominal_torsional_shear_MPa": 1.3541941237784478,
+    "outboard_radial_reaction_N": 1701,
+    "inboard_radial_reaction_N": -1201,
+    "interpretation": "Reduced wheel overhang lowers stub bending demand, while the short25mm bearing span raises seat/housing reactions. Neither nominal stress nor catalogue ratings qualify the printed assembly. Belt loads and direct axial150N side load require additional load-path analysis."
+  },
+  "verification": {
+    "arithmetic_readback_required": true,
+    "arithmetic_readback_passed": true,
+    "all_ten_unit_prices_four_bearing_totals_cost_deltas_and_reference_mass_deltas_recomputed": true,
+    "all_five_local_input_hashes_rechecked": true,
+    "physical_release": "HOLD",
+    "strength_qualified": false,
+    "new_layout_geometry_qualified": false
+  }
+}

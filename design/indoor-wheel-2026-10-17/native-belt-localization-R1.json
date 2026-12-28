@@ -1,0 +1,756 @@
+{
+  "schema_version": 1,
+  "revision": "NIW3-R1",
+  "record_kind": "Bounded native right-belt tooth-region localization",
+  "run_complete": true,
+  "status": "COMPLETE: any nominal right-belt overlap is confined to original48T rotational tooth envelope; free clock phase and physical belt meshing remain HOLD",
+  "checked_at_utc": "2026-10-17T18:47:15.120206+00:00",
+  "owner": "Roller-300",
+  "output_budget_bytes": 1048576,
+  "study_budget_bytes": 167772160,
+  "inputs": {
+    "source_project": {
+      "path": "design/indoor-wheel-2026-10-17/native/Roller-300-indoor-wheel-NIW3-R1.limo",
+      "sha256": "ff4d7a2fc10aa59ea78c5f1571a4bbea74d851e963dc94ffe3a7f24a8df495b2"
+    },
+    "source_relief": {
+      "path": "design/indoor-wheel-2026-10-17/native-root-relief.json",
+      "sha256": "d6414b6d7bf1992fa717e92ecfc3d900c714788c1ab0f2c524092d5acbdde306"
+    },
+    "native_right_belt28_STEP": {
+      "path": "design/indoor-wheel-2026-10-17/native/niw3/source-S31-right-belt28.step",
+      "sha256": "218fb1c1253f40b939f8d545b2903221df9d51b03a16a2f84f9d8aaacda7e7f3"
+    },
+    "native_S31_left_pulley_STEP": {
+      "path": "design/indoor-wheel-2026-10-17/native/source-s31-pulley.step",
+      "sha256": "e157facd158174cc6148abb64653d9fc2b798bad9b6ccad400a3560197b44eaf"
+    },
+    "native_client": {
+      "path": "tools/native_cad_client.py",
+      "sha256": "555989635907b61b652ecced8d4f057f9792b0848356251107c7b6e6925fc469"
+    },
+    "original_wheel_authoring_tool": {
+      "path": "tools/design_indoor_wheel.py",
+      "sha256": "f634f44761b02e648827e014a1f06ab97323cbb34dfc0d09866fb141d9015137"
+    }
+  },
+  "source_part_ids": {
+    "wheel-core": 1,
+    "tread": 41,
+    "retaining-ring": 48,
+    "fixed-spindle": 61,
+    "inner-spacer": 70,
+    "fixed-end-cap": 71,
+    "bearing-retainer": 75,
+    "bearing-reference-1": 85,
+    "bearing-reference-2": 86
+  },
+  "native_part_copy_map": [
+    {
+      "part_name": "wheel-core",
+      "source_body_id": 1,
+      "right_body_id": 119,
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "translation_xyz_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_xyz_mm": [
+        0,
+        0,
+        123
+      ]
+    },
+    {
+      "part_name": "tread",
+      "source_body_id": 41,
+      "right_body_id": 120,
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "translation_xyz_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_xyz_mm": [
+        0,
+        0,
+        123
+      ]
+    },
+    {
+      "part_name": "retaining-ring",
+      "source_body_id": 48,
+      "right_body_id": 121,
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "translation_xyz_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_xyz_mm": [
+        0,
+        0,
+        123
+      ]
+    },
+    {
+      "part_name": "fixed-spindle",
+      "source_body_id": 61,
+      "right_body_id": 122,
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "translation_xyz_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_xyz_mm": [
+        0,
+        0,
+        123
+      ]
+    },
+    {
+      "part_name": "inner-spacer",
+      "source_body_id": 70,
+      "right_body_id": 123,
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "translation_xyz_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_xyz_mm": [
+        0,
+        0,
+        123
+      ]
+    },
+    {
+      "part_name": "fixed-end-cap",
+      "source_body_id": 71,
+      "right_body_id": 124,
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "translation_xyz_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_xyz_mm": [
+        0,
+        0,
+        123
+      ]
+    },
+    {
+      "part_name": "bearing-retainer",
+      "source_body_id": 75,
+      "right_body_id": 125,
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "translation_xyz_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_xyz_mm": [
+        0,
+        0,
+        123
+      ]
+    },
+    {
+      "part_name": "bearing-reference-1",
+      "source_body_id": 85,
+      "right_body_id": 126,
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "translation_xyz_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_xyz_mm": [
+        0,
+        0,
+        123
+      ]
+    },
+    {
+      "part_name": "bearing-reference-2",
+      "source_body_id": 86,
+      "right_body_id": 127,
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "translation_xyz_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_xyz_mm": [
+        0,
+        0,
+        123
+      ]
+    }
+  ],
+  "noncore_exact_pairs": [
+    {
+      "part_name": "tread",
+      "source_part_body_id": 41,
+      "right_part_body_id": 120,
+      "native_query": {
+        "stationary": {
+          "body_id": 128,
+          "occurrence_id": 128,
+          "name": "Body128"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 120,
+          "body_b": 128,
+          "closest_point_a": [
+            121.0,
+            -111.35,
+            123.00000000000001
+          ],
+          "closest_point_b": [
+            62.731411143521,
+            -77.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 67.63986211787682,
+          "occurrence_a": 120,
+          "occurrence_b": 128,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "part_name": "retaining-ring",
+      "source_part_body_id": 48,
+      "right_part_body_id": 121,
+      "native_query": {
+        "stationary": {
+          "body_id": 128,
+          "occurrence_id": 128,
+          "name": "Body128"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 121,
+          "body_b": 128,
+          "closest_point_a": [
+            110.0,
+            -146.8,
+            123.00000000000001
+          ],
+          "closest_point_b": [
+            62.731411143521,
+            -77.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 84.29922593050811,
+          "occurrence_a": 121,
+          "occurrence_b": 128,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "part_name": "fixed-spindle",
+      "source_part_body_id": 61,
+      "right_part_body_id": 122,
+      "native_query": {
+        "stationary": {
+          "body_id": 128,
+          "occurrence_id": 128,
+          "name": "Body128"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 122,
+          "body_b": 128,
+          "closest_point_a": [
+            -21.0,
+            -61.0,
+            114.0
+          ],
+          "closest_point_b": [
+            -21.0,
+            -68.0,
+            114.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 7.0,
+          "occurrence_a": 122,
+          "occurrence_b": 128,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "part_name": "inner-spacer",
+      "source_part_body_id": 70,
+      "right_part_body_id": 123,
+      "native_query": {
+        "stationary": {
+          "body_id": 128,
+          "occurrence_id": 128,
+          "name": "Body128"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 128,
+          "body_b": 123,
+          "closest_point_a": [
+            -3.4311009658049065,
+            -77.0,
+            144.53685819469558
+          ],
+          "closest_point_b": [
+            -2.16327282329192,
+            -77.0,
+            136.5787610146142
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 8.058455120333798,
+          "occurrence_a": 128,
+          "occurrence_b": 123,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "part_name": "fixed-end-cap",
+      "source_part_body_id": 71,
+      "right_part_body_id": 124,
+      "native_query": {
+        "stationary": {
+          "body_id": 128,
+          "occurrence_id": 128,
+          "name": "Body128"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 128,
+          "body_b": 124,
+          "closest_point_a": [
+            -3.4311009658060905,
+            -77.0,
+            101.46314180529701
+          ],
+          "closest_point_b": [
+            -2.1632728232919227,
+            -144.1,
+            109.4212389853858
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 67.58216257953302,
+          "occurrence_a": 128,
+          "occurrence_b": 124,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "part_name": "bearing-retainer",
+      "source_part_body_id": 75,
+      "right_part_body_id": 125,
+      "native_query": {
+        "stationary": {
+          "body_id": 128,
+          "occurrence_id": 128,
+          "name": "Body128"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 125,
+          "body_b": 128,
+          "closest_point_a": [
+            10.800000000000011,
+            -144.0,
+            144.65063509461095
+          ],
+          "closest_point_b": [
+            10.800000000000011,
+            -77.0,
+            144.65063509461095
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 67.0,
+          "occurrence_a": 125,
+          "occurrence_b": 128,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "part_name": "bearing-reference-1",
+      "source_part_body_id": 85,
+      "right_part_body_id": 126,
+      "native_query": {
+        "stationary": {
+          "body_id": 128,
+          "occurrence_id": 128,
+          "name": "Body128"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 128,
+          "body_b": 126,
+          "closest_point_a": [
+            -13.005400129713736,
+            -76.0,
+            105.49376447655663
+          ],
+          "closest_point_b": [
+            -11.032413853800119,
+            -76.0,
+            108.14955069506382
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 3.3084551203337993,
+          "occurrence_a": 128,
+          "occurrence_b": 126,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    },
+    {
+      "part_name": "bearing-reference-2",
+      "source_part_body_id": 86,
+      "right_part_body_id": 127,
+      "native_query": {
+        "stationary": {
+          "body_id": 128,
+          "occurrence_id": 128,
+          "name": "Body128"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 128,
+          "body_b": 127,
+          "closest_point_a": [
+            -13.005400129706636,
+            -77.0,
+            140.5062355234338
+          ],
+          "closest_point_b": [
+            -11.032413853800126,
+            -137.0,
+            137.85044930493618
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 60.09114639681342,
+          "occurrence_a": 128,
+          "occurrence_b": 127,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    }
+  ],
+  "physical_belt_mesh_qualified": false,
+  "donor_positive_right_difference_overlap_volume_mm3": 0.07749205425796182,
+  "scope": "Native rotational tooth-envelope localization. This does not claim the right copied clock phase is exactly S31 right pulley26. The positive donor difference is retained. Other8components and all core material outside r21..25/Y-77.1..-67.9 are checked against actual belt28.",
+  "source_native_part_metrics": [
+    {
+      "bbox_max": [
+        122.0,
+        146.8000030517578,
+        244.92567443847656
+      ],
+      "bbox_min": [
+        -122.0,
+        65.25,
+        1.0743191242218018
+      ],
+      "id": 1,
+      "name": "Body1",
+      "triangle_count": 10582,
+      "vertex_count": 31746
+    },
+    {
+      "bbox_max": [
+        123.0,
+        146.64999389648438,
+        245.92507934570312
+      ],
+      "bbox_min": [
+        -123.0,
+        111.3499984741211,
+        0.07492827624082565
+      ],
+      "id": 41,
+      "name": "Body41",
+      "triangle_count": 864,
+      "vertex_count": 2592
+    },
+    {
+      "bbox_max": [
+        122.0,
+        149.8000030517578,
+        244.92567443847656
+      ],
+      "bbox_min": [
+        -122.0,
+        146.8000030517578,
+        1.0743191242218018
+      ],
+      "id": 48,
+      "name": "Body48",
+      "triangle_count": 2456,
+      "vertex_count": 7368
+    },
+    {
+      "bbox_max": [
+        25.0,
+        144.10000610351562,
+        145.0
+      ],
+      "bbox_min": [
+        -25.0,
+        52.0,
+        48.120094299316406
+      ],
+      "id": 61,
+      "name": "Body61",
+      "triangle_count": 3218,
+      "vertex_count": 9654
+    },
+    {
+      "bbox_max": [
+        13.75,
+        137.0,
+        136.75
+      ],
+      "bbox_min": [
+        -13.75,
+        76.0,
+        109.25
+      ],
+      "id": 70,
+      "name": "Body70",
+      "triangle_count": 288,
+      "vertex_count": 864
+    },
+    {
+      "bbox_max": [
+        13.75,
+        145.89999389648438,
+        136.75
+      ],
+      "bbox_min": [
+        -13.75,
+        144.10000610351562,
+        109.25
+      ],
+      "id": 71,
+      "name": "Body71",
+      "triangle_count": 804,
+      "vertex_count": 2412
+    },
+    {
+      "bbox_max": [
+        30.0,
+        147.0,
+        152.98171997070312
+      ],
+      "bbox_min": [
+        -29.926921844482422,
+        144.0,
+        93.01827239990234
+      ],
+      "id": 75,
+      "name": "Body75",
+      "triangle_count": 768,
+      "vertex_count": 2304
+    },
+    {
+      "bbox_max": [
+        18.5,
+        76.0,
+        141.5
+      ],
+      "bbox_min": [
+        -18.5,
+        69.0,
+        104.5
+      ],
+      "id": 85,
+      "name": "Body85",
+      "triangle_count": 288,
+      "vertex_count": 864
+    },
+    {
+      "bbox_max": [
+        18.5,
+        144.0,
+        141.5
+      ],
+      "bbox_min": [
+        -18.5,
+        137.0,
+        104.5
+      ],
+      "id": 86,
+      "name": "Body86",
+      "triangle_count": 288,
+      "vertex_count": 864
+    }
+  ],
+  "imported_belt_body_metrics": {
+    "bbox_max": [
+      62.73141098022461,
+      -68.0,
+      147.51759338378906
+    ],
+    "bbox_min": [
+      -24.518312454223633,
+      -77.0,
+      98.48241424560547
+    ],
+    "id": 128,
+    "name": "Body128",
+    "triangle_count": 816,
+    "vertex_count": 2448
+  },
+  "core_outside_tooth_envelope": {
+    "source_core_body_id": 119,
+    "target_core_copy_body_id": 129,
+    "envelope_body_id": 130,
+    "inner_radius_mm": 21,
+    "outer_radius_mm": 25,
+    "axis": "Y",
+    "axis_center_XZ_mm": [
+      0,
+      123
+    ],
+    "Y_interval_mm": [
+      -77.1,
+      -67.9
+    ],
+    "operation": "cut",
+    "keep_tools": true,
+    "cut_feature_ids": [
+      493
+    ],
+    "native_query": {
+      "stationary": {
+        "body_id": 128,
+        "occurrence_id": 128,
+        "name": "Body128"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 129,
+        "body_b": 128,
+        "closest_point_a": [
+          -21.52493776806,
+          -77.1,
+          119.38108753756
+        ],
+        "closest_point_b": [
+          -21.52493776806,
+          -77.0,
+          119.38108753756
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.09999999999999432,
+        "occurrence_a": 129,
+        "occurrence_b": 128,
+        "overlap_volume_mm3": 0.0
+      }
+    }
+  },
+  "original_48T_native_radial_containment": {
+    "imported_original_pulley_body_id": 131,
+    "filled_cylinder_body_id": 132,
+    "radius_upper_bound_mm": 25,
+    "Y_interval_mm": [
+      -80,
+      -64
+    ],
+    "operation": "cut",
+    "keep_tools": true,
+    "cut_feature_ids": [
+      499
+    ],
+    "raw_native_topology": {
+      "body_id": 131,
+      "faces": [],
+      "edges": []
+    },
+    "native_topology_counts": {
+      "faces": 0,
+      "edges": 0
+    }
+  },
+  "witness_setup_project": {
+    "path": "design/indoor-wheel-2026-10-17/native/niw3-r1/native-right-belt-localization-witness.limo",
+    "sha256": "1aa0890b3d84ce8f66b2d9dfb0b0a0b33d01343b9ed6ff0cfe60b67fe07ab4b5",
+    "bytes": 3543662,
+    "source_project_sha256": "ff4d7a2fc10aa59ea78c5f1571a4bbea74d851e963dc94ffe3a7f24a8df495b2",
+    "source_geometry_history_prefix_preserved": true,
+    "source_views_preserved_exactly": true
+  },
+  "native_error_count": 0,
+  "noncore_exact_query_count": 8,
+  "core_outside_tooth_envelope_clear": true,
+  "original_48T_within_radius25": true,
+  "authoring_program": "import sys,json,zipfile,io,hashlib,base64,math\nfrom pathlib import Path\nfrom datetime import datetime,timezone\nsys.dont_write_bytecode=True;sys.path.insert(0,str(Path.cwd()/\"tools\"))\nfrom native_cad_client import NativeCadClient\nfrom check_indoor_wheel_integration import metrics,sha,require,import_step\nfrom check_battery_corridors import occurrences,query\nfrom validate_frame_adjustment import geometry_record\nROOT=Path.cwd();STUDY=ROOT/\"design/indoor-wheel-2026-10-17\";OUT=STUDY/\"native-belt-localization-R1.json\"\nSOURCE=STUDY/\"native/Roller-300-indoor-wheel-NIW3-R1.limo\";BELT=STUDY/\"native/niw3/source-S31-right-belt28.step\";PULLEY=STUDY/\"native/source-s31-pulley.step\"\nRELIEF=STUDY/\"native-root-relief.json\";ARCHIVE=STUDY/\"native/niw3-r1/native-right-belt-localization-witness.limo\"\nparts=json.loads(RELIEF.read_text(encoding=\"utf-8\"))[\"parts\"]\nwith zipfile.ZipFile(SOURCE) as z:raw=z.read(\"model.json\").decode()\nsource_model=json.loads(raw)\nrec={\"schema_version\":1,\"revision\":\"NIW3-R1\",\"record_kind\":\"Bounded native right-belt tooth-region localization\",\"run_complete\":False,\"status\":\"IN PROGRESS\",\n\"checked_at_utc\":datetime.now(timezone.utc).isoformat(),\"owner\":\"Roller-300\",\"output_budget_bytes\":1024*1024,\"study_budget_bytes\":160*1024*1024,\n\"inputs\":{k:{\"path\":str(p.relative_to(ROOT)).replace(\"\\\\\",\"/\"),\"sha256\":sha(p)} for k,p in {\"source_project\":SOURCE,\"source_relief\":RELIEF,\"native_right_belt28_STEP\":BELT,\"native_S31_left_pulley_STEP\":PULLEY,\"native_client\":ROOT/\"tools/native_cad_client.py\",\"original_wheel_authoring_tool\":ROOT/\"tools/design_indoor_wheel.py\"}.items()},\n\"source_part_ids\":parts,\"native_part_copy_map\":[],\"noncore_exact_pairs\":[],\"physical_belt_mesh_qualified\":False,\n\"donor_positive_right_difference_overlap_volume_mm3\":0.07749205425796182,\n\"scope\":\"Native rotational tooth-envelope localization. This does not claim the right copied clock phase is exactly S31 right pulley26. The positive donor difference is retained. Other8components and all core material outside r21..25/Y-77.1..-67.9 are checked against actual belt28.\"}\ndef persist():\n b=(json.dumps(rec,indent=2,ensure_ascii=False)+\"\\n\").encode();require(len(b)<1024*1024,\"JSONbudget\");OUT.write_bytes(b)\ndef emit(v):print(json.dumps(v),flush=True)\ndef added(c,old):\n a=[b for b in metrics(c) if b[\"id\"] not in old];require(len(a)==1,\"One native new body expected\");return a[0][\"id\"]\ndef copy(c,b,rotation=[0,0,0,1]):\n old={x[\"id\"] for x in metrics(c)}\n c.call(\"solid_move_copy\",{\"body_ids\":[b],\"translation\":{\"x\":0,\"y\":0,\"z\":0},\"rotation\":rotation,\"pivot\":{\"x\":0,\"y\":0,\"z\":123},\"copy\":True})\n return added(c,old)\ndef cylinder(c,name,od,inner,y0,y1):\n old={b[\"id\"] for b in metrics(c)}\n c.call(\"sketch_begin\",{\"name\":name,\"plane\":{\"type\":\"origin_plane\",\"plane\":\"xz\"}})\n for d in [od]+([inner] if inner else []):\n  c.call(\"sketch_add_circle_locked\",{\"mode\":\"center_diameter\",\"anchor\":{\"x\":0,\"y\":123},\"edge_hint\":{\"x\":d/2,\"y\":123},\"diameter_mm\":d})\n c.call(\"sketch_finish\",{})\n c.call(\"solid_extrude\",{\"sketch_name\":name,\"profile_indices\":[0],\"operation\":\"new_body\",\"extent\":{\"type\":\"symmetric\",\"distance\":y1-y0},\"taper_angle_deg\":0,\"flip\":False,\"target_body_ids\":[]})\n b=added(c,old)\n c.call(\"solid_move_copy\",{\"body_ids\":[b],\"translation\":{\"x\":0,\"y\":(y0+y1)/2,\"z\":0},\"pivot\":{\"x\":0,\"y\":0,\"z\":123},\"copy\":False})\n return b\ndef checked(c,a,b):\n mm={v[\"id\"]:v for v in metrics(c)};o={v[\"body_id\"]:v for v in occurrences(c,{a,b})}\n q=query(c,o[a],o[b]);p=q[\"pair\"]\n require(not p[\"interfering\"] and p[\"overlap_volume_mm3\"]==0 and p[\"minimum_clearance_mm\"]>=.01,\"Positive belt obstruction outside accepted tooth envelope\")\n require(abs(math.dist(p[\"closest_point_a\"],p[\"closest_point_b\"])-p[\"minimum_clearance_mm\"])<=.0001,\"Point-distance mismatch\")\n for suffix in [\"a\",\"b\"]:\n  box=mm[p[\"body_\"+suffix]];pt=p[\"closest_point_\"+suffix]\n  require(all(box[\"bbox_min\"][i]-.2<=pt[i]<=box[\"bbox_max\"][i]+.2 for i in range(3)),\"Closestpoint outside body bounds\")\n return q\npersist();emit({\"stage\":\"starting_bounded_belt_localization\"})\nwith NativeCadClient(timeout_seconds=180) as c:\n loaded=c.call(\"cad_load_project_model\",{\"model_json\":raw});require(not loaded[\"scene\"][\"errors\"],\"Native source replay errors\")\n originalmetrics={b[\"id\"]:b for b in metrics(c)};rec[\"source_native_part_metrics\"]=[originalmetrics[b] for b in parts.values()]\n right={}\n for name,b in parts.items():\n  nb=copy(c,b,[0,0,1,0]);right[name]=nb\n  rec[\"native_part_copy_map\"].append({\"part_name\":name,\"source_body_id\":b,\"right_body_id\":nb,\"rotation_xyzw\":[0,0,1,0],\"translation_xyz_mm\":[0,0,0],\"pivot_xyz_mm\":[0,0,123]})\n beltadded=import_step(c,BELT);require(len(beltadded)==1,\"Actual source belt imported as one native body\");belt=beltadded[0][\"id\"];rec[\"imported_belt_body_metrics\"]=beltadded[0]\n persist();emit({\"stage\":\"all9_right_parts_and_actual_belt_imported\",\"belt_id\":belt,\"right_parts\":right})\n for name,b in right.items():\n  if name==\"wheel-core\":continue\n  row={\"part_name\":name,\"source_part_body_id\":parts[name],\"right_part_body_id\":b,\"native_query\":checked(c,b,belt)}\n  rec[\"noncore_exact_pairs\"].append(row);persist();emit({\"stage\":\"noncore_belt_clear\",\"part\":name,\"distance\":row[\"native_query\"][\"pair\"][\"minimum_clearance_mm\"]})\n core=copy(c,right[\"wheel-core\"]);annulus=cylinder(c,\"Right rotational tooth envelope r21..25\",50,42,-77.1,-67.9)\n old={f[\"id\"] for f in c.call(\"cad_document\",{})[\"features\"]}\n c.call(\"solid_combine\",{\"target_body_id\":core,\"tool_body_ids\":[annulus],\"operation\":\"cut\",\"keep_tools\":True})\n cutids=[f[\"id\"] for f in c.call(\"cad_document\",{})[\"features\"] if f[\"id\"] not in old]\n q=checked(c,core,belt)\n rec[\"core_outside_tooth_envelope\"]={\"source_core_body_id\":right[\"wheel-core\"],\"target_core_copy_body_id\":core,\"envelope_body_id\":annulus,\"inner_radius_mm\":21,\"outer_radius_mm\":25,\"axis\":\"Y\",\"axis_center_XZ_mm\":[0,123],\"Y_interval_mm\":[-77.1,-67.9],\"operation\":\"cut\",\"keep_tools\":True,\"cut_feature_ids\":cutids,\"native_query\":q}\n persist();emit({\"stage\":\"all_core_outside_tooth_envelope_clear\",\"distance\":q[\"pair\"][\"minimum_clearance_mm\"]})\n imp=import_step(c,PULLEY);require(len(imp)==1,\"One original pulley import\");orig=imp[0][\"id\"]\n c.call(\"solid_move_copy\",{\"body_ids\":[orig],\"translation\":{\"x\":0,\"y\":0,\"z\":0},\"rotation\":[0,0,1,0],\"pivot\":{\"x\":0,\"y\":0,\"z\":123},\"copy\":False})\n filled=cylinder(c,\"Native original48T maximum radial boundR25\",50,0,-80,-64)\n old={f[\"id\"] for f in c.call(\"cad_document\",{})[\"features\"]}\n result=c.call(\"solid_combine\",{\"target_body_id\":orig,\"tool_body_ids\":[filled],\"operation\":\"cut\",\"keep_tools\":True})\n geom=geometry_record(result,orig);require(geom is not None,\"Original pulley containment topology missing\")\n counts={\"faces\":len(geom[\"faces\"]),\"edges\":len(geom[\"edges\"])}\n rec[\"original_48T_native_radial_containment\"]={\"imported_original_pulley_body_id\":orig,\"filled_cylinder_body_id\":filled,\"radius_upper_bound_mm\":25,\"Y_interval_mm\":[-80,-64],\"operation\":\"cut\",\"keep_tools\":True,\"cut_feature_ids\":[f[\"id\"] for f in c.call(\"cad_document\",{})[\"features\"] if f[\"id\"] not in old],\"raw_native_topology\":{\"body_id\":orig,\"faces\":geom[\"faces\"] if counts[\"faces\"]==0 else \"NONEMPTY\",\"edges\":geom[\"edges\"] if counts[\"edges\"]==0 else \"NONEMPTY\"},\"native_topology_counts\":counts}\n persist();require(counts=={\"faces\":0,\"edges\":0},\"Original48T body exceeds nativeR25 bound\")\n payload=c.call(\"cad_project_model\",{})[\"value\"];model=json.loads(payload)\n for key in [\"sketches\",\"extrudes\",\"revolves\",\"sweeps\",\"lofts\",\"ribs\",\"fillets\",\"chamfers\",\"holes\",\"datum_planes\",\"body_features\"]:\n  require(model[key][:len(source_model[key])]==source_model[key],\"Source geometry prefix changed:\"+key)\n require(model[\"document\"][\"history\"][\"features\"][:len(source_model[\"document\"][\"history\"][\"features\"])]==source_model[\"document\"][\"history\"][\"features\"],\"Sourcehistorychanged\")\n require(model[\"views\"]==source_model[\"views\"],\"Sourceviewschanged\")\n errors=sum(f.get(\"status\",{}).get(\"state\")!=\"ok\" for f in model[\"document\"][\"history\"][\"features\"]);require(errors==0,\"Witnessreplayerrors\")\n manifest={\"application\":\"Limo CAD\",\"application_version\":\"0.2.2\",\"container_version\":1,\"format\":\"limo-cad-project\",\"model\":\"model.json\",\"model_schema_version\":model[\"schema_version\"],\"saved_at\":datetime.now(timezone.utc).isoformat()}\n buf=io.BytesIO()\n with zipfile.ZipFile(buf,\"w\",zipfile.ZIP_DEFLATED) as z:z.writestr(\"manifest.json\",json.dumps(manifest,indent=2));z.writestr(\"model.json\",payload)\n data=buf.getvalue();require(len(data)<=6*1024*1024,\"Witness6MiBbudget\");require(not ARCHIVE.exists(),\"Refuse overwritewitness\")\n total=sum(p.stat().st_size for p in STUDY.rglob(\"*\") if p.is_file());require(total+len(data)<=160*1024*1024,\"Study160MiBbudget\")\n ARCHIVE.parent.mkdir(exist_ok=True);ARCHIVE.write_bytes(data)\n rec[\"witness_setup_project\"]={\"path\":str(ARCHIVE.relative_to(ROOT)).replace(\"\\\\\",\"/\"),\"sha256\":sha(ARCHIVE),\"bytes\":len(data),\"source_project_sha256\":rec[\"inputs\"][\"source_project\"][\"sha256\"],\"source_geometry_history_prefix_preserved\":True,\"source_views_preserved_exactly\":True}\n rec[\"native_error_count\"]=errors\nfor item in rec[\"inputs\"].values():require(sha(ROOT/item[\"path\"])==item[\"sha256\"],\"Pinnedinputchanged\")\nrec.update(run_complete=True,status=\"COMPLETE: any nominal right-belt overlap is confined to original48T rotational tooth envelope; free clock phase and physical belt meshing remain HOLD\",noncore_exact_query_count=8,core_outside_tooth_envelope_clear=True,original_48T_within_radius25=True,physical_belt_mesh_qualified=False)\nrec[\"authoring_program\"]=PROGRAM;rec[\"authoring_program_sha256\"]=hashlib.sha256(PROGRAM.encode()).hexdigest()\npersist();emit({\"stage\":\"complete\",\"record\":str(OUT.relative_to(ROOT)),\"sha256\":sha(OUT),\"witness\":rec[\"witness_setup_project\"]})\n",
+  "authoring_program_sha256": "825d2af4e706d8edd3aeeaf0fece2056ccb49d88cb2a2d0f5821a721ca61eb91"
+}

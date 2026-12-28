@@ -1,0 +1,102 @@
+{
+    "schema_version":  1,
+    "revision":  "NIW3-R1",
+    "date_local":  "2026-10-17",
+    "purpose":  "Indoor-only, quiet driven wheel candidate with a thin replaceable printed traction surface and independently supported output.",
+    "user_direction":  {
+                           "indoor_only_this_version":  true,
+                           "priority":  "Quiet rolling and grip; little compression is required.",
+                           "construction":  "PETG structure and a thin Bambu TPU for AMS surface; preserve the rigid belt and metal servo horn.",
+                           "authorization":  "Continue design, native inspection, print preparation, adversarial review and a reviewable report."
+                       },
+    "canonical_baseline":  {
+                               "path":  "Roller-300.nbcad",
+                               "revision":  "S31",
+                               "sha256":  "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+                               "features":  2818,
+                               "named_views":  40,
+                               "policy":  "Keep the baseline and its named views unchanged. Candidate work is saved separately. Do not cut the existing shafts."
+                           },
+    "nominal_candidate":  {
+                              "wheel_outside_diameter_mm":  246,
+                              "tread_contact_width_mm":  35.3,
+                              "tread_radial_thickness_mm":  2,
+                              "finished_wheel_width_mm":  39.8,
+                              "maximum_vehicle_width_mm":  300,
+                              "nominal_vehicle_width_with_0p1mm_outward_play_each_mm":  299.8,
+                              "tread_retention":  "Six broad torque keys, an integral inboard flange and a screw-retained removable outboard ring.",
+                              "bearing_per_wheel":  {
+                                                        "quantity":  2,
+                                                        "type":  "6805-2RS",
+                                                        "boundary_dimensions_mm":  [
+                                                                                       25,
+                                                                                       37,
+                                                                                       7
+                                                                                   ]
+                                                    },
+                              "support":  "Fixed hollow printed spindle; no long rotating output shaft.",
+                              "drive":  "Retained 24T/48T 3M rigid belt; native S31 48T tooth profile is reused."
+                          },
+    "physical_release":  {
+                             "status":  "HOLD",
+                             "physical_print_performed":  false,
+                             "received_hardware_fit_performed":  false,
+                             "unpowered_rolling_test_performed":  false,
+                             "powered_test_performed":  false,
+                             "quiet_behavior_verified":  false,
+                             "gates":  [
+                                           {
+                                               "id":  "NIW-FIT-01",
+                                               "criterion":  "Received bearing dimensions, actual ring/seal abutments and exact fastener lengths/head/nut envelopes match the source-bound design. Record actual part IDs and measurements.",
+                                               "status":  "open"
+                                           },
+                                           {
+                                               "id":  "NIW-FIT-02",
+                                               "criterion":  "Small PETG/TPU coupons assemble without damage. Bearing seats and journal permit the intended assembly; bearing rings turn without seal rub. TPU keys engage and sleeve slides into its seat with no forced stretch or visible buckling.",
+                                               "status":  "open"
+                                           },
+                                           {
+                                               "id":  "NIW-FIT-03",
+                                               "criterion":  "One complete unpowered wheel assembles in the declared order. Nuts can be loaded, temporarily held and reached; record which remain captive after screw removal. Screws have full usable nut engagement, no tip/head hits a moving part, and bearings rotate freely after tightening. Remove and refit the tread without disturbing the support bearings; catch/reload any released flange nuts and demonstrate actual tool access.",
+                                               "status":  "open"
+                                           },
+                                           {
+                                               "id":  "NIW-FIT-04",
+                                               "criterion":  "Measure the entire installed assembly including fixed tie tips/nuts and every actual fastener, wheel runout and actual endplay. Place both rotors deliberately at their outward play limits, including bearing play. Worst-case width through full revolutions is at most300mm. No contact at either endpoint of input carrier adjustment or throughout a full wheel revolution.",
+                                               "status":  "open"
+                                           },
+                                           {
+                                               "id":  "NIW-QUIET-01",
+                                               "criterion":  "Unpowered rolling on the intended indoor floors produces no seam tick, key backlash click, bearing rub or loose-part rattle. Record speed, load, surface and near-field observations before powered testing.",
+                                               "status":  "open"
+                                           },
+                                           {
+                                               "id":  "NIW-QUIET-02",
+                                               "criterion":  "Evaluate the retained whole-vehicle targets from test-record.json: normal operation at most35dBA and crossing peaks at most45dBA at1m. Record ambient noise, calibrated instrument capability/uncertainty, surface, load and speed; an ambient-limited reading cannot demonstrate the target.",
+                                               "status":  "open"
+                                           },
+                                           {
+                                               "id":  "NIW-GRIP-01",
+                                               "criterion":  "Under the intended indoor load and starts/stops/turns, there is no repeated traction loss, sleeve creep, key damage or visible floor marking. Inspect after a recorded repeatable rolling sequence; agree a durability interval from initial wear observations.",
+                                               "status":  "open"
+                                           }
+                                       ],
+                             "evidence_required":  [
+                                                       "date and operator",
+                                                       "CAD and parameter hashes",
+                                                       "received hardware IDs and dimensions",
+                                                       "printer/material/profile and process",
+                                                       "surface, load and speed",
+                                                       "instrument and ambient limitations",
+                                                       "measured results, photographs and pass/fail observations"
+                                                   ],
+                             "limitation":  "Native geometry, slicer output and published material hardness cannot demonstrate silence, grip, creep resistance or strength. Powered release remains subject to the existing project gates."
+                         },
+    "output_ownership":  {
+                             "owner":  "Roller-300 indoor wheel candidate",
+                             "directory":  "design/indoor-wheel-2026-10-17",
+                             "maximum_bytes":  167772160,
+                             "release_condition":  "Retain native models, authored source, fit and slice evidence while NIW3-R1 is under review or used for physical qualification. Review owned superseded intermediates only after the candidate is settled and no active consumer needs them.",
+                             "budget_reason":  "Raised from144MiB to160MiB to preserve donor evidence and add the separate subtractive R1 native candidates and changed-spindle slice without deleting models or shared resources."
+                         }
+}

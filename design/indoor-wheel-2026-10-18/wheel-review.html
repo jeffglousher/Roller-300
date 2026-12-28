@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller-300 organic wheel and rough handling</title>
+<style>
+html,body{background:transparent;color:var(--foreground);font-family:var(--font-sans);margin:0}*{box-sizing:border-box}#roller-review{width:100%;padding:0}h2,h3,p,figure{margin:0}h2,h3,strong{font-weight:500}h2{font-size:1.2rem}h3{font-size:1rem;margin-bottom:10px}p{line-height:1.5}section{margin:22px 0}.sub,.caption{color:var(--muted-foreground);font-size:.875rem;line-height:1.5}.lead{margin:8px 0 12px}.photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}.photos img{display:block;width:100%;height:210px;object-fit:contain;filter:brightness(1.8)}.photos figcaption{margin-top:6px}.amount{font-variant-numeric:tabular-nums}.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:baseline;margin-top:9px}.track{height:9px;background:var(--muted);margin-top:4px}.fill{height:100%;background:var(--chart-1)}.rule{border:0;border-top:1px solid var(--border);margin:20px 0}.targets{display:grid;grid-template-columns:1fr 1fr;gap:12px}.targets p{font-size:.9rem}.sim-controls{display:flex;gap:16px;flex-wrap:wrap;margin:13px 0 9px}.sim-controls label{display:flex;flex-direction:column;gap:6px;flex:1;min-width:140px}select{font:inherit;background:var(--background);color:var(--foreground);border:1px solid var(--border);border-radius:var(--radius);padding:8px;min-height:40px;width:100%}.sim-output{line-height:1.5;margin:7px 0}.wastebar{height:16px;display:flex;background:var(--muted);margin:7px 0 4px}.wastebar span{height:100%}.object{background:var(--muted-foreground);opacity:.4}.support{background:var(--chart-2)}.tower{background:var(--chart-3)}.chute{background:var(--chart-4)}.legend{display:flex;flex-wrap:wrap;gap:6px 15px;margin:10px 0}.legend span{display:inline-flex;align-items:center;gap:5px;font-size:.8rem}.legend i{height:9px;width:9px;display:inline-block}.notice{color:var(--foreground);border-left:2px solid var(--border);padding-left:12px;margin:12px 0;font-size:.875rem;line-height:1.5}a{color:var(--foreground);text-underline-offset:3px}table{width:100%;border-collapse:collapse;font-size:.875rem}th,td{text-align:left;border-bottom:1px solid var(--border);padding:7px 0;font-weight:400}td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-left:10px}.button-row{display:flex;flex-wrap:wrap;gap:10px}button{font:inherit;background:var(--background);color:var(--foreground);border:1px solid var(--border);border-radius:var(--radius);padding:6px 10px;min-height:36px}button[aria-pressed=true]{background:var(--primary);color:var(--primary-foreground)}.view-title{margin-bottom:6px}.sources{font-size:.8rem;color:var(--muted-foreground);line-height:1.5}.metric-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:480px){.photos{gap:8px}.photos img{height:160px}.targets{gap:10px}.sub,.caption{font-size:.825rem}section{margin:18px 0}}
+</style>
+</head>
+<body><main id="roller-review">
+<h2>Organic wheel, sized around a 3 kg vehicle</h2>
+<p class="sub lead">Planning estimate ≈ 2.4 kg assembled · range 2.05–2.77 kg · no physical strength rating</p>
+<div class="photos">
+<figure><img src="C:/Users/jeffg/dev/Roller-300/design/indoor-wheel-2026-10-18/slicing/donor-core-uniform/actual-top_1.png" alt="Previous six narrow straight spokes in the native-exported wheel"><figcaption><strong>Previous rotor</strong><div class="caption">6 mm spokes · 172 g installed core</div></figcaption></figure>
+<figure><img src="C:/Users/jeffg/dev/Roller-300/design/indoor-wheel-2026-10-18/slicing/organic-light-r2-core-uniform/actual-top_1.png" alt="New smooth branching ribs with flared roots and two branches per spoke"><figcaption><strong>Organic R2 prototype</strong><div class="caption">12 mm added ribs · 230 g installed core</div></figcaption></figure>
+</div>
+<p class="caption" style="margin-top:9px">Actual slicer previews of native CAD exports. R2 adds 58 g per wheel, preserves the thin TPU skin, and repairs the cap screw/nut cavities. Geometry checks pass; impact and fatigue remain untested.</p>
+<section aria-labelledby="mass-heading">
+<div class="metric-title"><h3 id="mass-heading">What the assembled vehicle weighs</h3><span class="amount" id="total"></span></div>
+<div id="mass-rows" aria-label="Estimated installed masses"></div>
+<p class="caption" style="margin-top:10px">Includes both drives, a conditional compact 3S battery, boards, wiring, fasteners, seals and unfinished-mount allowances. Frame/hood are unsliced estimates; no supports or purge are carried on the vehicle.</p>
+</section>
+<hr class="rule">
+<section aria-labelledby="load-heading">
+<h3 id="load-heading">Rough handling sets the wheel targets</h3>
+<div class="targets">
+<p><strong>200 N radial, repeated</strong><br><span class="sub">One-wheel obstacle screen · proposed 10,000 cycles</span></p>
+<p><strong>500 N radial, 10 seconds</strong><br><span class="sub">Brief pressing/stepping proof target · about 51 kgf</span></p>
+<p><strong>150 N sideways at the rim</strong><br><span class="sub">18.45 N·m overturning moment</span></p>
+<p><strong>7 N·m drive torque</strong><br><span class="sub">Geared stall screen · overload behavior unresolved</span></p>
+</div>
+<p class="notice">These are proposed loads to validate. The printed spindle, legs, feet, bearings, ties and retainers still need to withstand them together. A 500 N proof does not demonstrate drop survival.</p>
+<div class="sim-controls">
+<label>Drop height<select id="height" aria-label="Drop height"><option value="0.05">5 cm</option><option value="0.15">15 cm</option><option value="0.30" selected>30 cm</option><option value="0.92">92 cm</option></select></label>
+<label>Assumed stopping stroke<select id="stroke" aria-label="Assumed stopping stroke"><option value="2">2 mm</option><option value="5" selected>5 mm</option><option value="10">10 mm</option></select></label>
+</div>
+<p class="sim-output amount" id="drop-result" aria-live="polite"></p>
+<p class="caption">Energy sensitivity for the full 3 kg mass reaching one wheel. Peak assumes a linear force ramp. Actual stroke and load sharing are unknown; the 2 mm TPU skin does not establish stopping stroke.</p>
+</section>
+<hr class="rule">
+<section aria-labelledby="ams-heading">
+<h3 id="ams-heading">PETG + TPU in the same AMS job</h3>
+<div id="print-comparison"></div>
+<div class="legend" aria-label="Filament allocation legend"><span><i class="object"></i>Object</span><span><i class="support"></i>Supports / brim</span><span><i class="tower"></i>Prime tower</span><span><i class="chute"></i>Chute purge</span></div>
+<p id="waste-description" class="caption"></p>
+<p class="notice"><strong>Separate printing is the first-article recommendation.</strong> The co-print is an experiment: tower-proximity warning, 70°C PETG versus 35°C TPU bed profiles, unsynced accessory timing, and an unqualified loose-fit interface. Both materials route through MAIN.</p>
+<p class="sources">Source: installed Bambu Studio 02.08.02.61, X2D 0.4 mm, 0.2 mm layers, 5 walls, 15% gyroid. Declared 280 mm³ purge per change; no purge into objects/supports. Time is a generic profile estimate. Cost uses $22.99/kg PETG HF and $38.99/kg TPU for AMS. Scope: core and sleeve only.</p>
+</section>
+<p class="sources">Design study: 18 October 2026. No print or powered test occurred. <a href="https://wiki.bambulab.com/en/x2d/manual/tpu-printing-guide" target="_blank" rel="noopener">Official X2D TPU guidance</a> · <a href="https://blog.bambulab.com/two-extruders-one-purpose-what-is-x2d-direct-drive-extrusion-and-auxiliary-extrusion/" target="_blank" rel="noopener">Dual-extruder area limits</a></p>
+<script type="application/json" id="review-data">{"total":2379.7352103721573,"mass":[{"name":"Both complete printed wheel modules","grams":756.4713496319637},{"name":"Full frame","grams":483.17334901864547},{"name":"Single hood","grams":210.33151044627454},{"name":"Other prints, holders and mount allowance","grams":214.5310012752738},{"name":"Purchased equipment, battery and retention","grams":715.228}],"print":{"scope":"rotor core and unchanged keyed TPU sleeve only; ring and all other parts separate","separate":{"grams_consumed":335.23351287841797,"predicted_seconds":31313.9638671875,"filament_cost_USD":8.764767362442017,"object_g":295.79150599999997,"support_g":38.908519,"brim_g":0.515126,"prime_tower_g":0,"derived_chute_remainder_g":0.0,"material_changes":0},"coprint":{"grams_consumed":384.8843307495117,"predicted_seconds":44066.734375,"filament_cost_USD":10.567452555923463,"object_g":294.46988799999997,"support_g":11.332879,"brim_g":0.341361,"prime_tower_g":16.151372,"derived_chute_remainder_g":62.588801339843755,"material_changes":176},"coprint_minus_separate":{"grams_consumed":49.65081787109375,"predicted_seconds":12752.7705078125,"filament_cost_USD":1.8026851934814463,"object_g":-1.3216180000000008,"support_g":-27.57564,"brim_g":-0.17376499999999995,"prime_tower_g":16.151372,"derived_chute_remainder_g":62.588801339843755,"material_changes":176}}}</script>
+<script>
+(()=>{
+const root=document.getElementById('roller-review');
+const d=JSON.parse(root.querySelector('#review-data').textContent);
+root.querySelector('#total').textContent=(d.total/1000).toFixed(2)+' kg nominal';
+const massRoot=root.querySelector('#mass-rows');
+for(const row of d.mass){const wrap=document.createElement('div');const label=document.createElement('div');label.className='row';const name=document.createElement('span');name.textContent=row.name;const value=document.createElement('span');value.className='amount';value.textContent=Math.round(row.grams)+' g';label.append(name,value);const track=document.createElement('div');track.className='track';const fill=document.createElement('div');fill.className='fill';fill.style.width=(row.grams/d.total*100)+'%';track.append(fill);wrap.append(label,track);massRoot.append(wrap)}
+const showDrop=()=>{const h=Number(root.querySelector('#height').value),s=Number(root.querySelector('#stroke').value)/1000;const avg=3*9.80665*(1+h/s);root.querySelector('#drop-result').textContent=(3*9.80665*h).toFixed(2)+' J → '+(avg/1000).toFixed(2)+' kN average · '+(2*avg/1000).toFixed(2)+' kN illustrative peak'};
+root.querySelector('#height').addEventListener('change',showDrop);root.querySelector('#stroke').addEventListener('change',showDrop);showDrop();
+const printRoot=root.querySelector('#print-comparison');const top=Math.max(d.print.separate.grams_consumed,d.print.coprint.grams_consumed);
+for(const [key,title]of [['separate','Separate core + sleeve'],['coprint','Same-position co-print']]){const p=d.print[key];const block=document.createElement('div');const head=document.createElement('div');head.className='row';const name=document.createElement('span');name.textContent=title;const value=document.createElement('span');value.className='amount';value.textContent=p.grams_consumed.toFixed(1)+' g · $'+p.filament_cost_USD.toFixed(2);head.append(name,value);const bar=document.createElement('div');bar.className='wastebar';bar.setAttribute('role','img');bar.setAttribute('aria-label',title+': '+p.object_g.toFixed(1)+' grams object, '+(p.support_g+p.brim_g+p.prime_tower_g+p.derived_chute_remainder_g).toFixed(1)+' grams removable process material');for(const [cls,mass]of [['object',p.object_g],['support',p.support_g+p.brim_g],['tower',p.prime_tower_g],['chute',p.derived_chute_remainder_g]]){const seg=document.createElement('span');seg.className=cls;seg.style.width=(mass/top*100)+'%';bar.append(seg)}const time=document.createElement('div');time.className='caption';const hours=Math.floor(p.predicted_seconds/3600),minutes=Math.round(p.predicted_seconds%3600/60);time.textContent='Approx. '+hours+' h '+minutes+' min'+(p.material_changes?' · '+p.material_changes+' material changes':'');block.append(head,bar,time);printRoot.append(block)}
+const c=d.print.coprint;root.querySelector('#waste-description').textContent='Co-print: '+(c.prime_tower_g+c.derived_chute_remainder_g).toFixed(1)+' g tower/chute + '+(c.support_g+c.brim_g).toFixed(1)+' g supports/brim = '+(c.grams_consumed-c.object_g).toFixed(1)+' g process material. Net extra filament versus separate: '+d.print.coprint_minus_separate.grams_consumed.toFixed(1)+' g.';
+const heightInput=root.querySelector('#height'),strokeInput=root.querySelector('#stroke');heightInput.value='0.15';strokeInput.value='10';strokeInput.dispatchEvent(new Event('change'));const controlsRespond=root.querySelector('#drop-result').textContent.includes('0.47 kN average')&&root.querySelector('#drop-result').textContent.includes('0.94 kN illustrative peak');heightInput.value='0.30';strokeInput.value='5';heightInput.dispatchEvent(new Event('change'));if(!controlsRespond)throw new Error('Drop controls failed independent15cm/10mm reference');console.log(JSON.stringify({massRows:d.mass.length,total_g:d.total,dropDefaultAverage_N:3*9.80665*61,controlsRespond,pageFits:document.documentElement.scrollWidth<=window.innerWidth}));
+})();
+</script>
+</main></body></html>

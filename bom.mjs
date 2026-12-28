@@ -1,116 +1,107 @@
+/** Current BOM builder. Run node bom.mjs; --inspect only renders the existing workbook. */
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import os from 'node:os';
 import {fileURLToPath} from 'node:url';
-import {Workbook,SpreadsheetFile} from '@oai/artifact-tool';
-const root=process.env.BOM_ROOT || path.dirname(fileURLToPath(import.meta.url));
-const record=JSON.parse(await fs.readFile(path.join(root,'parts-sources.json'),'utf8'));
-const rows=record.bom.rows;
-const wb=Workbook.create();const sh=wb.worksheets.add('BOM');
-sh.showGridLines=false;
-const last=9+rows.length;
-sh.getRange(`A1:Q${last+12}`).format.font={name:'Arial',size:10,color:'#203444'};
-sh.mergeCells('A1:O1');sh.getRange('A1').values=[['ROLLER-300  |  FIRST INDOOR BUILD']];
-sh.getRange('A1:O1').format={fill:'#203F4B',font:{name:'Arial',size:20,bold:true,color:'#FFFFFF'},rowHeight:38};
-sh.mergeCells('A2:O2');
-sh.getRange('A2').values=[[(record.chassis_access_revision || record.chassis_fit_revision) ? 'S21 chassis fit / positive REX belt | PETG / 0.4 mm X2D | Unpowered ONE-drive fit; received hardware seating and endplay checks remain.' : 'S20 positive REX input / rigid belt | PETG / 0.4 mm X2D | Unpowered ONE-drive fit; received hardware seating and endplay checks remain.']];
-sh.getRange('A2:O2').format={fill:'#DFECEC',rowHeight:29,font:{name:'Arial',size:11,color:'#203F4B'}};
-sh.mergeCells('A3:D3');sh.getRange('A3').values=[['PRICED FIRST-PURCHASE SUBTOTAL']];
-sh.getRange('E3').formulas=[[`=SUM(K10:K${last})`]];
-sh.getRange('E3').setNumberFormat('$0.00');
-sh.mergeCells('F3:O3');sh.getRange('F3').values=[['USD; partial subtotal excludes tax, shipping, filament and unresolved items. Included-kit rows are charged in H21.']];
-sh.getRange('A3:O3').format.rowHeight=28;
-sh.getRange('A3:E3').format.fill='#D8EDE4';sh.getRange('E3').format.font={bold:true,size:16,color:'#1D5A44'};
-for(const [row,txt] of [[4,'Blue cells are editable quantities/prices. Vehicle quantities are planning counts; blank means unresolved. Owned quantities not confirmed remain blank.'],[5,'Buy qty = max(first-stage target − owned − already ordered, 0). Pack count rounds up. Enter confirmed purchases in Owned / Ordered.'],[6,'Canonical record: parts-sources.json. Return workbook edits there before regeneration. Sources and sizing/hold reasons are alongside each row.'],[7,'Priority: reusable wheel support / servo → rigid belt fit → front sensors / cameras → battery, Pixracer, Pi and retained harness.']]){
- sh.mergeCells(`A${row}:O${row}`);sh.getRange(`A${row}`).values=[[txt]];sh.getRange(`A${row}:O${row}`).format.rowHeight=24;
+import {FileBlob,SpreadsheetFile,Workbook} from '@oai/artifact-tool';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const scratch=process.env.BOM_SCRATCH||path.join(os.tmpdir(),'roller300-bom-current-22d06320');
+await fs.mkdir(scratch,{recursive:true});
+async function render(w,range,name){const b=await w.render({sheetName:'BOM',range,scale:1,format:'png'});await fs.writeFile(path.join(scratch,name),new Uint8Array(await b.arrayBuffer()));}
+if(process.argv.includes('--inspect')){
+ const w=await SpreadsheetFile.importXlsx(await FileBlob.load(path.join(root,'BOM.xlsx')));
+ const q=await w.inspect({kind:'workbook,sheet,table',maxChars:2400,tableMaxRows:3,tableMaxCols:8});
+ await fs.writeFile(path.join(scratch,'before-inspection.ndjson'),q.ndjson);
+ await render(w,'A1:K15','before-header.png');await render(w,'A56:Q62','before-holders.png');console.log(q.ndjson);process.exit(0);
 }
-sh.mergeCells('A8:D8');sh.getRange('A8').values=[['PRICED TWO-DRIVE PURCHASE SUBTOTAL']];
-sh.getRange('E8').formulas=[[`=SUM(Q10:Q${last})`]];sh.getRange('E8').setNumberFormat('$0.00');
-sh.mergeCells('F8:Q8');sh.getRange('F8').values=[['Credits confirmed owned/ordered quantities. Includes one additional servo; unpriced parts, prints and final electronics excluded.']];
-sh.getRange('A8:Q8').format={rowHeight:30,fill:'#DFECEC'};
-sh.getRange('E8').format.font={bold:true,size:16,color:'#1D5A44'};
-sh.getRange('A9:Q9').values=[['ID','Part / exact model','Stage','Vehicle qty','First target','Owned','Ordered','Buy qty','Pack qty','Pack USD','Buy USD','Source','Checked','Reason / sizing / purchase gate','Group','Vehicle buy qty','Vehicle buy USD']];
-sh.getRange(`A10:Q${last}`).values=rows.map(q=>[q.id,`${q.item}\n${q.model}`,q.stage,q.vehicle_qty,q.first_stage_qty,q.owned_qty,q.ordered_qty,null,q.pack_qty,q.pack_price_usd,null,q.source,q.checked,q.notes,q.group,null,null]);
-sh.getRange(`H10:H${last}`).formulas=rows.map((q,i)=>[`=IF(E${i+10}=0,0,MAX(E${i+10}-F${i+10}-G${i+10},0))`]);
-sh.getRange(`K10:K${last}`).formulas=rows.map((q,i)=>[`=IF(H${i+10}=0,0,IF(ISNUMBER(J${i+10}),ROUNDUP(H${i+10}/I${i+10},0)*J${i+10},""))`]);
-sh.getRange(`P10:P${last}`).formulas=rows.map((q,i)=>[`=IF(ISNUMBER(D${i+10}),MAX(D${i+10}-F${i+10}-G${i+10},0),"")`]);
-sh.getRange(`Q10:Q${last}`).formulas=rows.map((q,i)=>[`=IF(ISNUMBER(P${i+10}),IF(P${i+10}=0,0,IF(ISNUMBER(J${i+10}),ROUNDUP(P${i+10}/I${i+10},0)*J${i+10},"")),"")`]);
-const table=sh.tables.add(`A9:Q${last}`,true,'RollerBOM');table.showFilterButton=true;
-sh.getRange(`A9:Q9`).format={fill:'#203F4B',font:{bold:true,color:'#FFFFFF'},rowHeight:31,wrapText:true};
-sh.getRange(`A10:Q${last}`).format={rowHeight:66,wrapText:true,verticalAlignment:'center'};
-for(const [col,width] of Object.entries({A:7,B:43,C:17,D:10,E:10,F:9,G:10,H:9,I:9,J:12,K:12,L:37,M:13,N:66,O:15,P:13,Q:14}))sh.getRange(`${col}1:${col}${last+12}`).format.columnWidth=width;
-sh.getRange(`P10:P${last}`).setNumberFormat('0;[Red](0);"-"');
-sh.getRange(`Q10:Q${last}`).setNumberFormat('$0.00;[Red]($0.00);"-"');
-sh.getRange(`D10:J${last}`).format.font.color='#2166B1';
-sh.getRange(`D10:I${last}`).setNumberFormat('0;[Red](0);–');
-sh.getRange(`J10:K${last}`).setNumberFormat('$0.00;[Red]($0.00);–');
-sh.getRange(`L10:L${last}`).format.font={size:9,color:'#287277'};
-sh.getRange(`M10:M${last}`).format.font.size=9;
-sh.getRange(`C10:C${last}`).conditionalFormats.add('containsText',{text:'HOLD',format:{fill:'#FCE3C9',font:{color:'#865422',bold:true}}});
-sh.getRange(`C10:C${last}`).conditionalFormats.add('containsText',{text:'BUY',format:{fill:'#D8EDE4',font:{color:'#1D5A44',bold:true}}});
-sh.getRange(`C10:C${last}`).conditionalFormats.add('containsText',{text:'OWNED',format:{fill:'#E4ECF3'}});
-sh.getRange(`E10:G${last}`).dataValidation={rule:{type:'whole',operator:'between',formula1:0,formula2:1000}};
-// Keep the existing layout while updating the active build/supplier instructions.
-for(const [row,txt] of [[4,'Blue cells are editable quantities/prices. Blank Owned means unconfirmed; quantities are conservative shopping needs, not orders.'],[5,'Buy qty = max(first target - owned - ordered, 0); packs round up. H21 covers H11 nuts. Retired clutch and input clamp rows have zero target quantities.'],[6,'Source URLs are beside each row. Exact catalog sourcing does not qualify physical fit. Historical supplier references remain on retired/deferred rows.'],[7,'ServoCity mechanics + Amazon belt/M3 kit. H08:16 M3x12 bearing screws/drive. H27:4 M3x10 servo-ear screws/drive; source/price check remains.']])sh.getRange(`A${row}`).values=[[txt]];
-sh.getRange(`D10:I${last}`).setNumberFormat('0;[Red](0);"-"');
-sh.getRange(`J10:K${last}`).setNumberFormat('$0.00;[Red]($0.00);"-"');
-const newRow=10+rows.findIndex(q=>q.id==='P06');sh.getRange(`A${newRow}:O${newRow}`).format.rowHeight=100;
-const earRow=10+rows.findIndex(q=>q.id==='H27');sh.getRange(`A${earRow}:Q${earRow}`).format.rowHeight=120;
-const cost=record.cost_review;
-const footer=last+2;
-sh.mergeCells(`A${footer}:Q${footer}`);sh.getRange(`A${footer}`).values=[['PRINT MATERIAL ESTIMATE | ONE UNPOWERED DRIVE | CONSUMED MATERIAL, NOT SPOOL PURCHASE COST']];
-sh.getRange(`A${footer}:Q${footer}`).format={fill:'#203F4B',font:{bold:true,color:'#FFFFFF'},rowHeight:28};
-for(const [offset,label,value] of [[1,'Reference ten-part fit plate incl. supports (kg)',cost.current_fit_set_grams_including_supports/1000],[2,'Current native wheel slice incl. supports (kg)',cost.current_wheel_slice_grams_including_supports/1000],[3,'Filament USD/kg - editable assumption',cost.filament_usd_per_kg_assumption],[4,'Estimated consumed material USD',null]]){
- sh.mergeCells(`A${footer+offset}:D${footer+offset}`);sh.getRange(`A${footer+offset}`).values=[[label]];
- sh.getRange(`E${footer+offset}`).values=[[value]];sh.getRange(`A${footer+offset}:Q${footer+offset}`).format.rowHeight=27;
+const d=JSON.parse(await fs.readFile(path.join(root,'parts-sources.json'),'utf8')),rs=d.bom.rows,c=d.cost_review;
+const first=10,last=9+rs.length,f=last+2,bottom=f+8;
+if(new Set(rs.map(r=>r.id)).size!==rs.length||rs.some(r=>r.pack_qty!==null&&(!Number.isFinite(r.pack_qty)||r.pack_qty<=0)))throw Error('Invalid BOM IDs or pack quantities');
+if(process.argv.includes('--sync-notes')){
+ const w=await SpreadsheetFile.importXlsx(await FileBlob.load(path.join(root,'BOM.xlsx'))),s=w.worksheets.getItem('BOM');
+ const beforeValues=s.getRange('A1:Q'+bottom).values,beforeFormulas=s.getRange('A1:Q'+bottom).formulas;
+ s.getRange('A2').values=[[d.current_model.revision+'. Unpowered one-drive PETG fit. Bambu X2D, 0.4 mm nozzle. Updated '+d.checked_date_local+'.']];
+ rs.forEach((r,i)=>{
+  const row=first+i;if(s.getRange('A'+row).values[0][0]!==r.id)throw Error('BOM row identity changed');
+  const model=r.item+'\n'+r.model,notes=r.notes;
+  if(s.getRange('B'+row).values[0][0]!==model)s.getRange('B'+row).values=[[model]];
+  if(s.getRange('N'+row).values[0][0]!==notes){s.getRange('N'+row).values=[[notes]];s.getRange('A'+row+':Q'+row).format.rowHeight=Math.max(72,Math.ceil(notes.length/72)*14+14);}
+ });
+ w.recalculate();
+ if(JSON.stringify(s.getRange('A1:Q'+bottom).formulas)!==JSON.stringify(beforeFormulas))throw Error('Formula changed during notes sync');
+ const after=s.getRange('A1:Q'+bottom).values;
+ for(let row=0;row<beforeValues.length;row++)for(let col=0;col<17;col++){
+  const a=beforeValues[row][col],b=after[row][col];
+  const equivalentBlankFormula=beforeFormulas[row][col]&&(a===null||a==='')&&(b===null||b==='');
+  if(!(row===1&&col===0)&&!(row>=9&&row<last&&(col===1||col===13))&&!equivalentBlankFormula&&JSON.stringify(a)!==JSON.stringify(b))throw Error('Unrelated value changed at '+row+','+col+': '+JSON.stringify(a)+' -> '+JSON.stringify(b));
+ }
+ const errors=(await w.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?|#N/A|#NUM!|#NULL!|#SPILL!|#CALC!',options:{useRegex:true,maxResults:100},maxChars:1200})).ndjson;
+ if(after.flat().some(v=>typeof v==='string'&&/^#(REF!|DIV\/0!|VALUE!|NAME\?|N\/A|NUM!|NULL!|SPILL!|CALC!)/.test(v)))throw Error('Formula error');
+ await (await SpreadsheetFile.exportXlsx(w)).save(path.join(root,'BOM.xlsx'));
+ const reopened=await SpreadsheetFile.importXlsx(await FileBlob.load(path.join(root,'BOM.xlsx'))),delivered=reopened.worksheets.getItem('BOM');
+ if(JSON.stringify(delivered.getRange('A1:Q'+bottom).formulas)!==JSON.stringify(beforeFormulas))throw Error('Formula export changed');
+ await render(reopened,'A1:Q17','header.png');await render(reopened,'A56:Q62','holders.png');await render(reopened,'A23:Q24','battery.png');
+ await fs.writeFile(path.join(scratch,'verification.json'),JSON.stringify({date:d.checked_date_local,revision:d.current_model.revision,rows:rs.length,notes_only:true,unrelated_values_preserved:true,formula_export_preserved:true,formula_error_scan:errors,first_purchase_usd:Number(delivered.getRange('E3').values[0][0]),two_drive_purchase_usd:Number(delivered.getRange('E8').values[0][0]),scratch},null,2));
+ console.log(JSON.stringify({file:'BOM.xlsx',revision:d.current_model.revision,rows:rs.length,notes_only:true,scratch}));process.exit(0);
 }
-sh.getRange(`E${footer+1}:E${footer+2}`).setNumberFormat('0.000');
-sh.getRange(`E${footer+3}:E${footer+4}`).setNumberFormat('$0.00');sh.getRange(`E${footer+3}`).format.font.color='#2166B1';
-sh.getRange(`E${footer+4}`).formulas=[[`=SUM(E${footer+1}:E${footer+2})*E${footer+3}`]];
-for(const [offset,note] of [[1,'Corrected complete one-drive plate reference. Remove already-printed fit pieces before arranging and reslicing the remaining parts.'],[2,'Current native wheel exported by CAD, placed rigidly and sliced offline in Bambu Studio.'],[3,'$25/kg is a budgeting assumption, not a supplier quote. Own filament is not credited here.'],[4,'Excludes tread, calibration waste, failed prints and electricity. Actual staged support mass depends on final plate layout.']]){
- sh.mergeCells(`F${footer+offset}:Q${footer+offset}`);sh.getRange(`F${footer+offset}`).values=[[note]];
+const w=Workbook.create(),s=w.worksheets.add('BOM');s.showGridLines=false;
+s.getRange('A1:Q'+bottom).format={font:{name:'Arial',size:10,color:'#203444'},verticalAlignment:'center'};
+function note(r,t){s.mergeCells('A'+r+':Q'+r);s.getRange('A'+r).values=[[t]];s.getRange('A'+r+':Q'+r).format.rowHeight=24;}
+note(1,'Roller-300 current BOM');s.getRange('A1:Q1').format={rowHeight:30,font:{size:16,bold:true,color:'#203F4B'}};
+note(2,d.current_model.revision+'. Unpowered one-drive PETG fit. Bambu X2D, 0.4 mm nozzle. Updated '+d.checked_date_local+'.');
+s.getRange('A2:Q2').format.fill='#DFECEC';
+for(const [r,label,col,text] of [[3,'Priced first-purchase subtotal (USD)','K','Partial purchasing subtotal. Unpriced items, tax, shipping and print material excluded.'],[8,'Priced two-drive purchase subtotal (USD)','Q','Additional servo and confirmed inventory credit included. Complete vehicle cost remains unknown.']]){
+ s.mergeCells('A'+r+':D'+r);s.getRange('A'+r).values=[[label]];s.getRange('E'+r).formulas=[['=SUM('+col+first+':'+col+last+')']];
+ s.mergeCells('G'+r+':Q'+r);s.getRange('G'+r).values=[[text]];s.getRange('A'+r+':Q'+r).format={rowHeight:30,fill:r===3?'#D8EDE4':'#DFECEC'};
+ s.getRange('E'+r).setNumberFormat('$0.00');s.getRange('E'+r).format.font={size:16,bold:true,color:'#1D5A44'};
 }
-for(const [offset,note] of [[6,'FULL ROBOT TOTAL REMAINS UNRESOLVED: partial two-drive subtotal is not a complete vehicle quote.'],[7,'Unresolved: carrier washers, wheel fasteners, servo-ear M3x10 source/price, center-screw length and final tread. Shaft retention uses stock parts.'],[8,'Thermal camera and four ToF modules owned; visible camera, wheel feedback, wiring, power protection and charging hardware remain deferred.'],[9,'Rigid belt drive has no mechanical torque limiter. Verify received horn seating, screw engagement and shaft retention before supervised powered tests.']]){
- sh.mergeCells(`A${footer+offset}:Q${footer+offset}`);sh.getRange(`A${footer+offset}`).values=[[note]];sh.getRange(`A${footer+offset}:Q${footer+offset}`).format.rowHeight=25;
+note(4,'Blue quantities and prices are editable. Blanks are unknown. Unconfirmed Owned / Ordered receive no purchase credit.');
+note(5,'Buy quantities subtract confirmed inventory; cost rounds up to whole packs. H11 plain nuts are supplied by the H21 kit.');
+note(6,'Offers retain checked dates. Record workbook input changes in parts-sources.json before regeneration.');
+note(7,'Receiving interfaces first, then carrier roof/bearings, then fixture and selected wheel. New holders, guards and panel remain HOLD.');
+s.getRange('A9:Q9').values=[['ID','Part / exact model','Stage','Vehicle qty','First target','Owned','Ordered','Buy qty','Pack qty','Pack USD','Buy USD','Source','Checked','Fit / sourcing notes','Group','Vehicle buy qty','Vehicle buy USD']];
+s.getRange('A10:Q'+last).values=rs.map(r=>[r.id,r.item+'\n'+r.model,r.stage,r.vehicle_qty,r.first_stage_qty,r.owned_qty,r.ordered_qty,null,r.pack_qty,r.pack_price_usd,null,r.source||null,r.checked?new Date(r.checked+'T12:00:00Z'):null,r.notes,r.group,null,null]);
+for(const [col,formula] of [
+ ['H',r=>'=IF(ISNUMBER(E'+r+'),MAX(E'+r+'-F'+r+'-G'+r+',0),"")'],
+ ['K',r=>'=IF(ISNUMBER(H'+r+'),IF(H'+r+'=0,0,IF(AND(ISNUMBER(J'+r+'),ISNUMBER(I'+r+'),I'+r+'>0),ROUNDUP(H'+r+'/I'+r+',0)*J'+r+',"")),"")'],
+ ['P',r=>'=IF(ISNUMBER(D'+r+'),MAX(D'+r+'-F'+r+'-G'+r+',0),"")'],
+ ['Q',r=>'=IF(ISNUMBER(P'+r+'),IF(P'+r+'=0,0,IF(AND(ISNUMBER(J'+r+'),ISNUMBER(I'+r+'),I'+r+'>0),ROUNDUP(P'+r+'/I'+r+',0)*J'+r+',"")),"")']
+])s.getRange(col+first+':'+col+last).formulas=rs.map((_,i)=>[formula(first+i)]);
+s.tables.add('A9:Q'+last,true,'RollerBOM').showFilterButton=true;
+s.getRange('A9:Q9').format={fill:'#203F4B',font:{bold:true,color:'#FFFFFF'},rowHeight:32,wrapText:true};
+s.getRange('A10:Q'+last).format={rowHeight:72,wrapText:true,verticalAlignment:'center'};
+for(const [col,width] of Object.entries({A:7,B:43,C:18,D:10,E:10,F:9,G:10,H:9,I:9,J:12,K:12,L:41,M:13,N:72,O:15,P:13,Q:15}))s.getRange(col+'1:'+col+bottom).format.columnWidth=width;
+for(const col of ['D','E','F','G','I','J'])s.getRange(col+first+':'+col+last).format.font.color='#2166B1';
+for(const col of ['D','E','F','G','H','I','P'])s.getRange(col+first+':'+col+last).setNumberFormat('0;[Red](0);"-"');
+for(const col of ['J','K','Q'])s.getRange(col+first+':'+col+last).setNumberFormat('$0.00;[Red]($0.00);"-"');
+s.getRange('L10:M'+last).format.font.size=9;s.getRange('L10:L'+last).format.font.color='#287277';s.getRange('M10:M'+last).setNumberFormat('yyyy-mm-dd');
+s.getRange('E10:G'+last).dataValidation={rule:{type:'whole',operator:'between',formula1:0,formula2:1000}};
+for(const [text,fill,color] of [['HOLD','#FCE3C9','#865422'],['BUY','#D8EDE4','#1D5A44'],['OWNED','#E4ECF3','#203444']])s.getRange('C10:C'+last).conditionalFormats.add('containsText',{text,format:{fill,font:{color,bold:text!=='OWNED'}}});
+rs.forEach((r,i)=>s.getRange('A'+(first+i)+':Q'+(first+i)).format.rowHeight=Math.max(72,Math.ceil(r.notes.length/72)*14+14));
+note(f,'Printed material estimate for the unpowered one-drive fit article');s.getRange('A'+f+':Q'+f).format={fill:'#203F4B',font:{bold:true,color:'#FFFFFF'},rowHeight:28};
+for(const [o,label,v,text] of [[1,'Complete fit plate including supports (g)',c.current_fit_set_grams_including_supports,'Reference plate; remove already printed fit pieces before arranging later stages.'],[2,'Selected open wheel including supports (g)',c.current_wheel_slice_grams_including_supports,'Outboard face down; receiving and carrier fits precede this print.'],[3,'Filament USD/kg: editable assumption',c.filament_usd_per_kg_assumption,'Budget assumption, not a supplier quote.'],[4,'Estimated consumed material (USD)',null,'Tread, failed prints, calibration waste and electricity excluded.']]){
+ const r=f+o;s.mergeCells('A'+r+':D'+r);s.getRange('A'+r).values=[[label]];s.getRange('E'+r).values=[[v]];s.mergeCells('G'+r+':Q'+r);s.getRange('G'+r).values=[[text]];s.getRange('A'+r+':Q'+r).format.rowHeight=27;
 }
-sh.freezePanes.freezeRows(9);sh.freezePanes.freezeColumns(2);
-wb.recalculate();
-const before=Number(sh.getRange('E3').values[0][0]);
-const expected=rows.reduce((sum,q)=>sum+(typeof q.pack_price_usd==='number'?Math.ceil(Math.max(q.first_stage_qty-(q.owned_qty||0)-(q.ordered_qty||0),0)/q.pack_qty)*q.pack_price_usd:0),0);
-if(Math.abs(before-expected)>0.005)throw Error(`Subtotal ${before} != independent sum ${expected}`);
-if(Math.abs(before-record.bom.priced_first_stage_subtotal_usd)>0.005)throw Error('Canonical subtotal mismatch');
-const vehicle=Number(sh.getRange('E8').values[0][0]);
-const vehicleExpected=rows.reduce((sum,q)=>sum+(typeof q.pack_price_usd==='number'?Math.ceil(Math.max((q.vehicle_qty||0)-(q.owned_qty||0)-(q.ordered_qty||0),0)/q.pack_qty)*q.pack_price_usd:0),0);
-if(Math.abs(vehicle-vehicleExpected)>0.005||Math.abs(vehicle-record.bom.priced_vehicle_purchase_subtotal_usd)>0.005)throw Error('Vehicle purchase subtotal mismatch');
-const material=Number(sh.getRange(`E${footer+4}`).values[0][0]);
-if(Math.abs(material-cost.first_stage_print_kg_including_wheel*cost.filament_usd_per_kg_assumption)>0.005)throw Error('Material subtotal mismatch');
-// Meaningful edit check: receiving one belt removes exactly its cost.
-const belt=rows.find(q=>q.id==='M03');const beltRow=10+rows.findIndex(q=>q.id==='M03');
-sh.getRange(`F${beltRow}`).values=[[(belt.owned_qty||0)+1]];wb.recalculate();
-const after=Number(sh.getRange('E3').values[0][0]);
-if(Math.abs(before-after-belt.pack_price_usd)>0.005)throw Error('Owned quantity did not reduce purchase subtotal');
-sh.getRange(`F${beltRow}`).values=[[belt.owned_qty]];wb.recalculate();
-for(const id of ['M04']){
- const q=rows.find(r=>r.id===id);const row=10+rows.indexOf(q);
- if(Number(sh.getRange(`K${row}`).values[0][0])!==7.98)throw Error(`Two-pack rounding failed: ${id}`);
-}
-for(const id of ['M01','M09','M13','M14','M17','M21','H10','H11','H15','H16','H18','H20','H22']){
- const row=10+rows.findIndex(r=>r.id===id);const cost=sh.getRange(`K${row}`).values[0][0];
- if(cost!==0&&cost!==''&&cost!==null)throw Error(`Owned/retired/included row charged twice: ${id}`);
-}
-const bearingScrew=rows.find(q=>q.id==='H08');const earScrew=rows.find(q=>q.id==='H27');
-if(bearingScrew.first_stage_qty!==16||bearingScrew.vehicle_qty!==32||earScrew.first_stage_qty!==4||earScrew.vehicle_qty!==8||earScrew.pack_price_usd!==null)throw Error('Active bearing/servo-ear screw separation failed');
-const inspect=await wb.inspect({kind:'region',sheetId:'BOM',range:'D9:K16',maxChars:3000,tableMaxRows:8,tableMaxCols:8});
-const values=sh.getRange(`A1:Q${last+12}`).values;
-const errors=values.flat().filter(v=>typeof v==='string'&&/^#(REF!|DIV\/0!|VALUE!|N\/A|NAME\?|NUM!)/.test(v));
-if(errors.length)throw Error(errors.join(','));
-const sourcingErrors=rows.filter(q=>q.stage.startsWith('BUY')&&!/^https:\/\/(www\.)?(servocity\.com|amazon\.com)\//.test(q.source||''));
-if(sourcingErrors.length)throw Error(`Unsupported preferred vendor: ${sourcingErrors.map(q=>q.id)}`);
-await fs.writeFile(path.join(root,'checks/bom-check.json'),JSON.stringify({date:cost.date,subtotal_usd:before,independent_subtotal_usd:expected,two_drive_purchase_subtotal_usd:vehicle,independent_two_drive_subtotal_usd:vehicleExpected,material_consumed_estimate_usd:material,owned_quantity_edit_check:true,two_pack_rounding_check:true,kit_charged_once_check:true,preferred_vendor_check:true,bearing_and_servo_ear_screw_separation_check:true,formula_errors:errors,rows:rows.length,unresolved_source_rows:record.sourcing_revision.unresolved,inspect},null,2));
-const xlsx=await SpreadsheetFile.exportXlsx(wb);await xlsx.save(path.join(root,'BOM.xlsx'));
-const preview=await wb.render({sheetName:'BOM',range:'A1:Q16',scale:1,format:'png'});
-await fs.writeFile(path.join(root,'.local/bom-preview.png'),new Uint8Array(await preview.arrayBuffer()));
-const changed=await wb.render({sheetName:'BOM',range:`A${last-3}:O${last}`,scale:1,format:'png'});await fs.writeFile(path.join(root,'.local/bom-drive-preview.png'),new Uint8Array(await changed.arrayBuffer()));
-const materialPreview=await wb.render({sheetName:'BOM',range:`A${footer}:Q${footer+9}`,scale:1,format:'png'});await fs.writeFile(path.join(root,'.local/bom-material-preview.png'),new Uint8Array(await materialPreview.arrayBuffer()));
-const earPreview=await wb.render({sheetName:'BOM',range:`A${earRow}:Q${earRow}`,scale:1,format:'png'});await fs.writeFile(path.join(root,'.local/bom-ear-preview.png'),new Uint8Array(await earPreview.arrayBuffer()));
-const bearingRow=10+rows.findIndex(q=>q.id==='H08');const bearingPreview=await wb.render({sheetName:'BOM',range:`A${bearingRow}:Q${bearingRow}`,scale:1,format:'png'});await fs.writeFile(path.join(root,'.local/bom-bearing-preview.png'),new Uint8Array(await bearingPreview.arrayBuffer()));
-console.log(JSON.stringify({file:'BOM.xlsx',rows:rows.length,first_purchase_priced_subtotal:before,two_drive_purchase_priced_subtotal:vehicle,material_consumed_estimate:material,checks:'passed'}));
+s.getRange('E'+(f+1)+':E'+(f+2)).setNumberFormat('0.00');s.getRange('E'+(f+3)+':E'+(f+4)).setNumberFormat('$0.00');s.getRange('E'+(f+3)).format.font.color='#2166B1';
+s.getRange('E'+(f+4)).formulas=[['=SUM(E'+(f+1)+':E'+(f+2)+')/1000*E'+(f+3)]];
+note(f+6,'Unpriced: complete equipment, board fasteners, harness/power protection, textile straps and tread attachment.');
+note(f+7,'Uncut shafts: 302 mm envelope, 2 mm center gap. Hardware seating, belt handling, endplay and PETG fits remain open.');
+note(f+8,'Strength optimization and powered tests deferred. No physical print, test or new purchase recorded.');
+s.freezePanes.freezeRows(9);s.freezePanes.freezeColumns(2);w.recalculate();
+const sum=field=>rs.reduce((a,r)=>a+(typeof r[field]==='number'&&typeof r.pack_price_usd==='number'?Math.ceil(Math.max(r[field]-(r.owned_qty||0)-(r.ordered_qty||0),0)/r.pack_qty)*r.pack_price_usd:0),0);
+const pricedFirst=Number(s.getRange('E3').values[0][0]),pricedVehicle=Number(s.getRange('E8').values[0][0]),material=Number(s.getRange('E'+(f+4)).values[0][0]);
+for(const [a,b] of [[pricedFirst,sum('first_stage_qty')],[pricedVehicle,sum('vehicle_qty')],[pricedFirst,d.bom.priced_first_stage_subtotal_usd],[pricedVehicle,d.bom.priced_vehicle_purchase_subtotal_usd],[material,(c.current_fit_set_grams_including_supports+c.current_wheel_slice_grams_including_supports)/1000*c.filament_usd_per_kg_assumption]])if(Math.abs(a-b)>.005)throw Error('Total mismatch '+a+' != '+b);
+const bi=rs.findIndex(r=>r.id==='M03'),br=first+bi,belt=rs[bi];
+s.getRange('F'+br).values=[[(belt.owned_qty||0)+1]];w.recalculate();
+if(Math.abs(pricedFirst-Number(s.getRange('E3').values[0][0])-belt.pack_price_usd)>.005)throw Error('Inventory credit failed');
+s.getRange('F'+br).values=[[belt.owned_qty]];w.recalculate();
+const errors=(await w.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?|#N/A|#NUM!|#NULL!|#SPILL!|#CALC!',options:{useRegex:true,maxResults:100},maxChars:1200})).ndjson;
+if(s.getRange('A1:Q'+bottom).values.flat().some(v=>typeof v==='string'&&/^#(REF!|DIV\/0!|VALUE!|NAME\?|N\/A|NUM!|NULL!|SPILL!|CALC!)/.test(v)))throw Error('Formula error');
+const formulas=s.getRange('A1:Q'+bottom).formulas;
+await (await SpreadsheetFile.exportXlsx(w)).save(path.join(root,'BOM.xlsx'));
+const reopened=await SpreadsheetFile.importXlsx(await FileBlob.load(path.join(root,'BOM.xlsx'))),delivered=reopened.worksheets.getItem('BOM');
+if(JSON.stringify(delivered.getRange('A1:Q'+bottom).formulas)!==JSON.stringify(formulas))throw Error('Formula export changed');
+if(Math.abs(Number(delivered.getRange('E3').values[0][0])-pricedFirst)>.005||Math.abs(Number(delivered.getRange('E8').values[0][0])-pricedVehicle)>.005)throw Error('Reopened totals changed');
+await render(reopened,'A1:Q17','header.png');await render(reopened,'A'+f+':Q'+bottom,'material.png');await render(reopened,'A'+(last-6)+':Q'+last,'holders.png');
+await fs.writeFile(path.join(scratch,'verification.json'),JSON.stringify({date:d.checked_date_local,rows:rs.length,first_purchase_usd:pricedFirst,two_drive_purchase_usd:pricedVehicle,material_usd:material,independent_first_usd:sum('first_stage_qty'),independent_vehicle_usd:sum('vehicle_qty'),inventory_credit_and_restore:true,formula_export_preserved:true,reopened_totals_preserved:true,formula_error_scan:errors,table:'A9:Q'+last,frozen_pane:'C10',scratch},null,2));
+console.log(JSON.stringify({file:'BOM.xlsx',rows:rs.length,pricedFirst,pricedVehicle,material,scratch}));

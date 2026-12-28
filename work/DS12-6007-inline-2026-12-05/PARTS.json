@@ -1,0 +1,31 @@
+{
+  "revision": "DS12 6007 hornless bench",
+  "scope": "One drive",
+  "status": "Unpowered geometry candidate. Full wheel and chassis assembly on hold.",
+  "native": "bench-r4/Roller-300-DS12-6007-inline.limo",
+  "exports": "bench-r4/native-receipt.json",
+  "print_supports_allowed": false,
+  "printed": [
+    {"role":"donor-servo-adapter", "quantity":1, "material":"PETG", "orientation":"peg down", "gate":"Original donor. Fit measured servo spline and center screw. One flagged overhang layer."},
+    {"role":"ramped-receiver", "quantity":1, "material":"PETG", "orientation":"socket mouth down", "gate":"Confirm rounded square play and no thrust into servo across travel."},
+    {"role":"straight-bearing-barrel", "quantity":1, "material":"PETG", "orientation":"inboard down", "gate":"62.2 mm through bore; complete chassis mount required."},
+    {"role":"inboard-bearing-cap", "quantity":1, "material":"PETG", "orientation":"inboard down", "gate":"Check nut capture and seal clearance."},
+    {"role":"outboard-bearing-cap", "quantity":1, "material":"PETG", "orientation":"outboard down", "gate":"Check actual recessed heads, wall and running gap."},
+    {"role":"inner-race-spacer", "quantity":1, "material":"PETG", "orientation":"flat", "gate":"11 mm nominal; confirm contact only on inner ring."},
+    {"role":"outer-race-spacer", "quantity":1, "material":"PETG", "orientation":"flat", "gate":"11 mm nominal; measure with cap faces and bearings before shimming."},
+    {"role":"wheel-hub-35mm", "quantity":1, "material":"PETG", "orientation":"outboard down", "gate":"Retains bridge and unsupported-feature flags. Hold full hub print."},
+    {"role":"wheel-core", "quantity":1, "source":"DS10 wheel geometry reference; DS11 coplanar print trial is unresolved", "material":"PETG", "gate":"Support-free wheel geometry and hardware fit remain open."},
+    {"role":"tread", "quantity":1, "source":"DS10", "material":"TPU", "gate":"Retained wheel concept, physical fit pending."},
+    {"role":"tread-ring", "quantity":1, "source":"DS10", "material":"PETG", "gate":"Retained wheel concept, physical fit pending."}
+  ],
+  "purchased_hardware": [
+    {"role":"6007-2RS", "quantity":2, "spec":"35 x 62 x 14 mm, double sealed", "gate":"Measure actual clearance, shoulders, seals and tolerances. PGN catalog part is C3, Timken catalog part is normal clearance."},
+    {"role":"M3 countersunk cap hardware sets", "quantity":3, "gate":"Select length and nuts against actual cap stack, confirm heads recess and accessible nut wrench path."},
+    {"role":"M6 hub tie, washer and locknut set", "quantity":1, "source":"DS10 M6x80 reference", "gate":"Verify thread engagement and head/tip positions after shim selection."},
+    {"role":"INJORA INJS035-360", "quantity":1, "gate":"Measure received output geometry and ensure independent ear support."},
+    {"role":"Compatible servo center screw", "quantity":1, "gate":"Verify head, driver size, usable thread length and seating without bottoming."},
+    {"role":"Wheel fasteners", "quantity":6, "source":"DS10 M4x16 with captured nuts", "gate":"Measure head and thread engagement on selected hub/wheel."},
+    {"role":"Tread ring fasteners", "quantity":6, "source":"DS10 M3x8 with captured nuts", "gate":"Check tread squeeze and outward extent."}
+  ],
+  "unresolved": ["Chassis mounting saddle and servo-ear mount", "Support-free hub and wheel", "Shim and endplay selection", "Assembled 300 mm width", "Full in-vehicle service path", "Physical receiving and qualification"]
+}

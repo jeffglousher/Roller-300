@@ -1,0 +1,123 @@
+{
+  "revision": "DS11 inline bench candidate",
+  "scope": "One unpowered drive bench stack and context parts",
+  "status": "Development hold",
+  "supports_allowed": false,
+  "purchases_prints_or_powered_trials": 0,
+  "native_bench_assembly": "bench/Roller-300-DS11-inline-bench.limo",
+  "printed_parts": [
+    {
+      "part": "Flush horn adapter",
+      "quantity": 1,
+      "material": "PETG",
+      "export_base": "bench/flush-horn-adapter",
+      "orientation": "Horn flange down",
+      "status": "Zero support paths and no flagged layers with the 30-wall process. Check purchased M4 heads and horn pilot."
+    },
+    {
+      "part": "Ramped inline receiver",
+      "quantity": 1,
+      "material": "PETG",
+      "export_base": "receiver-ramp-r2/ramped-inline-receiver",
+      "orientation": "Square mouth down",
+      "status": "Zero support paths and no flagged layers with the 30-wall process. Check peg, rear hub hex, locknut and tie engagement."
+    },
+    {
+      "part": "Straight bearing barrel",
+      "quantity": 1,
+      "material": "PETG",
+      "export_base": "open-barrel-r2/straight-bearing-barrel",
+      "orientation": "Inboard end down",
+      "status": "Zero support paths and no flagged layers with the 30-wall process. Sleeve for bench use, needs outer mount and axial location."
+    },
+    {
+      "part": "Inboard cap",
+      "quantity": 1,
+      "material": "PETG",
+      "export_base": "open-barrel-r2/flat-cap-inboard",
+      "orientation": "Inboard face down",
+      "status": "Zero support paths and no flagged layers with the 30-wall process. Inboard tie-nut seating and wrench access open."
+    },
+    {
+      "part": "Countersunk outboard cap",
+      "quantity": 1,
+      "material": "PETG",
+      "export_base": "open-barrel-r2/flat-cap-outboard",
+      "orientation": "Outboard face down",
+      "status": "Zero support paths and no flagged layers with the 30-wall process. Verify real flush screw heads."
+    },
+    {
+      "part": "Outer-race spacer",
+      "quantity": 1,
+      "material": "PETG",
+      "export_base": "open-barrel-r2/outer-race-spacer",
+      "orientation": "Flat",
+      "status": "Zero support paths and no flagged layers. Add measured shims only after confirming stack gaps."
+    },
+    {
+      "part": "Inner-race spacer",
+      "quantity": 1,
+      "material": "PETG",
+      "DS10_export_role": "inner-spacer",
+      "orientation": "Flat",
+      "status": "Zero support paths and no flagged layers. Check clearance of the actual seal ID and spacer height."
+    },
+    {
+      "part": "Rotating hub",
+      "quantity": 1,
+      "material": "PETG",
+      "DS10_export_role": "rotating-hub",
+      "orientation": "Outboard down for next comparison",
+      "status": "Support-free process unresolved. Keep receiving gauge for printed 30 mm journal."
+    },
+    {
+      "part": "Coplanar wheel core",
+      "quantity": 1,
+      "material": "PETG",
+      "export_base": "wheel-plane/coplanar-wheel-core",
+      "orientation": "Outboard face down",
+      "status": "Reduced print flags. Hold overhangs, residual floating shell and local section check."
+    },
+    {
+      "part": "Replaceable traction sleeve",
+      "quantity": 1,
+      "material": "TPU",
+      "DS10_export_role": "tread",
+      "orientation": "Inboard face down",
+      "status": "Zero support paths and one flagged overhang layer."
+    },
+    {
+      "part": "Tread clamp ring",
+      "quantity": 1,
+      "material": "PETG",
+      "DS10_export_role": "tread-ring",
+      "orientation": "Inboard face down",
+      "status": "Zero support paths and no flagged layers with the 30-wall process."
+    },
+    {
+      "part": "Frame and removable cartridge and servo mounts",
+      "quantity": null,
+      "material": "PETG plus metal hardware",
+      "status": "Mount interfaces and print split pending. Frame-window file is a CAD corridor witness only."
+    }
+  ],
+  "purchased_hardware": [
+    {"part": "INJORA INJS035-360", "quantity": 1, "gate": "Received case, boot, ear shape, shaft and center screw"},
+    {"part": "goBILDA 1906-0025-0032 metal servo horn", "quantity": 1, "gate": "25T spline, pilot and thread measurement"},
+    {"part": "Servo center screw", "quantity": 1, "gate": "Match received servo and horn"},
+    {"part": "M4 countersunk adapter screws", "quantity": 4, "gate": "Length, head taper, usable engagement and bottoming measured against received horn"},
+    {"part": "6906-2RS 30x47x9 bearings", "quantity": 2, "gate": "Measure envelopes, seals and axial play"},
+    {"part": "M3 countersunk barrel ties with nuts", "quantity": 3, "gate": "Length, flush head, retained nut and access for final mount"},
+    {"part": "M6x80 tie, washer and M6 locknut", "quantity": 1, "gate": "Carry DS10 hardware spec, receive dimensions and verify thread projection into Ø8 relief"},
+    {"part": "Wheel and tread fasteners", "quantity": null, "gate": "Carry DS10 installed fasteners. Recheck remaining clamp and head sections after wheel changes"},
+    {"part": "Axial adjustment shims", "quantity": null, "gate": "Select from measured endplay with seal-safe contact"}
+  ],
+  "excluded_from_inline_candidate": [
+    "24T input pulley",
+    "48T output pulley",
+    "3M 9mm 210mm belt",
+    "48mm 8mm REX input shaft",
+    "Input 608 bearings, retainers, clip, spacers and end screw",
+    "Belt tension carrier and offset servo bridge"
+  ]
+}

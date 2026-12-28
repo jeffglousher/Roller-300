@@ -1,0 +1,714 @@
+{
+  "schema_version": 1,
+  "record_kind": "Native exact-source NIW3 receiving coupons",
+  "created_at_utc": "2026-10-17T17:43:03.030215+00:00",
+  "source_project": "design/indoor-wheel-2026-10-17/native/Roller-300-indoor-wheel-NIW3.limo",
+  "source_project_sha256": "484a05579527256cdacbbc18d866fd8a47139aa6cd1d780153a16c45b92ee909",
+  "source_validation": "design/indoor-wheel-2026-10-17/native-validation.json",
+  "source_validation_sha256": "0a89d2e48b8eaf1d6e9e1c2f765dd8e93df54369e3949681c1d28762ba807845",
+  "canonical_S31_sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "authoring_tool": "tools/prepare_indoor_wheel_coupons.py",
+  "authoring_tool_sha256": "c081471a08eb798c733617476d4c10bb9341bb296fe6584d5b5e0151819c1a8c",
+  "native_executable_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+  "coupons": [
+    {
+      "id": "C01-PETG-key-seat",
+      "part": "wheel-core",
+      "material": "PETG",
+      "rotation_y_deg": -30,
+      "box_low": [
+        114,
+        110,
+        111
+      ],
+      "box_high": [
+        124,
+        149.8,
+        135
+      ],
+      "fit_targets": [
+        "actual curved rim land and axial key pocket",
+        "fixed inboard tread stop",
+        "C02 mating TPU key insertion/removal"
+      ],
+      "limits": [
+        "Removable outboard flange and full-circumference tread tension absent"
+      ],
+      "source_body_id": 1,
+      "native_coupon_body_id": 117,
+      "native_operations": [
+        {
+          "tool": "solid_move_copy",
+          "arguments": {
+            "body_ids": [
+              1
+            ],
+            "translation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "pivot": {
+              "x": 0,
+              "y": 0,
+              "z": 123
+            },
+            "copy": true,
+            "rotation": [
+              0,
+              -0.25881904510252074,
+              0,
+              0.9659258262890683
+            ]
+          }
+        },
+        {
+          "native_crop_shape": {
+            "box_low": [
+              114,
+              110,
+              111
+            ],
+            "box_high": [
+              124,
+              149.8,
+              135
+            ]
+          }
+        },
+        {
+          "tool": "solid_combine",
+          "arguments": {
+            "target_body_id": 117,
+            "tool_body_ids": [
+              118
+            ],
+            "operation": "intersect",
+            "keep_tools": false
+          }
+        }
+      ],
+      "native_metrics": {
+        "bbox_max": [
+          121.93421936035156,
+          146.8000030517578,
+          135.0
+        ],
+        "bbox_min": [
+          116.98615264892578,
+          110.0,
+          111.0
+        ],
+        "id": 117,
+        "name": "Body117",
+        "triangle_count": 76,
+        "vertex_count": 228
+      },
+      "fine_STL_minus_scene_bounds_mm": {
+        "bbox_min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bbox_max": [
+          0.0536956787109375,
+          0.0,
+          0.0
+        ]
+      },
+      "bound_comparison": "Native scene AABB and finer native STL remain inside the crop AABB within0.001mm, and matching-axis extrema differ by at most0.2mm. Every fine STL vertex also passes literal cylinder radius containment where applicable. Scene extrema are not exact BRep dimensions.",
+      "native_closed_solid_check": {
+        "manifold_solid_brep_count": 1,
+        "closed_shell_count": 1,
+        "native_operation": "solid_export_step",
+        "bytes": 48191,
+        "in_memory_STEP_sha256": "53b65ab856b429c64d262e81c8b07d82b22d00c89f8c18233f004e6ce34168c2"
+      },
+      "STL": {
+        "path": "design/indoor-wheel-2026-10-17/coupons/C01-PETG-key-seat.stl",
+        "bytes": 28552,
+        "sha256": "f575531c335b44cb628903a8e2ff8e3168c6071fb5ac3b6a89021ba49db40d9a",
+        "encoding": "ASCII",
+        "triangle_count": 108,
+        "ordered_float32_vertex_payload_sha256": "ecef72d00f48469e831a3a10ef5acf3a589bf07b311206a158c6212840cacd2b",
+        "bbox_min": [
+          116.98615264892578,
+          110.0,
+          111.0
+        ],
+        "bbox_max": [
+          121.9879150390625,
+          146.8000030517578,
+          135.0
+        ],
+        "max_radius_about_Y_at_X0_Z123_mm": 121.99999980400335,
+        "closed_oriented_edge_check": {
+          "edge_count": 162,
+          "zero_area_facets": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonopposed_shared_edges": 0
+        },
+        "signed_tetrahedral_volume_mm3": 2664.6743259850896,
+        "mesh_check_scope": "Exact float32 vertex identity; every edge belongs to two oppositely directed facets, no zero-area facet. No vertex merging or mesh edits; self-intersections are not tested."
+      },
+      "physical_fit_qualified": false
+    },
+    {
+      "id": "C02-TPU-key",
+      "part": "tread",
+      "material": "TPU for AMS",
+      "rotation_y_deg": -30,
+      "box_low": [
+        114,
+        110,
+        111
+      ],
+      "box_high": [
+        124,
+        149.8,
+        135
+      ],
+      "fit_targets": [
+        "actual continuous skin thickness and axial key",
+        "C01 mating PETG pocket"
+      ],
+      "limits": [
+        "A small sector cannot qualify full-ring flexibility, adhesion, sound or grip"
+      ],
+      "source_body_id": 41,
+      "native_coupon_body_id": 119,
+      "native_operations": [
+        {
+          "tool": "solid_move_copy",
+          "arguments": {
+            "body_ids": [
+              41
+            ],
+            "translation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "pivot": {
+              "x": 0,
+              "y": 0,
+              "z": 123
+            },
+            "copy": true,
+            "rotation": [
+              0,
+              -0.25881904510252074,
+              0,
+              0.9659258262890683
+            ]
+          }
+        },
+        {
+          "native_crop_shape": {
+            "box_low": [
+              114,
+              110,
+              111
+            ],
+            "box_high": [
+              124,
+              149.8,
+              135
+            ]
+          }
+        },
+        {
+          "tool": "solid_combine",
+          "arguments": {
+            "target_body_id": 119,
+            "tool_body_ids": [
+              120
+            ],
+            "operation": "intersect",
+            "keep_tools": false
+          }
+        }
+      ],
+      "native_metrics": {
+        "bbox_max": [
+          122.93476104736328,
+          146.64999389648438,
+          135.0
+        ],
+        "bbox_min": [
+          120.19999694824219,
+          111.3499984741211,
+          111.0
+        ],
+        "id": 119,
+        "name": "Body119",
+        "triangle_count": 52,
+        "vertex_count": 156
+      },
+      "fine_STL_minus_scene_bounds_mm": {
+        "bbox_min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bbox_max": [
+          0.053253173828125,
+          0.0,
+          0.0
+        ]
+      },
+      "bound_comparison": "Native scene AABB and finer native STL remain inside the crop AABB within0.001mm, and matching-axis extrema differ by at most0.2mm. Every fine STL vertex also passes literal cylinder radius containment where applicable. Scene extrema are not exact BRep dimensions.",
+      "native_closed_solid_check": {
+        "manifold_solid_brep_count": 1,
+        "closed_shell_count": 1,
+        "native_operation": "solid_export_step",
+        "bytes": 32956,
+        "in_memory_STEP_sha256": "cdca609d984a42ceb05789e26b85436267287752f1247851d7f7ebbda618fe86"
+      },
+      "STL": {
+        "path": "design/indoor-wheel-2026-10-17/coupons/C02-TPU-key.stl",
+        "bytes": 20980,
+        "sha256": "c1f2d85d16689f1a45450c7b7f7acd55a48bbd0e45373860a118276b4f8253aa",
+        "encoding": "ASCII",
+        "triangle_count": 84,
+        "ordered_float32_vertex_payload_sha256": "1de858547e675905a942f4950e32d8d0536a292d9c8a629c38eb44b6c8cf868f",
+        "bbox_min": [
+          120.19999694824219,
+          111.3499984741211,
+          111.0
+        ],
+        "bbox_max": [
+          122.9880142211914,
+          146.64999389648438,
+          135.0
+        ],
+        "max_radius_about_Y_at_X0_Z123_mm": 123.00000269195499,
+        "closed_oriented_edge_check": {
+          "edge_count": 126,
+          "zero_area_facets": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonopposed_shared_edges": 0
+        },
+        "signed_tetrahedral_volume_mm3": 1846.1211280359955,
+        "mesh_check_scope": "Exact float32 vertex identity; every edge belongs to two oppositely directed facets, no zero-area facet. No vertex merging or mesh edits; self-intersections are not tested."
+      },
+      "physical_fit_qualified": false
+    },
+    {
+      "id": "C03-outboard-6805-seat",
+      "part": "wheel-core",
+      "material": "PETG",
+      "cylinder_od": 60,
+      "y_range": [
+        132,
+        144
+      ],
+      "fit_targets": [
+        "actual selected 37mm outer-race bore",
+        "35mm shoulder opening",
+        "three actual M3 bearing-cap nut cells"
+      ],
+      "limits": [
+        "Received bearing outer ring and seal faces remain unmeasured",
+        "Outboard retainer and full hub/spoke loading are absent"
+      ],
+      "source_body_id": 1,
+      "native_coupon_body_id": 121,
+      "native_operations": [
+        {
+          "tool": "solid_move_copy",
+          "arguments": {
+            "body_ids": [
+              1
+            ],
+            "translation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "pivot": {
+              "x": 0,
+              "y": 0,
+              "z": 123
+            },
+            "copy": true
+          }
+        },
+        {
+          "native_crop_shape": {
+            "cylinder_axis": "Y",
+            "center_xz": [
+              0,
+              123
+            ],
+            "diameter_mm": 60,
+            "y_range": [
+              132,
+              144
+            ]
+          }
+        },
+        {
+          "tool": "solid_combine",
+          "arguments": {
+            "target_body_id": 121,
+            "tool_body_ids": [
+              122
+            ],
+            "operation": "intersect",
+            "keep_tools": false
+          }
+        }
+      ],
+      "native_metrics": {
+        "bbox_max": [
+          30.0,
+          144.0,
+          152.98171997070312
+        ],
+        "bbox_min": [
+          -29.926921844482422,
+          132.0,
+          93.01827239990234
+        ],
+        "id": 121,
+        "name": "Body121",
+        "triangle_count": 1124,
+        "vertex_count": 3372
+      },
+      "fine_STL_minus_scene_bounds_mm": {
+        "bbox_min": [
+          -0.07307815551757812,
+          0.0,
+          -0.01827239990234375
+        ],
+        "bbox_max": [
+          0.0,
+          0.0,
+          0.018280029296875
+        ]
+      },
+      "bound_comparison": "Native scene AABB and finer native STL remain inside the crop AABB within0.001mm, and matching-axis extrema differ by at most0.2mm. Every fine STL vertex also passes literal cylinder radius containment where applicable. Scene extrema are not exact BRep dimensions.",
+      "native_closed_solid_check": {
+        "manifold_solid_brep_count": 1,
+        "closed_shell_count": 1,
+        "native_operation": "solid_export_step",
+        "bytes": 98025,
+        "in_memory_STEP_sha256": "92b383b64b8d6b5e7968afebda87cdec75d005c9ff704ecf232553e2aff3bfb3"
+      },
+      "STL": {
+        "path": "design/indoor-wheel-2026-10-17/coupons/C03-outboard-6805-seat.stl",
+        "bytes": 609936,
+        "sha256": "e655e3794de13df51591618e206769f5b3ab2df7b17314151e6e7f46a425e7dc",
+        "encoding": "ASCII",
+        "triangle_count": 2496,
+        "ordered_float32_vertex_payload_sha256": "910039d20706ccd4f51bd848a67473462a645a3d94b818abbeff27b6d10ad410",
+        "bbox_min": [
+          -30.0,
+          132.0,
+          93.0
+        ],
+        "bbox_max": [
+          30.0,
+          144.0,
+          153.0
+        ],
+        "max_radius_about_Y_at_X0_Z123_mm": 30.000004025651805,
+        "closed_oriented_edge_check": {
+          "edge_count": 3744,
+          "zero_area_facets": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonopposed_shared_edges": 0
+        },
+        "signed_tetrahedral_volume_mm3": 20699.97590642137,
+        "mesh_check_scope": "Exact float32 vertex identity; every edge belongs to two oppositely directed facets, no zero-area facet. No vertex merging or mesh edits; self-intersections are not tested."
+      },
+      "physical_fit_qualified": false
+    },
+    {
+      "id": "C04-journal-and-ties",
+      "part": "fixed-spindle",
+      "material": "PETG",
+      "cylinder_od": 25,
+      "y_range": [
+        124,
+        134
+      ],
+      "fit_targets": [
+        "actual 24.8mm journal",
+        "12mm hollow bore",
+        "three R9.25 M3 tie passages"
+      ],
+      "limits": [
+        "Root head pockets, endcap retention and long-spindle stiffness are absent"
+      ],
+      "source_body_id": 61,
+      "native_coupon_body_id": 123,
+      "native_operations": [
+        {
+          "tool": "solid_move_copy",
+          "arguments": {
+            "body_ids": [
+              61
+            ],
+            "translation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "pivot": {
+              "x": 0,
+              "y": 0,
+              "z": 123
+            },
+            "copy": true
+          }
+        },
+        {
+          "native_crop_shape": {
+            "cylinder_axis": "Y",
+            "center_xz": [
+              0,
+              123
+            ],
+            "diameter_mm": 25,
+            "y_range": [
+              124,
+              134
+            ]
+          }
+        },
+        {
+          "tool": "solid_combine",
+          "arguments": {
+            "target_body_id": 123,
+            "tool_body_ids": [
+              124
+            ],
+            "operation": "intersect",
+            "keep_tools": false
+          }
+        }
+      ],
+      "native_metrics": {
+        "bbox_max": [
+          12.399999618530273,
+          134.0,
+          135.39999389648438
+        ],
+        "bbox_min": [
+          -12.399999618530273,
+          124.0,
+          110.5999984741211
+        ],
+        "id": 123,
+        "name": "Body123",
+        "triangle_count": 732,
+        "vertex_count": 2196
+      },
+      "fine_STL_minus_scene_bounds_mm": {
+        "bbox_min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bbox_max": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "bound_comparison": "Native scene AABB and finer native STL remain inside the crop AABB within0.001mm, and matching-axis extrema differ by at most0.2mm. Every fine STL vertex also passes literal cylinder radius containment where applicable. Scene extrema are not exact BRep dimensions.",
+      "native_closed_solid_check": {
+        "manifold_solid_brep_count": 1,
+        "closed_shell_count": 1,
+        "native_operation": "solid_export_step",
+        "bytes": 26508,
+        "in_memory_STEP_sha256": "77a0591932a4a37f4264563bbd0219323ec473a47fe6b46ba335901c7329b541"
+      },
+      "STL": {
+        "path": "design/indoor-wheel-2026-10-17/coupons/C04-journal-and-ties.stl",
+        "bytes": 402069,
+        "sha256": "80d19caf32821d79a397fbef2e4c60d8e100fd974530bf4206d858a05ae40544",
+        "encoding": "ASCII",
+        "triangle_count": 1692,
+        "ordered_float32_vertex_payload_sha256": "b0d9b93eeba86fe7953518f799dd2286fc7e96db769e7c11c773b0e824820347",
+        "bbox_min": [
+          -12.399999618530273,
+          124.0,
+          110.5999984741211
+        ],
+        "bbox_max": [
+          12.399999618530273,
+          134.0,
+          135.39999389648438
+        ],
+        "max_radius_about_Y_at_X0_Z123_mm": 12.400005559455657,
+        "closed_oriented_edge_check": {
+          "edge_count": 2538,
+          "zero_area_facets": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonopposed_shared_edges": 0
+        },
+        "signed_tetrahedral_volume_mm3": 3423.9686441672675,
+        "mesh_check_scope": "Exact float32 vertex identity; every edge belongs to two oppositely directed facets, no zero-area facet. No vertex merging or mesh edits; self-intersections are not tested."
+      },
+      "physical_fit_qualified": false
+    },
+    {
+      "id": "C05-flange-M3-nut",
+      "part": "wheel-core",
+      "material": "PETG",
+      "box_low": [
+        108,
+        139.5,
+        116
+      ],
+      "box_high": [
+        123,
+        146.8,
+        130
+      ],
+      "fit_targets": [
+        "actual R115 flange nut boss",
+        "true hex AF6 nut cell",
+        "inboard nut insertion and M3 passage"
+      ],
+      "limits": [
+        "Full retaining ring and its recessed button-head seat are absent"
+      ],
+      "source_body_id": 1,
+      "native_coupon_body_id": 125,
+      "native_operations": [
+        {
+          "tool": "solid_move_copy",
+          "arguments": {
+            "body_ids": [
+              1
+            ],
+            "translation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "pivot": {
+              "x": 0,
+              "y": 0,
+              "z": 123
+            },
+            "copy": true
+          }
+        },
+        {
+          "native_crop_shape": {
+            "box_low": [
+              108,
+              139.5,
+              116
+            ],
+            "box_high": [
+              123,
+              146.8,
+              130
+            ]
+          }
+        },
+        {
+          "tool": "solid_combine",
+          "arguments": {
+            "target_body_id": 125,
+            "tool_body_ids": [
+              126
+            ],
+            "operation": "intersect",
+            "keep_tools": false
+          }
+        }
+      ],
+      "native_metrics": {
+        "bbox_max": [
+          120.7774429321289,
+          146.8000030517578,
+          130.0
+        ],
+        "bbox_min": [
+          108.0,
+          139.5,
+          116.0
+        ],
+        "id": 125,
+        "name": "Body125",
+        "triangle_count": 352,
+        "vertex_count": 1056
+      },
+      "fine_STL_minus_scene_bounds_mm": {
+        "bbox_min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bbox_max": [
+          0.02256011962890625,
+          0.0,
+          0.0
+        ]
+      },
+      "bound_comparison": "Native scene AABB and finer native STL remain inside the crop AABB within0.001mm, and matching-axis extrema differ by at most0.2mm. Every fine STL vertex also passes literal cylinder radius containment where applicable. Scene extrema are not exact BRep dimensions.",
+      "native_closed_solid_check": {
+        "manifold_solid_brep_count": 1,
+        "closed_shell_count": 1,
+        "native_operation": "solid_export_step",
+        "bytes": 81076,
+        "in_memory_STEP_sha256": "a8d1b9136d6ae222970fa739f40602480a0053153b9535c0070a037be24b7d62"
+      },
+      "STL": {
+        "path": "design/indoor-wheel-2026-10-17/coupons/C05-flange-M3-nut.stl",
+        "bytes": 160809,
+        "sha256": "1b300cf93f126f4699cf2d390e82e1a6d2f3c0f7549c3a4ec8890306661d36a1",
+        "encoding": "ASCII",
+        "triangle_count": 678,
+        "ordered_float32_vertex_payload_sha256": "b9fe60e5458df375c6dd626e9b4b797c80278d0d1bdaa6921e7633c4ae2b34e2",
+        "bbox_min": [
+          108.0,
+          139.5,
+          116.0
+        ],
+        "bbox_max": [
+          120.80000305175781,
+          146.8000030517578,
+          130.0
+        ],
+        "max_radius_about_Y_at_X0_Z123_mm": 120.80000305175781,
+        "closed_oriented_edge_check": {
+          "edge_count": 1017,
+          "zero_area_facets": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonopposed_shared_edges": 0
+        },
+        "signed_tetrahedral_volume_mm3": 812.3037682694685,
+        "mesh_check_scope": "Exact float32 vertex identity; every edge belongs to two oppositely directed facets, no zero-area facet. No vertex merging or mesh edits; self-intersections are not tested."
+      },
+      "physical_fit_qualified": false
+    }
+  ],
+  "native_feature_errors": 0,
+  "native_project": {
+    "path": "design/indoor-wheel-2026-10-17/coupons/Roller-300-NIW3-receiving-coupons.limo",
+    "sha256": "a42374f7414a2f000fd9482461a0b5bdc83f420ecf4c1f35d57da0cd249a7fab",
+    "bytes": 2062260
+  },
+  "scope": "Saved source copied and cropped only by native BRep intersection; Python inspects STL serialization without editing mesh geometry. Source-datum unsliced exports need deliberate slicer orientation and bed placement.",
+  "physical_print_or_fit_performed": false,
+  "sound_or_grip_qualified": false,
+  "full_wheel_or_chassis_release": false,
+  "output_owner": "Roller-300 NIW3 receiving-fit gate",
+  "output_budget_bytes": 5242880,
+  "output_release_condition": "Retain while NIW3 fit gate is referenced; replace superseded owned coupon outputs only after review",
+  "protected_source_bytes_unchanged": true,
+  "output_bytes_including_report": 3305918
+}

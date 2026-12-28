@@ -1,0 +1,157 @@
+{
+  "schema": "roller300.wheel-mount-chassis-not-run.v1",
+  "revision": "NM1",
+  "date_local": "2026-10-18",
+  "owner": "/root/wheel_belt_review",
+  "status": "NOT RUN: rejected native support has no accepted STEP/closed-mesh export",
+  "run_complete": false,
+  "native_clearance_certificate_available": false,
+  "inputs": {
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+      "bytes": 5887308
+    },
+    "frozen39_donor": {
+      "path": "design/indoor-wheel-2026-10-17/chassis-integration.json",
+      "sha256": "bd1a06adfb8e18dd9f56753f87b5cf430cd7cfd573e71e576f19505e1e7250b0",
+      "bytes": 392482
+    },
+    "rejected_native_model": {
+      "path": "design/wheel-mount-review-2026-10-18/native/NM1-clean-rebuild-rejected.limo",
+      "sha256": "e6d64e5d506e33e464c3477ad90d504f5c3040c577f4a075b72ff06c19f86c4e",
+      "bytes": 2099927
+    },
+    "native_rejection_record": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-final.json",
+      "sha256": "bedca26a6380676fdcbbd126b4042d92213d17fbf7bcff5f09a44ddb9d789327",
+      "bytes": 159010
+    },
+    "prepared_checker": {
+      "path": "tools/check_wheel_mount_chassis.py",
+      "sha256": "114024b9aed2cbea598451d4cdc25616897f9b9e91f45c9b91e90f5088db47ae",
+      "bytes": 32027
+    }
+  },
+  "source_native_feature_count": 772,
+  "source_native_feature_error_count": 0,
+  "blocker": {
+    "attempted": true,
+    "body_id": 137,
+    "native_export_succeeded": false,
+    "arguments": {
+      "body_ids": [
+        137
+      ],
+      "scope": "definition",
+      "linear_deflection": 0.03,
+      "angular_deflection": 0.15
+    },
+    "native_error_preview": "Native export topology is not a closed oriented mesh: 4 invalid links; 1 native shells; export boundary attempts/repaired/added triangles 0/0/0",
+    "invalid_links": 4,
+    "native_shells": 1,
+    "boundary_repair_attempts": 0,
+    "boundaries_repaired": 0,
+    "repair_added_triangles": 0,
+    "original_error_text_characters": 3864,
+    "full_error_text_in_author_record": false,
+    "error_retention_note": "NativeCadClient compacted the long error. The independent fresh replay is requested to retain the exact raw native error without changing geometry.",
+    "scene_triangle_count_is_not_a_closed_export_proof": true
+  },
+  "planned_query_roster": {
+    "retained_body_ids": [
+      5,
+      10,
+      11,
+      12,
+      22,
+      27,
+      28,
+      29,
+      301,
+      309,
+      367,
+      368,
+      377,
+      378,
+      381,
+      382,
+      437,
+      440,
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      461,
+      505,
+      540,
+      541,
+      558,
+      575,
+      663,
+      664,
+      689
+    ],
+    "spindle_vs_retained39_two_sides": 78,
+    "opposite_spindles": 1,
+    "total_nominal_native_pairs": 79,
+    "input_travel_pairs": 56,
+    "proposed_screen_X_mm": [
+      -2,
+      2
+    ]
+  },
+  "actual_native_query_count": 0,
+  "actual_input_travel_pair_count": 0,
+  "continuously_qualified_travel_pairs": 0,
+  "input_travel_qualified": false,
+  "source_frame_history_selftests": {
+    "candidate": {
+      "path": "design/wheel-mount-review-2026-10-18/native/NM1-clean-rebuild-rejected.limo",
+      "sha256": "e6d64e5d506e33e464c3477ad90d504f5c3040c577f4a075b72ff06c19f86c4e",
+      "bytes": 2099927
+    },
+    "checker": {
+      "path": "tools/check_wheel_mount_chassis.py",
+      "sha256": "114024b9aed2cbea598451d4cdc25616897f9b9e91f45c9b91e90f5088db47ae",
+      "bytes": 32027
+    },
+    "actual_frame_pad_count": 8,
+    "actual_frame_cut_count": 17,
+    "tamper_rejections": [
+      "wrong_radius",
+      "missing_pad_join",
+      "wrong_pad_move",
+      "frame_move",
+      "donor_suppression",
+      "frame_pose",
+      "early_rollback",
+      "suffix_suppression",
+      "unbound_pad_history"
+    ],
+    "native_CAD_or_live_chassis_checks_run": false
+  },
+  "rejected_source_guard": {
+    "rejected_before_native_start": true,
+    "native_constructor_called": false,
+    "model_or_project_written": false,
+    "expected_error": "No accepted native mount source: rejected/incomplete geometry cannot enter the live screen"
+  },
+  "qualification": {
+    "full_chassis_integration_qualified": false,
+    "strength_qualified": false,
+    "physical_fit_qualified": false,
+    "physical_release": "HOLD"
+  },
+  "scope_note": "Nine pure in-memory frame-proof mutation tests and source rejection guard passed. They are not live native clearance queries. No accepted final spindle STEP, chassis screen, travel certificate, slice or print was produced.",
+  "output_budget_bytes": 262144,
+  "release_condition": "Preserve this honest NOTRUN record while referenced; future accepted geometry requires a new source-bound live screen."
+}

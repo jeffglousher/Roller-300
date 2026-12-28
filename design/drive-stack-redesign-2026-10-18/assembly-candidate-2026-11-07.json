@@ -1,0 +1,213 @@
+{
+  "schema": "roller300.ds4.assembly-candidate.v1",
+  "status": "PROPOSED / NOT ASSEMBLY OR PRINT RELEASE",
+  "canonical_revision": "S31",
+  "candidate_revision": "DS4",
+  "physical_release": "HOLD",
+  "model": "native/Roller-300-DS4-6906-rotating-hub.limo",
+  "role_authority": "native-DS4-export-handoff.json",
+  "quantity_scope": "One unpowered drive; double output quantities for a vehicle. Input components retain S31 BOM quantities and receiving gates.",
+  "output_parts_one_drive": [
+    {
+      "part": "Printed wheel pulley",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "Printed wheel core",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "Printed rotating hub",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "Replaceable TPU tread",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "Printed tread retaining ring",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "Printed inner-ring spacer nominal 16 mm",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "Printed stationary housing",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "Printed inboard housing cap",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "Printed outboard housing cap",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "6906-2RS 30x47x9 bearing",
+      "quantity": 2,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "M4x16 ISO7380 wheel screw",
+      "quantity": 6,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "M4 DIN985 wheel nut",
+      "quantity": 6,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "M3x18 ISO7380 cap screw",
+      "quantity": 6,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "M3 DIN985 cap nut",
+      "quantity": 6,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "M6x80 ISO7380 tie screw",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "M6 ISO7089 washer",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "M6 DIN985 nut",
+      "quantity": 1,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "M4x25 housing mount screw",
+      "quantity": 4,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "M4 housing mount nyloc",
+      "quantity": 4,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    },
+    {
+      "part": "OD12 housing mount washer",
+      "quantity": 8,
+      "receiving_status": "UNMEASURED",
+      "source": "native-DS4-export-handoff.json"
+    }
+  ],
+  "retained_input_interfaces": [
+    "Purchased 48 mm / 8 mm REX shaft",
+    "Metal 25T servo horn",
+    "608 input bearings",
+    "Rigid 24T/48T 3M 9 mm 210 mm belt drivetrain",
+    "Independent load support"
+  ],
+  "proposed_service_sequence": [
+    {
+      "stage": "Bench capture",
+      "action": "Fit front bearing and cap with screws engaged in preloaded front lower nuts. Confirm every nut remains retained during all later housing orientations.",
+      "qualified": false
+    },
+    {
+      "stage": "Housing installation",
+      "action": "Prove populated housing insertion and fastening against actual retained chassis, carrier and input parts on both sides. No frame cut for off-stage loose nut loading.",
+      "qualified": false
+    },
+    {
+      "stage": "Rotating stack",
+      "action": "Install hub, bearings, spacer and pulley in a demonstrated accessible order. Check the front preassembly does not trap the hub or prevent inner-ring stack closure.",
+      "qualified": false
+    },
+    {
+      "stage": "Wheel and belt",
+      "action": "Prove closed belt placement before inaccessible cap closure, wheel fastening, tension adjustment and access with declared neighboring parts retained.",
+      "qualified": false
+    },
+    {
+      "stage": "Reverse service",
+      "action": "Reverse each stage on both sides, including belt release, wheel removal, tie access, cap screw reach and retained nut control. Clear waypoints alone do not prove motion.",
+      "qualified": false
+    }
+  ],
+  "width_contract": {
+    "target_mm": 300,
+    "historical_nominal_envelope_with_locating_allowance_mm": 299.8,
+    "remaining_total_allowance_mm": 0.2,
+    "qualified": false,
+    "acceptance": "Maximum assembled width including both sides print variation, axial freedom, bearing play, tread/ring variation and runout must be <=300 mm throughout rotation. No assumed zero terms. A separate native revision is required if the measured/worst-case stack cannot fit.",
+    "measured_terms_mm": null
+  },
+  "receiving_gates": [
+    "Actual bearing width/ID/OD/seal protrusion and fitted axial float",
+    "PETG seat and journal coupons; no forced fits",
+    "Actual screw length/chamfer/nylon engagement and driver access",
+    "Shaft, E-clip, horn center screw and belt fits",
+    "Inner spacer length and free rotation without unintended preload",
+    "Nut retention in declared handling orientations",
+    "Full rotating width/runout measurement on both sides"
+  ],
+  "print_sequence": [
+    "Small receiving coupons",
+    "Carrier roof/bearing trial",
+    "Larger one-drive fixture and wheel after earlier fits pass"
+  ],
+  "structural_risks": [
+    "Alternating bending of printed rotating hub",
+    "Housing leg/frame foot and aperture loads",
+    "PETG creep, layer direction and rough handling",
+    "Tie clamp/preload, torque keys and fastener loosening",
+    "TPU skin attachment, wear and noise remain unqualified"
+  ],
+  "qualification_exclusions": [
+    "Strength",
+    "Fatigue",
+    "Quietness",
+    "Child-use qualification",
+    "Powered operation"
+  ],
+  "native_housing_pose_findings": {
+    "evidence": "native-imported-poses-2026-11-07.json",
+    "both_seated_Common_empty": true,
+    "rejected_poses_both_sides": [
+      "Z+0.5 mm",
+      "Z+0.5 mm and axial34.571 mm outward",
+      "Z+0.5 mm and axial34.571 mm inward"
+    ],
+    "populated_assembly_qualified": false,
+    "continuous_motion_qualified": false
+  }
+}

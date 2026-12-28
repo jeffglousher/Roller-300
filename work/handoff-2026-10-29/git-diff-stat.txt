@@ -1,0 +1,1017 @@
+.gitattributes                                     |     10 +-
+ BOM.xlsx                                           |    Bin 24247 -> 23629 bytes
+ PLAN.md                                            |    263 +-
+ README.md                                          |     46 +-
+ Roller-300.nbcad                                   |    Bin 5755784 -> 5887308 bytes
+ bom.mjs                                            |    223 +-
+ checks/bom-check.json                              |    116 +-
+ checks/model-review.json                           | 300906 --------------
+ checks/shell-first-checks.json                     |   3876 -
+ checks/shell-slice-review.json                     |   2148 -
+ checks/shell-travel-checks.json                    |   2371 -
+ checks/supplier-sourcing-2026-10-03.json           |    219 -
+ design/README.md                                   |     52 +-
+ design/VERSION                                     |      1 -
+ design/adversarial-review-2026-10-06/README.md     |     39 -
+ .../adversarial-checks.json                        |   1143 -
+ design/adversarial-review-2026-10-06/body-1.step   |    Bin 10643 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-10.step  |    Bin 2744564 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-10.stl   |    Bin 248484 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-11.step  |    Bin 798798 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-12.step  |    Bin 114780 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-13.step  |    Bin 45454 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-13.stl   |    Bin 207484 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-18.step  |    Bin 5761 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-19.step  |    Bin 11661 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-2.step   |    Bin 9483 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-20.step  |    Bin 11686 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-21.step  |    Bin 25101 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-22.step  |    Bin 25280 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-224.step |    Bin 9468 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-227.step |    Bin 11692 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-26.step  |    Bin 5289832 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-26.stl   |    Bin 461684 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-27.step  |    Bin 2755246 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-27.stl   |    Bin 248484 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-28.step  |    Bin 801640 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-29.step  |    Bin 115016 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-3.step   |    Bin 9494 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-30.step  |    Bin 42282 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-30.stl   |    Bin 207484 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-301.step |    Bin 142415 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-301.stl  |    Bin 218484 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-309.step |    Bin 136205 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-309.stl  |    Bin 218484 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-32.step  |    Bin 1949941 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-32.stl   |    Bin 999484 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-357.step |    Bin 9467 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-358.step |    Bin 9477 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-367.step |    Bin 78233 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-367.stl  |    Bin 96284 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-368.step |    Bin 78391 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-368.stl  |    Bin 96284 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-373.step |    Bin 882371 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-373.stl  |    Bin 487484 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-376.step |    Bin 43379 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-376.stl  |    Bin 168884 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-377.step |    Bin 69729 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-377.stl  |    Bin 236284 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-378.step |    Bin 69729 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-378.stl  |    Bin 236284 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-380.step |    Bin 43425 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-380.stl  |    Bin 168884 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-381.step |    Bin 69823 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-381.stl  |    Bin 236284 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-382.step |    Bin 69823 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-382.stl  |    Bin 236284 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-383.step |    Bin 43313 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-383.stl  |    Bin 168884 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-384.step |    Bin 43359 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-384.stl  |    Bin 168884 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-387.step |    Bin 10469177 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-4.step   |    Bin 20681 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-412.step |    Bin 10471219 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-437.step |    Bin 839495 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-437.stl  |    Bin 553184 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-440.step |    Bin 835479 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-440.stl  |    Bin 553184 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-445.step |    Bin 3224910 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-446.step |    Bin 3223416 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-447.step |    Bin 2364421 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-448.step |    Bin 2366949 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-449.step |    Bin 38864 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-450.step |    Bin 38917 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-451.step |    Bin 16551 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-452.step |    Bin 16571 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-453.step |    Bin 16607 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-454.step |    Bin 16627 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-455.step |    Bin 552606 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-456.step |    Bin 541473 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-457.step |    Bin 38856 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-458.step |    Bin 38923 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-459.step |    Bin 38922 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-460.step |    Bin 38989 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-5.step   |    Bin 20788 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-9.step   |    Bin 5263244 -> 0 bytes
+ design/adversarial-review-2026-10-06/body-9.stl    |    Bin 461684 -> 0 bytes
+ .../capture-checks.json                            |    980 -
+ design/adversarial-review-2026-10-06/checks.json   |   3735 -
+ .../drivetrain-stack-native.png                    |    Bin 722439 -> 0 bytes
+ .../left-roof-open-native-interference.json        |   1589 -
+ .../native-preflight.json                          |    705 -
+ .../rex-input-stack-native.png                     |    Bin 734700 -> 0 bytes
+ .../rex-stack-section-native.png                   |    Bin 686660 -> 0 bytes
+ .../right-full-frame-native-interference.json      |   1589 -
+ .../s19-native-interference.json                   |   1672 -
+ .../s20-assembly-document.json                     |   3598 -
+ .../s20-live-assembly.json                         |   3598 -
+ .../s20-occurrences.json                           |      1 -
+ .../servo-captures-section-native.png              |    Bin 644618 -> 0 bytes
+ .../servo-mounts-native.png                        |    Bin 658758 -> 0 bytes
+ .../validation-summary.json                        |    289 -
+ .../wall-section-checks.json                       |     88 -
+ design/assembly-view-presets-validation.json       |    189 -
+ design/assembly-view-presets.json                  |   6230 +-
+ design/built-back.png                              |    Bin 116844 -> 0 bytes
+ design/built-front.png                             |    Bin 115373 -> 0 bytes
+ design/built-iso.png                               |    Bin 207337 -> 0 bytes
+ design/built-open-close.png                        |    Bin 420619 -> 0 bytes
+ design/built-open-front.png                        |    Bin 109025 -> 0 bytes
+ design/built-open-iso.png                          |    Bin 206282 -> 0 bytes
+ design/built-open-right.png                        |    Bin 126382 -> 0 bytes
+ design/built-right-crop.png                        |    Bin 99828 -> 0 bytes
+ design/built-right.png                             |    Bin 208997 -> 0 bytes
+ design/cad-foreground.png                          |    Bin 106127 -> 0 bytes
+ design/cad-now.png                                 |    Bin 609859 -> 0 bytes
+ design/cad-window.png                              |    Bin 67995 -> 0 bytes
+ design/chassis-fit-review-2026-10-07/README.md     |     46 -
+ .../bambu-native-gui-verification.json             |     26 -
+ design/chassis-fit-review-2026-10-07/body-10.stl   |    Bin 248484 -> 0 bytes
+ design/chassis-fit-review-2026-10-07/body-301.stl  |    Bin 218484 -> 0 bytes
+ design/chassis-fit-review-2026-10-07/body-367.stl  |    Bin 96284 -> 0 bytes
+ design/chassis-fit-review-2026-10-07/body-373.stl  |    Bin 487484 -> 0 bytes
+ design/chassis-fit-review-2026-10-07/body-376.stl  |    Bin 168884 -> 0 bytes
+ design/chassis-fit-review-2026-10-07/body-377.stl  |    Bin 236284 -> 0 bytes
+ design/chassis-fit-review-2026-10-07/body-378.stl  |    Bin 236284 -> 0 bytes
+ design/chassis-fit-review-2026-10-07/body-383.stl  |    Bin 168884 -> 0 bytes
+ design/chassis-fit-review-2026-10-07/body-437.stl  |    Bin 553184 -> 0 bytes
+ design/chassis-fit-review-2026-10-07/body-9.stl    |    Bin 461684 -> 0 bytes
+ .../envelopes-and-wheel-features.json              |   2743 -
+ .../fresh-native-replay.json                       |     78 -
+ .../fresh-native-wheel-clearances.json             |    149 -
+ .../independent/assembly-document.json             |   3598 -
+ .../independent/body-1.step                        |    Bin 10641 -> 0 bytes
+ .../independent/body-12.step                       |    Bin 114778 -> 0 bytes
+ .../independent/body-13.step                       |    Bin 45454 -> 0 bytes
+ .../independent/body-14.step                       |    Bin 9514 -> 0 bytes
+ .../independent/body-18.step                       |    Bin 5759 -> 0 bytes
+ .../independent/body-20.step                       |    Bin 11686 -> 0 bytes
+ .../independent/body-21.step                       |    Bin 25101 -> 0 bytes
+ .../independent/body-29.step                       |    Bin 115014 -> 0 bytes
+ .../independent/body-3.step                        |    Bin 9494 -> 0 bytes
+ .../independent/body-30.step                       |    Bin 42282 -> 0 bytes
+ .../independent/body-31.step                       |    Bin 11758 -> 0 bytes
+ .../independent/body-32.step                       |    Bin 1949941 -> 0 bytes
+ .../independent/body-32.stl                        |    Bin 999484 -> 0 bytes
+ .../independent/body-4.step                        |    Bin 20675 -> 0 bytes
+ .../independent/fresh-native-bounds.json           |    137 -
+ .../independent/hatch-restoration-replay.json      |     61 -
+ .../independent/hatch-restored-body-141.step       |    Bin 599089 -> 0 bytes
+ .../independent/hatch-restored-body-141.stl        |    Bin 354684 -> 0 bytes
+ .../independent/hatch-restored-body-32.step        |    Bin 3482732 -> 0 bytes
+ .../independent/hatch-restored-body-32.stl         |    Bin 1623384 -> 0 bytes
+ .../hatch-restored-native-interference.json        |   1210 -
+ .../independent/native-model.json                  | 370709 ------------------
+ .../independent/native-replay.json                 |      5 -
+ .../independent/preflight-all.json                 |   2427 -
+ .../independent/rear-driver-corridor-probes.json   |     70 -
+ .../native-save-receipt.json                       |      9 -
+ .../overall-before-native.png                      |    Bin 959773 -> 0 bytes
+ .../print-project-validation.json                  |    144 -
+ .../register-and-bom-audit.json                    |   1245 -
+ .../s21-access/body-10.step                        |    Bin 2744564 -> 0 bytes
+ .../s21-access/body-10.stl                         |    Bin 248484 -> 0 bytes
+ .../s21-access/body-13.step                        |    Bin 43527 -> 0 bytes
+ .../s21-access/body-13.stl                         |    Bin 203284 -> 0 bytes
+ .../s21-access/body-30.step                        |    Bin 34465 -> 0 bytes
+ .../s21-access/body-30.stl                         |    Bin 173884 -> 0 bytes
+ .../s21-access/body-301.step                       |    Bin 142415 -> 0 bytes
+ .../s21-access/body-301.stl                        |    Bin 218484 -> 0 bytes
+ .../s21-access/body-32.step                        |    Bin 1959139 -> 0 bytes
+ .../s21-access/body-32.stl                         |    Bin 1033484 -> 0 bytes
+ .../s21-access/body-367.step                       |    Bin 78231 -> 0 bytes
+ .../s21-access/body-367.stl                        |    Bin 96284 -> 0 bytes
+ .../s21-access/body-373.step                       |    Bin 882369 -> 0 bytes
+ .../s21-access/body-373.stl                        |    Bin 487484 -> 0 bytes
+ .../s21-access/body-376.step                       |    Bin 43377 -> 0 bytes
+ .../s21-access/body-376.stl                        |    Bin 168884 -> 0 bytes
+ .../s21-access/body-377.step                       |    Bin 69729 -> 0 bytes
+ .../s21-access/body-377.stl                        |    Bin 236284 -> 0 bytes
+ .../s21-access/body-378.step                       |    Bin 69729 -> 0 bytes
+ .../s21-access/body-378.stl                        |    Bin 236284 -> 0 bytes
+ .../s21-access/body-383.step                       |    Bin 43313 -> 0 bytes
+ .../s21-access/body-383.stl                        |    Bin 168884 -> 0 bytes
+ .../s21-access/body-437.step                       |    Bin 839493 -> 0 bytes
+ .../s21-access/body-437.stl                        |    Bin 553184 -> 0 bytes
+ .../s21-access/body-9.step                         |    Bin 5263244 -> 0 bytes
+ .../s21-access/body-9.stl                          |    Bin 461684 -> 0 bytes
+ .../s21-access/exact-fit-inspection.json           |    526 -
+ .../s21-access/native-preflight.json               |    468 -
+ .../s21-access/native-replay-export.json           |     78 -
+ .../s21-overall-native.png                         |    Bin 974132 -> 0 bytes
+ .../s21-wheel-access-native.png                    |    Bin 885627 -> 0 bytes
+ .../s21-wheel-outboard-toolpaths.json              |    105 -
+ .../s21-wheel-toolpaths.json                       |    104 -
+ .../tolerance-and-print-fit.md                     |     40 -
+ .../validation-summary.json                        |     41 -
+ .../wheel-driver-probes.json                       |    199 -
+ .../wheel-project-validation.json                  |     22 -
+ .../wheel-support-cavities.json                    |     42 -
+ design/clutch-on-shaft.png                         |    Bin 90062 -> 0 bytes
+ design/design_v0_1_assemble.nbcad.jsonc            |     16 -
+ design/design_v0_1_barrel_shell.nbcad.jsonc        |  14236 -
+ design/design_v0_1_drive_stack.nbcad.jsonc         |    813 -
+ design/design_v0_1_electronics_mounts.nbcad.jsonc  |   1120 -
+ design/design_v0_1_hardware_refs.nbcad.jsonc       |    720 -
+ design/design_v0_1_input_caps.nbcad.jsonc          |   1323 -
+ design/design_v0_1_input_carriage.nbcad.jsonc      |   2624 -
+ design/design_v0_1_structural_hatch.nbcad.jsonc    |   1335 -
+ design/design_v0_1_wheel_caps.nbcad.jsonc          |    855 -
+ design/drive-close.png                             |    Bin 302640 -> 0 bytes
+ design/drive-iso.png                               |    Bin 223424 -> 0 bytes
+ design/drive-locked-crop.png                       |    Bin 106564 -> 0 bytes
+ design/drive-locked.png                            |    Bin 188763 -> 0 bytes
+ design/drive-now-back.png                          |    Bin 118418 -> 0 bytes
+ design/drive-now-bottom.png                        |    Bin 841 -> 0 bytes
+ design/drive-now-check.png                         |    Bin 118247 -> 0 bytes
+ design/drive-now-front.png                         |    Bin 116765 -> 0 bytes
+ design/drive-now-iso-close.png                     |    Bin 197118 -> 0 bytes
+ design/drive-now-iso-crop.png                      |    Bin 479619 -> 0 bytes
+ design/drive-now-iso.png                           |    Bin 196586 -> 0 bytes
+ design/drive-now-left-close.png                    |    Bin 381532 -> 0 bytes
+ design/drive-now-left.png                          |    Bin 122627 -> 0 bytes
+ design/drive-now-side-close.png                    |    Bin 330200 -> 0 bytes
+ design/drive-now-side-crop.png                     |    Bin 164631 -> 0 bytes
+ design/drive-now-side.png                          |    Bin 122946 -> 0 bytes
+ design/drive-now-top.png                           |    Bin 158936 -> 0 bytes
+ design/drive-open.png                              |    Bin 222235 -> 0 bytes
+ design/drive-section.png                           |    Bin 34391 -> 0 bytes
+ design/drive-side-close.png                        |    Bin 188685 -> 0 bytes
+ design/drive-side.png                              |    Bin 125730 -> 0 bytes
+ design/drive-stack.png                             |    Bin 188046 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-10.step |    Bin 2753385 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-10.stl  |    Bin 240784 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-11.step |    Bin 798798 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-11.stl  |    Bin 40884 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-12.step |    Bin 52937 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-12.stl  |    Bin 2684 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-13.step |    Bin 45454 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-13.stl  |    Bin 207484 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-19.step |    Bin 11659 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-19.stl  |    Bin 33684 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-2.step  |    Bin 9481 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-2.stl   |    Bin 33684 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-22.step |    Bin 25282 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-22.stl  |    Bin 67284 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-26.step |    Bin 5501917 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-26.stl  |    Bin 520884 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-27.step |    Bin 2762867 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-27.stl  |    Bin 240784 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-28.step |    Bin 801640 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-28.stl  |    Bin 40884 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-29.step |    Bin 53107 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-29.stl  |    Bin 2684 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-30.step |    Bin 42282 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-30.stl  |    Bin 207484 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-301.step   |    Bin 182896 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-301.stl |    Bin 107584 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-307.step   |    Bin 28715 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-307.stl |    Bin 118484 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-309.step   |    Bin 175303 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-309.stl |    Bin 107584 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-315.step   |    Bin 32333 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-315.stl |    Bin 126884 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-32.step |    Bin 1964985 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-32.stl  |    Bin 997284 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-367.step   |    Bin 31688 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-367.stl |    Bin 68684 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-368.step   |    Bin 31738 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-368.stl |    Bin 68684 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-369.step   |    Bin 9452 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-369.stl |    Bin 33684 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-370.step   |    Bin 9450 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-370.stl |    Bin 33684 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-371.step   |    Bin 9468 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-371.stl |    Bin 33684 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-372.step   |    Bin 9460 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-372.stl |    Bin 33684 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-373.step   |    Bin 890429 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-373.stl |    Bin 486384 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-376.step   |    Bin 43379 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-376.stl |    Bin 168884 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-377.step   |    Bin 36154 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-377.stl |    Bin 101884 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-378.step   |    Bin 36154 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-378.stl |    Bin 101884 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-380.step   |    Bin 43425 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-380.stl |    Bin 168884 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-381.step   |    Bin 36192 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-381.stl |    Bin 101884 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-382.step   |    Bin 36192 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-382.stl |    Bin 101884 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-383.step   |    Bin 43313 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-383.stl |    Bin 168884 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-384.step   |    Bin 43359 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-384.stl |    Bin 168884 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-385.step   |    Bin 9486 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-385.stl |    Bin 33684 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-386.step   |    Bin 11722 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-386.stl |    Bin 33684 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-387.step   |    Bin 10659159 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-387.stl |    Bin 5904984 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-388.step   |    Bin 166554 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-388.stl |    Bin 308884 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-390.step   |    Bin 36382 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-390.stl |    Bin 34084 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-391.step   |    Bin 25002 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-391.stl |    Bin 51084 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-412.step   |    Bin 10471729 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-412.stl |    Bin 5909384 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-413.step   |    Bin 183706 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-413.stl |    Bin 308884 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-414.step   |    Bin 11780 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-414.stl |    Bin 33684 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-415.step   |    Bin 40962 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-415.stl |    Bin 34084 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-416.step   |    Bin 29904 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-416.stl |    Bin 51084 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-417.step   |    Bin 12006 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-417.stl |    Bin 33684 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-437.step   |    Bin 599647 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-437.stl |    Bin 421384 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-440.step   |    Bin 610428 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-440.stl |    Bin 421384 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-442.step   |    Bin 25010 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-442.stl |    Bin 51084 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/body-443.step   |    Bin 28905 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-443.stl |    Bin 51084 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-5.step  |    Bin 20790 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-5.stl   |    Bin 67284 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-9.step  |    Bin 5484047 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/body-9.stl   |    Bin 520884 -> 0 bytes
+ design/drivetrain-revision-2026-10-03/checks.json  |   3023 -
+ .../latest-native.png                              |    Bin 835761 -> 0 bytes
+ .../left-drive-native.png                          |    Bin 900946 -> 0 bytes
+ .../left-drive-review.png                          |    Bin 901052 -> 0 bytes
+ .../left-drive-top-native.png                      |    Bin 337800 -> 0 bytes
+ .../drivetrain-revision-2026-10-03/native-iso.png  |    Bin 955217 -> 0 bytes
+ .../drivetrain-stack-review-2026-10-04/README.md   |     35 -
+ .../clutch-exploded-native.png                     |    Bin 918907 -> 0 bytes
+ .../one-drive-fixture-native.png                   |    Bin 959384 -> 0 bytes
+ .../one-drive-stack-native.png                     |    Bin 913599 -> 0 bytes
+ .../one-drive-top-native.png                       |    Bin 342977 -> 0 bytes
+ .../preset-fit-fixture-native.png                  |    Bin 959520 -> 0 bytes
+ .../preset-fit-fixture-recalled-native.png         |    Bin 959520 -> 0 bytes
+ .../preset-input-module-native.png                 |    Bin 613966 -> 0 bytes
+ .../validation.json                                |     11 -
+ design/empty-cad.png                               |    Bin 151117 -> 0 bytes
+ design/ends-iso.png                                |    Bin 195410 -> 0 bytes
+ design/ends-side-close.png                         |    Bin 130865 -> 0 bytes
+ design/ends-side.png                               |    Bin 122343 -> 0 bytes
+ design/ends-top.png                                |    Bin 160538 -> 0 bytes
+ design/fixed-iso.png                               |    Bin 178872 -> 0 bytes
+ design/gen_meta.json                               |    154 -
+ design/menu-crop.png                               |    Bin 29847 -> 0 bytes
+ design/mount-capture-2026-10-04/body-10.step       |    Bin 2753385 -> 0 bytes
+ design/mount-capture-2026-10-04/body-10.stl        |    Bin 240784 -> 0 bytes
+ design/mount-capture-2026-10-04/body-11.step       |    Bin 798798 -> 0 bytes
+ design/mount-capture-2026-10-04/body-11.stl        |    Bin 40884 -> 0 bytes
+ design/mount-capture-2026-10-04/body-12.step       |    Bin 52937 -> 0 bytes
+ design/mount-capture-2026-10-04/body-12.stl        |    Bin 2684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-13.step       |    Bin 45454 -> 0 bytes
+ design/mount-capture-2026-10-04/body-13.stl        |    Bin 207484 -> 0 bytes
+ design/mount-capture-2026-10-04/body-19.step       |    Bin 11659 -> 0 bytes
+ design/mount-capture-2026-10-04/body-19.stl        |    Bin 33684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-2.step        |    Bin 9481 -> 0 bytes
+ design/mount-capture-2026-10-04/body-2.stl         |    Bin 33684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-22.step       |    Bin 25282 -> 0 bytes
+ design/mount-capture-2026-10-04/body-22.stl        |    Bin 67284 -> 0 bytes
+ design/mount-capture-2026-10-04/body-26.step       |    Bin 5501917 -> 0 bytes
+ design/mount-capture-2026-10-04/body-26.stl        |    Bin 520884 -> 0 bytes
+ design/mount-capture-2026-10-04/body-27.step       |    Bin 2762867 -> 0 bytes
+ design/mount-capture-2026-10-04/body-27.stl        |    Bin 240784 -> 0 bytes
+ design/mount-capture-2026-10-04/body-28.step       |    Bin 801640 -> 0 bytes
+ design/mount-capture-2026-10-04/body-28.stl        |    Bin 40884 -> 0 bytes
+ design/mount-capture-2026-10-04/body-29.step       |    Bin 53107 -> 0 bytes
+ design/mount-capture-2026-10-04/body-29.stl        |    Bin 2684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-30.step       |    Bin 42282 -> 0 bytes
+ design/mount-capture-2026-10-04/body-30.stl        |    Bin 207484 -> 0 bytes
+ design/mount-capture-2026-10-04/body-301.step      |    Bin 182896 -> 0 bytes
+ design/mount-capture-2026-10-04/body-301.stl       |    Bin 107584 -> 0 bytes
+ design/mount-capture-2026-10-04/body-307.step      |    Bin 28715 -> 0 bytes
+ design/mount-capture-2026-10-04/body-307.stl       |    Bin 118484 -> 0 bytes
+ design/mount-capture-2026-10-04/body-309.step      |    Bin 175303 -> 0 bytes
+ design/mount-capture-2026-10-04/body-309.stl       |    Bin 107584 -> 0 bytes
+ design/mount-capture-2026-10-04/body-315.step      |    Bin 32333 -> 0 bytes
+ design/mount-capture-2026-10-04/body-315.stl       |    Bin 126884 -> 0 bytes
+ design/mount-capture-2026-10-04/body-32.step       |    Bin 1937801 -> 0 bytes
+ design/mount-capture-2026-10-04/body-32.stl        |    Bin 994884 -> 0 bytes
+ design/mount-capture-2026-10-04/body-367.step      |    Bin 31688 -> 0 bytes
+ design/mount-capture-2026-10-04/body-367.stl       |    Bin 68684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-368.step      |    Bin 31738 -> 0 bytes
+ design/mount-capture-2026-10-04/body-368.stl       |    Bin 68684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-369.step      |    Bin 9452 -> 0 bytes
+ design/mount-capture-2026-10-04/body-369.stl       |    Bin 33684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-370.step      |    Bin 9450 -> 0 bytes
+ design/mount-capture-2026-10-04/body-370.stl       |    Bin 33684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-371.step      |    Bin 9468 -> 0 bytes
+ design/mount-capture-2026-10-04/body-371.stl       |    Bin 33684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-372.step      |    Bin 9460 -> 0 bytes
+ design/mount-capture-2026-10-04/body-372.stl       |    Bin 33684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-373.step      |    Bin 877093 -> 0 bytes
+ design/mount-capture-2026-10-04/body-373.stl       |    Bin 485184 -> 0 bytes
+ design/mount-capture-2026-10-04/body-376.step      |    Bin 43379 -> 0 bytes
+ design/mount-capture-2026-10-04/body-376.stl       |    Bin 168884 -> 0 bytes
+ design/mount-capture-2026-10-04/body-377.step      |    Bin 69727 -> 0 bytes
+ design/mount-capture-2026-10-04/body-377.stl       |    Bin 236284 -> 0 bytes
+ design/mount-capture-2026-10-04/body-378.step      |    Bin 69727 -> 0 bytes
+ design/mount-capture-2026-10-04/body-378.stl       |    Bin 236284 -> 0 bytes
+ design/mount-capture-2026-10-04/body-380.step      |    Bin 43425 -> 0 bytes
+ design/mount-capture-2026-10-04/body-380.stl       |    Bin 168884 -> 0 bytes
+ design/mount-capture-2026-10-04/body-381.step      |    Bin 69821 -> 0 bytes
+ design/mount-capture-2026-10-04/body-381.stl       |    Bin 236284 -> 0 bytes
+ design/mount-capture-2026-10-04/body-382.step      |    Bin 69821 -> 0 bytes
+ design/mount-capture-2026-10-04/body-382.stl       |    Bin 236284 -> 0 bytes
+ design/mount-capture-2026-10-04/body-383.step      |    Bin 43313 -> 0 bytes
+ design/mount-capture-2026-10-04/body-383.stl       |    Bin 168884 -> 0 bytes
+ design/mount-capture-2026-10-04/body-384.step      |    Bin 43359 -> 0 bytes
+ design/mount-capture-2026-10-04/body-384.stl       |    Bin 168884 -> 0 bytes
+ design/mount-capture-2026-10-04/body-385.step      |    Bin 9486 -> 0 bytes
+ design/mount-capture-2026-10-04/body-385.stl       |    Bin 33684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-386.step      |    Bin 11722 -> 0 bytes
+ design/mount-capture-2026-10-04/body-386.stl       |    Bin 33684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-387.step      |    Bin 10659159 -> 0 bytes
+ design/mount-capture-2026-10-04/body-387.stl       |    Bin 5904984 -> 0 bytes
+ design/mount-capture-2026-10-04/body-388.step      |    Bin 166554 -> 0 bytes
+ design/mount-capture-2026-10-04/body-388.stl       |    Bin 308884 -> 0 bytes
+ design/mount-capture-2026-10-04/body-390.step      |    Bin 36382 -> 0 bytes
+ design/mount-capture-2026-10-04/body-390.stl       |    Bin 34084 -> 0 bytes
+ design/mount-capture-2026-10-04/body-391.step      |    Bin 25002 -> 0 bytes
+ design/mount-capture-2026-10-04/body-391.stl       |    Bin 51084 -> 0 bytes
+ design/mount-capture-2026-10-04/body-412.step      |    Bin 10471729 -> 0 bytes
+ design/mount-capture-2026-10-04/body-412.stl       |    Bin 5909384 -> 0 bytes
+ design/mount-capture-2026-10-04/body-413.step      |    Bin 183706 -> 0 bytes
+ design/mount-capture-2026-10-04/body-413.stl       |    Bin 308884 -> 0 bytes
+ design/mount-capture-2026-10-04/body-414.step      |    Bin 11780 -> 0 bytes
+ design/mount-capture-2026-10-04/body-414.stl       |    Bin 33684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-415.step      |    Bin 40962 -> 0 bytes
+ design/mount-capture-2026-10-04/body-415.stl       |    Bin 34084 -> 0 bytes
+ design/mount-capture-2026-10-04/body-416.step      |    Bin 29904 -> 0 bytes
+ design/mount-capture-2026-10-04/body-416.stl       |    Bin 51084 -> 0 bytes
+ design/mount-capture-2026-10-04/body-417.step      |    Bin 12006 -> 0 bytes
+ design/mount-capture-2026-10-04/body-417.stl       |    Bin 33684 -> 0 bytes
+ design/mount-capture-2026-10-04/body-437.step      |    Bin 599647 -> 0 bytes
+ design/mount-capture-2026-10-04/body-437.stl       |    Bin 421384 -> 0 bytes
+ design/mount-capture-2026-10-04/body-440.step      |    Bin 610428 -> 0 bytes
+ design/mount-capture-2026-10-04/body-440.stl       |    Bin 421384 -> 0 bytes
+ design/mount-capture-2026-10-04/body-442.step      |    Bin 25010 -> 0 bytes
+ design/mount-capture-2026-10-04/body-442.stl       |    Bin 51084 -> 0 bytes
+ design/mount-capture-2026-10-04/body-443.step      |    Bin 28905 -> 0 bytes
+ design/mount-capture-2026-10-04/body-443.stl       |    Bin 51084 -> 0 bytes
+ design/mount-capture-2026-10-04/body-5.step        |    Bin 20790 -> 0 bytes
+ design/mount-capture-2026-10-04/body-5.stl         |    Bin 67284 -> 0 bytes
+ design/mount-capture-2026-10-04/body-9.step        |    Bin 5484047 -> 0 bytes
+ design/mount-capture-2026-10-04/body-9.stl         |    Bin 520884 -> 0 bytes
+ .../mount-capture-2026-10-04/capture-checks.json   |    981 -
+ .../carrier-nut-loading-back-native.png            |    Bin 215381 -> 0 bytes
+ .../carrier-nut-loading-front-native.png           |    Bin 229251 -> 0 bytes
+ design/mount-capture-2026-10-04/checks.json        |   3023 -
+ .../fit-assembly-native.png                        |    Bin 942528 -> 0 bytes
+ .../input-head-seats-native.png                    |    Bin 672182 -> 0 bytes
+ .../trimmed-fit-section-native.png                 |    Bin 677612 -> 0 bytes
+ design/native-fixes-2026-10-03/.gitignore          |      5 -
+ design/native-fixes-2026-10-03/body-32             |    Bin 662691 -> 0 bytes
+ .../center-bearing-retainer-slicer.png             |    Bin 6679 -> 0 bytes
+ design/native-fixes-2026-10-03/checks.json         |    537 -
+ design/native-fixes-2026-10-03/latest-native.png   |    Bin 94888 -> 0 bytes
+ .../left-wheel-axle-vertical-slicer.png            |    Bin 4963 -> 0 bytes
+ .../one-drive-fit-section-slicer.png               |    Bin 14718 -> 0 bytes
+ .../native-fixes-2026-10-03/one-drive-native.png   |    Bin 93310 -> 0 bytes
+ .../native-fixes-2026-10-03/one-drive-slicer.png   |    Bin 14718 -> 0 bytes
+ .../native-fixes-2026-10-03/open-drive-native.png  |    Bin 109276 -> 0 bytes
+ .../outer-wheel-bearing-coupon-slicer.png          |    Bin 6867 -> 0 bytes
+ design/native-fixes-2026-10-03/shell-native.png    |    Bin 95043 -> 0 bytes
+ design/native-port/README.md                       |     13 -
+ design/native-port/body-inventory.json             |    849 -
+ design/native-port/hatch-141.json                  |   4341 -
+ design/native-port/hatch-141.md                    |     40 -
+ design/native-port/input_cap_inner-100.json        |   1568 -
+ design/native-port/input_cap_inner-100.md          |     29 -
+ design/native-port/input_cap_outer-108.json        |   1568 -
+ design/native-port/input_cap_outer-108.md          |     29 -
+ design/native-port/left_input_carriage-97.json     |   8106 -
+ design/native-port/left_input_carriage-97.md       |     45 -
+ design/native-port/main_shell-32.json              |  86418 ----
+ design/native-port/main_shell-32.md                |    367 -
+ design/native-port/wheel_cap_inner-56.json         |    911 -
+ design/native-port/wheel_cap_inner-56.md           |     26 -
+ design/native-port/wheel_cap_outer-65.json         |    911 -
+ design/native-port/wheel_cap_outer-65.md           |     26 -
+ design/positions-close.png                         |    Bin 623285 -> 0 bytes
+ design/positions-front.png                         |    Bin 124119 -> 0 bytes
+ design/positions-iso.png                           |    Bin 222135 -> 0 bytes
+ design/positions-open.png                          |    Bin 218809 -> 0 bytes
+ design/positions-right.png                         |    Bin 124832 -> 0 bytes
+ design/positions-side-close.png                    |    Bin 244250 -> 0 bytes
+ design/print-decision-2026-10-06/README.md         |     15 -
+ design/print-decision-2026-10-06/body-10.stl       |    Bin 248484 -> 0 bytes
+ design/print-decision-2026-10-06/body-13.stl       |    Bin 207484 -> 0 bytes
+ design/print-decision-2026-10-06/body-301.stl      |    Bin 218484 -> 0 bytes
+ design/print-decision-2026-10-06/body-367.stl      |    Bin 96284 -> 0 bytes
+ design/print-decision-2026-10-06/body-373.stl      |    Bin 487484 -> 0 bytes
+ design/print-decision-2026-10-06/body-376.stl      |    Bin 168884 -> 0 bytes
+ design/print-decision-2026-10-06/body-377.stl      |    Bin 236284 -> 0 bytes
+ design/print-decision-2026-10-06/body-378.stl      |    Bin 236284 -> 0 bytes
+ design/print-decision-2026-10-06/body-383.stl      |    Bin 168884 -> 0 bytes
+ design/print-decision-2026-10-06/body-437.stl      |    Bin 553184 -> 0 bytes
+ design/print-decision-2026-10-06/body-9.stl        |    Bin 461684 -> 0 bytes
+ .../carrier-trial-toolpaths.json                   |   3041 -
+ .../corrected-full-toolpaths.json                  |   6804 -
+ .../fresh-native-replay.json                       |     74 -
+ .../print-decision-2026-10-06/print-decision.json  |     98 -
+ .../print-project-validation.json                  |    143 -
+ .../small-plate-toolpaths.json                     |   3557 -
+ design/review-2026-10-03/.gitignore                |      7 -
+ design/review-2026-10-03/assembly-front.png        |    Bin 68702 -> 0 bytes
+ design/review-2026-10-03/assembly-isometric.png    |    Bin 152939 -> 0 bytes
+ design/review-2026-10-03/center-support-close.png  |    Bin 338711 -> 0 bytes
+ design/review-2026-10-03/drive-side.png            |    Bin 91464 -> 0 bytes
+ design/review-2026-10-03/drive-top.png             |    Bin 110354 -> 0 bytes
+ design/review-2026-10-03/exact-checks.json         |    513 -
+ design/review-2026-10-03/interior-cutaway.png      |    Bin 216777 -> 0 bytes
+ design/review-2026-10-03/left-drive-close.png      |    Bin 317448 -> 0 bytes
+ design/review-2026-10-03/mesh-checks.json          |   2154 -
+ design/review-2026-10-03/operation-schemas.json    |    160 -
+ design/review-2026-10-03/preflight.json            |    101 -
+ design/review-2026-10-03/print-blockers.png        |    Bin 601835 -> 0 bytes
+ design/review-2026-10-03/review.json               |     38 -
+ design/review-2026-10-03/source.json               |      8 -
+ design/rigid-belt-drive-2026-10-05/body-1.step     |    Bin 10643 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-10.step    |    Bin 2753385 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-10.stl     |    Bin 240784 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-11.step    |    Bin 798798 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-12.step    |    Bin 52937 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-13.step    |    Bin 45454 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-13.stl     |    Bin 207484 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-18.step    |    Bin 5761 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-19.step    |    Bin 11661 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-2.step     |    Bin 9483 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-20.step    |    Bin 11686 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-21.step    |    Bin 25101 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-22.step    |    Bin 25280 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-224.step   |    Bin 9468 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-227.step   |    Bin 11692 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-23.step    |    Bin 16110 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-26.step    |    Bin 5289832 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-26.stl     |    Bin 461684 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-27.step    |    Bin 2762867 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-27.stl     |    Bin 240784 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-28.step    |    Bin 801640 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-29.step    |    Bin 53107 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-3.step     |    Bin 9494 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-30.step    |    Bin 42282 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-30.stl     |    Bin 207484 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-301.step   |    Bin 182896 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-301.stl    |    Bin 107584 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-309.step   |    Bin 175301 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-309.stl    |    Bin 107584 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-32.step    |    Bin 1937801 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-32.stl     |    Bin 994884 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-357.step   |    Bin 9467 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-358.step   |    Bin 9477 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-367.step   |    Bin 31688 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-367.stl    |    Bin 68684 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-368.step   |    Bin 31738 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-368.stl    |    Bin 68684 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-369.step   |    Bin 9454 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-370.step   |    Bin 9450 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-371.step   |    Bin 9468 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-372.step   |    Bin 9460 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-373.step   |    Bin 877095 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-373.stl    |    Bin 485184 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-376.step   |    Bin 43379 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-376.stl    |    Bin 168884 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-377.step   |    Bin 69729 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-377.stl    |    Bin 236284 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-378.step   |    Bin 69729 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-378.stl    |    Bin 236284 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-380.step   |    Bin 43425 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-380.stl    |    Bin 168884 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-381.step   |    Bin 69823 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-381.stl    |    Bin 236284 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-382.step   |    Bin 69823 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-382.stl    |    Bin 236284 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-383.step   |    Bin 43313 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-383.stl    |    Bin 168884 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-384.step   |    Bin 43359 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-384.stl    |    Bin 168884 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-385.step   |    Bin 9486 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-386.step   |    Bin 11722 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-387.step   |    Bin 10469177 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-4.step     |    Bin 20681 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-412.step   |    Bin 10471219 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-437.step   |    Bin 599649 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-437.stl    |    Bin 421384 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-440.step   |    Bin 610430 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-440.stl    |    Bin 421384 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-5.step     |    Bin 20788 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-6.step     |    Bin 14360 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-9.step     |    Bin 5263244 -> 0 bytes
+ design/rigid-belt-drive-2026-10-05/body-9.stl      |    Bin 461684 -> 0 bytes
+ .../capture-checks.json                            |    979 -
+ design/rigid-belt-drive-2026-10-05/checks.json     |   2702 -
+ .../drivetrain-stack-native.png                    |    Bin 713700 -> 0 bytes
+ .../native-preflight.json                          |    689 -
+ .../one-drive-fit-native.png                       |    Bin 892892 -> 0 bytes
+ .../output-hub-native.png                          |    Bin 654352 -> 0 bytes
+ design/roller-front.png                            |    Bin 419113 -> 0 bytes
+ design/roller-iso.png                              |    Bin 419113 -> 0 bytes
+ design/roller-reloaded.png                         |    Bin 426210 -> 0 bytes
+ design/roller-section.png                          |    Bin 419113 -> 0 bytes
+ design/roller-solids.png                           |    Bin 217859 -> 0 bytes
+ design/roller-viewport.png                         |    Bin 683501 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-1.step   |    Bin 10643 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-10.step  |    Bin 2753385 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-10.stl   |    Bin 240784 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-11.step  |    Bin 798798 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-12.step  |    Bin 57792 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-13.step  |    Bin 45454 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-13.stl   |    Bin 207484 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-18.step  |    Bin 5761 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-19.step  |    Bin 11661 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-2.step   |    Bin 9483 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-20.step  |    Bin 11686 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-21.step  |    Bin 25101 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-22.step  |    Bin 25280 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-224.step |    Bin 9468 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-227.step |    Bin 11692 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-23.step  |    Bin 16110 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-26.step  |    Bin 5289832 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-26.stl   |    Bin 461684 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-27.step  |    Bin 2762867 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-27.stl   |    Bin 240784 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-28.step  |    Bin 801640 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-29.step  |    Bin 57923 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-3.step   |    Bin 9494 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-30.step  |    Bin 42282 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-30.stl   |    Bin 207484 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-301.step |    Bin 229552 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-301.stl  |    Bin 272284 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-309.step |    Bin 228143 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-309.stl  |    Bin 272284 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-32.step  |    Bin 1937868 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-32.stl   |    Bin 994884 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-357.step |    Bin 9467 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-358.step |    Bin 9477 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-367.step |    Bin 31688 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-367.stl  |    Bin 68684 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-368.step |    Bin 31738 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-368.stl  |    Bin 68684 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-369.step |    Bin 9454 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-370.step |    Bin 9450 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-371.step |    Bin 9468 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-372.step |    Bin 9460 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-373.step |    Bin 877071 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-373.stl  |    Bin 485184 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-376.step |    Bin 43379 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-376.stl  |    Bin 168884 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-377.step |    Bin 69729 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-377.stl  |    Bin 236284 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-378.step |    Bin 69729 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-378.stl  |    Bin 236284 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-380.step |    Bin 43425 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-380.stl  |    Bin 168884 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-381.step |    Bin 69823 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-381.stl  |    Bin 236284 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-382.step |    Bin 69823 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-382.stl  |    Bin 236284 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-383.step |    Bin 43313 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-383.stl  |    Bin 168884 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-384.step |    Bin 43359 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-384.stl  |    Bin 168884 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-385.step |    Bin 9486 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-386.step |    Bin 11722 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-387.step |    Bin 10469177 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-4.step   |    Bin 20681 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-412.step |    Bin 10471219 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-437.step |    Bin 639354 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-437.stl  |    Bin 427084 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-440.step |    Bin 645917 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-440.stl  |    Bin 427084 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-445.step |    Bin 3225663 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-446.step |    Bin 3270239 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-5.step   |    Bin 20788 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-6.step   |    Bin 14360 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-9.step   |    Bin 5263244 -> 0 bytes
+ design/servo-horn-adapter-2026-10-06/body-9.stl    |    Bin 461684 -> 0 bytes
+ .../capture-checks.json                            |    979 -
+ design/servo-horn-adapter-2026-10-06/checks.json   |   3568 -
+ .../drivetrain-stack-native.png                    |    Bin 720039 -> 0 bytes
+ .../native-preflight.json                          |    693 -
+ .../one-drive-fit-native.png                       |    Bin 894161 -> 0 bytes
+ .../servo-horn-native.png                          |    Bin 594645 -> 0 bytes
+ design/slice/check/coupler-estimate.3mf            |    Bin 101047 -> 0 bytes
+ design/slice/check/coupler-placed.3mf              |    Bin 6779 -> 0 bytes
+ design/slice/check/coupler-stderr.txt              |      0
+ design/slice/check/coupler-stdout.txt              |      0
+ design/slice/check/filament.json                   |      1 -
+ design/slice/check/machine.json                    |      1 -
+ design/slice/check/process.json                    |      1 -
+ design/slice/check/pulley-24t-estimate.3mf         |    Bin 266393 -> 0 bytes
+ design/slice/check/pulley-24t-placed.3mf           |    Bin 80649 -> 0 bytes
+ design/slice/check/pulley-24t-stderr.txt           |      0
+ design/slice/check/pulley-24t-stdout.txt           |      0
+ design/slice/check/pulley-48t-estimate.3mf         |    Bin 741282 -> 0 bytes
+ design/slice/check/pulley-48t-placed.3mf           |    Bin 181308 -> 0 bytes
+ design/slice/check/pulley-48t-stderr.txt           |      0
+ design/slice/check/pulley-48t-stdout.txt           |      0
+ design/slice/check/servo-cradle-estimate.3mf       |    Bin 450836 -> 0 bytes
+ design/slice/check/servo-cradle-placed.3mf         |    Bin 14249 -> 0 bytes
+ design/slice/check/servo-cradle-stderr.txt         |      0
+ design/slice/check/servo-cradle-stdout.txt         |      0
+ design/slice/check/shell-estimate.3mf              |    Bin 5419544 -> 0 bytes
+ design/slice/check/shell-placed.3mf                |    Bin 62842 -> 0 bytes
+ design/slice/check/shell-slice-info.xml            |     32 -
+ design/slice/check/shell-stderr.txt                |      0
+ design/slice/check/shell-stdout.txt                |      0
+ design/slice/coupler.stl                           |    Bin 14084 -> 0 bytes
+ design/slice/pulley-24t.stl                        |    Bin 155384 -> 0 bytes
+ design/slice/pulley-48t.stl                        |    Bin 345484 -> 0 bytes
+ design/slice/servo-cradle.stl                      |    Bin 34884 -> 0 bytes
+ design/slice/shell.stl                             |    Bin 135884 -> 0 bytes
+ .../native-import-check.json                       |    Bin 407 -> 0 bytes
+ design/win-0.png                                   |    Bin 137347 -> 0 bytes
+ design/win-new.png                                 |    Bin 419113 -> 0 bytes
+ drive-end-section-checks.json                      |   8749 -
+ first-prints/adversarial-fit-2026-10-06/README.md  |     13 -
+ .../center-bearing-retainer.stl                    |    Bin 168884 -> 0 bytes
+ .../input-inboard-bearing-retainer.stl             |    Bin 236284 -> 0 bytes
+ .../input-outboard-bearing-retainer.stl            |    Bin 236284 -> 0 bytes
+ .../input-rex-pulley.stl                           |    Bin 248484 -> 0 bytes
+ .../input-sliding-carrier.stl                      |    Bin 553184 -> 0 bytes
+ .../left-wheel-axle-vertical.stl                   |    Bin 207484 -> 0 bytes
+ .../mouth-bearing-retainer.stl                     |    Bin 168884 -> 0 bytes
+ .../one-drive-fit-section.stl                      |    Bin 487484 -> 0 bytes
+ .../rigid-output-pulley.stl                        |    Bin 461684 -> 0 bytes
+ .../servo-horn-rex-adapter.stl                     |    Bin 218484 -> 0 bytes
+ .../servo-upper-bridge.stl                         |    Bin 96284 -> 0 bytes
+ .../adversarial-fit-2026-10-06/slice-checks.json   |    123 -
+ .../adversarial-fit-2026-10-06/source.json         |    213 -
+ .../bambu-adversarial-review-2026-10-06/README.md  |      7 -
+ .../Roller-300-REX-first-fit.3mf                   |    Bin 9428244 -> 0 bytes
+ .../first-fit-placement.3mf                        |    Bin 645057 -> 0 bytes
+ .../result.json                                    |     54 -
+ .../review-check.json                              |     72 -
+ .../Roller-300-first-fit-review.3mf                |    Bin 6662268 -> 0 bytes
+ .../first-fit-placement.3mf                        |    Bin 382723 -> 0 bytes
+ .../bambu-capture-review-2026-10-04/result.json    |     54 -
+ .../review-check.json                              |     75 -
+ .../Roller-300-first-fit-review.3mf                |    Bin 6571718 -> 0 bytes
+ .../bambu-native-plate-preview.png                 |    Bin 16973 -> 0 bytes
+ .../first-fit-placement.3mf                        |    Bin 323017 -> 0 bytes
+ first-prints/bambu-review-2026-10-04/result.json   |     54 -
+ .../bambu-review-2026-10-04/review-check.json      |     84 -
+ .../Roller-300-rigid-belt-first-fit.3mf            |    Bin 9012040 -> 0 bytes
+ .../first-fit-placement.3mf                        |    Bin 593413 -> 0 bytes
+ .../bambu-rigid-review-2026-10-05/result.json      |     54 -
+ .../review-check.json                              |     75 -
+ .../Roller-300-servo-horn-first-fit.3mf            |    Bin 9346673 -> 0 bytes
+ .../first-fit-placement.3mf                        |    Bin 621986 -> 0 bytes
+ .../bambu-servo-horn-review-2026-10-06/result.json |     54 -
+ .../review-check.json                              |     75 -
+ .../carrier-roof-trial-2026-10-06/README.md        |      7 -
+ .../carrier-roof-trial-2026-10-06/result.json      |     67 -
+ .../carrier-roof-trial-2026-10-06/slice-check.json |    120 -
+ first-prints/chassis-fit-2026-10-07/README.md      |     13 -
+ .../left-wheel-axle-vertical-filament.json         |    621 -
+ .../left-wheel-axle-vertical-process.json          |    491 -
+ first-prints/chassis-fit-2026-10-07/machine.json   |    547 -
+ .../chassis-fit-2026-10-07/outboard-down/README.md |      7 -
+ .../left-wheel-axle-vertical-filament.json         |    621 -
+ .../left-wheel-axle-vertical-process.json          |    491 -
+ .../outboard-down/machine.json                     |    547 -
+ .../outboard-down/result.json                      |     54 -
+ .../outboard-down/wheel-slice-check.json           |    134 -
+ first-prints/chassis-fit-2026-10-07/result.json    |     54 -
+ .../chassis-fit-2026-10-07/selected-wheel.json     |     60 +-
+ .../chassis-fit-2026-10-07/wheel-slice-check.json  |    116 -
+ .../corrected-full-fit-2026-10-06/README.md        |     11 -
+ .../corrected-full-fit-2026-10-06/result.json      |    195 -
+ .../corrected-full-fit-2026-10-06/slice-check.json |    412 -
+ .../coupons/_electronics_export_report.json        |    116 -
+ first-prints/coupons/_hatch_export_report.json     |     86 -
+ first-prints/drive-end-section/README.txt          |      1 -
+ .../drive-end-section/carrier-end-section-fit.stl  |    Bin 888584 -> 0 bytes
+ first-prints/drive-end-section/input-spine-fit.stl |    Bin 298084 -> 0 bytes
+ .../drive-end-section/source-revision.json         |     16 -
+ first-prints/drive-unit/README.md                  |     38 -
+ first-prints/drive-unit/bambu/bbs-check.txt        |     99 -
+ first-prints/drive-unit/bambu/err-context.txt      |    193 -
+ first-prints/drive-unit/bambu/exporter-strings.txt |     24 -
+ .../drive-unit/bambu/plate-1-shell-cli.txt         |      1 -
+ .../drive-unit/bambu/plate-1-shell-filament.json   |    621 -
+ .../drive-unit/bambu/plate-1-shell-machine.json    |    547 -
+ .../drive-unit/bambu/plate-1-shell-placement.3mf   |    Bin 415741 -> 0 bytes
+ .../drive-unit/bambu/plate-1-shell-process.json    |    491 -
+ first-prints/drive-unit/bambu/plate-1-shell.3mf    |    Bin 930567 -> 0 bytes
+ .../drive-unit/bambu/plate-2-wheel-cli.txt         |      1 -
+ .../drive-unit/bambu/plate-2-wheel-filament.json   |    621 -
+ .../drive-unit/bambu/plate-2-wheel-machine.json    |    547 -
+ .../drive-unit/bambu/plate-2-wheel-placement.3mf   |    Bin 50871 -> 0 bytes
+ .../drive-unit/bambu/plate-2-wheel-process.json    |    491 -
+ first-prints/drive-unit/bambu/plate-2-wheel.3mf    |    Bin 4415875 -> 0 bytes
+ .../drive-unit/bambu/plate-3-drive-parts-cli.txt   |      1 -
+ .../bambu/plate-3-drive-parts-filament.json        |    621 -
+ .../bambu/plate-3-drive-parts-machine.json         |    547 -
+ .../bambu/plate-3-drive-parts-placement.3mf        |    Bin 528054 -> 0 bytes
+ .../bambu/plate-3-drive-parts-process.json         |    491 -
+ .../drive-unit/bambu/plate-3-drive-parts.3mf       |    Bin 5265326 -> 0 bytes
+ .../bambu/previews/plate-1-shell-plate_1.png       |    Bin 10956 -> 0 bytes
+ .../previews/plate-1-shell-plate_no_light_1.png    |    Bin 3052 -> 0 bytes
+ .../bambu/previews/plate-1-shell-top_1.png         |    Bin 8321 -> 0 bytes
+ .../bambu/previews/plate-2-wheel-plate_1.png       |    Bin 5776 -> 0 bytes
+ .../previews/plate-2-wheel-plate_no_light_1.png    |    Bin 2492 -> 0 bytes
+ .../bambu/previews/plate-2-wheel-top_1.png         |    Bin 6417 -> 0 bytes
+ .../bambu/previews/plate-3-drive-parts-plate_1.png |    Bin 8874 -> 0 bytes
+ .../plate-3-drive-parts-plate_no_light_1.png       |    Bin 3400 -> 0 bytes
+ .../bambu/previews/plate-3-drive-parts-top_1.png   |    Bin 7297 -> 0 bytes
+ .../bambu/previews/window-plate-1-shell.png        |    Bin 296912 -> 0 bytes
+ .../bambu/previews/window-plate-2-wheel.png        |    Bin 256961 -> 0 bytes
+ .../bambu/previews/window-plate-3-drive-parts.png  |    Bin 319910 -> 0 bytes
+ first-prints/drive-unit/bambu/result.json          |     54 -
+ first-prints/drive-unit/bambu/trials/app-token.3mf |    Bin 33076 -> 0 bytes
+ .../drive-unit/bambu/trials/geometry-only.3mf      |    Bin 32385 -> 0 bytes
+ .../drive-unit/curved-hatch-axle-vertical.stl      |    Bin 214884 -> 0 bytes
+ .../drive-unit/input-cap-inner-axle-vertical.stl   |    Bin 48484 -> 0 bytes
+ .../drive-unit/input-cap-outer-axle-vertical.stl   |    Bin 48484 -> 0 bytes
+ .../drive-unit/input-pulley-24t-assembly.stl       |    Bin 167484 -> 0 bytes
+ first-prints/drive-unit/input-pulley-24t.stl       |    Bin 167484 -> 0 bytes
+ .../drive-unit/left-input-carriage-floor-down.stl  |    Bin 152684 -> 0 bytes
+ .../drive-unit/left-wheel-axle-vertical.stl        |    Bin 114884 -> 0 bytes
+ .../drive-unit/main-shell-opening-down.stl         |    Bin 909484 -> 0 bytes
+ .../drive-unit/output-pulley-48t-assembly.stl      |    Bin 380484 -> 0 bytes
+ first-prints/drive-unit/output-pulley-48t.stl      |    Bin 380484 -> 0 bytes
+ .../output-pulley-shaft-sleeve-assembly.stl        |    Bin 25284 -> 0 bytes
+ .../drive-unit/output-pulley-shaft-sleeve.step     |    Bin 9414 -> 0 bytes
+ .../drive-unit/output-pulley-shaft-sleeve.stl      |    Bin 25284 -> 0 bytes
+ .../drive-unit/wheel-cap-inner-axle-vertical.stl   |    Bin 26684 -> 0 bytes
+ .../drive-unit/wheel-cap-outer-axle-vertical.stl   |    Bin 26684 -> 0 bytes
+ first-prints/drivetrain-fit-2026-10-03/README.md   |     11 -
+ .../center-bearing-retainer.stl                    |    Bin 168884 -> 0 bytes
+ .../clutch-journal-bush.stl                        |    Bin 118484 -> 0 bytes
+ .../clutch-output-pulley.stl                       |    Bin 520884 -> 0 bytes
+ .../clutch-pressure-pad.stl                        |    Bin 51084 -> 0 bytes
+ .../clutch-reaction-plate.stl                      |    Bin 308884 -> 0 bytes
+ .../input-inboard-bearing-retainer.stl             |    Bin 101884 -> 0 bytes
+ .../input-outboard-bearing-retainer.stl            |    Bin 101884 -> 0 bytes
+ .../input-pulley-clamp-trial.stl                   |    Bin 240784 -> 0 bytes
+ .../input-sliding-carrier.stl                      |    Bin 421384 -> 0 bytes
+ .../left-wheel-axle-vertical.stl                   |    Bin 207484 -> 0 bytes
+ .../mouth-bearing-retainer.stl                     |    Bin 168884 -> 0 bytes
+ .../one-drive-fit-section.stl                      |    Bin 486384 -> 0 bytes
+ .../servo-shaft-clamp-trial.stl                    |    Bin 107584 -> 0 bytes
+ .../servo-upper-bridge.stl                         |    Bin 68684 -> 0 bytes
+ .../drivetrain-fit-2026-10-03/slice-checks.json    |    152 -
+ first-prints/drivetrain-fit-2026-10-03/source.json |    265 -
+ .../superseded/clutch-pressure-plate.stl           |    Bin 101684 -> 0 bytes
+ .../center-bearing-retainer.stl                    |    Bin 168884 -> 0 bytes
+ .../clutch-journal-bush.stl                        |    Bin 118484 -> 0 bytes
+ .../clutch-output-pulley.stl                       |    Bin 520884 -> 0 bytes
+ .../clutch-pressure-pad.stl                        |    Bin 51084 -> 0 bytes
+ .../clutch-reaction-plate.stl                      |    Bin 308884 -> 0 bytes
+ .../input-inboard-bearing-retainer.stl             |    Bin 236284 -> 0 bytes
+ .../input-outboard-bearing-retainer.stl            |    Bin 236284 -> 0 bytes
+ .../input-pulley-clamp-trial.stl                   |    Bin 240784 -> 0 bytes
+ .../input-sliding-carrier.stl                      |    Bin 421384 -> 0 bytes
+ .../left-wheel-axle-vertical.stl                   |    Bin 207484 -> 0 bytes
+ .../mouth-bearing-retainer.stl                     |    Bin 168884 -> 0 bytes
+ .../one-drive-fit-section.stl                      |    Bin 485184 -> 0 bytes
+ .../servo-shaft-clamp-trial.stl                    |    Bin 107584 -> 0 bytes
+ .../servo-upper-bridge.stl                         |    Bin 68684 -> 0 bytes
+ first-prints/drivetrain-fit-2026-10-04/source.json |    265 -
+ first-prints/native-fit-2026-10-03/README.md       |     17 -
+ first-prints/native-fit-2026-10-03/SUPERSEDED.txt  |      3 -
+ .../center-bearing-retainer.stl                    |    Bin 168884 -> 0 bytes
+ .../input-inboard-bearing-retainer.stl             |    Bin 101884 -> 0 bytes
+ .../input-outboard-bearing-retainer.stl            |    Bin 101884 -> 0 bytes
+ .../input-pulley-clamp-trial.stl                   |    Bin 240784 -> 0 bytes
+ .../left-wheel-axle-vertical.stl                   |    Bin 349084 -> 0 bytes
+ .../main-shell-axle-vertical.stl                   |    Bin 1656884 -> 0 bytes
+ .../mouth-bearing-retainer.stl                     |    Bin 168884 -> 0 bytes
+ .../one-drive-fit-section.stl                      |    Bin 815884 -> 0 bytes
+ .../outer-wheel-bearing-coupon.stl                 |    Bin 175284 -> 0 bytes
+ .../servo-shaft-clamp-trial.stl                    |    Bin 107584 -> 0 bytes
+ .../native-fit-2026-10-03/servo-upper-bridge.stl   |    Bin 68684 -> 0 bytes
+ .../native-fit-2026-10-03/slice-estimates.json     |     79 -
+ first-prints/native-fit-2026-10-03/source.json     |      9 -
+ .../wheel-bearing-retainer.stl                     |    Bin 168884 -> 0 bytes
+ first-prints/native-port/README.md                 |     80 -
+ first-prints/native-port/_export_report.json       |    220 -
+ first-prints/native-port/curved-hatch.3mf          |    Bin 32094 -> 0 bytes
+ first-prints/native-port/curved-hatch.stl          |    Bin 153484 -> 0 bytes
+ first-prints/native-port/input-cap-inner.3mf       |    Bin 8095 -> 0 bytes
+ first-prints/native-port/input-cap-inner.stl       |    Bin 34984 -> 0 bytes
+ first-prints/native-port/input-cap-outer.3mf       |    Bin 8070 -> 0 bytes
+ first-prints/native-port/input-cap-outer.stl       |    Bin 34984 -> 0 bytes
+ first-prints/native-port/left-input-carriage.3mf   |    Bin 15627 -> 0 bytes
+ first-prints/native-port/left-input-carriage.stl   |    Bin 83884 -> 0 bytes
+ first-prints/native-port/main-shell.3mf            |    Bin 124238 -> 0 bytes
+ first-prints/native-port/main-shell.stl            |    Bin 672984 -> 0 bytes
+ first-prints/native-port/wheel-cap-inner.3mf       |    Bin 8152 -> 0 bytes
+ first-prints/native-port/wheel-cap-inner.stl       |    Bin 19284 -> 0 bytes
+ first-prints/native-port/wheel-cap-outer.3mf       |    Bin 8162 -> 0 bytes
+ first-prints/native-port/wheel-cap-outer.stl       |    Bin 19284 -> 0 bytes
+ .../one-drive/carriage-rail-slot-coupon.3mf        |    Bin 103786 -> 0 bytes
+ .../receiving-fit-gate-2026-10-06/README.md        |     15 -
+ .../receiving-fit-gate-2026-10-06/result.json      |    130 -
+ .../receiving-fit-gate-2026-10-06/slice-check.json |    198 -
+ .../center-bearing-retainer.stl                    |    Bin 168884 -> 0 bytes
+ .../input-inboard-bearing-retainer.stl             |    Bin 236284 -> 0 bytes
+ .../input-outboard-bearing-retainer.stl            |    Bin 236284 -> 0 bytes
+ .../input-pulley-clamp-trial.stl                   |    Bin 240784 -> 0 bytes
+ .../input-sliding-carrier.stl                      |    Bin 421384 -> 0 bytes
+ .../left-wheel-axle-vertical.stl                   |    Bin 207484 -> 0 bytes
+ .../mouth-bearing-retainer.stl                     |    Bin 168884 -> 0 bytes
+ .../one-drive-fit-section.stl                      |    Bin 485184 -> 0 bytes
+ .../rigid-output-pulley.stl                        |    Bin 461684 -> 0 bytes
+ .../servo-shaft-clamp-trial.stl                    |    Bin 107584 -> 0 bytes
+ .../servo-upper-bridge.stl                         |    Bin 68684 -> 0 bytes
+ .../rigid-belt-fit-2026-10-05/slice-checks.json    |    122 -
+ first-prints/rigid-belt-fit-2026-10-05/source.json |    211 -
+ .../center-bearing-retainer.stl                    |    Bin 168884 -> 0 bytes
+ .../input-inboard-bearing-retainer.stl             |    Bin 236284 -> 0 bytes
+ .../input-outboard-bearing-retainer.stl            |    Bin 236284 -> 0 bytes
+ .../input-pulley-clamp-trial.stl                   |    Bin 240784 -> 0 bytes
+ .../input-sliding-carrier.stl                      |    Bin 427084 -> 0 bytes
+ .../left-wheel-axle-vertical.stl                   |    Bin 207484 -> 0 bytes
+ .../mouth-bearing-retainer.stl                     |    Bin 168884 -> 0 bytes
+ .../one-drive-fit-section.stl                      |    Bin 485184 -> 0 bytes
+ .../rigid-output-pulley.stl                        |    Bin 461684 -> 0 bytes
+ .../servo-horn-shaft-adapter.stl                   |    Bin 272284 -> 0 bytes
+ .../servo-upper-bridge.stl                         |    Bin 68684 -> 0 bytes
+ .../servo-horn-fit-2026-10-06/slice-checks.json    |    122 -
+ first-prints/servo-horn-fit-2026-10-06/source.json |    211 -
+ first-prints/shell-first-review/README.md          |     21 -
+ .../curved-hatch-assembly-coordinates.stl          |    Bin 214884 -> 0 bytes
+ .../curved-hatch-axle-vertical-slicer-preview.png  |    Bin 6120 -> 0 bytes
+ .../curved-hatch-axle-vertical.stl                 |    Bin 214884 -> 0 bytes
+ .../input-cap-inner-assembly-coordinates.stl       |    Bin 48484 -> 0 bytes
+ ...nput-cap-inner-axle-vertical-slicer-preview.png |    Bin 6929 -> 0 bytes
+ .../input-cap-inner-axle-vertical.stl              |    Bin 48484 -> 0 bytes
+ .../input-cap-outer-assembly-coordinates.stl       |    Bin 48484 -> 0 bytes
+ ...nput-cap-outer-axle-vertical-slicer-preview.png |    Bin 6929 -> 0 bytes
+ .../input-cap-outer-axle-vertical.stl              |    Bin 48484 -> 0 bytes
+ .../left-input-carriage-assembly-coordinates.stl   |    Bin 152684 -> 0 bytes
+ .../left-input-carriage-axle-vertical.stl          |    Bin 152684 -> 0 bytes
+ ...ft-input-carriage-floor-down-slicer-preview.png |    Bin 10762 -> 0 bytes
+ .../left-input-carriage-floor-down.stl             |    Bin 152684 -> 0 bytes
+ .../left-wheel-assembly-coordinates.stl            |    Bin 114884 -> 0 bytes
+ .../left-wheel-axle-vertical-slicer-preview.png    |    Bin 5776 -> 0 bytes
+ .../left-wheel-axle-vertical.stl                   |    Bin 114884 -> 0 bytes
+ .../main-shell-assembly-coordinates.stl            |    Bin 909484 -> 0 bytes
+ .../main-shell-axle-vertical-slicer-preview.png    |    Bin 11826 -> 0 bytes
+ .../main-shell-axle-vertical.stl                   |    Bin 909484 -> 0 bytes
+ .../main-shell-opening-down-slicer-preview.png     |    Bin 10956 -> 0 bytes
+ .../shell-first-review/main-shell-opening-down.stl |    Bin 909484 -> 0 bytes
+ .../shell-first-review/source-revision.json        |     37 -
+ .../wheel-cap-inner-assembly-coordinates.stl       |    Bin 26684 -> 0 bytes
+ ...heel-cap-inner-axle-vertical-slicer-preview.png |    Bin 5887 -> 0 bytes
+ .../wheel-cap-inner-axle-vertical.stl              |    Bin 26684 -> 0 bytes
+ .../wheel-cap-outer-assembly-coordinates.stl       |    Bin 26684 -> 0 bytes
+ ...heel-cap-outer-axle-vertical-slicer-preview.png |    Bin 5887 -> 0 bytes
+ .../wheel-cap-outer-axle-vertical.stl              |    Bin 26684 -> 0 bytes
+ parameters.json                                    |   5265 +-
+ parts-sources.json                                 |  12458 +-
+ result.json                                        |     20 +-
+ test-record.json                                   |   4153 +-
+ tools/_load_probe.py                               |     30 -
+ tools/_shift_pulleys.py                            |    226 -
+ tools/cad_native_capture.py                        |     66 +-
+ tools/cad_rpc.py                                   |     72 -
+ tools/cad_snapshot.py                              |     25 -
+ tools/check_adversarial_drivetrain.py              |     97 -
+ tools/check_chassis_geometry.py                    |     36 -
+ tools/check_drivetrain_revision.py                 |    180 -
+ tools/check_drivetrain_wall_sections.py            |     32 -
+ tools/check_mount_capture.py                       |     57 -
+ tools/check_native_fixes.py                        |     77 -
+ tools/check_print_gate.py                          |     82 -
+ tools/check_review_solids.py                       |     62 -
+ tools/check_rigid_belt_drive.py                    |    241 -
+ tools/drivetrain_native_revision.py                |    344 -
+ tools/dump_native_body.py                          |    809 -
+ tools/dump_to_jsonc.py                             |   1168 -
+ tools/prepare_carrier_trial.py                     |    122 -
+ tools/prepare_chassis_wheel_fit.py                 |    131 -
+ tools/prepare_corrected_fit_plate.py               |    175 -
+ tools/prepare_drivetrain_fit.py                    |     39 -
+ tools/prepare_first_fit_review.py                  |     81 -
+ tools/prepare_fit_gate.py                          |    114 -
+ tools/prepare_native_fit.py                        |     18 -
+ tools/record_adversarial_drivetrain.py             |     51 -
+ tools/record_adversarial_release.py                |    193 -
+ tools/record_chassis_review.py                     |    156 -
+ tools/record_drivetrain_revision.py                |    110 -
+ tools/record_rigid_belt_revision.py                |    125 -
+ tools/record_servo_horn_revision.py                |    101 -
+ tools/render_review.py                             |    194 -
+ tools/revise_adversarial_drivetrain.py             |    149 -
+ tools/revise_mount_capture.py                      |     44 -
+ tools/revise_rigid_belt_drive.py                   |     70 -
+ tools/revise_servo_horn_adapter.py                 |     75 -
+ tools/save_native_snapshot.py                      |     22 -
+ tools/slice_drivetrain_fit.py                      |     43 -
+ tools/slice_fit.py                                 |     69 -
+ tools/validate_adversarial_release.py              |     53 -
+ tools/validate_chassis_access.py                   |     93 -
+ 1016 files changed, 11282 insertions(+), 920919 deletions(-)

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "owner": "Roller-300",
+  "status": "Native partition reallocated within unchanged aggregate cap",
+  "supersedes_only": "study-constraints.json native_ceiling_bytes, preserving original constraints file and all other restrictions",
+  "inputs": {
+    "initial_constraints": {
+      "path": "design/wheel-mount-review-2026-10-18/study-constraints.json",
+      "sha256": "24596d52a5c1f6f693487190a49920c0668716421a3be781e07db8b1f61a487a",
+      "bytes": 814
+    },
+    "rejected_model_archive_receipt": {
+      "path": "design/wheel-mount-review-2026-10-18/rejected-native-models-archive.json",
+      "sha256": "446a78adffd12b0681171f8539f45984b4f3030a9da505d81ac81f34394b78f9",
+      "bytes": 1933
+    }
+  },
+  "old_native_ceiling_bytes": 20971520,
+  "native_ceiling_bytes": 27262976,
+  "aggregate_maximum_bytes": 33554432,
+  "new_disk_reservation": false,
+  "reason": "Four rejected native models retain exact container bytes. One solid compression experiment recovered only680459B; retain evidence and allocate more of the existing32MiB total to native files rather than repeat compression experiments. Full S31 duplicate witness remains omitted; use exact reproducible native import/query receipts.",
+  "release_condition": "Preserve source, models and evidence while referenced; no automatic cleanup"
+}

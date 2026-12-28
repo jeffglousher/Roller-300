@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "record_kind": "Major development milestone",
+  "id": "M_COMPONENT_SELECTION",
+  "title": "Select missing components and define their complete interfaces",
+  "checked_date_local": "2026-10-15",
+  "status": "open",
+  "complete": false,
+  "purpose": "Freeze exact hardware and connected dimensions needed to finish serviceable mounts and harnesses under the single structural hood.",
+  "scope": "Full-chassis component definition. The unpowered one-drive receiving and carrier trials retain their existing independent print gates.",
+  "sources": {
+    "bom_and_inventory": "parts-sources.json",
+    "dated_OKF_records": "knowledge/index.md",
+    "assembly_and_service": "design/interior-refit-2026-10-10/assembly-register.json",
+    "ports_and_branches": "design/interior-refit-2026-10-10/harness-register.json",
+    "current_installation_proposal": "design/interior-refit-2026-10-10/electronics-installation-proposal.json",
+    "published_interface_research": "design/interior-refit-2026-10-10/equipment-interface-research.json",
+    "subsequent_physical_gates": "test-record.json"
+  },
+  "inventory_first": {
+    "regulators_available": true,
+    "source_kind": "user_statement",
+    "source_date_local": "2026-10-13",
+    "source_statement": "For right now I know that I've got some random drone and RC vehicle regulators.",
+    "inventory_status": "Assorted existing regulators available; count, models, ratings, condition and wired dimensions unknown.",
+    "selected_regulators": [],
+    "complete_E04_module_owned": null,
+    "qualified_for_Roller_300": false,
+    "next_action": "Identify available units by manufacturer/model and label markings; match exact primary documentation, input/output ratings, continuous/peak limits, body dimensions, lead exits, connectors and mounting interfaces before choosing an existing unit or sourcing an alternative."
+  },
+  "selection_groups": [
+    {
+      "id": "POWER",
+      "bom_ids": [
+        "E04",
+        "H02"
+      ],
+      "status": "open_inventory_identification_first",
+      "required_definition": "Exact logic, actuator and sensor supplies; distribution, protection, isolation and reachable main/branch disconnect hardware. Resolve output voltage, load budget, input compatibility and documented thermal/current limits; an unidentified regulator cannot be an accepted selection.",
+      "evidence": "knowledge/components/e04-power.md",
+      "related_improvement_ids": [
+        "I16",
+        "I17"
+      ]
+    },
+    {
+      "id": "BATTERY",
+      "bom_ids": [
+        "E01",
+        "H29"
+      ],
+      "status": "3S_requirement_confirmed_exact_pack_open",
+      "required_definition": "Exact 3S pack and capacity/runtime basis; wrapped body, main and balance lead exits, full mated plugs, pigtails, minimum bends, and two selected straps with their closure thickness and release access.",
+      "evidence": "knowledge/components/e01-battery.md",
+      "related_improvement_ids": [
+        "I14",
+        "I15"
+      ],
+      "candidate_research": "design/battery-body-candidates.json",
+      "native_body_review": {
+        "path": "design/battery-corridor-review.json",
+        "sha256": "cf14ca9b9fda135297e52f7dffa0dafa65768d6af0d004767b639ef087c65a71",
+        "scope": "Body-only trials; current cradle redesigned for either larger candidate; connected fit, B01 access, actual restraint and selection remain open"
+      }
+    },
+    {
+      "id": "PI",
+      "bom_ids": [
+        "E03",
+        "H28",
+        "H02"
+      ],
+      "status": "Zero_2_W_and_GPIO_header_confirmed_accessories_open",
+      "required_definition": "Exact GPIO header and grouped mating socket, contact numbering, positive orientation guide, mated height, wire exit and extraction grip. Decide case/heatsink presence explicitly. Define microSD, both fitted USB plugs and any CSI cable; select actual board screw/head/nut/washer stack.",
+      "evidence": "knowledge/components/e03-pi.md",
+      "related_improvement_ids": [
+        "I09",
+        "I11",
+        "I12"
+      ],
+      "candidate_research": "design/pi-gpio-candidates.json"
+    },
+    {
+      "id": "PIXRACER",
+      "bom_ids": [
+        "E02",
+        "H28",
+        "H02"
+      ],
+      "status": "original_family_confirmed_actual_configuration_open",
+      "required_definition": "Identify actual board revision and case/grommet configuration. Declare every populated port, exact mating plugs, lead exits and complete board mounting stack; explicitly mark unused ports.",
+      "evidence": "knowledge/components/e02-pixracer.md",
+      "related_improvement_ids": [
+        "I10",
+        "I11",
+        "I12"
+      ]
+    },
+    {
+      "id": "TOF_AND_DISTRIBUTOR",
+      "bom_ids": [
+        "S01",
+        "H02",
+        "E04"
+      ],
+      "status": "owned_sensor_modules_need_identification_distributor_unselected",
+      "required_definition": "Identify each actual sensor-board revision, complete depth, mounting pattern, aperture, pads/connector and wiring. Resolve addressing/protocol/logic levels and exact distributor/mux hardware, separate logic and sensor-power branches, connector construction and mounting datums.",
+      "evidence": "knowledge/components/s01-tof.md",
+      "related_improvement_ids": [
+        "I18",
+        "I22",
+        "I23"
+      ]
+    },
+    {
+      "id": "THERMAL",
+      "bom_ids": [
+        "S02",
+        "H02"
+      ],
+      "status": "complete_interface_and_acquisition_open",
+      "required_definition": "Exact thermal unit, lens/aperture position and complete mated connector/cable envelope. Establish a documented compatible Pi/Linux acquisition path or select an alternative; sole Pi USB-data use must agree with the complete topology.",
+      "evidence": "knowledge/components/s02-thermal-camera.md",
+      "related_improvement_ids": [
+        "I19",
+        "I20",
+        "I22",
+        "I23"
+      ]
+    },
+    {
+      "id": "VISIBLE_CAMERA",
+      "bom_ids": [
+        "S03",
+        "H02"
+      ],
+      "status": "camera_and_cable_unselected",
+      "required_definition": "Exact camera/lens option, optical datum, compatible Pi Zero CSI cable and length, complete connector stack and bend/service-loop allowance.",
+      "evidence": "knowledge/components/s03-visible-camera.md",
+      "related_improvement_ids": [
+        "I21",
+        "I22",
+        "I23"
+      ]
+    },
+    {
+      "id": "HARNESS_AND_RETENTION",
+      "bom_ids": [
+        "H02",
+        "H28",
+        "H29"
+      ],
+      "status": "physical_parts_and_wire_construction_open",
+      "required_definition": "Exact housings, contacts/terminals, pinouts, wire specification, power/data cables, ties and strain relief. Assign each part to its fixed or removable module, branch ID and reachable disconnect; define mating/latch/grip envelopes and routing allowances. Final installed cut lengths follow authored routes.",
+      "related_improvement_ids": [
+        "I23",
+        "I24",
+        "I25",
+        "I26",
+        "I27"
+      ]
+    },
+    {
+      "id": "HOOD_SEALS_AND_MOUNTING_HARDWARE",
+      "bom_ids": [
+        "P03",
+        "H07",
+        "H27",
+        "H28",
+        "H30"
+      ],
+      "status": "exact_products_and_stacks_open",
+      "required_definition": "Resolve actual head/length/engagement stacks for current mounts, continuous hood gasket and screw seals with dimensional and compression specifications. Preserve one structural hood and minimal chassis attachments; actual seal and stiffness qualification occur later.",
+      "related_improvement_ids": [
+        "I03",
+        "I05",
+        "I06",
+        "I11",
+        "I27"
+      ]
+    },
+    {
+      "id": "MECHANICAL_IDENTITY_RECONCILIATION",
+      "bom_ids": [
+        "M01",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M15",
+        "M16",
+        "M18",
+        "M20"
+      ],
+      "status": "nominal_models_defined_actual_inventory_unverified",
+      "required_definition": "Confirm intended supplier/model identities and inventory disposition against the existing BOM. Keep both D8x150 output shafts uncut. Received dimensional measurements, endplay, printed fits and assembly demonstrations remain G_RECEIVING/G_OUTPUT_HARDWARE work after selection.",
+      "related_improvement_ids": [
+        "I27",
+        "I29"
+      ]
+    },
+    {
+      "id": "WHEEL_AND_TREAD",
+      "bom_ids": [
+        "P02",
+        "P07",
+        "M05"
+      ],
+      "status": "published_mass_and_drawing_recorded_full_hub_interface_open",
+      "required_definition": "Choose a complete purchased wheel, a purchased tyre on a custom rim, or the existing printed rim with a replaceable tread. Record exact identity, full wheel/hub section, net mass, floor suitability, wear-part replacement and positive drive interface to the uncutD8shaft; resolve total width, bearing/retainer/tool access and actual rolling diameter before accepting a replacement.",
+      "evidence": "knowledge/components/wheel-purchase-options.md",
+      "candidate_research": "design/purchased-wheel-candidates.json",
+      "related_improvement_ids": [
+        "I31",
+        "I29"
+      ],
+      "baseline_print_changed": false,
+      "purchase_made": false,
+      "known_candidate_facts": "AmpFlow10W manufacturer catalogue mass2.4lb/about1089g each; drawing body width38.1mm excludes visible hub projections. Bore19.0754mm nominal; complete bore/keyway fit limits and drive adapter remain unresolved. Greentyre Spin-10 tyre-only alternative250x50mm/780g needs a full matching rim section.",
+      "native_body_screen": "design/purchased-wheel-envelope-review.json",
+      "complete_vendor_fit_qualified": false
+    }
+  ],
+  "required_record_for_each_selected_part": [
+    "Manufacturer, exact model/part number, variant/revision and quantity, tied to a BOM identity.",
+    "Inventory disposition: available and identified, to source, or explicitly omitted/deferred. Selection never implies purchase or receipt.",
+    "Dated primary source URL/document in the existing OKF component record; user inventory statements and measurements retain their own dates and evidence kinds.",
+    "Dimension basis and uncertainty: full body/accessory/mated plug/lead envelope, mounting and optical datums, wire exits, bend and manipulation allowances. Bare-board dimensions alone do not close a connected interface.",
+    "Documented electrical/interface compatibility and load assumptions; unresolved qualification requirements are explicit.",
+    "Installation owner, reachable service boundary and retention proposal compatible with individual-part access through the single hood."
+  ],
+  "exit_criteria": [
+    "Every selection group has an accepted exact configuration, with no unresolved part identity or connected-envelope dependency required to author its mount and routing reservations.",
+    "BOM, dated OKF evidence, equipment configuration and harness endpoints agree; candidates and rejected/superseded proposals are distinguishable from selected parts.",
+    "Available regulators have been identified and evaluated first; each chosen rail has a documented compatible unit and explicit load/thermal qualification requirements.",
+    "Assembly/module ownership, port use and service disconnects are defined for all installed parts; inactive accessories are explicitly omitted or deferred.",
+    "The remaining CAD, received/PETG, service, sealing, strength and powered-validation work is named without marking any of those gates complete."
+  ],
+  "explicit_deferred_scope": [
+    {
+      "bom_id": "H03",
+      "scope": "Charging contacts and automatic charging hardware",
+      "disposition": "Deferred; not installed or implicitly supplied by selecting a regulator."
+    },
+    {
+      "bom_id": "S04",
+      "scope": "Future wheel-reading/motion interfaces",
+      "disposition": "Deferred; future interface work needs its own configuration decision."
+    },
+    {
+      "bom_id": "P07",
+      "scope": "Finished tread attachment",
+      "disposition": "Separate unfinished mechanical milestone after wheel and drive fits."
+    },
+    {
+      "branch_id": "L09",
+      "scope": "Optional bench display",
+      "disposition": "Not assumed installed; any later use requires an exact display/cable and updated fit/topology definition."
+    }
+  ],
+  "following_work": [
+    "Author and inspect selected full connected envelopes, independently serviceable mounts and installed harness routing in the native CAD application.",
+    "Receive/measure identified hardware and pass staged PETG receiving/holder fits.",
+    "Demonstrate unpowered assembly, target-part replacement, populated closure and hood sealing/bracing.",
+    "Qualify electrical, thermal, load/control and strength requirements before powered release."
+  ],
+  "selection_evidence": null,
+  "native_geometry_changed": false,
+  "physical_fit_results": null,
+  "powered_test_release": false,
+  "checked_date_scope": "Current wheel/tread alternative added; existing equipment source dates remain individual."
+}

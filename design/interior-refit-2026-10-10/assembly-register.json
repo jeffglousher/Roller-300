@@ -1,0 +1,3368 @@
+{
+  "schema_version": 1,
+  "record_kind": "Current kit assembly and service contract",
+  "status": "CURRENT NOMINAL ASSEMBLY/SERVICE CONTRACT; ACTUAL KIT AND PHYSICAL HANDLING OPEN",
+  "checked_date_local": "2026-10-13",
+  "time_zone": "America/Chicago",
+  "revision": "S31",
+  "canonical_model": "Roller-300.nbcad",
+  "canonical_sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "units": "mm unless explicitly specified",
+  "purpose": "Keep individual modules reachable, minimize disturbance of bench-built subassemblies and define the components, attachment hardware and logical order needed for a kit.",
+  "scope": {
+    "native_geometry_authored_by_this_register": false,
+    "physical_print": false,
+    "received_hardware_measured": false,
+    "physical_assembly_demonstrated": false,
+    "physical_service_demonstrated": false,
+    "electrical_design_released": false,
+    "powered_test": false,
+    "complete_kit_released": false,
+    "strength_optimization": "deferred",
+    "source_facts": "Compiled from the current project registers. Candidate hardware, nominal geometry and required quantities do not establish receiving or physical fits."
+  },
+  "sources": {
+    "assembly_plan": "PLAN.md",
+    "nominal_parameters": "parameters.json",
+    "bom": "parts-sources.json",
+    "authored_interfaces": "design/interior-refit-2026-10-10/parts.json",
+    "harness_and_boundaries": "design/interior-refit-2026-10-10/harness-register.json",
+    "native_validation": "design/interior-refit-2026-10-10/validation-summary.json",
+    "cradle_service_certificate": "design/interior-refit-2026-10-10/cradle-service-clearance.json",
+    "physical_record": "test-record.json",
+    "print_sequence": "first-prints/print-sequence.json",
+    "definition_meshes": "first-prints/meshes/manifest.json",
+    "selected_wheel": "first-prints/chassis-fit-2026-10-07/selected-wheel.json",
+    "equipment_sources": "design/interior-refit-2026-10-10/equipment-interface-research.json",
+    "board_retention": "design/interior-refit-2026-10-10/board-retention-validation.json",
+    "individual_board_and_drive_service": "design/interior-refit-2026-10-10/drive-board-service-validation.json",
+    "added_tie_regions_drive_service": "design/interior-refit-2026-10-10/tie-anchor-drive-transfer-validation.json",
+    "whole_cassette_service": "design/interior-refit-2026-10-10/cassette-service-validation.json",
+    "guard_anchor_service": "design/interior-refit-2026-10-10/end-anchor-service-validation.json",
+    "single_hood_geometry": "design/interior-refit-2026-10-10/single-hood-validation.json",
+    "hood_source_transfer": "design/interior-refit-2026-10-10/hood-source-transfer-validation.json",
+    "native_export_index": "design/interior-refit-2026-10-10/single-hood-native-index.json",
+    "native_images": "design/interior-refit-2026-10-10/single-hood-native-images.json",
+    "hood_mesh_inspection": "design/interior-refit-2026-10-10/single-hood-mesh-validation.json",
+    "single_hood_authoring": "design/interior-refit-2026-10-10/single-hood-authoring.json",
+    "assembly_drawing": "design/assembly-guide-2026-10-12/drawing-source.json",
+    "assembly_guide": "output/pdf/Roller-300-assembly-guide.pdf",
+    "electronics_installation_proposal": "design/interior-refit-2026-10-10/electronics-installation-proposal.json",
+    "component_selection_milestone": "design/component-selection-milestone.json",
+    "assembly_access_review": "design/assembly-access-review.json",
+    "partial_volume_and_access_study": "design/volume-access-summary.json"
+  },
+  "profiles": {
+    "first_article": {
+      "kind": "unpowered_roof_open_one_drive_fit_article",
+      "drive_sides": [
+        "L"
+      ],
+      "side_scope": "The existing selected native print set uses the left-side definitions; this is a planned article, not an assembled unit.",
+      "frame_body_id": 373,
+      "printer": "Bambu X2D",
+      "material": "PETG",
+      "nozzle_mm": 0.4,
+      "layer_height_mm": 0.2,
+      "wall_loops": 5,
+      "infill_percent": 15,
+      "infill_pattern": "gyroid",
+      "electrical_equipment_required": false,
+      "connected_actuator_quantity": 0,
+      "hatch_installed": false,
+      "interior_holder_modules_required": false,
+      "shaft_cutting_permitted": false,
+      "print_order": [
+        "PRINT01",
+        "PRINT02",
+        "PRINT03",
+        "PRINT04"
+      ]
+    },
+    "full_vehicle": {
+      "kind": "two_drive_chassis_with_single_structural_hood_and_removable_interior",
+      "drive_sides": [
+        "L",
+        "R"
+      ],
+      "frame_body_id": 32,
+      "shaft_cutting_permitted": false,
+      "nominal_shaft_envelope_width_mm": 302,
+      "nominal_center_gap_mm": 2,
+      "complete_equipment_configuration_selected": false,
+      "installation_release": "held_for_equipment_and_physical_fit_gates"
+    }
+  },
+  "quantity_contract": {
+    "profile_quantities": "Required installed quantities for the stated profile; not pack counts or purchase quantities.",
+    "fastener_roles": "One record per attachment role. Board-to-cassette screws are separate from cassette-to-chassis screws.",
+    "bom_first_stage_qty": "Do not infer an installed requirement directly from this purchasing field. Some printed bridge/adapter pieces have zero purchasing quantity because their material is already included in the fit set.",
+    "unknown": "Null means unresolved. Unknown power, optical, harness, clamp or retention hardware must not be counted as zero.",
+    "bundles": "P06 and M11 overlap printed-piece groupings. Count the unique native definition bodies once."
+  },
+  "assembly_design_contract": {
+    "status": "design_targets_not_demonstrated_acceptance",
+    "priority": "Accessible kit assembly and maintenance with minimal reinforcement; strength optimization remains deferred.",
+    "chassis_attachment_target": {
+      "maximum_fasteners_per_nonstructural_electronics_or_battery_module": 2,
+      "module_ids": [
+        "CASSETTE",
+        "BATTERY_CRADLE",
+        "POWER_MODULE",
+        "OPTICAL_MODULES"
+      ],
+      "count_scope": "Count module-to-chassis fasteners separately from board mounting, textile restraints, internal subassembly screws and structural drivetrain fasteners. Future separately replaceable power/optical modules must each meet the target after their components are selected.",
+      "current_known_counts": {
+        "CASSETTE": 2,
+        "BATTERY_CRADLE": 2,
+        "POWER_MODULE": null,
+        "OPTICAL_MODULES": null
+      },
+      "locating_geometry": "Use defined seats, tabs or datums to locate parts independently of the fastening operation. Fasteners retain the located module; screw clearance alone must not define optical or equipment registration.",
+      "retention_gate": "Qualify actual screw-head fit, retained-nut handling, locating repeatability and deliberate reverse release before accepting any target."
+    },
+    "individual_board_replacement": {
+      "board_module_ids": [
+        "PI_BOARD",
+        "PIXRACER_BOARD"
+      ],
+      "target": "Either board is individually replaceable with the cassette, neighboring board, battery and drive still installed. Release only its own retention and leads; reachable retained nuts, complete plug stacks and microSD/CSI service must be demonstrated. Whole-cassette bench service is the current fallback.",
+      "hardware_gate_id": "G_BOARD_STACK",
+      "current_qualified": false,
+      "current_limitation": "Unchanged S31 board interfaces retain four top-access screws per board into retained floor-supported nut cells. Native nut/channel checks and sampled unloaded retention bind to saved geometry. H28 lengths, real PCB/head/washer/grommet stacks, printed insertion force, plugs and connected individual-board removal remain open. Pixracer refitting requires reachable retained-nut centering. Install microSD before fastening Pi; replace it with individual Pi removed. Whole-cassette bench service remains a fallback subject to its own gates.",
+      "native_nominal_retained_neighbor_lift_checked": true,
+      "native_retained_nut_geometry_checked": true,
+      "actual_hardware_stacks_and_PETG_retention_qualified": false
+    },
+    "disconnect_and_branch_contract": {
+      "target": "Label every selected boundary connection at both mating sides using its branch ID and equipment endpoint. Its latch and grip space must be reachable in the declared installed service state before the module moves.",
+      "branch_labels_to_assign_if_installed": {
+        "L01": "battery isolation / fixed power input",
+        "L02": "fixed power / Pi power",
+        "L03": "fixed power / Pixracer power",
+        "L05": "actuator power or control / drive side and endpoint",
+        "L06": "thermal acquisition / selected Pi interface",
+        "L07": "ToF branch / selected host and endpoint",
+        "L08": "visible camera / selected Pi camera interface",
+        "L09": "removable bench display / Pi display interface"
+      },
+      "internal_branch_ids": [
+        "L04"
+      ],
+      "internal_branch_rule": "Keep L04 within the cassette for whole-module service; provide reachable release at either board for individual board replacement.",
+      "selected_connector_or_port_claimed": false,
+      "below_part_wiring": "Wires may pass below a part only as a separately replaceable branch whose connectors and retention ties are reachable from the declared open-service state. Removal must not require disturbing an unrelated board or pulling the loom to reach a hidden latch.",
+      "acceptance_gate_id": "G_HARNESS",
+      "hood_wiring_rule": "Keep equipment, electrical endpoints and fixed-loom restraints independent of the structural hood. Keep fixed looms clear of the hood seam and internal guard seams; retain fixed and removable sides separately and qualify disconnected pigtails through the service path."
+    },
+    "frequent_pack_swap": {
+      "target_access_operations": [
+        "open single structural hood",
+        "isolate and disconnect every fixed-connected pack lead",
+        "release battery straps",
+        "remove and replace pack",
+        "restore straps and leads",
+        "close hatch"
+      ],
+      "target_cassette_removal_required": false,
+      "target_cradle_chassis_fasteners_to_release": 0,
+      "current_cassette_removal_prerequisite": false,
+      "current_complete_pack_swap_demonstrated": false,
+      "priority": "high",
+      "gap": "Rigid pack-only positive-clearance ranges now combine independently checked external and stationary-cradle scopes. Initial seat, actual selected pack, straps, disconnects and hand access still prevent complete pack-swap acceptance.",
+      "acceptance_gate_ids": [
+        "G_PACK_RESTRAINT",
+        "G_HARNESS",
+        "G_POPULATED_CLOSURE"
+      ]
+    },
+    "proposed_rearrangement_binding": "S31 preserves the cassette, cradle, boards, internal guards, fixed frame and uncut shafts. One structural hood combines the roof and front skin; it closes last with two rear top and two front screws. Sealing, strength and physical service remain unqualified.",
+    "current_layout": {
+      "central_cassette_offset_x_mm": 35,
+      "chassis_mounts_preserved": true,
+      "added_chassis_fasteners": 0,
+      "battery_service_cassette_retained": true,
+      "individual_board_service_qualified": false,
+      "physical_assembly_qualified": false,
+      "battery_service_scope": "Cradle/pack co-moving nominal rigid corridor; frequent pack-only swap is a target with separate internal-cradle and physical gates."
+    },
+    "single_hatch_closure": {
+      "native_active": true,
+      "native_body_id": 461,
+      "native_occurrence_id": 265,
+      "separate_opening_hatches": 1,
+      "includes_roof_and_front_skin": true,
+      "merged_former_front_body_id": 591,
+      "merged_former_front_occurrence_id": 279,
+      "role": "One removable structural sealing hood. Installed last; no electrical endpoint or fixed loom restraint on the hood.",
+      "closure_screws": 4,
+      "rear_top_closure": {
+        "quantity": 2,
+        "bom_id": "H07",
+        "nominal_screw": "M3x16 pan-head Phillips #1",
+        "axes_xy_mm": [
+          [
+            -35,
+            -86
+          ],
+          [
+            -35,
+            86
+          ]
+        ],
+        "screw_bore_mm": 3.4,
+        "head_access_diameter_mm": 6.4,
+        "head_seat_z_mm": 193,
+        "driver_access_z_mm": [
+          193,
+          223
+        ],
+        "hard_seat_z_mm": 185.6,
+        "hood_pad_bottom_z_mm": 185.6
+      },
+      "front_closure": {
+        "quantity": 2,
+        "bom_id": "H30",
+        "nominal_screw": "M3x6",
+        "axes_yz_mm": [
+          [
+            -45,
+            122.5
+          ],
+          [
+            45,
+            122.5
+          ]
+        ],
+        "driver_approach": "+X; screw runs -X"
+      },
+      "integral_front_locators": {
+        "quantity": 2,
+        "diameter_mm": 3,
+        "axes_yz_mm": [
+          [
+            -99,
+            122.5
+          ],
+          [
+            99,
+            122.5
+          ]
+        ],
+        "projection_mm": 0.6,
+        "tip_x_mm": 75.4,
+        "root_x_mm": 76.4,
+        "existing_frame_hole_diameter_mm": 3.4,
+        "nominal_radial_gap_mm": 0.2
+      },
+      "unused_closure_locations": "Former front top X+35/Y+-86 and outer front Y+-99 screw/head bores are filled. No extra closure screws.",
+      "sealing_overlap": {
+        "arrangement": "Exterior lap around the roof opening; front skin integrated into hood. No inner lap trapping the fixed ribs.",
+        "frame_outer_radius_mm": 80,
+        "hood_lap_radii_mm": [
+          81,
+          81.8
+        ],
+        "lap_radial_thickness_mm": 0.8,
+        "nominal_roof_gap_mm": 1,
+        "outer_rounded_xy_half_extents_mm": [
+          72.3,
+          93
+        ],
+        "outer_corner_radius_mm": 11.3,
+        "inner_rounded_xy_half_extents_mm": [
+          66,
+          86.7
+        ],
+        "inner_corner_radius_mm": 5,
+        "lap_root_radii_mm": [
+          79.7,
+          81.2
+        ],
+        "root_mask_half_extents_mm": [
+          69,
+          89.7
+        ],
+        "root_mask_corner_radius_mm": 8,
+        "proposed_roof_foam_free_thickness_mm": 1.5,
+        "front_split_gap_mm": 0.3,
+        "proposed_front_foam_free_thickness_mm": 0.5,
+        "gasket_selected": false,
+        "continuous_gasket_route_qualified": false,
+        "screw_seal_system_selected": false
+      },
+      "nominal_load_path": "Rear hard seats, two rear clamps, two front clamps and integral outer front locating pins couple the hood to the fixed frame. Physical stiffness and seal compression remain unqualified.",
+      "removal_route_mm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.8,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          145
+        ]
+      ],
+      "initial_hard_seat_contact_release_continuously_qualified": false,
+      "physical_fit_results": null,
+      "physical_sealing_qualified": false,
+      "physical_bracing_strength_qualified": false,
+      "status": "S31 native one-piece hood closed and checked removal positions clear. Actual gasket, screw stacks, PETG fits, sealing, stiffness and populated physical service remain open.",
+      "native_validation": {
+        "path": "design/interior-refit-2026-10-10/single-hood-validation.json",
+        "sha256": "d2462c96ab9cb0bf4deae8a868114ada56e4975fe66cfbd3a144912f0172488c",
+        "native_exact_primary_query_count": 553,
+        "native_exact_secondary_query_count": 5,
+        "native_exact_query_count_total": 558,
+        "closed_native_pair_count": 67,
+        "no_native_volumetric_interference_at_checked_positions": true,
+        "continuous_complete_removal_qualified": false,
+        "native_query_source_model_sha256": "83c7c9d517000e5e64fd4f8255f95f4e8b48f7fe0c90146229f04b04539d7350"
+      },
+      "removal_segments": [
+        {
+          "id": "pin_release_X",
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            0.8,
+            0,
+            0
+          ],
+          "scouts": [
+            0,
+            0.125,
+            0.5,
+            1
+          ],
+          "certified_parameter_ranges": [],
+          "unresolved_parameter_ranges": [
+            [
+              0,
+              1
+            ]
+          ],
+          "all_stationary_obstacles_considered": true
+        },
+        {
+          "id": "diagonal_XZ",
+          "a": [
+            0.8,
+            0,
+            0
+          ],
+          "b": [
+            2,
+            0,
+            2
+          ],
+          "scouts": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            1
+          ],
+          "certified_parameter_ranges": [
+            [
+              0.015625,
+              1
+            ]
+          ],
+          "unresolved_parameter_ranges": [
+            [
+              0,
+              0.015625
+            ]
+          ],
+          "all_stationary_obstacles_considered": true
+        },
+        {
+          "id": "roof_lift_Z",
+          "a": [
+            2,
+            0,
+            2
+          ],
+          "b": [
+            2,
+            0,
+            145
+          ],
+          "scouts": [
+            0,
+            0.02097902097902098,
+            0.16083916083916083,
+            0.40559440559440557,
+            1
+          ],
+          "certified_parameter_ranges": [
+            [
+              0,
+              1
+            ]
+          ],
+          "unresolved_parameter_ranges": [],
+          "all_stationary_obstacles_considered": true
+        }
+      ],
+      "service_gate": "At-rest and sampled release positions are overlap-free. The initial +X0..0.8mm pin/contact release is not continuously qualified. Diagonal from(0.8,0,0) to(2,0,2) is certified only for parameter t0.015625..1; the lift atX2 fromZ2..145 is continuously clear. Actual gasket adhesion, initial seat release, screws, leads, hands and physical service remain open."
+    },
+    "electronics_installation_requirement": {
+      "Pi_GPIO_header": {
+        "gpio_header_required": true,
+        "confirmed_by": "User installation-design instruction",
+        "confirmed_date_local": "2026-10-13",
+        "nominal_header_rows": 2,
+        "nominal_header_positions_per_row": 20,
+        "nominal_pitch_mm": 2.54,
+        "exact_header_part": null,
+        "orientation": null,
+        "mated_socket_part": null,
+        "complete_header_socket_wire_envelope_mm": null,
+        "physical_measurement": false
+      },
+      "cassette_chassis_screws": 2,
+      "board_screws_each": 4,
+      "extra_subplates": 0,
+      "power_module": "Separate accessible fixed module; assorted existing drone/RC regulators unidentified, none selected. Complete E04 assembly ownership unconfirmed. Mount and final fasteners await exact hardware and wired dimensions.",
+      "disconnect_order": "Isolate, unplug target leads with fasteners installed, release only target fasteners, lift target.",
+      "actual_header_and_connected_service_qualified": false
+    },
+    "service_access_obstruction_count": {
+      "hood_counted_separately": true,
+      "routine_target": "Reach routine internal parts by removing only the one structural hood; then release the target part's own accessible leads/retention. Do not silently exclude the hood from a total obstruction count.",
+      "after_hood_target": "Avoid unrelated module removal for routine electronics/pack service; allow at most one only as an explicit reviewed exception.",
+      "known_exceptions": [
+        "microSD: hood plus individual Pi board",
+        "Input drive: hood plus target guard; further belt-dependent removals unresolved",
+        "Output shaft overhaul: hood plus guard and wheel, plus hub/collar/belt release"
+      ],
+      "complete_populated_service_qualified": false,
+      "review": "design/assembly-access-review.json"
+    },
+    "required_individual_service_target_definitions": {
+      "status": "open_after_exact_component_selection",
+      "targets": [
+        "Power/protection module",
+        "Thermal camera",
+        "Visible camera",
+        "Each ToF sensor",
+        "ToF distributor",
+        "Each replaceable harness branch"
+      ],
+      "requirements": [
+        "Independent locating/retention and exact target fasteners",
+        "Reach every latch, grip, tie and required disconnect before releasing the target",
+        "Check complete installed and detached plug/lead envelopes",
+        "Specify reverse installation with neighboring equipment retained",
+        "Record total hood and unrelated prerequisite removals explicitly"
+      ],
+      "currently_authored_complete_service_operations": false
+    }
+  },
+  "modules": [
+    {
+      "id": "FRAME",
+      "name": "Fixed frame or first-article fixture",
+      "bom_ids": [
+        "P03",
+        "P06"
+      ],
+      "native_body_ids_by_profile": {
+        "first_article": [
+          373
+        ],
+        "full_vehicle": [
+          32
+        ]
+      },
+      "profile_quantities": {
+        "first_article": 1,
+        "full_vehicle": 1
+      },
+      "ownership": "fixed_base",
+      "attachment_role_ids": [],
+      "installation": "Load accessible fixed-frame nuts and stationary bearing interfaces before shafts, wheels or upper modules obstruct them.",
+      "access_gate_ids": [
+        "G_RECEIVING",
+        "G_BEARING_FIT",
+        "G_NUT_HANDLING"
+      ]
+    },
+    {
+      "id": "INPUT_DRIVE",
+      "name": "Bench-built servo and keyed input module",
+      "bom_ids": [
+        "M01",
+        "M08",
+        "M11",
+        "M15",
+        "P01",
+        "P06"
+      ],
+      "native_body_ids_by_side": {
+        "L": [
+          437,
+          5,
+          10,
+          12,
+          301,
+          367,
+          377,
+          378,
+          445,
+          447,
+          449,
+          451,
+          453,
+          455
+        ],
+        "R": [
+          440,
+          22,
+          27,
+          29,
+          309,
+          368,
+          381,
+          382,
+          446,
+          448,
+          450,
+          452,
+          454,
+          456
+        ]
+      },
+      "profile_quantities": {
+        "first_article": 1,
+        "full_vehicle": 2
+      },
+      "ownership": "removable_drive_module",
+      "attachment_role_ids": [
+        "F_CARRIER_MOUNTS"
+      ],
+      "bench_fastener_role_ids": [
+        "F_SERVO_EARS",
+        "F_SERVO_BRIDGE",
+        "F_INPUT_RETAINERS",
+        "F_HORN_CENTER",
+        "F_HORN_ADAPTER",
+        "F_INPUT_END"
+      ],
+      "installation": "Complete horn, center screw, keyed shaft, clip, bearings and end retention on the bench. Keep this subassembly intact for routine carrier removal.",
+      "disconnect_branch_ids": [
+        "L05"
+      ],
+      "access_gate_ids": [
+        "G_SERVO_HORN",
+        "G_REX_CLIP",
+        "G_BEARING_FIT",
+        "G_BELT_HANDLING",
+        "G_NUT_HANDLING"
+      ]
+    },
+    {
+      "id": "OUTPUT_SUPPORT",
+      "name": "Stationary output bearing pair and retainers",
+      "bom_ids": [
+        "M04",
+        "P06"
+      ],
+      "native_body_ids_by_side": {
+        "L": [
+          2,
+          357,
+          376,
+          383
+        ],
+        "R": [
+          19,
+          358,
+          380,
+          384
+        ]
+      },
+      "profile_quantities": {
+        "first_article": 1,
+        "full_vehicle": 2
+      },
+      "ownership": "fixed_bearing_support",
+      "attachment_role_ids": [
+        "F_OUTPUT_RETAINERS"
+      ],
+      "installation": "Fit bearings and retainers while the output shaft and wheel are absent. Tightening must preserve free rotation and avoid unintended outer-race preload.",
+      "access_gate_ids": [
+        "G_BEARING_FIT",
+        "G_OUTPUT_HARDWARE",
+        "G_NUT_HANDLING"
+      ]
+    },
+    {
+      "id": "OUTPUT_SHAFT",
+      "name": "Uncut shaft, rigid pulley, metal hubs and axial stops",
+      "bom_ids": [
+        "M05",
+        "M06",
+        "M07",
+        "M12",
+        "M16",
+        "M18",
+        "M20",
+        "P01"
+      ],
+      "native_body_ids_by_side": {
+        "L": [
+          1,
+          3,
+          4,
+          9,
+          224,
+          387,
+          457,
+          459
+        ],
+        "R": [
+          18,
+          20,
+          21,
+          26,
+          227,
+          412,
+          458,
+          460
+        ]
+      },
+      "profile_quantities": {
+        "first_article": 1,
+        "full_vehicle": 2
+      },
+      "ownership": "independently_supported_output",
+      "attachment_role_ids": [],
+      "bench_fastener_role_ids": [
+        "F_OUTPUT_PULLEY"
+      ],
+      "included_clamp_hardware_quantity": null,
+      "installation": "Bench-bolt the 48T pulley to the Sonic hub. Put it into the closed belt before threading the stock shaft through bearings, hub, collar and spacers. Never cut the 150 mm shaft.",
+      "access_gate_ids": [
+        "G_OUTPUT_HARDWARE",
+        "G_BELT_HANDLING",
+        "G_SHAFT_SERVICE"
+      ]
+    },
+    {
+      "id": "WHEEL",
+      "name": "Open-face wheel",
+      "bom_ids": [
+        "P02",
+        "M05"
+      ],
+      "native_body_ids_by_side": {
+        "L": [
+          13
+        ],
+        "R": [
+          30
+        ]
+      },
+      "profile_quantities": {
+        "first_article": 1,
+        "full_vehicle": 2
+      },
+      "ownership": "removable_wheel",
+      "attachment_role_ids": [
+        "F_WHEEL_HUB"
+      ],
+      "installation": "Install after stationary bearing-cap work. Open faces provide mounting-bolt and support-cleanup access.",
+      "access_gate_ids": [
+        "G_OUTPUT_HARDWARE",
+        "G_WHEEL_FIT"
+      ],
+      "tread_attachment_complete": false
+    },
+    {
+      "id": "CASSETTE",
+      "name": "Electronics cassette",
+      "bom_ids": [
+        "P08"
+      ],
+      "native_body_ids": [
+        505
+      ],
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 1
+      },
+      "ownership": "removable_electrical_module",
+      "attachment_role_ids": [
+        "F_CASSETTE_CHASSIS"
+      ],
+      "board_module_ids": [
+        "PI_BOARD",
+        "PIXRACER_BOARD"
+      ],
+      "internal_branch_ids": [
+        "L04"
+      ],
+      "disconnect_branch_ids": [
+        "L02",
+        "L03",
+        "L05",
+        "L06",
+        "L08",
+        "L09"
+      ],
+      "conditional_disconnect_branch_ids": [
+        "L07"
+      ],
+      "installation": "Bench-build and plug-check boards first. Install the complete cassette after internal guards, using two chassis screws. Board screws stay installed during routine whole-cassette service; one hood closes last.",
+      "access_gate_ids": [
+        "G_BOARD_STACK",
+        "G_HARNESS",
+        "G_NUT_HANDLING",
+        "G_POPULATED_CLOSURE"
+      ]
+    },
+    {
+      "id": "PI_BOARD",
+      "name": "Pi Zero 2 W board installation",
+      "bom_ids": [
+        "E03",
+        "H28"
+      ],
+      "native_reference_body_ids": [
+        540,
+        663
+      ],
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 1
+      },
+      "ownership": "cassette_equipment",
+      "parent_module_id": "CASSETTE",
+      "attachment_role_ids": [
+        "F_PI_BOARD"
+      ],
+      "complete_equipment_envelope_positioned": false,
+      "access_gate_ids": [
+        "G_BOARD_STACK",
+        "G_HARNESS"
+      ],
+      "disconnect_branch_ids": [
+        "L02",
+        "L04"
+      ],
+      "conditional_disconnect_branch_ids": [
+        "L06",
+        "L07",
+        "L08",
+        "L09"
+      ]
+    },
+    {
+      "id": "PIXRACER_BOARD",
+      "name": "Original Pixracer board installation",
+      "bom_ids": [
+        "E02",
+        "H28"
+      ],
+      "native_reference_body_ids": [
+        541
+      ],
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 1
+      },
+      "ownership": "cassette_equipment",
+      "parent_module_id": "CASSETTE",
+      "attachment_role_ids": [
+        "F_PIXRACER_BOARD"
+      ],
+      "complete_equipment_envelope_positioned": false,
+      "access_gate_ids": [
+        "G_BOARD_STACK",
+        "G_HARNESS"
+      ],
+      "disconnect_branch_ids": [
+        "L03",
+        "L04"
+      ],
+      "conditional_disconnect_branch_ids": [
+        "L05"
+      ]
+    },
+    {
+      "id": "BATTERY_CRADLE",
+      "name": "Independent battery cradle",
+      "bom_ids": [
+        "P11",
+        "E01",
+        "H29"
+      ],
+      "native_body_ids": [
+        664
+      ],
+      "unselected_reference_body_ids": [
+        689
+      ],
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 1
+      },
+      "ownership": "removable_battery_module",
+      "attachment_role_ids": [
+        "F_CRADLE_CHASSIS"
+      ],
+      "textile_restraint_role_ids": [
+        "R_BATTERY_STRAPS"
+      ],
+      "disconnect_branch_ids": [
+        "L01"
+      ],
+      "installation": "Fit the independent cradle and selected pack before cassette closure. Strap releases and the main disconnect must be reachable with the intended service sequence.",
+      "access_gate_ids": [
+        "G_PACK_RESTRAINT",
+        "G_CRADLE_INITIAL_RELEASE",
+        "G_HARNESS",
+        "G_NUT_HANDLING"
+      ]
+    },
+    {
+      "id": "GUARD",
+      "name": "Removable input guard roof",
+      "bom_ids": [
+        "P09"
+      ],
+      "native_body_ids_by_side": {
+        "L": [
+          558
+        ],
+        "R": [
+          575
+        ]
+      },
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 2
+      },
+      "ownership": "removable_mechanical_cover",
+      "attachment_role_ids": [
+        "F_GUARD_CHASSIS"
+      ],
+      "installation": "Install after drive fit and belt handling. Do not attach a fixed loom across its seam.",
+      "access_gate_ids": [
+        "G_BELT_HANDLING",
+        "G_NUT_HANDLING",
+        "G_MODULE_FITS"
+      ]
+    },
+    {
+      "id": "HATCH",
+      "name": "Single structural sealing hood",
+      "bom_ids": [
+        "P03"
+      ],
+      "native_body_ids": [
+        461
+      ],
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 1
+      },
+      "ownership": "structural_enclosure_hood",
+      "attachment_role_ids": [
+        "F_HATCH",
+        "F_HATCH_FRONT"
+      ],
+      "electrical_endpoint_ids": [],
+      "installation": "Install the one-piece hood last after cassette and populated closure checks. Seat the rear hard pads and front locating interfaces, then fit two rear top and two front screws. No equipment or loom restraint belongs on the hood; actual sealing and bracing strength remain open.",
+      "access_gate_ids": [
+        "G_POPULATED_CLOSURE",
+        "G_NUT_HANDLING",
+        "G_HOOD_SEALING",
+        "G_HOOD_BRACING"
+      ]
+    },
+    {
+      "id": "POWER_MODULE",
+      "name": "Fixed power and protection assembly",
+      "bom_ids": [
+        "E04",
+        "H03"
+      ],
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": null
+      },
+      "ownership": "proposed_fixed_equipment",
+      "native_body_ids": null,
+      "attachment_role_ids": null,
+      "installation": "Select and position complete components and reachable disconnects before cassette/battery closure. Charging interfaces remain deferred.",
+      "access_gate_ids": [
+        "G_POWER_SELECTION",
+        "G_HARNESS"
+      ]
+    },
+    {
+      "id": "OPTICAL_MODULES",
+      "name": "Independently registered front optical equipment",
+      "bom_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": null
+      },
+      "ownership": "proposed_fixed_equipment",
+      "native_body_ids": null,
+      "attachment_role_ids": null,
+      "required_equipment_quantities": {
+        "S01": 4,
+        "S02": 1,
+        "S03": 1
+      },
+      "installation": "Define lens/aperture, complete body, wired connector and acquisition interfaces before closing depth-specific holders or selecting fasteners.",
+      "access_gate_ids": [
+        "G_OPTICAL_INTERFACES",
+        "G_HARNESS"
+      ]
+    }
+  ],
+  "fastener_roles": [
+    {
+      "id": "F_SERVO_EARS",
+      "module_id": "INPUT_DRIVE",
+      "attachment_level": "bench_subassembly",
+      "bom_id": "H27",
+      "thread": "M3x0.5",
+      "length_mm": 10,
+      "head": "socket-head reference; received fit unverified",
+      "quantity_per_module": 4,
+      "profile_quantities": {
+        "first_article": 4,
+        "full_vehicle": 8
+      },
+      "nut_bom_id": "H11",
+      "nut_quantity_per_module": 4,
+      "handling": "Load lower nut captures before inserting the servo; verify actual ears and cable boot."
+    },
+    {
+      "id": "F_SERVO_BRIDGE",
+      "module_id": "INPUT_DRIVE",
+      "attachment_level": "bench_subassembly",
+      "bom_id": "H17",
+      "thread": "M3x0.5",
+      "length_mm": 16,
+      "head": "pan head, Phillips #1; 632296 candidate",
+      "quantity_per_module": 2,
+      "profile_quantities": {
+        "first_article": 2,
+        "full_vehicle": 4
+      },
+      "nut_bom_id": "H11",
+      "nut_quantity_per_module": 2,
+      "handling": "Side-load bridge nuts through the ports; installed screws retain them, loose-nut handling remains open."
+    },
+    {
+      "id": "F_INPUT_RETAINERS",
+      "module_id": "INPUT_DRIVE",
+      "attachment_level": "bench_subassembly",
+      "bom_id": "H08",
+      "thread": "M3x0.5",
+      "length_mm": 12,
+      "head": "socket head, listed 2.5 mm hex",
+      "quantity_per_module": 8,
+      "retainer_quantity_per_module": 2,
+      "screws_per_retainer": 4,
+      "profile_quantities": {
+        "first_article": 8,
+        "full_vehicle": 16
+      },
+      "nut_bom_id": "H11",
+      "nut_quantity_per_module": 8,
+      "handling": "Fit the two input-bearing retainers after belt-loop preload; do not use tightening to force a bearing fit."
+    },
+    {
+      "id": "F_HORN_CENTER",
+      "module_id": "INPUT_DRIVE",
+      "attachment_level": "bench_subassembly",
+      "bom_id": "H23",
+      "thread": "M3",
+      "length_mm": null,
+      "head": "low-profile nominal D5.7 x 1.65; actual length/head fit unverified",
+      "quantity_per_module": 1,
+      "profile_quantities": {
+        "first_article": 1,
+        "full_vehicle": 2
+      },
+      "nut_bom_id": null,
+      "nut_quantity_per_module": 0,
+      "handling": "Seat the horn center screw before input-shaft insertion; verify actual servo thread depth and no bottoming."
+    },
+    {
+      "id": "F_HORN_ADAPTER",
+      "module_id": "INPUT_DRIVE",
+      "attachment_level": "bench_subassembly",
+      "bom_id": "H24",
+      "thread": "M4x0.7",
+      "length_mm": 6,
+      "head": "ISO7380-1 button head; 2802-0004-0006",
+      "quantity_per_module": 4,
+      "profile_quantities": {
+        "first_article": 4,
+        "full_vehicle": 8
+      },
+      "nut_bom_id": null,
+      "nut_quantity_per_module": 0,
+      "handling": "Bench-bolt the positive REX adapter to the metal horn on its 16 mm square pattern; nominal metal engagement 2.5 mm requires receiving verification."
+    },
+    {
+      "id": "F_INPUT_END",
+      "module_id": "INPUT_DRIVE",
+      "attachment_level": "bench_subassembly",
+      "bom_id": "H25",
+      "thread": "M4x0.7",
+      "length_mm": 8,
+      "head": "button head; 2802-0004-0008",
+      "quantity_per_module": 1,
+      "profile_quantities": {
+        "first_article": 1,
+        "full_vehicle": 2
+      },
+      "nut_bom_id": null,
+      "nut_quantity_per_module": 0,
+      "washer_bom_id": "H26",
+      "washer_quantity_per_module": 1,
+      "handling": "Retain the rear spacer/shim with the steel washer; measure shaft endplay and free rotation without bearing preload."
+    },
+    {
+      "id": "F_CARRIER_MOUNTS",
+      "module_id": "INPUT_DRIVE",
+      "attachment_level": "module_to_chassis",
+      "bom_id": "H09",
+      "thread": "M4x0.7",
+      "length_mm": 14,
+      "head": "button head; 2802-0004-0014",
+      "quantity_per_module": 3,
+      "profile_quantities": {
+        "first_article": 3,
+        "full_vehicle": 6
+      },
+      "nut_bom_id": "H12",
+      "nut_quantity_per_module": 3,
+      "washer_bom_id": "H19",
+      "washer_quantity_per_module": 3,
+      "handling": "Use 9 x 4.3 x 0.8 washers and M4 nuts. Keep the rear driver bore and X-2..+1 adjustment path accessible."
+    },
+    {
+      "id": "F_OUTPUT_RETAINERS",
+      "module_id": "OUTPUT_SUPPORT",
+      "attachment_level": "retainer_to_chassis",
+      "bom_id": "H08",
+      "thread": "M3x0.5",
+      "length_mm": 12,
+      "head": "socket head, listed 2.5 mm hex",
+      "quantity_per_module": 8,
+      "retainer_quantity_per_module": 2,
+      "screws_per_retainer": 4,
+      "profile_quantities": {
+        "first_article": 8,
+        "full_vehicle": 16
+      },
+      "nut_bom_id": "H11",
+      "nut_quantity_per_module": 8,
+      "handling": "Seat stationary output bearings and retainers before shaft/wheel installation; remove the wheel for inspected straight axial outboard-cap driver work."
+    },
+    {
+      "id": "F_OUTPUT_PULLEY",
+      "module_id": "OUTPUT_SHAFT",
+      "attachment_level": "bench_subassembly",
+      "bom_id": "H14",
+      "thread": "M4x0.7",
+      "length_mm": 16,
+      "head": "ISO7380-1 button head; 2802-0004-0016",
+      "quantity_per_module": 4,
+      "profile_quantities": {
+        "first_article": 4,
+        "full_vehicle": 8
+      },
+      "nut_bom_id": null,
+      "nut_quantity_per_module": 0,
+      "handling": "Bench-assemble the 48T pulley and Sonic hub before shaft/bearing insertion; verify pilot, clamp access and nominal 6.2 mm metal engagement."
+    },
+    {
+      "id": "F_WHEEL_HUB",
+      "module_id": "WHEEL",
+      "attachment_level": "wheel_to_hub",
+      "bom_id": "H04",
+      "thread": "M4x0.7",
+      "length_mm": 10,
+      "head": "ISO4762 socket head; 2800-0004-0010 candidate",
+      "quantity_per_module": 4,
+      "profile_quantities": {
+        "first_article": 4,
+        "full_vehicle": 8
+      },
+      "nut_bom_id": null,
+      "nut_quantity_per_module": 0,
+      "handling": "Fit through open wheel faces after cap work; actual mounting and nominal 6 mm engagement remain receiving gates."
+    },
+    {
+      "id": "F_CASSETTE_CHASSIS",
+      "module_id": "CASSETTE",
+      "attachment_level": "module_to_chassis",
+      "bom_id": "H27",
+      "thread": "M3x0.5",
+      "length_mm": 10,
+      "head": "socket-head carrier reference; actual hardware fit pending",
+      "quantity_per_module": 2,
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 2
+      },
+      "nut_bom_id": "H11",
+      "nut_quantity_per_module": 2,
+      "nominal_axes_xy_mm": [
+        [
+          -48,
+          -75
+        ],
+        [
+          -48,
+          75
+        ]
+      ],
+      "handling": "Disconnect all boundary-crossing branches before release. These two screws attach the cassette, not its two boards."
+    },
+    {
+      "id": "F_PI_BOARD",
+      "module_id": "PI_BOARD",
+      "attachment_level": "board_to_cassette",
+      "bom_id": "H28",
+      "thread": "M2.5",
+      "length_mm": null,
+      "head": null,
+      "quantity_per_module": 4,
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 4
+      },
+      "nut_bom_id": "H28",
+      "nut_quantity_per_module": 4,
+      "handling": "Four top-access M2.5 screws enter retained floor-supported Pi nut cells. Unchanged S31 board interfaces retain D2.9 channels and DIN934 nut references AF5/H2 maxima. Keep each nut retained when its screw is removed. Actual PCB/washer/head stack, screw length, thread engagement and PETG insertion/release force remain open; no M2.5x10 fit is claimed.",
+      "physical_board_stack_and_retention_qualified": false,
+      "retention_geometry_evidence": "design/interior-refit-2026-10-10/board-retention-validation.json"
+    },
+    {
+      "id": "F_PIXRACER_BOARD",
+      "module_id": "PIXRACER_BOARD",
+      "attachment_level": "board_to_cassette",
+      "bom_id": "H28",
+      "thread": "M2.5",
+      "length_mm": null,
+      "head": null,
+      "quantity_per_module": 4,
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 4
+      },
+      "nut_bom_id": "H28",
+      "nut_quantity_per_module": 4,
+      "handling": "Four top-access M2.5 screws enter retained floor-supported Pixracer nut cells. Unchanged S31 board interfaces retain D3 diagonal channels for 30/30.5 mm patterns and DIN934 nut references AF5/H2 maxima. On refitting, center each retained nut through its reachable window at the received board hole before starting the screw by hand. Keep actual case/grommet/PCB/head stack, screw length, thread engagement and PETG insertion/release force open.",
+      "physical_board_stack_and_retention_qualified": false,
+      "retention_geometry_evidence": "design/interior-refit-2026-10-10/board-retention-validation.json"
+    },
+    {
+      "id": "F_CRADLE_CHASSIS",
+      "module_id": "BATTERY_CRADLE",
+      "attachment_level": "module_to_chassis",
+      "bom_id": "H27",
+      "thread": "M3x0.5",
+      "length_mm": 10,
+      "head": "pan-head candidate; product unselected",
+      "quantity_per_module": 2,
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 2
+      },
+      "nut_bom_id": "H11",
+      "nut_quantity_per_module": 2,
+      "nominal_axes_xy_mm": [
+        [
+          -62,
+          -39
+        ],
+        [
+          -62,
+          39
+        ]
+      ],
+      "handling": "Top-access at X-62/Y+/-39 with only hatch removed and cassette/boards retained. Native nominal tool axes are documented; actual driver handles, hands and fitted leads require qualification."
+    },
+    {
+      "id": "F_GUARD_CHASSIS",
+      "module_id": "GUARD",
+      "attachment_level": "cover_to_chassis",
+      "bom_id": "H27",
+      "thread": "M3x0.5",
+      "length_mm": 10,
+      "head": "pan-head candidate; product unselected",
+      "quantity_per_module": 2,
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 4
+      },
+      "nut_bom_id": "H11",
+      "nut_quantity_per_module": 2,
+      "handling": "Catch both nuts before each guard moves. Nominal 0.6 mm keeper lips are not physically qualified positive retention."
+    },
+    {
+      "id": "F_HATCH_FRONT",
+      "module_id": "HATCH",
+      "attachment_level": "cover_to_chassis",
+      "bom_id": "H30",
+      "thread": "M3x0.5",
+      "length_mm": 6,
+      "head": "pan head nominal D5.7 x 2.4; product unselected",
+      "quantity_per_module": 2,
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 2
+      },
+      "nut_bom_id": "H11",
+      "nut_quantity_per_module": 2,
+      "nominal_axes_yz_mm": [
+        [
+          -45,
+          122.5
+        ],
+        [
+          45,
+          122.5
+        ]
+      ],
+      "handling": "Driver approaches from +X for the two front hood screws. Side-load and control their nuts at the existing reachable ports. Unused outer front locations become integral locating interfaces, with no extra screws."
+    },
+    {
+      "id": "F_HATCH",
+      "module_id": "HATCH",
+      "attachment_level": "cover_to_chassis",
+      "bom_id": "H07",
+      "thread": "M3x0.5",
+      "length_mm": 16,
+      "head": "pan head, Phillips #1; 632296 candidate",
+      "quantity_per_module": 2,
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 2
+      },
+      "nut_bom_id": "H11",
+      "nut_quantity_per_module": 2,
+      "nominal_axes_xy_mm": [
+        [
+          -35,
+          -86
+        ],
+        [
+          -35,
+          86
+        ]
+      ],
+      "handling": "Two rear top screws clamp the single hood onto its rear hard seats. Install them with the two front hood screws after the populated closure check; control loose hardware during opening."
+    }
+  ],
+  "restraints": [
+    {
+      "id": "R_BATTERY_STRAPS",
+      "module_id": "BATTERY_CRADLE",
+      "bom_id": "H29",
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": 2
+      },
+      "candidate_width_mm": 10,
+      "candidate_minimum_length_mm": 180,
+      "selected_product": null,
+      "closure": null,
+      "slots": {
+        "quantity": 4,
+        "size_XY_mm": [
+          4,
+          12
+        ],
+        "center_Y_mm": [
+          -27,
+          27
+        ]
+      },
+      "limitations": "Centered straps leave 0.5 mm nominal pack-end margin on the 65 mm allocation. Slot play permits 0.5 mm overhang; restraint against sliding is unqualified."
+    },
+    {
+      "id": "R_HARNESS",
+      "module_id": null,
+      "bom_id": "H02",
+      "profile_quantities": {
+        "first_article": 0,
+        "full_vehicle": null
+      },
+      "selected_product": null,
+      "candidate": "T18R tail 2.5 x 1; head 4.8 x 4.45 x 3.7 stays outside the slot",
+      "fixed_anchor_ids": [
+        "B01"
+      ],
+      "cassette_anchor_ids": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05"
+      ],
+      "limitations": "Actual bundles, ties, routes, disconnects, slack and bends remain unknown. Harness ties do not qualify battery retention."
+    }
+  ],
+  "known_hardware_totals": {
+    "first_article": {
+      "separately_specified_screws": 39,
+      "board_screws": 0,
+      "M3_plain_nuts_H11": 22,
+      "M4_plain_nuts_H12": 3,
+      "board_nuts_H28": 0,
+      "separate_washers": 4
+    },
+    "full_vehicle": {
+      "separately_specified_screws_excluding_boards": 90,
+      "board_screws_H28": 8,
+      "known_screws_including_board_proposals": 98,
+      "M3_plain_nuts_H11": 56,
+      "M4_plain_nuts_H12": 6,
+      "board_nuts_H28": 8,
+      "separate_washers": 8,
+      "module_cover_screws_beyond_the_two_drives": 12
+    },
+    "exclusions": [
+      "Hardware supplied inside metal hub/collar assemblies",
+      "Factory input-shaft E-clips",
+      "Unselected power/optical/harness/charging/tread hardware",
+      "Spare hardware and purchased pack quantities"
+    ],
+    "complete_fastener_kit_quantity_known": false,
+    "head_and_length_variants_released": false,
+    "torque_values_Nm": null,
+    "source_roles": "fastener_roles; H08 four retainers x four screws =16 per drive. H11 per drive =16 retainer +4 servo-ear +2 bridge nuts. Full H11 adds12 hood/internal-module nuts."
+  },
+  "first_article_required_components": {
+    "separately_sourced_drive_components": [
+      {
+        "bom_id": "M01",
+        "quantity": 1
+      },
+      {
+        "bom_id": "M03",
+        "quantity": 1
+      },
+      {
+        "bom_id": "M04",
+        "quantity": 4
+      },
+      {
+        "bom_id": "M05",
+        "quantity": 1
+      },
+      {
+        "bom_id": "M06",
+        "quantity": 1
+      },
+      {
+        "bom_id": "M07",
+        "quantity": 1
+      },
+      {
+        "bom_id": "M08",
+        "quantity": 1,
+        "included_interface": "factory E-clip"
+      },
+      {
+        "bom_id": "M12",
+        "quantity": 1
+      },
+      {
+        "bom_id": "M15",
+        "quantity": 1
+      },
+      {
+        "bom_id": "M16",
+        "quantity": 1
+      },
+      {
+        "bom_id": "M18",
+        "quantity": 2
+      },
+      {
+        "bom_id": "M19",
+        "quantity": 1
+      },
+      {
+        "bom_id": "M20",
+        "quantity": 1
+      }
+    ],
+    "fastener_role_ids": [
+      "F_SERVO_EARS",
+      "F_SERVO_BRIDGE",
+      "F_INPUT_RETAINERS",
+      "F_HORN_CENTER",
+      "F_HORN_ADAPTER",
+      "F_INPUT_END",
+      "F_CARRIER_MOUNTS",
+      "F_OUTPUT_RETAINERS",
+      "F_OUTPUT_PULLEY",
+      "F_WHEEL_HUB"
+    ],
+    "unique_printed_definition_bodies": [
+      {
+        "body_id": 373,
+        "name": "roof-open fixture",
+        "quantity": 1
+      },
+      {
+        "body_id": 437,
+        "name": "input carrier",
+        "quantity": 1
+      },
+      {
+        "body_id": 301,
+        "name": "positive REX horn adapter",
+        "quantity": 1
+      },
+      {
+        "body_id": 367,
+        "name": "upper servo bridge",
+        "quantity": 1
+      },
+      {
+        "body_id": 376,
+        "name": "output mouth retainer",
+        "quantity": 1
+      },
+      {
+        "body_id": 383,
+        "name": "output central retainer",
+        "quantity": 1
+      },
+      {
+        "body_id": 377,
+        "name": "input inboard retainer",
+        "quantity": 1
+      },
+      {
+        "body_id": 378,
+        "name": "input outboard retainer",
+        "quantity": 1
+      },
+      {
+        "body_id": 10,
+        "name": "24T input pulley",
+        "quantity": 1
+      },
+      {
+        "body_id": 9,
+        "name": "48T output pulley",
+        "quantity": 1
+      },
+      {
+        "body_id": 13,
+        "name": "open wheel",
+        "quantity": 1
+      }
+    ],
+    "fit_coupon": {
+      "bom_id": "P04",
+      "planned_quantity": 1,
+      "installed_component": false,
+      "print_project": null,
+      "scope": "One receiving-aid requirement satisfied by the selected receiving and carrier trial pieces. No additional twelfth print is required; any separately designed P04 coupon is an unreleased optional fallback.",
+      "additional_unique_print_required": false,
+      "provided_by_stage_ids": [
+        "PRINT01",
+        "PRINT02"
+      ]
+    },
+    "electrical_components_required": [],
+    "tread_required_for_this_fit_article": false
+  },
+  "ordered_installation_contract": {
+    "stage_profile_values": [
+      "first_article",
+      "full_vehicle",
+      "both"
+    ],
+    "both": "Repeat the drive installation sequence for the selected profile's side count. Use body373 only for the first article and body32 only for the full vehicle.",
+    "print_dependencies": "PRINT01 through PRINT04 describe the existing first-article print sequence and its fit qualification. A full-vehicle stage depending on them reuses the qualification requirement, not the first-article fixture as a full frame.",
+    "full_vehicle_part_availability": "Full frame and single structural hood remain separately qualified. P08/P09/P11 retain sliced fit candidates preceded by small interior coupons; separate P10 is retired. The new hood print position is HOLD, with no production or physical-fit release.",
+    "listed_fastener_role_ids": "Identify hardware used or adjusted at the stage. A role appearing again for adjustment is not a second installed quantity; quantities are defined once in fastener_roles.",
+    "completion_gate_ids": "Aggregate validation gates to which this stage contributes observations. They are not prerequisites requiring later stages to be complete. Advance only after requires_stage_ids and stage_local_completion_criteria pass; aggregate kit release remains separate.",
+    "stage_completion": "Physical completion requires dated stage-local observations for the selected profile. A global gate may collect evidence from multiple later stages; no stage is blocked by an observation requiring a future stage.",
+    "profile_specific_release": "Only installed components and profile_requirements apply to the first_article. Full_vehicle adds mirrored drive, selected electronics/harness/optics, closure and module-service gates. Neither nominal CAD nor slicer estimates complete a physical gate."
+  },
+  "ordered_installation_stages": [
+    {
+      "id": "PRINT01",
+      "order": 1,
+      "profile": "first_article",
+      "name": "Small receiving-fit gate",
+      "requires_stage_ids": [],
+      "action": "Use print-sequence stage1; check actual horn/REX/clip, nuts, heads, keyed bores and bearing/retainer interfaces.",
+      "completion_gate_ids": [
+        "G_RECEIVING",
+        "G_SERVO_HORN",
+        "G_REX_CLIP"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "All five receiving pieces are printed, cleaned and checked against actual horn/REX/clip, representative nuts/screw heads and bearing-retainer interfaces. Record the individual fit results; do not require later assembled endplay."
+      ]
+    },
+    {
+      "id": "PRINT02",
+      "order": 2,
+      "profile": "first_article",
+      "name": "Carrier roof and bearing trial",
+      "requires_stage_ids": [
+        "PRINT01"
+      ],
+      "action": "After receiving fits pass, inspect roof sag, nut loading, screw seats and split bearing seats using print-sequence stage2.",
+      "completion_gate_ids": [
+        "G_BEARING_FIT",
+        "G_NUT_HANDLING"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Carrier437 is printed; roofs are intact/cleaned, actual nuts load and representative608bearing seats fit. Record roof sag and seat results; assembled input/output endplay is evaluated later."
+      ]
+    },
+    {
+      "id": "PRINT03",
+      "order": 3,
+      "profile": "first_article",
+      "name": "Larger fixture",
+      "requires_stage_ids": [
+        "PRINT02"
+      ],
+      "action": "After receiving and carrier fits pass, print the selected four remaining pieces: corrected fixture373, output pulley9, center retainer383 and outboard input retainer378. Reuse the five passing receiving pieces and carrier437. Replacement failed/revised earlier pieces need their own reprint.",
+      "completion_gate_ids": [
+        "G_RECEIVING"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "The four remaining pieces373/9/383/378 are printed after PRINT01/02fits pass. Clean and inspect functional reliefs, nut-loading channels and bearing/pilot interfaces. Reuse passing earlier parts."
+      ]
+    },
+    {
+      "id": "PRINT04",
+      "order": 4,
+      "profile": "first_article",
+      "name": "Selected wheel",
+      "requires_stage_ids": [
+        "PRINT01",
+        "PRINT02"
+      ],
+      "action": "Resolve the wheel through selected-wheel.json; use the outboard-down selected asset, approximately336.71g/8h38. Tread attachment remains separate.",
+      "completion_gate_ids": [
+        "G_WHEEL_FIT"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "The selected wheel is printed after receiving/carrier fits pass. Clean supports and check its hardware interfaces; installed shell/retainer clearance is evaluated at DRIVE09."
+      ]
+    },
+    {
+      "id": "DRIVE01",
+      "order": 5,
+      "profile": "both",
+      "name": "Prepare open fixed support",
+      "requires_stage_ids": [
+        "PRINT03"
+      ],
+      "module_ids": [
+        "FRAME",
+        "OUTPUT_SUPPORT"
+      ],
+      "action": "Load the required fixed-frame nuts; fit both stationary output bearings and their retainers with wheel/shaft absent.",
+      "fastener_role_ids": [
+        "F_OUTPUT_RETAINERS"
+      ],
+      "completion_gate_ids": [
+        "G_BEARING_FIT",
+        "G_NUT_HANDLING"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Fixed output bearing seats and retainers are fitted with actual hardware while shaft/wheel are absent. Check inner-race freedom and accessible screw/nut seats."
+      ]
+    },
+    {
+      "id": "DRIVE02",
+      "order": 6,
+      "profile": "both",
+      "name": "Bench-build horn interface",
+      "requires_stage_ids": [
+        "PRINT01"
+      ],
+      "module_ids": [
+        "INPUT_DRIVE"
+      ],
+      "action": "Seat the metal horn on the received servo, install its center screw, then bolt the positive REX adapter to the horn before inserting the shaft.",
+      "fastener_role_ids": [
+        "F_HORN_CENTER",
+        "F_HORN_ADAPTER"
+      ],
+      "completion_gate_ids": [
+        "G_SERVO_HORN"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Metal horn and positive REX adapter are bench-fitted; center screw seats without bottoming before shaft insertion. Actual pilot and all horn screws fit."
+      ]
+    },
+    {
+      "id": "DRIVE03",
+      "order": 7,
+      "profile": "both",
+      "name": "Bench-build servo carrier",
+      "requires_stage_ids": [
+        "DRIVE02",
+        "PRINT02",
+        "PRINT03"
+      ],
+      "module_ids": [
+        "INPUT_DRIVE"
+      ],
+      "action": "Load lower servo nuts before the case; fit servo ears, bridge nuts, two input bearings and keyed pulley. Preload the closed belt before final retainer closure.",
+      "fastener_role_ids": [
+        "F_SERVO_EARS",
+        "F_SERVO_BRIDGE",
+        "F_INPUT_RETAINERS"
+      ],
+      "completion_gate_ids": [
+        "G_BEARING_FIT",
+        "G_BELT_HANDLING",
+        "G_NUT_HANDLING"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Carrier, servo, bridge, input bearings and both input caps are available and bench-fitted. Capture nuts deliberately; preload the closed belt before final cap closure. Later output insertion/tension are not required here."
+      ]
+    },
+    {
+      "id": "DRIVE04",
+      "order": 8,
+      "profile": "both",
+      "name": "Complete keyed input retention",
+      "requires_stage_ids": [
+        "DRIVE03"
+      ],
+      "module_ids": [
+        "INPUT_DRIVE"
+      ],
+      "action": "Thread the REX shaft with factory clip removed as needed. Reinstall the clip through its window; add6mm spacer,0.5mm shim, steel washer and end screw. Measure free rotation and input/pulley endplay.",
+      "fastener_role_ids": [
+        "F_INPUT_END"
+      ],
+      "completion_gate_ids": [
+        "G_REX_CLIP",
+        "G_BEARING_FIT"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Keyed input shaft, Eclip and rear spacer/shim/washer/end screw are installed. Verify clip seating, actual shaft/pulley endplay and free rotation without outer-race preload."
+      ]
+    },
+    {
+      "id": "DRIVE05",
+      "order": 9,
+      "profile": "both",
+      "name": "Bench-build output pulley and hub",
+      "requires_stage_ids": [
+        "PRINT01",
+        "PRINT03"
+      ],
+      "module_ids": [
+        "OUTPUT_SHAFT"
+      ],
+      "action": "Bolt the rigid48T pulley to the metal Sonic hub on the bench; verify pilot and later clamp-tool access.",
+      "fastener_role_ids": [
+        "F_OUTPUT_PULLEY"
+      ],
+      "completion_gate_ids": [
+        "G_OUTPUT_HARDWARE"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Rigid48T pulley9 is bench-bolted to its metal hub. Verify pilot seating, actual screw engagement and accessible clamp-tool indexing. Later shaft/output endplay is not required here."
+      ]
+    },
+    {
+      "id": "DRIVE06",
+      "order": 10,
+      "profile": "both",
+      "name": "Offer belt and complete carrier",
+      "requires_stage_ids": [
+        "DRIVE01",
+        "DRIVE04",
+        "DRIVE05"
+      ],
+      "module_ids": [
+        "INPUT_DRIVE",
+        "OUTPUT_SHAFT"
+      ],
+      "action": "Offer the complete carrier at reduced center distance. Keep the roof/front open and belt loop accessible; put the output pulley/hub inside the closed loop before threading the output shaft. Initially leave the three carrier mounts adjustable.",
+      "fastener_role_ids": [
+        "F_CARRIER_MOUNTS"
+      ],
+      "completion_gate_ids": [
+        "G_BELT_HANDLING"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Offer carrier at reduced center distance and place output pulley/hub in the accessible preloaded belt loop before output-shaft threading. Keep the carrier adjustable; final tracking follows DRIVE07/08."
+      ]
+    },
+    {
+      "id": "DRIVE07",
+      "order": 11,
+      "profile": "both",
+      "name": "Install the uncut output shaft and stops",
+      "requires_stage_ids": [
+        "DRIVE06"
+      ],
+      "module_ids": [
+        "OUTPUT_SHAFT"
+      ],
+      "action": "Thread the stock150mm shaft through independently supported bearings and hub while fitting collar,3mm inboard spacer and stock6+2mm outboard spacers. Check clamp access, abutments, free rotation and measured endplay; preserve the mirrored center gap.",
+      "completion_gate_ids": [
+        "G_OUTPUT_HARDWARE",
+        "G_SHAFT_SERVICE"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Thread the uncut shaft with the collar and stock spacers; verify actual hub/shaft fit, abutments, output endplay and installed-side projection. Check center gap for the selected profile; the one-drive kit does not require an absent mirrored drive."
+      ]
+    },
+    {
+      "id": "DRIVE08",
+      "order": 12,
+      "profile": "both",
+      "name": "Set carrier and hand-check belt",
+      "requires_stage_ids": [
+        "DRIVE07"
+      ],
+      "module_ids": [
+        "INPUT_DRIVE",
+        "OUTPUT_SHAFT"
+      ],
+      "action": "Set actual belt tension using the X-2..+1 adjustment, secure the three carrier screws and hand-check tooth seating, flange tracking and free rotation. Do not energize the servo.",
+      "fastener_role_ids": [
+        "F_CARRIER_MOUNTS"
+      ],
+      "completion_gate_ids": [
+        "G_BELT_HANDLING"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Adjust/secure the three carrier screws using actual reachable tools. Verify hand rotation, tooth seating, tension and flange tracking. Record the profile-specific belt handling observations; repeat reverse service after the complete kit is installed."
+      ]
+    },
+    {
+      "id": "DRIVE09",
+      "order": 13,
+      "profile": "both",
+      "name": "Install open-face wheel",
+      "requires_stage_ids": [
+        "DRIVE08",
+        "PRINT04"
+      ],
+      "module_ids": [
+        "WHEEL"
+      ],
+      "action": "Finish axial cap/tool work, then install the wheel with four accessible hub screws. Check physical wheel/retainer clearance and reverse removal.",
+      "fastener_role_ids": [
+        "F_WHEEL_HUB"
+      ],
+      "completion_gate_ids": [
+        "G_WHEEL_FIT"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Install wheel after axial-cap work; verify actual mounting engagement, four-bolt access, support cleanup and physical wheel/shell/retainer clearances. Record a full unpowered reverse-service trial separately; tread/powered release remain open."
+      ]
+    },
+    {
+      "id": "INTERIOR01",
+      "order": 14,
+      "profile": "full_vehicle",
+      "name": "Bench-build complete board cassette",
+      "requires_stage_ids": [],
+      "module_ids": [
+        "CASSETTE",
+        "PI_BOARD",
+        "PIXRACER_BOARD"
+      ],
+      "action": "Bench-build the complete two-board cassette using the confirmed Pi GPIO-header requirement. Prepare retained nuts and actual hardware before mounting boards; fit microSD, grouped header loom and internal telemetry, and prove independent board replacement before chassis installation.",
+      "fastener_role_ids": [
+        "F_PI_BOARD",
+        "F_PIXRACER_BOARD"
+      ],
+      "completion_gate_ids": [
+        "G_BOARD_STACK",
+        "G_HARNESS"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Selected complete boards/accessories and actual screws/nuts are bench-mounted on P08. Internal leads are labeled, retained and individually releasable; verify board replacement with its neighbor retained on the bench."
+      ],
+      "bench_installation_sequence": [
+        "Preload and center eight retained nuts with P08 off the chassis; verify actual captivity before inversion.",
+        "Fit microSD before Pi mounting; resolve actual board/grommet and screw-bearing stacks.",
+        "Install both boards using their own four top screws.",
+        "Fit the grouped GPIO loom, internal Pi/Pixracer telemetry and board-side regulated power pigtails.",
+        "Label every branch at both ends; strain-relieve behind housings without tying across a mating seam.",
+        "Demonstrate each individual board disconnect/replacement with its neighbor installed; no extra board subplate."
+      ]
+    },
+    {
+      "id": "INTERIOR02",
+      "order": 15,
+      "profile": "full_vehicle",
+      "name": "Install accessible fixed equipment and cradle",
+      "requires_stage_ids": [
+        "DRIVE08"
+      ],
+      "module_ids": [
+        "POWER_MODULE",
+        "OPTICAL_MODULES",
+        "BATTERY_CRADLE"
+      ],
+      "action": "After exact interfaces are defined, install independent fixed power/optical assemblies, the empty cradle and fixed loom while the cassette and guards are absent. Test-fit then remove the isolated selected pack; final pack seating follows cassette installation to demonstrate pack-swap access.",
+      "fastener_role_ids": [
+        "F_CRADLE_CHASSIS"
+      ],
+      "restraint_role_ids": [
+        "R_BATTERY_STRAPS",
+        "R_HARNESS"
+      ],
+      "completion_gate_ids": [
+        "G_POWER_SELECTION",
+        "G_OPTICAL_INTERFACES",
+        "G_PACK_RESTRAINT",
+        "G_CRADLE_INITIAL_RELEASE",
+        "G_HARNESS"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Selected fixed equipment, empty cradle/straps and fixed loom are installed in the open chassis with reachable individual attachments/disconnects. Pack test-fit is recorded; final retained-cassette pack seating and service follow INTERIOR05. Unselected allocations do not close this stage."
+      ],
+      "installation_substeps": [
+        "Prepare fixed locating seats, retained hardware, accessible anchors and cradle straps with the chassis open and cassette/guards absent.",
+        "Install empty cradle and independent fixed mounts. If a branch passes underneath a mount, route it first and prove its ties/disconnects remain reachable afterward; otherwise reject that route.",
+        "Fit selected bench-built power/protection and optical units to their independent mounts; retain fixed-side loom and label every endpoint with its branch ID.",
+        "Verify installed access to fixed screws, connector latches, strap ends and replaceable ties. Preserve target removal/tool corridors; parked tails stay clear of drivetrain and hood seams.",
+        "Test-fit the actual isolated pack with selected straps/leads, then remove it and park its fixed-side leads. Keep battery isolation open; do not energize the chassis."
+      ]
+    },
+    {
+      "id": "INTERIOR03",
+      "order": 16,
+      "profile": "full_vehicle",
+      "name": "Install removable guard roofs",
+      "requires_stage_ids": [
+        "DRIVE09",
+        "INTERIOR02"
+      ],
+      "module_ids": [
+        "GUARD"
+      ],
+      "action": "Install two screws per guard after drive/belt handling. Demonstrate actual nut control and the +X36 then +Z100 reverse route with no fixed loom crossing a seam.",
+      "fastener_role_ids": [
+        "F_GUARD_CHASSIS"
+      ],
+      "completion_gate_ids": [
+        "G_MODULE_FITS",
+        "G_NUT_HANDLING"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "Both guard roofs install on their locating seats with only their own two screws each. Actual retained-nut loading and deliberate release are checked; mating coupon fits have passed."
+      ]
+    },
+    {
+      "id": "INTERIOR05",
+      "order": 17,
+      "profile": "full_vehicle",
+      "name": "Install complete cassette",
+      "requires_stage_ids": [
+        "INTERIOR01",
+        "INTERIOR03"
+      ],
+      "module_ids": [
+        "CASSETTE"
+      ],
+      "action": "Seat the bench-built cassette and secure its existing two chassis screws. Fit accessible selected boundary connections with the upstream battery isolated. Keep internal GPIO/UART with P08 and the fixed I2C disconnect reachable. Install the selected isolated pack after P08, then demonstrate pack and target-module replacement with neighbors retained before hood closure.",
+      "fastener_role_ids": [
+        "F_CASSETTE_CHASSIS"
+      ],
+      "completion_gate_ids": [
+        "G_HARNESS",
+        "G_POPULATED_CLOSURE"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "The bench-built cassette locates and installs using two chassis screws, with required selected boundary connectors/ties reachable before any module moves. The selected isolated pack can be installed/replaced afterward with P08 and guards retained. Open-service reverse assembly and complete populated clearance are recorded; hood closure follows INTERIOR06."
+      ],
+      "installation_substeps": [
+        "Install P08 and its two chassis screws without releasing fixed power/optical/cradle hardware.",
+        "Fit and inspect every selected boundary connection and retained tail; keep battery isolation open and internal L04 with the cassette.",
+        "Seat the selected isolated pack and close its straps with cassette, boards and guards retained. Verify lead/strap grip and removal; repeat the pack-only swap in this same installed state.",
+        "Demonstrate individual Pi/Pixracer and other target-module replacement with neighbors retained. Inspect disconnected tails and target hardware handling, then check complete populated hood clearance."
+      ]
+    },
+    {
+      "id": "INTERIOR06",
+      "order": 18,
+      "profile": "full_vehicle",
+      "name": "Close the single structural hood last",
+      "requires_stage_ids": [
+        "INTERIOR05"
+      ],
+      "module_ids": [
+        "HATCH"
+      ],
+      "action": "After actual populated closure and reverse-service checks pass, seat the one-piece roof/front hood and install its two rear top and two front screws. The installed hood must seal and brace the chassis; gasket selection, compression, screw sealing and physical load qualification remain open.",
+      "fastener_role_ids": [
+        "F_HATCH",
+        "F_HATCH_FRONT"
+      ],
+      "completion_gate_ids": [
+        "G_POPULATED_CLOSURE",
+        "G_NUT_HANDLING",
+        "G_HOOD_SEALING",
+        "G_HOOD_BRACING"
+      ],
+      "physical_status": "not_run",
+      "stage_local_completion_criteria": [
+        "The single hood seats on its hard pads and locating interfaces without pinching actual equipment, plugs, straps or loom. Qualify all four screw stacks, seal continuity, gasket compression and bracing under physical load; keep those results unclaimed until tested."
+      ]
+    }
+  ],
+  "service_operations": [
+    {
+      "id": "SERVICE_HATCH",
+      "module_ids": [
+        "HATCH"
+      ],
+      "requires_service_operation_ids": [],
+      "release_fastener_role_ids": [
+        "F_HATCH",
+        "F_HATCH_FRONT"
+      ],
+      "disconnect_branch_ids": [],
+      "action": "Release the two rear top and two front hood screws and control hardware. Leave guards, cassette, cradle and equipment independently installed. At-rest and sampled release positions are overlap-free. The initial +X0..0.8mm pin/contact release is not continuously qualified. Diagonal from(0.8,0,0) to(2,0,2) is certified only for parameter t0.015625..1; the lift atX2 fromZ2..145 is continuously clear. Actual gasket adhesion, initial seat release, screws, leads, hands and physical service remain open.",
+      "native_evidence": "design/interior-refit-2026-10-10/single-hood-validation.json",
+      "qualified": false
+    },
+    {
+      "id": "SERVICE_CASSETTE",
+      "module_ids": [
+        "CASSETTE"
+      ],
+      "requires_service_operation_ids": [
+        "SERVICE_HATCH"
+      ],
+      "release_fastener_role_ids": [
+        "F_CASSETTE_CHASSIS"
+      ],
+      "isolate_branch_ids": [
+        "L01"
+      ],
+      "disconnect_branch_ids": [
+        "L02",
+        "L03",
+        "L05",
+        "L06",
+        "L08",
+        "L09"
+      ],
+      "conditional_disconnect_branch_ids": [
+        "L07"
+      ],
+      "internal_branch_ids_to_keep_with_module": [
+        "L04"
+      ],
+      "action": "Reach all selected fixed-to-removable disconnects while installed, then release only the two chassis screws and lift the entire cassette. Board screws stay installed; qualify all disconnected pigtails in the path.",
+      "native_scope": "Seven Z waypoints through0..80mm cover1820 external waypoint pairs against65 retained occurrences:741freshS29 queries combined with retained native witnesses and conservative current-P08 bounds. Strict S30 fixture transfer preserves provenance. Four cassette/board allocation occurrences move together; hatch265 removed and alternative fixture179 noninstalled. Complete plugs/pigtails, initial seat, continuous movement and handling remain open. S31 applicability is an explicit single-hood source transfer; donor query counts remain historical and neither continuous nor physical handling is promoted.",
+      "hood_transfer": {
+        "path": "design/interior-refit-2026-10-10/hood-source-transfer-validation.json",
+        "sha256": "94e69c5dc4df3398f7491f59ff7556953cdddf71accf224e76499f69cd9e3ec2"
+      },
+      "current_scope_transfer": {
+        "moving_occurrence_ids": [
+          269,
+          272,
+          273,
+          281
+        ],
+        "donor_removed_occurrence_ids": [
+          265
+        ],
+        "donor_stationary_occurrence_ids": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          49,
+          50,
+          51,
+          52,
+          53,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          86,
+          136,
+          144,
+          149,
+          152,
+          169,
+          170,
+          173,
+          174,
+          180,
+          182,
+          183,
+          184,
+          186,
+          187,
+          188,
+          189,
+          190,
+          193,
+          218,
+          243,
+          244,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          275,
+          277,
+          279,
+          283,
+          285
+        ],
+        "removed_occurrence_ids": [
+          265
+        ],
+        "stationary_occurrence_ids": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          49,
+          50,
+          51,
+          52,
+          53,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          86,
+          136,
+          144,
+          149,
+          152,
+          169,
+          170,
+          173,
+          174,
+          180,
+          182,
+          183,
+          184,
+          186,
+          187,
+          188,
+          189,
+          190,
+          193,
+          218,
+          243,
+          244,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          275,
+          277,
+          283,
+          285
+        ],
+        "consumed_obstacle_occurrence_ids": [
+          279
+        ],
+        "native_minima_are_exact_current_group_minima": false,
+        "continuous_or_physical_handling_promoted": false
+      }
+    },
+    {
+      "id": "SERVICE_CRADLE",
+      "module_ids": [
+        "BATTERY_CRADLE"
+      ],
+      "requires_service_operation_ids": [
+        "SERVICE_HATCH"
+      ],
+      "release_fastener_role_ids": [
+        "F_CRADLE_CHASSIS"
+      ],
+      "release_restraint_role_ids": [
+        "R_BATTERY_STRAPS"
+      ],
+      "disconnect_branch_ids": [
+        "L01"
+      ],
+      "action": "Leave P08 and both board references installed. Disconnect all fixed-connected pack leads, release straps and two cradle screws, then lift the rigid cradle/pack through the rear corridor; qualify initial seating release and actual handling separately.",
+      "native_scope": "Retained S29 rigid, transferred to S30: cradle/pack lift certified Z+0.13671875..140mm against all68 retained active occurrences, only hatch265 removed. Initial0..0.13671875mm seat, actual straps/leads/connectors and physical handling remain unqualified. S31 applicability is an explicit single-hood source transfer; donor query counts remain historical and neither continuous nor physical handling is promoted.",
+      "hood_transfer": {
+        "path": "design/interior-refit-2026-10-10/hood-source-transfer-validation.json",
+        "sha256": "94e69c5dc4df3398f7491f59ff7556953cdddf71accf224e76499f69cd9e3ec2"
+      },
+      "current_scope_transfer": {
+        "moving_occurrence_ids": [
+          283,
+          285
+        ],
+        "donor_removed_occurrence_ids": [
+          265
+        ],
+        "donor_stationary_occurrence_ids": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          49,
+          50,
+          51,
+          52,
+          53,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          86,
+          136,
+          144,
+          149,
+          152,
+          169,
+          170,
+          173,
+          174,
+          179,
+          180,
+          182,
+          183,
+          184,
+          186,
+          187,
+          188,
+          189,
+          190,
+          193,
+          218,
+          243,
+          244,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          269,
+          272,
+          273,
+          275,
+          277,
+          279,
+          281
+        ],
+        "removed_occurrence_ids": [
+          265
+        ],
+        "stationary_occurrence_ids": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          49,
+          50,
+          51,
+          52,
+          53,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          86,
+          136,
+          144,
+          149,
+          152,
+          169,
+          170,
+          173,
+          174,
+          179,
+          180,
+          182,
+          183,
+          184,
+          186,
+          187,
+          188,
+          189,
+          190,
+          193,
+          218,
+          243,
+          244,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          269,
+          272,
+          273,
+          275,
+          277,
+          281
+        ],
+        "consumed_obstacle_occurrence_ids": [
+          279
+        ],
+        "native_minima_are_exact_current_group_minima": false,
+        "continuous_or_physical_handling_promoted": false
+      }
+    },
+    {
+      "id": "SERVICE_GUARD",
+      "module_ids": [
+        "GUARD"
+      ],
+      "requires_service_operation_ids": [
+        "SERVICE_HATCH"
+      ],
+      "release_fastener_role_ids": [
+        "F_GUARD_CHASSIS"
+      ],
+      "disconnect_branch_ids": [],
+      "action": "For the required side, release two screws and catch nuts; move directly +X36mm, then lift +Z100mm.",
+      "native_scope": "Both guards pass22 waypoint records (20 unique poses),1340 exact external pairs against67 retained occurrences each, P08/board references retained; hatch and front panel removed, alternative fixture179 noninstalled. Continuous travel and real handling remain open. S31 applicability is an explicit single-hood source transfer; donor query counts remain historical and neither continuous nor physical handling is promoted.",
+      "hood_transfer": {
+        "path": "design/interior-refit-2026-10-10/hood-source-transfer-validation.json",
+        "sha256": "94e69c5dc4df3398f7491f59ff7556953cdddf71accf224e76499f69cd9e3ec2"
+      },
+      "current_scope_transfers": [
+        {
+          "moving_occurrence_ids": [
+            275
+          ],
+          "donor_removed_occurrence_ids": [
+            265,
+            279
+          ],
+          "donor_stationary_occurrence_ids": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            49,
+            50,
+            51,
+            52,
+            53,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            86,
+            136,
+            144,
+            149,
+            152,
+            169,
+            170,
+            173,
+            174,
+            180,
+            182,
+            183,
+            184,
+            186,
+            187,
+            188,
+            189,
+            190,
+            193,
+            218,
+            243,
+            244,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            269,
+            272,
+            273,
+            277,
+            281,
+            283,
+            285
+          ],
+          "removed_occurrence_ids": [
+            265
+          ],
+          "stationary_occurrence_ids": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            49,
+            50,
+            51,
+            52,
+            53,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            86,
+            136,
+            144,
+            149,
+            152,
+            169,
+            170,
+            173,
+            174,
+            180,
+            182,
+            183,
+            184,
+            186,
+            187,
+            188,
+            189,
+            190,
+            193,
+            218,
+            243,
+            244,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            269,
+            272,
+            273,
+            277,
+            281,
+            283,
+            285
+          ],
+          "consumed_obstacle_occurrence_ids": [],
+          "native_minima_are_exact_current_group_minima": false,
+          "continuous_or_physical_handling_promoted": false
+        },
+        {
+          "moving_occurrence_ids": [
+            277
+          ],
+          "donor_removed_occurrence_ids": [
+            265,
+            279
+          ],
+          "donor_stationary_occurrence_ids": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            49,
+            50,
+            51,
+            52,
+            53,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            86,
+            136,
+            144,
+            149,
+            152,
+            169,
+            170,
+            173,
+            174,
+            180,
+            182,
+            183,
+            184,
+            186,
+            187,
+            188,
+            189,
+            190,
+            193,
+            218,
+            243,
+            244,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            269,
+            272,
+            273,
+            275,
+            281,
+            283,
+            285
+          ],
+          "removed_occurrence_ids": [
+            265
+          ],
+          "stationary_occurrence_ids": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            49,
+            50,
+            51,
+            52,
+            53,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            86,
+            136,
+            144,
+            149,
+            152,
+            169,
+            170,
+            173,
+            174,
+            180,
+            182,
+            183,
+            184,
+            186,
+            187,
+            188,
+            189,
+            190,
+            193,
+            218,
+            243,
+            244,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            269,
+            272,
+            273,
+            275,
+            281,
+            283,
+            285
+          ],
+          "consumed_obstacle_occurrence_ids": [],
+          "native_minima_are_exact_current_group_minima": false,
+          "continuous_or_physical_handling_promoted": false
+        }
+      ]
+    },
+    {
+      "id": "SERVICE_INPUT_DRIVE",
+      "module_ids": [
+        "INPUT_DRIVE"
+      ],
+      "requires_service_operation_ids": [
+        "SERVICE_GUARD"
+      ],
+      "release_fastener_role_ids": [
+        "F_CARRIER_MOUNTS"
+      ],
+      "disconnect_branch_ids": [
+        "L05"
+      ],
+      "conditional_additional_operation_ids": [
+        "SERVICE_WHEEL",
+        "SERVICE_OUTPUT_SHAFT"
+      ],
+      "action": "Target service with P08 and both boards attached: open single hood and corresponding guard, disconnect actuator and park both Pi USB plugs before right input lift, qualify closed-belt release, then release three carrier screws. Wheel/hub/uncut-shaft withdrawal may be required for the belt.",
+      "native_scope": "Current input/P08/board rigid subset and added-pad/head Z0..140 bounds pass; full-chassis four-pose collision scout passes. Continuous all-fixed-chassis, real belt/clamps/tools/leads/hands and physical handling remain unqualified. S31 applicability is an explicit single-hood source transfer; donor query counts remain historical and neither continuous nor physical handling is promoted."
+    },
+    {
+      "id": "SERVICE_WHEEL",
+      "module_ids": [
+        "WHEEL"
+      ],
+      "requires_service_operation_ids": [],
+      "release_fastener_role_ids": [
+        "F_WHEEL_HUB"
+      ],
+      "disconnect_branch_ids": [],
+      "action": "Release the four wheel-to-hub screws through the open face; remove the wheel before inspected axial outboard-cap driver work."
+    },
+    {
+      "id": "SERVICE_OUTPUT_SHAFT",
+      "module_ids": [
+        "OUTPUT_SHAFT"
+      ],
+      "requires_service_operation_ids": [
+        "SERVICE_WHEEL",
+        "SERVICE_GUARD"
+      ],
+      "release_fastener_role_ids": [],
+      "included_clamp_hardware_to_release": [
+        "wheel hub",
+        "output pulley hub",
+        "shaft collar"
+      ],
+      "action": "After actual belt/hub/collar release, qualify withdrawal and reinstall of the stock shaft without cutting. Keep required grip/tool workspace clear.",
+      "workspace_proposal": {
+        "left_straight_translation_mm": 150,
+        "translated_left_shaft_Y_mm": [
+          151,
+          301
+        ],
+        "span_with_opposite_shaft_installed_mm": 452,
+        "physical_minimum_withdrawal_proven": false
+      },
+      "native_scope": "Workspace arithmetic is a proposed allocation, not a complete shaft/hub/belt/handling path proof. S31 applicability is an explicit single-hood source transfer; donor query counts remain historical and neither continuous nor physical handling is promoted."
+    },
+    {
+      "id": "SERVICE_BATTERY",
+      "module_ids": [
+        "BATTERY_CRADLE"
+      ],
+      "requires_service_operation_ids": [
+        "SERVICE_HATCH"
+      ],
+      "release_fastener_role_ids": [],
+      "release_restraint_role_ids": [
+        "R_BATTERY_STRAPS"
+      ],
+      "disconnect_branch_ids": [
+        "L01"
+      ],
+      "action": "For routine pack exchange, leave cradle, cassette and boards attached. Disconnect every fixed-connected pack lead, release the two straps and lift only the selected pack. Do not remove cradle or board screws.",
+      "native_scope": "Combined external-obstacle and independent stationary-cradle certificates bound rigid pack-only Z+0.15625..140mm with hatch removed and cradle, cassette and board references retained. Initial seat, actual selected pack, straps/leads/disconnects and hand access remain unqualified. S31 applicability is an explicit single-hood source transfer; donor query counts remain historical and neither continuous nor physical handling is promoted.",
+      "retained_fastener_role_ids": [
+        "F_CRADLE_CHASSIS"
+      ],
+      "qualified": false,
+      "rigid_clearance_evidence": {
+        "external_certificate": "design/interior-refit-2026-10-10/cradle-service-clearance.json",
+        "external_certificate_sha256": "855b7d45b8e6ef7d19873f2fc8e19d6b038ef8df89c100d5abf7c7c532eb7637",
+        "internal_certificate": "design/interior-refit-2026-10-10/pack-service-validation.json",
+        "internal_certificate_sha256": "6e8f9ce19cbe286543ddcba7aaa9bab806e40c3fe1acbe64d73e2eff06f09201",
+        "method": "External-obstacle bounds conservatively contain pack-only translation; independent exact pack-versus-stationary-cradle bounds cover the internal pair. Intersect certified ranges.",
+        "moving_occurrence_ids": [
+          285
+        ],
+        "retained_cradle_occurrence_id": 283,
+        "removed_occurrence_ids": [
+          265
+        ],
+        "cassette_and_board_occurrences_retained": [
+          269,
+          272,
+          273,
+          281
+        ],
+        "external_stationary_occurrence_count": 68,
+        "combined_retained_stationary_occurrence_count": 69,
+        "internal_exact_sample_count": 44,
+        "internal_terminal_interval_count": 17,
+        "internal_certified_ranges_z_mm": [
+          [
+            0.15625,
+            140
+          ]
+        ],
+        "certified_ranges_z_mm": [
+          [
+            0.15625,
+            140
+          ]
+        ],
+        "unresolved_ranges_z_mm": [
+          [
+            0,
+            0.15625
+          ]
+        ],
+        "initial_contact_release_qualified": false,
+        "complete_pack_service_path_qualified": false,
+        "actual_straps_leads_connectors_tools_hands_or_physical_fit_qualified": false,
+        "canonical_saved_file_unchanged": true
+      },
+      "hood_transfer": {
+        "path": "design/interior-refit-2026-10-10/hood-source-transfer-validation.json",
+        "sha256": "94e69c5dc4df3398f7491f59ff7556953cdddf71accf224e76499f69cd9e3ec2"
+      },
+      "current_scope_transfer": {
+        "moving_occurrence_ids": [
+          285
+        ],
+        "donor_removed_occurrence_ids": [
+          265
+        ],
+        "donor_stationary_occurrence_ids": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          49,
+          50,
+          51,
+          52,
+          53,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          86,
+          136,
+          144,
+          149,
+          152,
+          169,
+          170,
+          173,
+          174,
+          179,
+          180,
+          182,
+          183,
+          184,
+          186,
+          187,
+          188,
+          189,
+          190,
+          193,
+          218,
+          243,
+          244,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          269,
+          272,
+          273,
+          275,
+          277,
+          279,
+          281,
+          283
+        ],
+        "removed_occurrence_ids": [
+          265
+        ],
+        "stationary_occurrence_ids": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          49,
+          50,
+          51,
+          52,
+          53,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          86,
+          136,
+          144,
+          149,
+          152,
+          169,
+          170,
+          173,
+          174,
+          179,
+          180,
+          182,
+          183,
+          184,
+          186,
+          187,
+          188,
+          189,
+          190,
+          193,
+          218,
+          243,
+          244,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          269,
+          272,
+          273,
+          275,
+          277,
+          281,
+          283
+        ],
+        "consumed_obstacle_occurrence_ids": [
+          279
+        ],
+        "native_minima_are_exact_current_group_minima": false,
+        "continuous_or_physical_handling_promoted": false
+      }
+    },
+    {
+      "id": "SERVICE_PI_BOARD",
+      "module_ids": [
+        "PI_BOARD"
+      ],
+      "requires_service_operation_ids": [
+        "SERVICE_HATCH"
+      ],
+      "release_fastener_role_ids": [
+        "F_PI_BOARD"
+      ],
+      "action": "Isolate power and remove the single hood. Unplug the grouped Pi GPIO loom (UART and any fitted I2C together), USB power and every other fitted Pi lead while all board fasteners remain installed. Release only the four Pi top screws and lift Pi with its neighbor/cassette/cradle/guards retained. Install microSD on the removed board. Actual socket grip, detached-tail path and complete header stack remain unqualified.",
+      "qualified": false,
+      "open_gate_ids": [
+        "G_BOARD_STACK",
+        "G_HARNESS",
+        "G_NUT_HANDLING"
+      ],
+      "current_fallback_service_operation_id": "SERVICE_CASSETTE",
+      "native_scope": "Retained S29 native proof checks four Pi nut envelopes, D2.9 channels using D2.5 shaft probes and sampled unloaded retention; Geometry is bound to the saved source. Actual PCB/head/washer stack, plug access, microSD/CSI, PETG forces and individual installed-board removal remain unqualified. S31 applicability is an explicit single-hood source transfer; donor query counts remain historical and neither continuous nor physical handling is promoted.",
+      "retention_geometry_evidence": "design/interior-refit-2026-10-10/board-retention-validation.json",
+      "isolate_branch_ids": [
+        "L01"
+      ],
+      "disconnect_branch_ids": [
+        "L02",
+        "L04"
+      ],
+      "conditional_disconnect_branch_ids": [
+        "L06",
+        "L07",
+        "L08",
+        "L09"
+      ],
+      "disconnect_connector_proposal_ids": [
+        "C_GPIO10",
+        "Pi USB power"
+      ],
+      "neighbor_modules_to_keep_installed": [
+        "PIXRACER_BOARD",
+        "CASSETTE",
+        "BATTERY_CRADLE",
+        "GUARD"
+      ]
+    },
+    {
+      "id": "SERVICE_PIXRACER_BOARD",
+      "module_ids": [
+        "PIXRACER_BOARD"
+      ],
+      "requires_service_operation_ids": [
+        "SERVICE_HATCH"
+      ],
+      "release_fastener_role_ids": [
+        "F_PIXRACER_BOARD"
+      ],
+      "action": "Isolate power and remove the single hood. Unplug Pixracer POWER, TELEM2, any connected servo/control leads and every other actual port before loosening its four top screws. Lift only Pixracer; keep Pi/cassette/cradle/guards installed. Center each retained nut before starting replacement screws by hand. Actual board/grommet/socket geometry and disconnected-tail handling remain unqualified.",
+      "qualified": false,
+      "open_gate_ids": [
+        "G_BOARD_STACK",
+        "G_HARNESS",
+        "G_NUT_HANDLING"
+      ],
+      "current_fallback_service_operation_id": "SERVICE_CASSETTE",
+      "native_scope": "Retained S29 native proof checks four Pixracer nut envelopes and D3 adaptable channels using D2.5 probes at 30, 30.25 and 30.5 mm patterns, plus sampled unloaded retention. Geometry is bound to the saved source. Actual revision, grommets/PCB/head stack, plugs, PETG forces, nut centering and individual installed-board lifting remain unqualified. S31 applicability is an explicit single-hood source transfer; donor query counts remain historical and neither continuous nor physical handling is promoted.",
+      "retention_geometry_evidence": "design/interior-refit-2026-10-10/board-retention-validation.json",
+      "isolate_branch_ids": [
+        "L01"
+      ],
+      "disconnect_branch_ids": [
+        "L03",
+        "L04"
+      ],
+      "conditional_disconnect_branch_ids": [
+        "L05"
+      ],
+      "disconnect_connector_proposal_ids": [
+        "Pixracer POWER GH6",
+        "Pixracer TELEM2 GH6"
+      ],
+      "neighbor_modules_to_keep_installed": [
+        "PI_BOARD",
+        "CASSETTE",
+        "BATTERY_CRADLE",
+        "GUARD"
+      ],
+      "unlisted_actual_port_audit_required": true
+    }
+  ],
+  "equipment_unknown_gates": [
+    {
+      "id": "G_RECEIVING",
+      "status": "not_run",
+      "equipment_ids": [
+        "M01",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M15",
+        "M16"
+      ],
+      "required_result": "Inventory actual parts and verify received dimensions, interfaces, screws/nuts and the staged PETG receiving fits."
+    },
+    {
+      "id": "G_BEARING_FIT",
+      "status": "not_run",
+      "equipment_ids": [
+        "M04"
+      ],
+      "required_result": "Record split-seat fit, support cleanup, free rotation and measured input/output endplay without bearing preload."
+    },
+    {
+      "id": "G_SERVO_HORN",
+      "status": "not_run",
+      "equipment_ids": [
+        "M01",
+        "M15",
+        "H23",
+        "H24"
+      ],
+      "required_result": "Verify owned360 servo case/ears/spline, metal horn seating, center-screw length/depth and actual head/engagement clearance."
+    },
+    {
+      "id": "G_REX_CLIP",
+      "status": "not_run",
+      "equipment_ids": [
+        "M08"
+      ],
+      "required_result": "Demonstrate actual AF7.3 printed fit, factory E-clip threading, window handling, seating and reverse release."
+    },
+    {
+      "id": "G_BELT_HANDLING",
+      "status": "open",
+      "equipment_ids": [
+        "M03"
+      ],
+      "required_result": "Demonstrate closed-loop preload, output-pulley/shaft insertion, tension setting, hand rotation and reverse service."
+    },
+    {
+      "id": "G_OUTPUT_HARDWARE",
+      "status": "not_run",
+      "equipment_ids": [
+        "M05",
+        "M06",
+        "M07",
+        "M12",
+        "M16",
+        "M18",
+        "M20"
+      ],
+      "required_result": "Verify actual hubs/clamps/tools, pilots, rear abutment, stock spacers, shaft fit and measured endplay/center gap."
+    },
+    {
+      "id": "G_SHAFT_SERVICE",
+      "status": "open",
+      "equipment_ids": [
+        "M07"
+      ],
+      "required_result": "Demonstrate every installed stock-shaft service path for the chosen profile, with actual hub/collar/belt releases and bench workspace. No cutting.",
+      "profile_requirements": {
+        "first_article": {
+          "side_ids": [
+            "LEFT"
+          ],
+          "output_shaft_quantity": 1,
+          "required_result": "Demonstrate installed left stock-shaft service with actual hub/collar/belt releases and bench workspace; right drive is not part of this kit."
+        },
+        "full_vehicle": {
+          "side_ids": [
+            "LEFT",
+            "RIGHT"
+          ],
+          "output_shaft_quantity": 2,
+          "required_result": "Demonstrate both mirrored stock-shaft service paths; neither shaft is cut."
+        }
+      }
+    },
+    {
+      "id": "G_WHEEL_FIT",
+      "status": "not_run",
+      "equipment_ids": [
+        "P02",
+        "H04"
+      ],
+      "required_result": "Verify printed wheel, actual mounting engagement, bolt/tool access, support removal and physical shell/retainer clearance."
+    },
+    {
+      "id": "G_NUT_HANDLING",
+      "status": "not_run",
+      "equipment_ids": [
+        "H11",
+        "H12",
+        "H27",
+        "H30"
+      ],
+      "required_result": "Show nut loading, control during screw release, actual driver handles and deliberate removal. Nominal captures or keeper lips do not establish positive retention.",
+      "profile_requirements": {
+        "first_article": {
+          "equipment_ids": [
+            "H11",
+            "H12",
+            "H27"
+          ],
+          "scope": "Test installed receiving/carrier/fixture retention roles, including the four H27 servo-ear screws. H30 panel screws and full-vehicle guard/cradle roles are outside this unpowered one-drive kit."
+        },
+        "full_vehicle": {
+          "equipment_ids": [
+            "H11",
+            "H12",
+            "H27",
+            "H30"
+          ],
+          "scope": "Qualify every installed role, including guard/panel hardware and board H28 stacks under G_BOARD_STACK."
+        }
+      }
+    },
+    {
+      "id": "G_MODULE_FITS",
+      "status": "not_run",
+      "equipment_ids": [
+        "P08",
+        "P09",
+        "P10",
+        "P11"
+      ],
+      "required_result": "Slice and validate holder PETG seats, support cleanup, fasteners, nut loading and physical reverse installation before kit release."
+    },
+    {
+      "id": "G_BOARD_STACK",
+      "status": "open",
+      "equipment_ids": [
+        "E02",
+        "E03",
+        "H28"
+      ],
+      "required_result": "Resolve Pi header/case/heatsink/ports, owned Pixracer revision/case/grommets/ports, complete mated envelopes and actual board screw/nut stacks. Eight proposed board sets are separate from two cassette attachment screws."
+    },
+    {
+      "id": "G_PACK_RESTRAINT",
+      "status": "open",
+      "equipment_ids": [
+        "E01",
+        "H29"
+      ],
+      "required_result": "Select exact3S pack and straps; measure body/wrap/lead exit/mated leads, closure, end margin, sliding restraint and complete installed service fit."
+    },
+    {
+      "id": "G_CRADLE_INITIAL_RELEASE",
+      "status": "open",
+      "equipment_ids": [
+        "P11"
+      ],
+      "required_result": "Resolve initial seat release0..0.13671875mm and validate complete strap/lead/pack handling. The certified higher rigid lift is not a physical removal result."
+    },
+    {
+      "id": "G_POWER_SELECTION",
+      "status": "open",
+      "equipment_ids": [
+        "E04",
+        "H03"
+      ],
+      "required_result": "Itemize exact regulator, distribution, protection and reachable actuator/battery disconnect bodies, connectors and mounting hardware. Charging remains deferred.",
+      "selection_milestone": "design/component-selection-milestone.json",
+      "inventory_first": "Identify available drone/RC regulators and establish documented compatibility before selecting a unit; inventory availability is not qualification."
+    },
+    {
+      "id": "G_OPTICAL_INTERFACES",
+      "status": "open",
+      "equipment_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "required_result": "Resolve thermal lens/mated connector and Pi acquisition; owned ToF total depth/pads/wiring/protocol; selected visible camera and compatible cable, complete lens/window registration and restraints."
+    },
+    {
+      "id": "G_HARNESS",
+      "status": "open",
+      "equipment_ids": [
+        "H02",
+        "E02",
+        "E03",
+        "E04",
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "required_result": "Declare actual topology, ports, pinouts, cable construction, connectors, routes, bends, slack and reachable disconnects. Pi has one USB data port; L04/L06 cannot both claim it without a selected compatible topology. Check retained and disconnected pigtails through service paths."
+    },
+    {
+      "id": "G_POPULATED_CLOSURE",
+      "status": "open",
+      "equipment_ids": [
+        "P03",
+        "P08",
+        "P10",
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "required_result": "Qualify the actual populated hatch/board/strap/plug/loom closure and every reachable release before accepting full-chassis assembly."
+    },
+    {
+      "id": "G_TREAD",
+      "status": "unfinished",
+      "equipment_ids": [
+        "P07"
+      ],
+      "required_result": "Define tread attachment, alignment and replaceability after wheel/drive fit; the unpowered fit article does not require a finished tread."
+    },
+    {
+      "id": "G_STRENGTH_POWER",
+      "status": "deferred",
+      "equipment_ids": [],
+      "required_result": "Separate strength, thermal, load/shock and powered/control release after recorded physical fit and service results."
+    },
+    {
+      "id": "G_HOOD_SEALING",
+      "status": "open",
+      "equipment_ids": [
+        "P03",
+        "H07",
+        "H30"
+      ],
+      "required_result": "Select and qualify a continuous gasket and screw-seal system, controlled compression and reverse release on actual PETG. No enclosure sealing rating or physical seal is yet established."
+    },
+    {
+      "id": "G_HOOD_BRACING",
+      "status": "open",
+      "equipment_ids": [
+        "P03",
+        "H07",
+        "H30"
+      ],
+      "required_result": "Demonstrate that hard seats, front locators and four installed clamps couple the hood to the fixed frame under a defined handling load without loosening or permanent deformation. Basic closure bracing remains unqualified; later strength optimization stays deferred."
+    }
+  ],
+  "low_fastener_access_review": {
+    "current_service_targets": [
+      {
+        "module_id": "CASSETTE",
+        "module_attachment_screws_to_release": 2,
+        "board_screws_to_release_for_whole_module_service": 0,
+        "prerequisite": "hatch removed; selected boundary leads disconnected"
+      },
+      {
+        "module_id": "BATTERY_CRADLE",
+        "module_attachment_screws_to_release": 2,
+        "strap_releases": 2,
+        "prerequisite": "hatch removed; all fixed-connected battery leads disconnected; P08 and board references retained"
+      },
+      {
+        "module_id": "INPUT_DRIVE",
+        "module_attachment_screws_to_release": 3,
+        "bench_fasteners_to_release_for_intact_module_service": 0,
+        "prerequisite": "Single hood and corresponding guard removed; cassette/boards retained target, actuator disconnect and USB parking, then physically qualified closed-belt release. Native complete-route and handling gates remain open."
+      },
+      {
+        "module_id": "GUARD",
+        "module_attachment_screws_to_release": 2,
+        "prerequisite": "single hood removed; cassette/boards retained for current rigid waypoints; nuts controlled"
+      },
+      {
+        "module_id": "HATCH",
+        "module_attachment_screws_to_release": 4,
+        "prerequisite": "hardware control and complete populated clearance"
+      },
+      {
+        "module_id": "BATTERY_CRADLE",
+        "service": "routine selected-pack exchange",
+        "module_attachment_screws_to_release": 0,
+        "strap_releases": 2,
+        "prerequisite": "hatch removed; all fixed-connected pack leads disconnected; actual handling not yet qualified"
+      }
+    ],
+    "kit_acceptance_requirements": [
+      "Bench-built modules can be installed/removed without dismantling their internal hardware unless the particular repair requires it.",
+      "Each necessary screw, nut-loading port, latch and strap release is reachable in the declared installed service state.",
+      "No module requires reaching a blind loose nut behind a still-installed board or pulling a cable to gain access.",
+      "Keep fixed and removable looms separately retained; single structural hood, hood and internal-guard seams remain free of fixed loom bridges.",
+      "Group fasteners by role and stage. Resolve actual head families and lengths before kit packing; shared H27 does not yet qualify one head style for every location.",
+      "Count board screw/nut sets separately from chassis-module attachments; do not add board teardown to routine cassette service.",
+      "Demonstrate reverse assembly with real hardware/PETG, actual tools and controlled loose parts before describing the kit as easy to assemble."
+    ],
+    "current_gaps": [
+      "Nuts/screws are not generally positively captive; the guard keeper lips require physical qualification and other loose-nut control remains open.",
+      "Rigid cradle/pack bounds retain P08/boards but initial seats and actual straps/leads/hands remain open. Each board has four top screws and eight total nominally retained nut cells; exact stack, Pix nut centering and PETG insertion/retention remain gates.",
+      "The16 bearing-retainer screws per drive dominate the22 M3 nuts per drive; any reduction needs a separate native/physical retention and access review.",
+      "H27 mixes socket-head references with unselected guard/cradle pan heads; actual fastener-head standardization is unresolved.",
+      "Center-screw and board-screw lengths remain unknown; hubs/collar may include additional clamp hardware not counted in separate screw totals.",
+      "Full power/optical/harness attachment counts and actual disconnect locations remain unknown.",
+      "Current nominal body paths do not establish complete plugged-equipment, flexible-belt, strap, tool-handle or hand access."
+    ]
+  }
+}

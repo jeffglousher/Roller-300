@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "record_kind": "Non-geometric metadata erratum; original native proof retained unchanged",
+  "date_local": "2026-10-17",
+  "source": "design/indoor-wheel-2026-10-17/native-validation.json",
+  "source_sha256": "0a89d2e48b8eaf1d6e9e1c2f765dd8e93df54369e3949681c1d28762ba807845",
+  "corrections": [
+    {
+      "field": "fasteners.tread_flange.seat_y",
+      "recorded_value": 148.2,
+      "correct_value": 148.0,
+      "authoritative_field": "flange_M3x8_head_seat_y_mm",
+      "reason": "NIW3 shifts the removable retaining ring inward0.2mm; inherited NIW2 fastener metadata was not updated. The native model and final top-level seat value already contain the correction."
+    }
+  ],
+  "geometry_changed": false,
+  "native_pair_proof_changed": false,
+  "canonical_changed": false,
+  "clarifications": [
+    {
+      "field": "intentional_contacts",
+      "recorded_text": "curved chassis foot seats",
+      "clarification": "NIW3 additionally includes flat underside M4 head seats and the matching support is trimmed against the modified frame. The original phrase is incomplete; it is not a claim that screw heads seat on a curved surface. See frame_change_scope and the native model."
+    }
+  ]
+}

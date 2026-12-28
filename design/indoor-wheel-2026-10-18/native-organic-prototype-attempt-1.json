@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "revision": "NIW4-organic-prototype",
+  "run_complete": false,
+  "status": "IN PROGRESS",
+  "created_at_utc": "2026-10-18T12:29:57.195910+00:00",
+  "inputs": {
+    "donor": {
+      "path": "design/indoor-wheel-2026-10-17/native/Roller-300-indoor-wheel-NIW3-R1.limo",
+      "sha256": "ff4d7a2fc10aa59ea78c5f1571a4bbea74d851e963dc94ffe3a7f24a8df495b2"
+    },
+    "donor_root_relief": {
+      "path": "design/indoor-wheel-2026-10-17/native-root-relief.json",
+      "sha256": "d6414b6d7bf1992fa717e92ecfc3d900c714788c1ab0f2c524092d5acbdde306"
+    },
+    "donor_internal_validation": {
+      "path": "design/indoor-wheel-2026-10-17/native-validation.json",
+      "sha256": "0a89d2e48b8eaf1d6e9e1c2f765dd8e93df54369e3949681c1d28762ba807845"
+    },
+    "donor_chassis_screen": {
+      "path": "design/indoor-wheel-2026-10-17/chassis-integration.json",
+      "sha256": "bd1a06adfb8e18dd9f56753f87b5cf430cd7cfd573e71e576f19505e1e7250b0"
+    },
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36"
+    },
+    "authoring_tool": {
+      "path": "tools/design_organic_wheel.py",
+      "sha256": "8e86f2b5d0f716a06b5ab899ab978117e3ed824480526d5bcdd1875993bcde22"
+    }
+  },
+  "owner": "Roller-300",
+  "native_output_budget_bytes": 20971520,
+  "new_study_budget_bytes": 67108864,
+  "release_condition": "Retain the prototype and evidence while referenced; preserve all previous models and proofs. No cleanup by age or name.",
+  "native_build": {
+    "executable_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+    "runtime_manifest_sha256": "ea89b27952a6b4ae46aab2752acc2c125d1e708fac7a6eaa81761d685c5be153",
+    "payload_file_count": 63,
+    "all_payload_hashes_match": true,
+    "source_revision": "eb71c32dba4b15aea7973d2511466d3325dc0ff2"
+  },
+  "physical_fit_qualified": false,
+  "strength_qualified": false,
+  "silent_behavior_qualified": false,
+  "known_load_limit_kg": null,
+  "FEA_performed": false,
+  "mechanical_audit": [
+    "Six donor spokes are nominal97mm radial by10mm tangential by6mm axial, mostly Y141..147. Their square hub/rim junctions and long axial overhang favor local stress concentration and lateral bending.",
+    "The rim spans Y110..146.8, while the old spoke plane startsY141:31mm nominal inboard rim overhang. Added deep ribs startY122 and reduce that local unbraced axial interval to12mm, while preserving the fitted rim surfaces.",
+    "Both bearings support the rotating tube, but loads still travel from the thin rim through the spoke roots to the hub. Bearing separation alone does not qualify the rim, roots, printed shell or fixed spindle.",
+    "PETG layer orientation, root fillet behavior, wheel load, side load, impacts, belt stall torque and creep remain unqualified. Section moment comparisons are local geometric measures, not wheel strength multipliers."
+  ],
+  "organic_rib_outline_local_XZ_mm": [
+    [
+      27,
+      -10
+    ],
+    [
+      33,
+      -10
+    ],
+    [
+      42,
+      -4
+    ],
+    [
+      54,
+      -4
+    ],
+    [
+      65,
+      -7
+    ],
+    [
+      82,
+      -17
+    ],
+    [
+      99,
+      -27
+    ],
+    [
+      113.32,
+      -34.65
+    ],
+    [
+      115.8,
+      -32
+    ],
+    [
+      116,
+      -29
+    ],
+    [
+      115.46,
+      -26.66
+    ],
+    [
+      102,
+      -23
+    ],
+    [
+      85,
+      -13
+    ],
+    [
+      72,
+      -5
+    ],
+    [
+      69,
+      -2.5
+    ],
+    [
+      66,
+      0
+    ],
+    [
+      69,
+      2.5
+    ],
+    [
+      72,
+      5
+    ],
+    [
+      85,
+      13
+    ],
+    [
+      102,
+      23
+    ],
+    [
+      115.46,
+      26.66
+    ],
+    [
+      116,
+      29
+    ],
+    [
+      115.8,
+      32
+    ],
+    [
+      113.32,
+      34.65
+    ],
+    [
+      99,
+      27
+    ],
+    [
+      82,
+      17
+    ],
+    [
+      65,
+      7
+    ],
+    [
+      54,
+      4
+    ],
+    [
+      42,
+      4
+    ],
+    [
+      33,
+      10
+    ],
+    [
+      27,
+      10
+    ],
+    [
+      25,
+      0
+    ],
+    [
+      27,
+      -10
+    ]
+  ],
+  "new_rib_axial_interval_Y_mm": [
+    122,
+    144
+  ],
+  "new_hub_shell": {
+    "outside_diameter_mm": 60,
+    "inside_diameter_mm": 38,
+    "Y_interval_mm": [
+      122,
+      132
+    ]
+  },
+  "critical_interfaces_preserved_by_scope": [
+    "246mm TPU outer diameter,2mm skin,keys and removable flange are unchanged bodies.",
+    "Added material is outsideR19, withinR119 and atY122..144; bearing seat interiors and original inboard48T tooth/belt region remain unchanged.",
+    "Original flange nut/screw openings lie near the six radial axes atR115; branched rim contacts sit away from those axes. Native focused geometry checks and actual cleanup remain required.",
+    "299.8mm design width including axial play is unchanged; new material remains inside the existing rotor axial/radial envelope."
+  ],
+  "native_operations": [],
+  "focused_native_pairs": [],
+  "native_body_metrics_before": [
+    {
+      "bbox_max": [
+        122.0,
+        146.8000030517578,
+        244.92567443847656
+      ],
+      "bbox_min": [
+        -122.0,
+        65.25,
+        1.0743191242218018
+      ],
+      "id": 1,
+      "name": "Body1",
+      "triangle_count": 10582,
+      "vertex_count": 31746
+    },
+    {
+      "bbox_max": [
+        123.0,
+        146.64999389648438,
+        245.92507934570312
+      ],
+      "bbox_min": [
+        -123.0,
+        111.3499984741211,
+        0.07492827624082565
+      ],
+      "id": 41,
+      "name": "Body41",
+      "triangle_count": 864,
+      "vertex_count": 2592
+    },
+    {
+      "bbox_max": [
+        122.0,
+        149.8000030517578,
+        244.92567443847656
+      ],
+      "bbox_min": [
+        -122.0,
+        146.8000030517578,
+        1.0743191242218018
+      ],
+      "id": 48,
+      "name": "Body48",
+      "triangle_count": 2456,
+      "vertex_count": 7368
+    },
+    {
+      "bbox_max": [
+        25.0,
+        144.10000610351562,
+        145.0
+      ],
+      "bbox_min": [
+        -25.0,
+        52.0,
+        48.120094299316406
+      ],
+      "id": 61,
+      "name": "Body61",
+      "triangle_count": 3218,
+      "vertex_count": 9654
+    },
+    {
+      "bbox_max": [
+        13.75,
+        137.0,
+        136.75
+      ],
+      "bbox_min": [
+        -13.75,
+        76.0,
+        109.25
+      ],
+      "id": 70,
+      "name": "Body70",
+      "triangle_count": 288,
+      "vertex_count": 864
+    },
+    {
+      "bbox_max": [
+        13.75,
+        145.89999389648438,
+        136.75
+      ],
+      "bbox_min": [
+        -13.75,
+        144.10000610351562,
+        109.25
+      ],
+      "id": 71,
+      "name": "Body71",
+      "triangle_count": 804,
+      "vertex_count": 2412
+    },
+    {
+      "bbox_max": [
+        30.0,
+        147.0,
+        152.98171997070312
+      ],
+      "bbox_min": [
+        -29.926921844482422,
+        144.0,
+        93.01827239990234
+      ],
+      "id": 75,
+      "name": "Body75",
+      "triangle_count": 768,
+      "vertex_count": 2304
+    },
+    {
+      "bbox_max": [
+        18.5,
+        76.0,
+        141.5
+      ],
+      "bbox_min": [
+        -18.5,
+        69.0,
+        104.5
+      ],
+      "id": 85,
+      "name": "Body85",
+      "triangle_count": 288,
+      "vertex_count": 864
+    },
+    {
+      "bbox_max": [
+        18.5,
+        144.0,
+        141.5
+      ],
+      "bbox_min": [
+        -18.5,
+        137.0,
+        104.5
+      ],
+      "id": 86,
+      "name": "Body86",
+      "triangle_count": 288,
+      "vertex_count": 864
+    },
+    {
+      "bbox_max": [
+        80.0,
+        105.0,
+        202.97390747070312
+      ],
+      "bbox_min": [
+        -79.9992904663086,
+        -105.0,
+        43.01942825317383
+      ],
+      "id": 96,
+      "name": "Body96",
+      "triangle_count": 14468,
+      "vertex_count": 43404
+    }
+  ],
+  "failure": "{\"content\":[{\"text\":\"no active sketch\",\"type\":\"text\"}],\"isError\":true}",
+  "recovery_project": {
+    "path": "design/indoor-wheel-2026-10-18/native/NIW4-recovery.limo",
+    "sha256": "1007c006b867047834ebfe39fd2340bfdd9f53ccfd95c700907d993078d85254"
+  }
+}

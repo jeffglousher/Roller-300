@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "run_complete": false,
+  "status": "INSPECTION FAILED; no complete acceptance claim",
+  "method": "Independent installed CAD saved final2 replay/export; native material annulus minus spindle must have literal empty faces and edges. Temporary native primitives only; no save or GUI.",
+  "inputs": {
+    "candidate": {
+      "path": "design/wheel-mount-review-2026-10-18/native/Roller-300-NM1-wheel-mount-final2.limo",
+      "sha256": "9d8365d85b70d7030a7da85fae603c1d7e9c99178b50b5ee0602002419e78c10",
+      "bytes": 2113984
+    },
+    "R2": {
+      "path": "design/indoor-wheel-2026-10-18/native/NIW4-organic-light-R2-prototype.limo",
+      "sha256": "c20011493f53593442baf6e1f1297625723314ef2d7b7c03fa76b984d3af2319",
+      "bytes": 2076026
+    },
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+      "bytes": 5887308
+    },
+    "helpers": [
+      {
+        "path": "tools/verify_wheel_mount_final2.py",
+        "sha256": "2fba488799f4d81c5e5b5079e8fda2cc143375412e930358a3a8ffaedc5c28cd",
+        "bytes": 8234
+      },
+      {
+        "path": "tools/verify_wheel_mount.py",
+        "sha256": "82a7122562945cb5fe0e09e2d1017331d144c4444f86f1606385aa9c08f6020d",
+        "bytes": 6923
+      },
+      {
+        "path": "tools/native_cad_client.py",
+        "sha256": "555989635907b61b652ecced8d4f057f9792b0848356251107c7b6e6925fc469",
+        "bytes": 17799
+      },
+      {
+        "path": "tools/inspect_wheel_mount_local.py",
+        "sha256": "8288cd8fa01001a011ed60e62b5e9bf47008959bcb7a92df26502fd9bbdb38e9",
+        "bytes": 4357
+      },
+      {
+        "path": "tools/refine_indoor_wheel.py",
+        "sha256": "e828ca7d9e40793f31ac86f62aabb78b60f6f65f0f584491562034a343f88549",
+        "bytes": 7832
+      },
+      {
+        "path": "tools/finish_organic_wheel_hardware.py",
+        "sha256": "6020798a2b51e3098da0de88a173d28523963c2ac73f6fac61c645f3f5fd35ed",
+        "bytes": 15825
+      },
+      {
+        "path": "tools/design_organic_wheel.py",
+        "sha256": "5170cc967c129299f8c60db4868ba628c72bcd64bea1f4c3fd2da9aea41c72c7",
+        "bytes": 21458
+      },
+      {
+        "path": "tools/validate_frame_adjustment.py",
+        "sha256": "638f7cf7bb3091e115bbd3f994b092a6c3e4d22750a67aa31947b4e5d3610c03",
+        "bytes": 11965
+      }
+    ]
+  },
+  "runtime": {
+    "executable_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+    "manifest_sha256": "ea89b27952a6b4ae46aab2752acc2c125d1e708fac7a6eaa81761d685c5be153",
+    "payload_hashes_verified": 63
+  },
+  "floor_material_probes": [
+    {
+      "center_XY_mm": [
+        -19,
+        57.5
+      ],
+      "material_body_id": 235,
+      "annulus_OD_ID_mm": [
+        12,
+        4.5
+      ],
+      "Z_mm": [
+        50.001,
+        54.499
+      ],
+      "outer_cap_excluded_at_Y_mm": null,
+      "ideal_planar_probe_area_mm2": 97.19302272043423,
+      "expected_bbox_mm": [
+        [
+          -25,
+          51.5,
+          50.001
+        ],
+        [
+          -13,
+          63.5,
+          54.499
+        ]
+      ],
+      "actual_native_bbox_mm": [
+        [
+          -25.0,
+          51.5,
+          50.000999450683594
+        ],
+        [
+          -13.0,
+          63.5,
+          54.499000549316406
+        ]
+      ],
+      "accepted": true,
+      "difference_arguments": {
+        "target_body_id": 235,
+        "tool_body_ids": [
+          137
+        ],
+        "operation": "cut",
+        "keep_tools": true
+      },
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "raw_native_topology": {
+        "faces": [],
+        "edges": []
+      }
+    },
+    {
+      "center_XY_mm": [
+        -19,
+        92.5
+      ],
+      "material_body_id": 237,
+      "annulus_OD_ID_mm": [
+        12,
+        4.5
+      ],
+      "Z_mm": [
+        50.001,
+        54.499
+      ],
+      "outer_cap_excluded_at_Y_mm": 97.999,
+      "ideal_planar_probe_area_mm2": 95.5757982416275,
+      "expected_bbox_mm": [
+        [
+          -25,
+          86.5,
+          50.001
+        ],
+        [
+          -13,
+          97.999,
+          54.499
+        ]
+      ],
+      "actual_native_bbox_mm": [
+        [
+          -24.996294021606445,
+          86.5,
+          50.000999450683594
+        ],
+        [
+          -13.003705978393555,
+          97.9990005493164,
+          54.499000549316406
+        ]
+      ],
+      "accepted": false
+    }
+  ],
+  "physical_fit_qualified": false,
+  "strength_qualified": false,
+  "replay_error_count": 0,
+  "replayed_features": 956,
+  "saved_view_count": 19,
+  "independent_spindle_export": {
+    "body_id": 137,
+    "native_payload_sha256": "c442c81f1b1b3fc875ecf4d4ca531524fc57b0023b316b80085b6208f99b30ef",
+    "binary_sha256": "8e0c5d6cbef1641086ad52ba4f1a212f7282dd7766e06c3c5659e5d6913ee452",
+    "mesh_review": {
+      "triangle_count": 8048,
+      "encoding": "binary",
+      "bbox_min_mm": [
+        -26.0,
+        30.0,
+        47.9216423034668
+      ],
+      "bbox_max_mm": [
+        26.0,
+        144.10000610351562,
+        144.98556518554688
+      ],
+      "connected_components": 1,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "absolute_signed_mesh_volume_mm3": 130204.45581785787,
+      "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+      "vertex_merge_decimal_places_mm": 5
+    },
+    "serialization_geometry_proof": {
+      "current_encoding": "binary",
+      "retained_encoding": "ASCII",
+      "current_triangle_count": 8048,
+      "retained_triangle_count": 8048,
+      "ordered_float32_vertices_match": true,
+      "signed_zero_normalized": true,
+      "ordered_vertex_payload_sha256": "6340679282a3e8c3f7c9fbeb6006341fc8defe904ff0f66a418cddf1d1f40760",
+      "retained_vertex_payload_sha256": "6340679282a3e8c3f7c9fbeb6006341fc8defe904ff0f66a418cddf1d1f40760",
+      "facet_normals_match": false,
+      "whole_export_bytes_match": false
+    }
+  },
+  "error": ""
+}

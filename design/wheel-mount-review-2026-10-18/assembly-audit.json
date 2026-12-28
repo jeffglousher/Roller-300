@@ -1,0 +1,647 @@
+{
+  "schema": "roller300.wheel-assembly-audit.v1",
+  "owner": "/root/tpu_print_review",
+  "date_local": "2026-10-18",
+  "status": "FINAL: donorR2 assembly findings remain unresolved; NM1 clean rebuild rejected, final receiving-route validation NOT RUN",
+  "output_budget_bytes": 524288,
+  "scope": "Unchanged NIW4 organic lightR2 rotor and NIW3-R1 support audited. All NM1 changes are rejected/unaccepted proposals; no revised mounting or receiving geometry is released.",
+  "method": "Read native model history/geometry, author source and frozen fit/slice evidence; exact native scratch nut-envelope and localized entry queries; hand-check axial/fastener arithmetic. No GUI, printer or source-model edits.",
+  "inputs": {
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+      "bytes": 5887308
+    },
+    "R1_native": {
+      "path": "design/indoor-wheel-2026-10-17/native/Roller-300-indoor-wheel-NIW3-R1.limo",
+      "sha256": "ff4d7a2fc10aa59ea78c5f1571a4bbea74d851e963dc94ffe3a7f24a8df495b2",
+      "bytes": 2059865
+    },
+    "R2_native": {
+      "path": "design/indoor-wheel-2026-10-18/native/NIW4-organic-light-R2-prototype.limo",
+      "sha256": "c20011493f53593442baf6e1f1297625723314ef2d7b7c03fa76b984d3af2319",
+      "bytes": 2076026
+    },
+    "R2_proof": {
+      "path": "design/indoor-wheel-2026-10-18/native-organic-light-R2-prototype.json",
+      "sha256": "d6a2d050eb4bc84d15ccb00ff0870290ce0c0ec6c0d4466c76a24c4ef230141f",
+      "bytes": 37783
+    },
+    "donor_validation": {
+      "path": "design/indoor-wheel-2026-10-17/native-validation.json",
+      "sha256": "0a89d2e48b8eaf1d6e9e1c2f765dd8e93df54369e3949681c1d28762ba807845",
+      "bytes": 38291
+    },
+    "donor_requirements": {
+      "path": "design/indoor-wheel-2026-10-17/requirements.json",
+      "sha256": "1830a6ccfdd5cbefa9911e5bdcf2a3ecc11418949dfba754d4447e9cac484c6f",
+      "bytes": 9175
+    },
+    "native_mount_sections": {
+      "path": "design/wheel-mount-review-2026-10-18/native-mount-inspection.json",
+      "sha256": "50622fc2f04af8ff846f55e79fff040d9cb7224bf2af5f430fdc8663c2200efd",
+      "bytes": 106397
+    },
+    "native_frame_sections": {
+      "path": "design/wheel-mount-review-2026-10-18/native-local-frame-inspection.json",
+      "sha256": "66c7396fd5fb461c82df7bf3bd20c3d3bb4e90ead0fd5ba1dbcf3f1a2949f694",
+      "bytes": 86523
+    },
+    "native_nut_envelopes": {
+      "path": "design/wheel-mount-review-2026-10-18/native-nut-envelope-inspection-box-union.json",
+      "sha256": "503844f843d56887b0d59f7ff11131a3aa62ed433c33fb288bafda2224f989b8",
+      "bytes": 92618
+    },
+    "native_flange_entry": {
+      "path": "design/wheel-mount-review-2026-10-18/native-flange-entry-inspection.json",
+      "sha256": "40e9581292e8f5b29c205d3129b613c477b5cf825b963b058d74800bdaf630b7",
+      "bytes": 13768
+    },
+    "original_author": {
+      "path": "tools/design_indoor_wheel.py",
+      "sha256": "f634f44761b02e648827e014a1f06ab97323cbb34dfc0d09866fb141d9015137",
+      "bytes": 14750
+    },
+    "refinement_author": {
+      "path": "tools/refine_indoor_wheel.py",
+      "sha256": "e828ca7d9e40793f31ac86f62aabb78b60f6f65f0f584491562034a343f88549",
+      "bytes": 7832
+    },
+    "finalization_author": {
+      "path": "tools/finalize_indoor_wheel.py",
+      "sha256": "7b6d843bee50db8bb89122d6d03bb1110953e0f0f6a80173e1f7b63d036161ba",
+      "bytes": 5689
+    },
+    "native_entry_sweep_selfcheck": {
+      "path": "design/wheel-mount-review-2026-10-18/native-entry-sweep-selfcheck.json",
+      "sha256": "16a3ee1f88bd8810d9dff98dff18ef0d684afdfde7b0d8d4cf2f493b2b7ba7e3",
+      "bytes": 27214
+    },
+    "rejected_NM1_clean_rebuild": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-final.json",
+      "sha256": "0e76b7774e4973d29ab975bb3324a954f33af3d628287cfe428dd3a32f3a3820",
+      "bytes": 117353
+    },
+    "rejected_NM1_native": {
+      "path": "design/wheel-mount-review-2026-10-18/native/NM1-clean-rebuild-rejected.limo",
+      "sha256": "e6d64e5d506e33e464c3477ad90d504f5c3040c577f4a075b72ff06c19f86c4e",
+      "bytes": 2099927
+    },
+    "standby_continuous_route_helper": {
+      "path": "tools/verify_wheel_nut_entry.py",
+      "sha256": "e7e9d432f6f9b533a1aa2b7b6b5d042846cff420055b3e91f4b89d26294af68c",
+      "bytes": 11534
+    },
+    "budget_reallocation": {
+      "path": "design/wheel-mount-review-2026-10-18/budget-reallocation.json",
+      "sha256": "0c905caf6f15c309bc2df3b8cc22396d8ca8d3dd11be30135d6cd822a933bc31",
+      "bytes": 1355
+    }
+  },
+  "source_transfer": {
+    "R1_history_features": 478,
+    "R2_history_features": 540,
+    "R1_history_exact_prefix": true,
+    "all_geometry_tables_exact_prefix": true,
+    "table_counts": {
+      "sketches": [
+        116,
+        129
+      ],
+      "extrudes": [
+        116,
+        129
+      ],
+      "revolves": [
+        0,
+        0
+      ],
+      "sweeps": [
+        0,
+        0
+      ],
+      "lofts": [
+        0,
+        0
+      ],
+      "ribs": [
+        0,
+        0
+      ],
+      "fillets": [
+        0,
+        0
+      ],
+      "chamfers": [
+        0,
+        0
+      ],
+      "holes": [
+        0,
+        0
+      ],
+      "datum_planes": [
+        0,
+        0
+      ],
+      "body_features": [
+        246,
+        282
+      ]
+    },
+    "interpretation": "R2 adds rotor material and restores rotor hardware voids. Original support, spacer and fixed endcap geometry are inherited; original nut-cell names are not dimensional proof."
+  },
+  "axes": "Y axle; positiveY left outboard; axisX0/Z123. X fore/aft; Z vertical. Right wheel mirrorsY.",
+  "race_and_shoulder_stack": {
+    "reference_limit": "6805 reference bodies are simple ID25/OD37/width7 annuli, with no purchased seal/race/fillet geometry. Zero overlap of annuli does not validate actual bearing abutment faces.",
+    "inboard_bearing_Y_mm": [
+      69,
+      76
+    ],
+    "outboard_bearing_Y_mm": [
+      137,
+      144
+    ],
+    "bearing_centers_Y_mm": [
+      72.5,
+      140.5
+    ],
+    "span_mm": 68,
+    "outer_ring_path": {
+      "inboard_seat_ID_mm": 37,
+      "inboard_seat_Y_mm": [
+        68.5,
+        76
+      ],
+      "inboard_shoulder_ID_mm": 35,
+      "inboard_shoulder_Y_mm": [
+        76,
+        78
+      ],
+      "outboard_shoulder_ID_mm": 35,
+      "outboard_shoulder_Y_mm": [
+        134.8,
+        137
+      ],
+      "outboard_seat_ID_mm": 37,
+      "outboard_seat_Y_mm": [
+        137,
+        144
+      ],
+      "rotating_retainer_ID_OD_mm": [
+        35,
+        60
+      ],
+      "rotating_retainer_Y_mm": [
+        144,
+        147
+      ],
+      "scheme": "Outboard outer race captured shoulder137 to retainer144. Inboard seat is open toward?Y, but its outboard race face76 nominally touches shoulder76..78. Only one-sided geometric freedom is shown; bidirectional axialfloat is not established. D37 nominal bore on D37 bearing is not a calibrated sliding fit.",
+      "inboard_nominal_outer_face_to_shoulder_gap_mm": 0
+    },
+    "inner_ring_path": {
+      "journal_OD_ID_mm": [
+        24.8,
+        12
+      ],
+      "journal_Y_mm": [
+        60.8,
+        144.1
+      ],
+      "inboard_stop_OD_ID_mm": [
+        27.5,
+        12
+      ],
+      "inboard_stop_Y_mm": [
+        61,
+        69
+      ],
+      "spacer_OD_ID_mm": [
+        27.5,
+        25.2
+      ],
+      "spacer_Y_mm": [
+        76,
+        137
+      ],
+      "spacer_length_mm": 61,
+      "fixed_cap_OD_ID_mm": [
+        27.5,
+        8
+      ],
+      "fixed_cap_Y_mm": [
+        144.1,
+        145.9
+      ],
+      "bearing_plus_spacer_stack_mm": 75,
+      "shoulder_to_hardstop_mm": 75.1,
+      "nominal_stack_freedom_mm": 0.09999999999999432,
+      "scheme": "Fixed cap lands on journal end144.1, not directly on bearing face144. It leaves0.1 nominal stack freedom; ties are not an adjustable bearing preload device."
+    },
+    "nominal_clearances": {
+      "bearing_ID_to_journal_diametral_mm": 0.1999999999999993,
+      "spacer_ID_to_journal_diametral_mm": 0.3999999999999986,
+      "spacer_OD_to_rotor_tube_ID_radial_mm": 5.25,
+      "fixed_cap_OD_to_rotating_cap_ID_radial_mm": 3.75
+    },
+    "unresolved": [
+      "Measure received bearing widths, race/seal faces and shoulder contact; reference annuli cannot establish correct race-only contact.",
+      "Journal/long-spacer/cap compression and creep can consume or enlarge0.1mm nominal freedom. No measured preload, endplay or fit result exists.",
+      "Outer rotating-ring fit must balance creep retention with intended inboard axial float; no interference or adhesive assumption is qualified.",
+      "Inner rings have nominal0.2diametral journal clearance and no specified metal clamp stop. Bearing inner-ring creep, alignment and radial play remain receiving/load gates.",
+      "The inboard outer-ring shoulder is at exact nominal contact, so both bearings can participate in one axial direction. Differential seat/spacer lengths or thermal drift can engage this stop. A measured clearance/tolerance budget or revised relieved shoulder is needed before claiming a locating/floating bearing arrangement;0.1mm inner-stack freedom does not prove it."
+    ]
+  },
+  "fastener_stacks": {
+    "hardware_not_modeled": "Nine module bodies are seven prints plus two bearing annuli. Existing45pair interference screen does not include actual bolts/nuts/washers, threads or tools.",
+    "axial_ties": {
+      "quantity": 3,
+      "specification": "M3x90 DIN912 socket head plus DIN934 M3 plain nuts; received parts unmeasured",
+      "axis_radius_mm": 9.25,
+      "bore_D_mm": 3.4,
+      "minimum_journal_outer_ligament_mm": 1.4500000000000004,
+      "head_counterbore_D_mm": 6.2,
+      "head_seat_Y_mm": 59,
+      "head_access_Y_mm": [
+        51.9,
+        59
+      ],
+      "nut_floor_Y_mm": 145.3,
+      "max_plain_nut_height_mm": 2.4,
+      "nominal_nut_Y_mm": [
+        145.3,
+        147.7
+      ],
+      "nominal_tip_Y_mm": 149,
+      "nominal_tip_projection_mm": 1.3000000000000114,
+      "historical_assumed_screw_length_tolerance_mm": 0.8,
+      "projection_with_assumed_shortest_screw_mm": 0.5,
+      "tolerance_note": "0.8mm is inherited planning assumption, not a verified purchased-screw tolerance.",
+      "nut_anti_rotation_engagement_mm": 0.5999999999999943,
+      "remaining_cap_floor_mm": 1.200000000000017,
+      "finding": "Only0.6mm deep cap engagement surrounds a2.4mm plain nut; no nyloc locking/off-screw nut captivity or torque/creep strength is proven. M3nyloc substitution is not a drop-in stack."
+    },
+    "outer_bearing_retainer": {
+      "quantity": 3,
+      "specification": "M3x16 button head and DIN934 M3 plain nuts",
+      "screw_head_seat_Y_mm": 147,
+      "nominal_tip_Y_mm": 131,
+      "nut_outboard_loaded_floor_Y_mm": 135.85,
+      "nominal_max_nut_Y_mm": [
+        133.45,
+        135.85
+      ],
+      "nominal_tip_projection_mm": 2.4499999999999886,
+      "R2_corrected_pocket_AF_mm": 6.05,
+      "finding": "All3 sharp max-nut seated controls have zero native overlap. Actual screw/nut retention, tool path, boss load distribution and received fit remain untested."
+    },
+    "tread_retaining_ring": {
+      "quantity": 6,
+      "specification": "M3x8 ISO7380 button head, not DIN912 socket head; DIN934 M3 plain nuts",
+      "head_seat_Y_mm": 148,
+      "nominal_button_head_height_mm": 1.65,
+      "nominal_head_outboard_Y_mm": 149.65,
+      "head_recess_D_mm": 6.2,
+      "nut_outboard_loaded_floor_Y_mm": 143.5,
+      "nominal_max_nut_Y_mm": [
+        141.1,
+        143.5
+      ],
+      "nominal_tip_Y_mm": 140,
+      "nominal_tip_projection_mm": 1.0999999999999943,
+      "finding": "Button head height is essential to the width envelope. Received head dimensions/length and insertion path must be checked; screw specification alone does not prove capture.",
+      "nominal_under_head_PETG_floor_mm": 1.2,
+      "nominal_button_head_recess_clearance_mm": 0.15,
+      "core_loaded_nut_floor_to_core_outboard_face_mm": 3.3,
+      "clamp_strength_qualified": false
+    },
+    "donor_floor_clamps": {
+      "quantity": 2,
+      "axis_XY_mm": [
+        [
+          -19,
+          57.5
+        ],
+        [
+          19,
+          57.5
+        ]
+      ],
+      "specification": "M4x16 button head and plain M4 nuts, no washer in original stack",
+      "head_underface_Z_mm": 43.5,
+      "nut_LOADED_floor_Z_mm": 54.5,
+      "nut_channel_roof_Z_mm": 58.1,
+      "max_plain_nut_height_mm": 3.2,
+      "nominal_tip_Z_mm": 59.5,
+      "actual_nominal_projection_mm": 1.7999999999999998,
+      "corrected_prior_claim": "Original1.4mm projection scalar used channel roof58.1 as if loaded nut face. Upward bolt tension loads nut against floor54.5; nominal projection is1.8mm.",
+      "finding": "Two bolt axes shareY57.5; shortY11mm foot and6x9 upper legs leave a weak overturning load path. Slot antirotation is not a locking nut or off-screw capture."
+    }
+  },
+  "native_nut_receiving_audit": {
+    "native_query_count": 21,
+    "method": "Temporary regular sharp AF5.5?2.4 native hex prisms, built as intersection of3wide native strips to avoid sketch snapping. Legacy filename box-union is a naming error; construction is intersection.",
+    "seated_results": [
+      {
+        "role": "flange-nut",
+        "index": 1,
+        "pocket_sketch_feature_id": 71,
+        "overlap_mm3": 0.0
+      },
+      {
+        "role": "flange-nut",
+        "index": 2,
+        "pocket_sketch_feature_id": 83,
+        "overlap_mm3": 0.0
+      },
+      {
+        "role": "flange-nut",
+        "index": 3,
+        "pocket_sketch_feature_id": 95,
+        "overlap_mm3": 0.0
+      },
+      {
+        "role": "flange-nut",
+        "index": 4,
+        "pocket_sketch_feature_id": 107,
+        "overlap_mm3": 0.0
+      },
+      {
+        "role": "flange-nut",
+        "index": 5,
+        "pocket_sketch_feature_id": 119,
+        "overlap_mm3": 0.06348381917707036
+      },
+      {
+        "role": "flange-nut",
+        "index": 6,
+        "pocket_sketch_feature_id": 131,
+        "overlap_mm3": 0.0
+      },
+      {
+        "role": "fixed-end-cap-tie-nut",
+        "index": 1,
+        "pocket_sketch_feature_id": 421,
+        "overlap_mm3": 0.0
+      },
+      {
+        "role": "fixed-end-cap-tie-nut",
+        "index": 2,
+        "pocket_sketch_feature_id": 425,
+        "overlap_mm3": 0.34273274522156727
+      },
+      {
+        "role": "fixed-end-cap-tie-nut",
+        "index": 3,
+        "pocket_sketch_feature_id": 429,
+        "overlap_mm3": 0.016780206561536264
+      },
+      {
+        "role": "R2-bearing-cap-nut-control",
+        "index": 1,
+        "pocket_sketch_feature_id": null,
+        "overlap_mm3": 0.0
+      },
+      {
+        "role": "R2-bearing-cap-nut-control",
+        "index": 2,
+        "pocket_sketch_feature_id": null,
+        "overlap_mm3": 0.0
+      },
+      {
+        "role": "R2-bearing-cap-nut-control",
+        "index": 3,
+        "pocket_sketch_feature_id": null,
+        "overlap_mm3": 0.0
+      }
+    ],
+    "seated_positive_envelope_findings": [
+      {
+        "role": "flange-nut",
+        "index": 5,
+        "pocket_sketch_feature_id": 119,
+        "overlap_mm3": 0.06348381917707036
+      },
+      {
+        "role": "fixed-end-cap-tie-nut",
+        "index": 2,
+        "pocket_sketch_feature_id": 425,
+        "overlap_mm3": 0.34273274522156727
+      },
+      {
+        "role": "fixed-end-cap-tie-nut",
+        "index": 3,
+        "pocket_sketch_feature_id": 429,
+        "overlap_mm3": 0.016780206561536264
+      }
+    ],
+    "interpretation": "Positive overlap is a conservative sharp-envelope incompatibility, not proof every chamfered commercial nut fails. Original namesAF6 did not guarantee final pocket geometry. Targeted fill/recut is authorized only in newNM1 candidate.",
+    "regular_flange_cell1_entry": {
+      "authored_opening": "inboard; cellY139.7..143.5; closed loaded floor143.5",
+      "long_sweep_overlap_mm3": 5.59056315669603,
+      "immediate_sweep_overlap_mm3": 1.38323212124437,
+      "native_intersection_bounds_XYZ_mm": [
+        [
+          117.59571075439453,
+          137.3000030517578,
+          121.99591064453125
+        ],
+        [
+          118.17542266845703,
+          139.6999969482422,
+          124.00408935546875
+        ]
+      ],
+      "inside_mouth_Y139p7_to143p5_overlap_mm3": 0,
+      "finding": "Straight inboard approach hits the inner-rim lip before the cell mouth. The shared sweep collision is not the closed outboard floor. Alternate freehand tilt is not assumed valid."
+    },
+    "authorized_NM1_receiving_plan": {
+      "flange_pockets": 6,
+      "AF_mm": 6.05,
+      "cut_Y_mm": [
+        137,
+        143.5
+      ],
+      "loaded_floor_preserved_Y_mm": 143.5,
+      "max_cut_radial_reach_mm": 118.49296912859724,
+      "minimum_nominal_outer_rim_wall_mm": 2.307030871402761,
+      "outerland_OD_mm": 241.6,
+      "key_pockets_angular_offset_deg": 30,
+      "continuous_proof_status": "NOT RUN: no valid accepted final native source.18 final flange-route sweep queries and3 final repaired-cap seated queries were deliberately not launched against rejected geometry.",
+      "status": "UNRESOLVED PROPOSAL; rejected native rebuild, no accepted final receiving geometry",
+      "proposed_route_qualified": false,
+      "repaired_cap_seats_qualified": false
+    },
+    "status": "UNRESOLVED: three original seated-envelope findings; six original chosen straight-entry paths overlap; proposed corrections not accepted"
+  },
+  "tread_and_width": {
+    "finished_OD_mm": 246,
+    "skin_ID_mm": 242,
+    "rim_land_OD_mm": 241.6,
+    "diametral_clearance_mm": 0.4,
+    "sleeve_Y_mm": [
+      111.35,
+      146.65
+    ],
+    "nominal_skin_axial_side_clearance_mm": 0.15,
+    "key_width_vs_slot_mm": [
+      6,
+      6.4
+    ],
+    "ring_outboard_Y_mm": 149.8,
+    "nominal_mirrored_span_mm": 299.6,
+    "with_assumed_outward0p1_each_mm": 299.8,
+    "finding": "The0.2mm remaining width budget is nominal only. Fit, endplay, print error, head height and runout are not measured. Loose skin mechanical keys carry torque; no fused PETG/TPU bond is assumed."
+  },
+  "print_and_service": {
+    "support_pose": "Fixed spindle sourceY+ maps to printZ+; bending stress across journal axial layer stack is not qualified by more infill or tie preload.",
+    "slice_rounding_evidence": {
+      "path": "design/indoor-wheel-2026-10-17/slicing/niw3-r1/fixed-spindle/fixed-spindle-sliced.3mf",
+      "source_CAD_height_mm": 92.1,
+      "actual_gcode_max_Z_mm": 92.2,
+      "meaning": "0.1mm print-height rounding alone is comparable to the designed stack freedom. This does not predict actual part dimension but prevents treating nominal freedom as a measured fit."
+    },
+    "root_counterbores": "ReceivingC04 coupon cropsY124..134 and excludes root/head tunnels, new feet and frame seats. It does not qualify their supports or access.",
+    "assembly_order": [
+      "Before any large print, resolve the three seated M3 envelope findings, six entry routes, axial-restraint/tolerance budget and rejected mount topology; then calibrate bearing/journal/spacer and received fasteners.",
+      "Bench-load flange and bearing-cap nuts, assemble rotor with both bearings and inner spacer, then slide the assembly onto the independent journal. Keep nuts controlled until engaged by screws.",
+      "Install fixed endcap/ties with cap hard-stopped on journal; measure free rotation and endplay while tightening. Do not set bearing preload by tie torque.",
+      "Slide keyed sleeve from outboard and install ring/button screws; verify full thread engagement, sleeve freedom and seam/runout.",
+      "Install complete module on frame and belt after bench assembly; underside fasteners and nut channels need accessible tool paths. Full installed-chassis removal is not yet demonstrated."
+    ],
+    "long_tie_service": "NM1 root extends toY30. A90mm tie initiallytip149 must withdraw119.1mm to clear tunnel at29.9, putting head59 at?60.1. Opposite root can obstruct; remove complete module/releasebelt rather than promise in-place tie replacement."
+  },
+  "NM1_mount_hardware_plan": {
+    "status": "UNACCEPTED DESIGN INTENT ONLY: clean native rebuild rejected; double-washer/M4x25 stacks are arithmetic proposals, not accepted geometry",
+    "change": "Deepen upper root/legs and continuous lower triangles; four floor bolts on twoYrows. Preserve upper|X|?21 and rotating drivetrain/bearing datums.",
+    "axes_XY_mm": [
+      [
+        -19,
+        57.5
+      ],
+      [
+        19,
+        57.5
+      ],
+      [
+        -19,
+        92.5
+      ],
+      [
+        19,
+        92.5
+      ]
+    ],
+    "row_spacing_mm": 35,
+    "hardware": "M4x25 socket screws, two M4 wide DIN9021/ISO7093-1 washers perbolt (under frame and undernyloc), DIN985 M4 nylon-insert nut; no compression sleeve selected.",
+    "washer_bounds_mm": {
+      "ID": [
+        4.3,
+        4.48
+      ],
+      "OD": [
+        11.57,
+        12
+      ],
+      "thickness": [
+        0.9,
+        1.1
+      ]
+    },
+    "washer_pad_D_mm": 14,
+    "nominal_pad_edge_margin_mm": 1,
+    "washer_top_Z_mm": 43.5,
+    "nominal_head_underface_Z_mm": 42.5,
+    "nut_max_AF_height_mm": [
+      7,
+      5
+    ],
+    "max_sharp_nut_corner_envelope_mm": 8.08290376865476,
+    "nut_loaded_floor_Z_mm": 55.5,
+    "max_nut_top_Z_mm": 60.6,
+    "nominal_screw_tip_Z_mm": 67.5,
+    "tip_with_max_washer_Z_mm": 62.4,
+    "nominal_projection_mm": 7,
+    "screw_length_tolerance_verified": false,
+    "required_clearance_bore": "D4.4 extends throughZ70, beyond newfootroof66 andM4x25tip67.5; verify actual native void.",
+    "retention_limit": "Actual slot/roof must accept maxAF7,height5 nut and tool. Installed screw may prevent escape; side-entry does not imply off-screw captivity. No need to pry a thin roof.",
+    "washer_limit": "Bottom metal washer spreads underside floor/head load; top metalwasher spreads nyloc load over4.5mm PETGfootfloor. Neither is a compression sleeve or long-term clamp-creep qualification.",
+    "washer_quantity_per_bolt": 2,
+    "top_washer_receiving_channel_Y_width_mm": 12.3,
+    "top_washer_channel_Z_mm": [
+      54.5,
+      55.8
+    ],
+    "nyloc_channel_Y_width_mm": 7.4,
+    "nyloc_channel_Z_mm": [
+      55.3,
+      60.9
+    ],
+    "nut_loaded_floor_with_max_top_washer_Z_mm": 55.6,
+    "nominal_nut_top_Z_mm": 60.5,
+    "tip_with_max_bottom_washer_Z_mm": 67.4,
+    "projection_with_both_max_washers_mm": 6.8,
+    "frame_top_Z_mm": 50,
+    "top_washer_seat_Z_mm": 54.5,
+    "PETG_foot_floor_nominal_thickness_mm": 4.5,
+    "frame_pad_note": "D14 pad top is flattened toZ50; undersidewasher plane remains43.5. Local frame/foot contact and remaining sections require native final proof."
+  },
+  "primary_hardware_sources": [
+    {
+      "title": "Wurth M3DIN934 plain nut",
+      "url": "https://eshop.wuerth.de/Sechskantmutter-DIN-934-Stahl-I6I-I8I-blank-MU-6KT-DIN934-I6I-SW55-M3/03103.sku/de/DE/EUR/",
+      "dimensions": "AF5.5,height2.4; received standard must match."
+    },
+    {
+      "title": "ShanghaiMetal DIN985 nyloc nut table",
+      "url": "https://www.shanghaimetal.com/non_metal_insert_lock_nuts-2045.htm",
+      "dimensions": "M4AFmax7,min6.78; totalheightmax5,min4.7. e7.66 isMINcorner, notmax."
+    },
+    {
+      "title": "PTS ISO7093-1 M4 large diameter flat washer",
+      "url": "https://us.pts-uk.com/products/washers/large-diameter-flat-washers-200hv-iso7093/metric-304/a709304",
+      "dimensions": "ID4.30..4.48,OD11.57..12.00,t0.90..1.10."
+    },
+    {
+      "title": "Wurth DIN9021 M4 stainless wide washer",
+      "url": "https://www.wurth.es/arn-din9021-a4-d4-3",
+      "dimensions": "nominalID4.3,OD12,t1.0."
+    }
+  ],
+  "qualification": {
+    "physical_print_occurred": false,
+    "physical_hardware_fit_qualified": false,
+    "axial_endplay_measured": false,
+    "strength_qualified": false,
+    "powered_test_occurred": false,
+    "printed_stress_allowable_selected": false,
+    "off_screw_nut_captivity_claim": false,
+    "physical_release": "HOLD",
+    "corrected_nut_geometry_accepted": false,
+    "continuous_final_nut_entry_qualified": false,
+    "NM1_mount_geometry_accepted": false
+  },
+  "closing_gates": [
+    "Obtain a native-valid closed connected mount before any final chassis/receiving proof. Resolve3seated M3 findings,6entry paths and axial stop/tolerance issue; proposed double-washer/M4x25 geometry is unaccepted.",
+    "Received bearing/race-face and fastener dimensions; small printed fit/assembly gate before complete module printing.",
+    "Bench free rotation/endplay/runout, accessible screw engagement and repeated module install/removal.",
+    "Measured deflection, proof/creep and belt-resultant load checks with fixtures; no strength or child-use qualification from this geometry review."
+  ],
+  "candidate_disposition": {
+    "status": "REJECTED; no more geometry variants or final route checks in this study",
+    "evidence": {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-final.json",
+      "sha256": "0e76b7774e4973d29ab975bb3324a954f33af3d628287cfe428dd3a32f3a3820",
+      "bytes": 117353
+    },
+    "reason": "Installed native export rejected the spindle: topology is not a closed oriented mesh,4 invalid links,1 native shell, despite no native history feature errors.",
+    "history_errors_prove_valid_solid": false,
+    "accepted_NM1_geometry": false,
+    "accepted_modified_STLs": false,
+    "final_flange_continuous_queries_run": 0,
+    "final_repaired_cap_seated_queries_run": 0,
+    "selfcheck_limit": "The27KB native sweep-constructor selfcheck validates the temporary envelope shape only. It is not a clearance proof against any NM1 candidate.",
+    "source_R2_unchanged": true,
+    "canonical_unchanged": true
+  }
+}

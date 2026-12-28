@@ -1,0 +1,1664 @@
+{
+  "schema": "roller300.purchased-assembled-mass-estimate.v1",
+  "study_date": "2026-10-18",
+  "scope": "Purchased hardware, electronics and explicit completion allowances for a full two-drive vehicle. The primary total uses the NIW3-R1 / NIW4 shaftless interface. Printed parts are excluded. This is an estimate, not a physically assembled or weighed robot.",
+  "input_artifacts": {
+    "canonical_bom": {
+      "path": "parts-sources.json",
+      "sha256": "20a34089b706f8ee2c0a1ee3599b24c4680396aa8ca6950df7a4e89a363f90ab"
+    },
+    "assembly_register": {
+      "path": "design/interior-refit-2026-10-10/assembly-register.json",
+      "sha256": "0abade5c3ba5fa2e5add864874073c477b5196e54f05b0853d706ebd70e9417e"
+    },
+    "canonical_parameters": {
+      "path": "parameters.json",
+      "sha256": "010f77a5e4d98e68fdca154e20a9feb1054ddb6e75fdeff2786a7eca85d15c80"
+    },
+    "candidate_hardware_register": {
+      "path": "design/indoor-wheel-2026-10-17/hardware-cost-review.json",
+      "sha256": "5db90c6d695ac8fb9914a95a1847f4de0b9938046ababe2157277525c5cde0a7"
+    }
+  },
+  "output_budget_bytes": 1048576,
+  "physical_mass_measured": false,
+  "purchases_made": false,
+  "sources": {
+    "injora": {
+      "url": "https://www.injora.com/products/injora-injs035-360-35kg-waterproof-digital-servo-360-steering-winch-wheel-for-rc",
+      "kind": "manufacturer product",
+      "checked": "2026-10-18",
+      "facts": "INJS035-360 servo: 60 g. JR 300 mm lead listed. The winch spool is not installed."
+    },
+    "sc608": {
+      "url": "https://www.servocity.com/8mm-id-x-22mm-od-non-flanged-ball-bearing-2-pack/",
+      "kind": "primary seller specifications",
+      "checked": "2026-10-18",
+      "facts": "SKU 1600-0722-0008; 608 dimensions 8 x22 x7 mm; catalog weight 11 g. The item is sold as a two-pack. This estimate assumes the catalog weight means one bearing, consistent with typical 608 mass. Receiving weighing is required."
+    },
+    "rex48": {
+      "url": "https://www.servocity.com/2106-series-stainless-steel-rex-shaft-8mm-diameter-48mm-length/",
+      "kind": "primary seller specifications",
+      "checked": "2026-10-18",
+      "facts": "SKU 2106-4008-0480: 14 g. The factory E-clip is assumed included; no separate clip mass is added."
+    },
+    "horn": {
+      "url": "https://www.servocity.com/1906-series-lightweight-servo-hub-25-tooth-spline-32mm-diameter/",
+      "kind": "primary seller specifications",
+      "checked": "2026-10-18",
+      "facts": "SKU 1906-0025-0032 aluminum H25T hub: 4.7 g."
+    },
+    "spacer6": {
+      "url": "https://www.servocity.com/1522-series-8mm-id-spacer-10mm-od-6mm-length-4-pack/",
+      "kind": "primary seller specifications",
+      "checked": "2026-10-18",
+      "facts": "SKU 1522-0010-0060 steel spacer, 6 mm long: 1.2 g each."
+    },
+    "vxb6805": {
+      "url": "https://vxb.com/products/premium-6805-2rs-bearing-25x37x7mm-sealed-ball-bea",
+      "kind": "exact proposed seller item, no mass published in opened page",
+      "checked": "2026-10-18",
+      "facts": "Proposed kit962 bearing: 25 x37 x7 mm. The exact seller-batch mass is unresolved."
+    },
+    "ntn6805proxy": {
+      "url": "https://www.ntn-snr.com/sites/default/files/2025-03/EN_NTN_Ball_bearings-Shield-and-Seal-types.pdf",
+      "kind": "primary manufacturer same-size mass proxy",
+      "checked": "2026-10-18",
+      "facts": "NTN 6805 sealed/shielded family catalog mass: 0.022 kg =22 g. This is a size proxy only. No claim is made that VXB supplies NTN or identical mass, seal geometry or rating."
+    },
+    "pi": {
+      "url": "https://www.raspberrypi.com/news/what-can-you-build-with-raspberry-pi-zero/",
+      "kind": "Raspberry Pi manufacturer publication",
+      "checked": "2026-10-18",
+      "facts": "The manufacturer publication lists Zero 2 W at 12 g and Zero at 9 g. The owned board and required header stack are unweighed."
+    },
+    "pixracer": {
+      "url": "https://docs.mrobotics.io/discontinued/pixracer-r15.html",
+      "kind": "manufacturer documentation for original PixracerR15",
+      "checked": "2026-10-18",
+      "facts": "Original Pixracer R15 board: 10.54 g. The owned revision and case are unresolved, so the estimate uses this reference with a wider planning range."
+    },
+    "thermal": {
+      "url": "https://web-file.topdon.com/topdon-web/information_download/TC002C-Duo-Sell-Sheet.pdf",
+      "kind": "manufacturer sell sheet",
+      "checked": "2026-10-18",
+      "facts": "TC002C Duo unit/net mass: 30 g. USB adapter and extension hardware belongs to the separate harness allowance."
+    },
+    "battery45": {
+      "url": "https://genstattu.com/tattu-850mah-11-1v-45c-3s1p-lipo-battery-pack-with-xt30-plug.html",
+      "kind": "manufacturer candidate only",
+      "checked": "2026-10-18",
+      "facts": "Unselected 850 mAh 3S 45C XT30 candidate: 76 g, with published net-weight tolerance +/-20 g. It is not identified as the owned battery."
+    },
+    "battery75": {
+      "url": "https://www.genstattu.com/tattu-850mah-11-1v-75c-3s1p-lipo-battery-pack-with-xt30-plug.html",
+      "kind": "manufacturer candidate only",
+      "checked": "2026-10-18",
+      "facts": "Unselected 850 mAh 3S 75C XT30 candidate: 80 g, with published net-weight tolerance +/-20 g. It is not identified as the owned battery."
+    },
+    "m4x14": {
+      "url": "https://www.servocity.com/2802-series-zinc-plated-steel-button-head-screw-m4-x-0-7mm-14mm-length-25-pack/",
+      "kind": "primary seller per-piece specification",
+      "checked": "2026-10-18",
+      "facts": "1.6 g each. Count only six installed screws, not the 25-pack."
+    },
+    "m4x6": {
+      "url": "https://www.servocity.com/2802-series-zinc-plated-steel-button-head-screw-m4-x-0-7mm-6mm-length-25-pack/",
+      "kind": "primary seller per-piece specification",
+      "checked": "2026-10-18",
+      "facts": "0.96 g each."
+    },
+    "m4x8": {
+      "url": "https://www.servocity.com/2802-series-zinc-plated-steel-button-head-screw-m4-x-0-7mm-8mm-length-25-pack/",
+      "kind": "primary seller per-piece specification",
+      "checked": "2026-10-18",
+      "facts": "1.1 g each."
+    },
+    "m4x16": {
+      "url": "https://www.servocity.com/2802-series-zinc-plated-steel-button-head-screw-m4-x-0-7mm-16mm-length-25-pack/",
+      "kind": "primary seller per-piece specification",
+      "checked": "2026-10-18",
+      "facts": "1.7 g each."
+    },
+    "m4nut": {
+      "url": "https://www.servocity.com/2811-series-zinc-plated-steel-hex-nut-m4-x-0-7mm-7mm-hex-25-pack/",
+      "kind": "primary seller per-piece specification",
+      "checked": "2026-10-18",
+      "facts": "0.69 g each."
+    },
+    "m3x10": {
+      "url": "https://www.servocity.com/zinc-plated-steel-socket-head-screw-m3-x-0-5mm-10mm-length-6-pack/",
+      "kind": "primary seller nominal equivalent",
+      "checked": "2026-10-18",
+      "facts": "Socket-head screw: 0.91 g each. Final guard and cradle pan-head sourcing remains open."
+    },
+    "shaft150": {
+      "url": "https://www.servocity.com/8mm-x-150mm-stainless-steel-precision-shafting/",
+      "kind": "primary seller specification, canonical only",
+      "checked": "2026-10-18",
+      "facts": "Stainless 8 x150 mm shaft: 59 g each."
+    },
+    "hyper": {
+      "url": "https://www.servocity.com/1310-series-hyper-hub-8mm-bore/",
+      "kind": "primary seller specification, canonical only",
+      "checked": "2026-10-18",
+      "facts": "24 g each. Included pinch bolts are not added again."
+    },
+    "sonic": {
+      "url": "https://www.servocity.com/1309-series-sonic-hub-8mm-bore/",
+      "kind": "primary seller specification, canonical only",
+      "checked": "2026-10-18",
+      "facts": "14 g each. Included pinch bolts are not added again."
+    },
+    "collar": {
+      "url": "https://www.servocity.com/2910-series-aluminum-clamping-collar-8mm-id-x-21mm-od-9mm-length/",
+      "kind": "primary seller specification, canonical only",
+      "checked": "2026-10-18",
+      "facts": "8 g each. Included clamp screw is not added again."
+    },
+    "m4socket": {
+      "url": "https://www.servocity.com/m4-socket-head-screws/",
+      "kind": "primary seller family table, canonical only",
+      "checked": "2026-10-18",
+      "facts": "The family table lists M4x10 socket screws at 1.8 g each."
+    }
+  },
+  "method": {
+    "nominal": "Installed count multiplied by nominal per-piece mass. Each row distinguishes catalog facts, size proxies and engineering allowances. Purchased pack mass is never used as installed mass.",
+    "ranges": "Engineering planning intervals, not statistical confidence intervals or manufacturer tolerances except the explicitly published battery +/-20 g. Summing all row endpoints produces a broad scenario interval, not a guaranteed bound.",
+    "conditional_battery": "Assumes one compact 850 mAh 3S candidate. The owned pack remains unidentified. Substitute its measured mass and verify fit before using a vehicle total for load qualification.",
+    "hardware_count": "The canonical S31 BOM and assembly roles are overlaid with the final shaftless hardware delta register. NIW4 preserves the NIW3 attachment interfaces and counts.",
+    "rough_handling": "Mass input only. The parent study defines drop, one-wheel, side-impact, stall and handling load cases. No rider or external payload mass is invented."
+  },
+  "candidate_rows": [
+    {
+      "estimate_id": "ACT_SERVO",
+      "item": "INJORA INJS035-360 without winch spool",
+      "installed_count": 2,
+      "category": "actuation",
+      "architecture": "common",
+      "bom_ids": [
+        "M01"
+      ],
+      "unit_mass_g": 60,
+      "unit_planning_range_g": [
+        58,
+        65
+      ],
+      "subtotal_g": 120,
+      "subtotal_planning_range_g": [
+        116,
+        130
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "injora"
+      ],
+      "receiving_mass_measured": false,
+      "note": "Two-drive vehicle, although only one servo is confirmed owned. Factory servo leads are treated as part of the catalog servo mass. The harness allowance covers additional wiring."
+    },
+    {
+      "estimate_id": "BELTS",
+      "item": "210-3M-09 endless belts",
+      "installed_count": 2,
+      "category": "transmission",
+      "architecture": "common",
+      "bom_ids": [
+        "M03"
+      ],
+      "unit_mass_g": 4.5,
+      "unit_planning_range_g": [
+        3,
+        6
+      ],
+      "subtotal_g": 9.0,
+      "subtotal_planning_range_g": [
+        6,
+        12
+      ],
+      "mass_basis": "geometry_and_material_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Pitch length 210 mm and width 9 mm. Small rubber/tooth composite loop estimate; exact D&D mass unavailable."
+    },
+    {
+      "estimate_id": "INPUT_608",
+      "item": "Retained input 608 bearings",
+      "installed_count": 4,
+      "category": "transmission",
+      "architecture": "common",
+      "bom_ids": [
+        "M04"
+      ],
+      "unit_mass_g": 11,
+      "unit_planning_range_g": [
+        10,
+        13
+      ],
+      "subtotal_g": 44,
+      "subtotal_planning_range_g": [
+        40,
+        52
+      ],
+      "mass_basis": "catalog_weight_scope_assumption",
+      "source_ids": [
+        "sc608"
+      ],
+      "receiving_mass_measured": false,
+      "note": "Only four retained input bearings. The four old output bearings are excluded from the shaftless total."
+    },
+    {
+      "estimate_id": "INPUT_REX",
+      "item": "Retained 48 mm REX shafts with factory E-clips",
+      "installed_count": 2,
+      "category": "transmission",
+      "architecture": "common",
+      "bom_ids": [
+        "M08"
+      ],
+      "unit_mass_g": 14,
+      "unit_planning_range_g": [
+        13,
+        15
+      ],
+      "subtotal_g": 28,
+      "subtotal_planning_range_g": [
+        26,
+        30
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "rex48"
+      ],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "INPUT_HORNS",
+      "item": "Retained metal 25T servo hubs",
+      "installed_count": 2,
+      "category": "transmission",
+      "architecture": "common",
+      "bom_ids": [
+        "M15"
+      ],
+      "unit_mass_g": 4.7,
+      "unit_planning_range_g": [
+        4.4,
+        5
+      ],
+      "subtotal_g": 9.4,
+      "subtotal_planning_range_g": [
+        8.8,
+        10
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "horn"
+      ],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "INPUT_SPACERS",
+      "item": "Retained steel 6 mm input spacers",
+      "installed_count": 2,
+      "category": "transmission",
+      "architecture": "common",
+      "bom_ids": [
+        "M18"
+      ],
+      "unit_mass_g": 1.2,
+      "unit_planning_range_g": [
+        1.1,
+        1.3
+      ],
+      "subtotal_g": 2.4,
+      "subtotal_planning_range_g": [
+        2.2,
+        2.6
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "spacer6"
+      ],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "INPUT_SHIMS",
+      "item": "8IDx11ODx0.5mm input steel shims",
+      "installed_count": 2,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "M19"
+      ],
+      "unit_mass_g": 0.18,
+      "unit_planning_range_g": [
+        0.16,
+        0.2
+      ],
+      "subtotal_g": 0.36,
+      "subtotal_planning_range_g": [
+        0.32,
+        0.4
+      ],
+      "mass_basis": "nominal_steel_geometry",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Nominal annular volume multiplied by steel density 7.85 g/cm3, rounded. Exact part mass was not obtained."
+    },
+    {
+      "estimate_id": "INPUT_END_WASHERS",
+      "item": "4IDx11ODx1.5mm input steel washers",
+      "installed_count": 2,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H26"
+      ],
+      "unit_mass_g": 0.97,
+      "unit_planning_range_g": [
+        0.85,
+        1.1
+      ],
+      "subtotal_g": 1.94,
+      "subtotal_planning_range_g": [
+        1.7,
+        2.2
+      ],
+      "mass_basis": "nominal_steel_geometry",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "CARRIER_WASHERS",
+      "item": "9ODx4.3IDx0.8mm carrier steel washers",
+      "installed_count": 6,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H19"
+      ],
+      "unit_mass_g": 0.308,
+      "unit_planning_range_g": [
+        0.25,
+        0.4
+      ],
+      "subtotal_g": 1.848,
+      "subtotal_planning_range_g": [
+        1.5,
+        2.4
+      ],
+      "mass_basis": "nominal_steel_geometry",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "SERVO_CENTERS",
+      "item": "Low-profile M3 servo center screws",
+      "installed_count": 2,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H23"
+      ],
+      "unit_mass_g": 0.4,
+      "unit_planning_range_g": [
+        0.2,
+        0.7
+      ],
+      "subtotal_g": 0.8,
+      "subtotal_planning_range_g": [
+        0.4,
+        1.4
+      ],
+      "mass_basis": "engineering_allowance",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Exact length is a receiving gate; counted once separately from horn body."
+    },
+    {
+      "estimate_id": "HORN_BOLTS",
+      "item": "M4x6 button-head horn-to-adapter screws",
+      "installed_count": 8,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H24"
+      ],
+      "unit_mass_g": 0.96,
+      "unit_planning_range_g": [
+        0.9,
+        1.05
+      ],
+      "subtotal_g": 7.68,
+      "subtotal_planning_range_g": [
+        7.2,
+        8.4
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "m4x6"
+      ],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "INPUT_END_BOLTS",
+      "item": "M4x8 button-head input end screws",
+      "installed_count": 2,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H25"
+      ],
+      "unit_mass_g": 1.1,
+      "unit_planning_range_g": [
+        1,
+        1.2
+      ],
+      "subtotal_g": 2.2,
+      "subtotal_planning_range_g": [
+        2,
+        2.4
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "m4x8"
+      ],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "CARRIER_BOLTS",
+      "item": "M4x14 button-head carrier adjustment screws",
+      "installed_count": 6,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H09"
+      ],
+      "unit_mass_g": 1.6,
+      "unit_planning_range_g": [
+        1.5,
+        1.75
+      ],
+      "subtotal_g": 9.6,
+      "subtotal_planning_range_g": [
+        9.0,
+        10.5
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "m4x14"
+      ],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "CARRIER_NUTS",
+      "item": "M4 plain carrier nuts",
+      "installed_count": 6,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H12"
+      ],
+      "unit_mass_g": 0.69,
+      "unit_planning_range_g": [
+        0.6,
+        0.8
+      ],
+      "subtotal_g": 4.14,
+      "subtotal_planning_range_g": [
+        3.6,
+        4.8
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "m4nut"
+      ],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "M3X10_SHARED",
+      "item": "M3x10 servo/cassette/guard/cradle screws",
+      "installed_count": 16,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H27"
+      ],
+      "unit_mass_g": 0.91,
+      "unit_planning_range_g": [
+        0.7,
+        1.1
+      ],
+      "subtotal_g": 14.56,
+      "subtotal_planning_range_g": [
+        11.2,
+        17.6
+      ],
+      "mass_basis": "manufacturer_nominal_equivalent",
+      "source_ids": [
+        "m3x10"
+      ],
+      "receiving_mass_measured": false,
+      "note": "Eight servo, two cassette, two cradle and four guard screws. Some final head styles remain unselected; the planning range accommodates them."
+    },
+    {
+      "estimate_id": "M3X16_PAN",
+      "item": "M3x16 bridge and rear hood screws",
+      "installed_count": 6,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H17",
+        "H07"
+      ],
+      "unit_mass_g": 1.05,
+      "unit_planning_range_g": [
+        0.8,
+        1.3
+      ],
+      "subtotal_g": 6.3,
+      "subtotal_planning_range_g": [
+        4.8,
+        7.8
+      ],
+      "mass_basis": "steel_fastener_geometry_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Four bridge and two hood screws. Installed quantities only."
+    },
+    {
+      "estimate_id": "INPUT_RETAINER_BOLTS",
+      "item": "M3x12 input retainer screws",
+      "installed_count": 16,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H08"
+      ],
+      "unit_mass_g": 1.05,
+      "unit_planning_range_g": [
+        0.85,
+        1.3
+      ],
+      "subtotal_g": 16.8,
+      "subtotal_planning_range_g": [
+        13.6,
+        20.8
+      ],
+      "mass_basis": "steel_fastener_geometry_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Sixteen retained input screws. The sixteen old output-retainer screws are excluded."
+    },
+    {
+      "estimate_id": "HOOD_FRONT_BOLTS",
+      "item": "M3x6 front hood screws",
+      "installed_count": 2,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H30"
+      ],
+      "unit_mass_g": 0.55,
+      "unit_planning_range_g": [
+        0.4,
+        0.8
+      ],
+      "subtotal_g": 1.1,
+      "subtotal_planning_range_g": [
+        0.8,
+        1.6
+      ],
+      "mass_basis": "steel_fastener_geometry_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "RETAINED_M3_NUTS",
+      "item": "M3 plain nuts retained outside old output retainers",
+      "installed_count": 40,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H11"
+      ],
+      "unit_mass_g": 0.35,
+      "unit_planning_range_g": [
+        0.27,
+        0.45
+      ],
+      "subtotal_g": 14.0,
+      "subtotal_planning_range_g": [
+        10.8,
+        18.0
+      ],
+      "mass_basis": "steel_fastener_geometry_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "S31 total 56 minus 16 old output nuts. The new 24 nuts are listed separately. DIN934-like steel geometry estimate; received kit nuts are unweighed."
+    },
+    {
+      "estimate_id": "BOARD_HARDWARE",
+      "item": "M2.5 board screw+nut sets",
+      "installed_count": 8,
+      "category": "fasteners",
+      "architecture": "common",
+      "bom_ids": [
+        "H28"
+      ],
+      "unit_mass_g": 0.8,
+      "unit_planning_range_g": [
+        0.5,
+        1.2
+      ],
+      "subtotal_g": 6.4,
+      "subtotal_planning_range_g": [
+        4.0,
+        9.6
+      ],
+      "mass_basis": "engineering_allowance",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Four screw-and-nut sets per board. Actual screw length, head and standoff details remain open."
+    },
+    {
+      "estimate_id": "NIW3_6805",
+      "item": "25x37x7 sealed bearings",
+      "installed_count": 4,
+      "category": "shaftless_output",
+      "architecture": "shaftless_only",
+      "bom_ids": [],
+      "unit_mass_g": 22,
+      "unit_planning_range_g": [
+        18,
+        26
+      ],
+      "subtotal_g": 88,
+      "subtotal_planning_range_g": [
+        72,
+        104
+      ],
+      "mass_basis": "same_size_manufacturer_proxy",
+      "source_ids": [
+        "vxb6805",
+        "ntn6805proxy"
+      ],
+      "receiving_mass_measured": false,
+      "note": "The NTN 22 g value is a size proxy. It is not an exact VXB batch mass, transferred load rating or seal-face qualification."
+    },
+    {
+      "estimate_id": "NIW3_TIES",
+      "item": "DIN912 M3x90 axial ties",
+      "installed_count": 6,
+      "category": "shaftless_output",
+      "architecture": "shaftless_only",
+      "bom_ids": [],
+      "unit_mass_g": 5.0,
+      "unit_planning_range_g": [
+        4.4,
+        5.8
+      ],
+      "subtotal_g": 30.0,
+      "subtotal_planning_range_g": [
+        26.4,
+        34.8
+      ],
+      "mass_basis": "steel_fastener_geometry_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Nominal 90 mm M3 shank plus socket head. Threading, head form and length affect mass. No purchased kit or substitute screw is counted."
+    },
+    {
+      "estimate_id": "NIW3_CAP_BOLTS",
+      "item": "ISO7380 M3x16 bearing-cap screws",
+      "installed_count": 6,
+      "category": "shaftless_output",
+      "architecture": "shaftless_only",
+      "bom_ids": [],
+      "unit_mass_g": 1.0,
+      "unit_planning_range_g": [
+        0.8,
+        1.2
+      ],
+      "subtotal_g": 6.0,
+      "subtotal_planning_range_g": [
+        4.8,
+        7.2
+      ],
+      "mass_basis": "steel_fastener_geometry_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "NIW3_RING_BOLTS",
+      "item": "ISO7380 M3x8 tread-flange screws",
+      "installed_count": 12,
+      "category": "shaftless_output",
+      "architecture": "shaftless_only",
+      "bom_ids": [],
+      "unit_mass_g": 0.6,
+      "unit_planning_range_g": [
+        0.45,
+        0.8
+      ],
+      "subtotal_g": 7.2,
+      "subtotal_planning_range_g": [
+        5.4,
+        9.6
+      ],
+      "mass_basis": "steel_fastener_geometry_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "NIW3_M3_NUTS",
+      "item": "M3 tie/cap/flange nuts",
+      "installed_count": 24,
+      "category": "shaftless_output",
+      "architecture": "shaftless_only",
+      "bom_ids": [],
+      "unit_mass_g": 0.35,
+      "unit_planning_range_g": [
+        0.27,
+        0.45
+      ],
+      "subtotal_g": 8.4,
+      "subtotal_planning_range_g": [
+        6.48,
+        10.8
+      ],
+      "mass_basis": "steel_fastener_geometry_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Six tie, six bearing-cap and twelve ring nuts. Candidate installed M3 plain-nut total is 64, not 64 plus the old 56."
+    },
+    {
+      "estimate_id": "NIW3_FOOT_BOLTS",
+      "item": "M4x16 button-head frame-foot screws",
+      "installed_count": 4,
+      "category": "shaftless_output",
+      "architecture": "shaftless_only",
+      "bom_ids": [],
+      "unit_mass_g": 1.7,
+      "unit_planning_range_g": [
+        1.6,
+        1.9
+      ],
+      "subtotal_g": 6.8,
+      "subtotal_planning_range_g": [
+        6.4,
+        7.6
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "m4x16"
+      ],
+      "receiving_mass_measured": false,
+      "note": ""
+    },
+    {
+      "estimate_id": "NIW3_FOOT_NUTS",
+      "item": "M4 frame-foot nuts",
+      "installed_count": 4,
+      "category": "shaftless_output",
+      "architecture": "shaftless_only",
+      "bom_ids": [],
+      "unit_mass_g": 0.69,
+      "unit_planning_range_g": [
+        0.6,
+        0.8
+      ],
+      "subtotal_g": 2.76,
+      "subtotal_planning_range_g": [
+        2.4,
+        3.2
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "m4nut"
+      ],
+      "receiving_mass_measured": false,
+      "note": "Four foot nuts plus six retained carrier nuts gives ten installed M4 plain nuts."
+    },
+    {
+      "estimate_id": "PI",
+      "item": "Raspberry Pi Zero 2 W bare board",
+      "installed_count": 1,
+      "category": "electronics",
+      "architecture": "common",
+      "bom_ids": [
+        "E03"
+      ],
+      "unit_mass_g": 12,
+      "unit_planning_range_g": [
+        11,
+        13
+      ],
+      "subtotal_g": 12,
+      "subtotal_planning_range_g": [
+        11,
+        13
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "pi"
+      ],
+      "receiving_mass_measured": false,
+      "note": "The mandatory GPIO header is added separately. An optional case or heatsink is not silently included in the bare-board 12 g."
+    },
+    {
+      "estimate_id": "PI_HEADER_SD",
+      "item": "Pi GPIO header, microSD and small board accessories",
+      "installed_count": 1,
+      "category": "electronics",
+      "architecture": "common",
+      "bom_ids": [
+        "E03"
+      ],
+      "unit_mass_g": 4,
+      "unit_planning_range_g": [
+        2,
+        8
+      ],
+      "subtotal_g": 4,
+      "subtotal_planning_range_g": [
+        2,
+        8
+      ],
+      "mass_basis": "engineering_allowance",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Unselected accessories; mated cable/socket in harness allowance. No separate heavycase/heatsink selected."
+    },
+    {
+      "estimate_id": "PIXRACER",
+      "item": "Original Pixracer board",
+      "installed_count": 1,
+      "category": "electronics",
+      "architecture": "common",
+      "bom_ids": [
+        "E02"
+      ],
+      "unit_mass_g": 10.54,
+      "unit_planning_range_g": [
+        9,
+        15
+      ],
+      "subtotal_g": 10.54,
+      "subtotal_planning_range_g": [
+        9,
+        15
+      ],
+      "mass_basis": "manufacturer_revision_reference",
+      "source_ids": [
+        "pixracer"
+      ],
+      "receiving_mass_measured": false,
+      "note": "R15 catalog reference. Owned revision and case are unconfirmed; a case or grommets may consume the miscellaneous allowance."
+    },
+    {
+      "estimate_id": "THERMAL",
+      "item": "TOPDON TC002C Duo unit",
+      "installed_count": 1,
+      "category": "electronics",
+      "architecture": "common",
+      "bom_ids": [
+        "S02"
+      ],
+      "unit_mass_g": 30,
+      "unit_planning_range_g": [
+        29,
+        32
+      ],
+      "subtotal_g": 30,
+      "subtotal_planning_range_g": [
+        29,
+        32
+      ],
+      "mass_basis": "manufacturer_catalog",
+      "source_ids": [
+        "thermal"
+      ],
+      "receiving_mass_measured": false,
+      "note": "Excludes USB adapter and extension chain, which reside in the harness allowance."
+    },
+    {
+      "estimate_id": "TOF",
+      "item": "ACEIRMC TOF400C modules",
+      "installed_count": 4,
+      "category": "electronics",
+      "architecture": "common",
+      "bom_ids": [
+        "S01"
+      ],
+      "unit_mass_g": 2.5,
+      "unit_planning_range_g": [
+        1.5,
+        4
+      ],
+      "subtotal_g": 10.0,
+      "subtotal_planning_range_g": [
+        6.0,
+        16
+      ],
+      "mass_basis": "board_envelope_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Face envelope 20 x12 mm. PCB and optics mass estimate only; no exact manufacturer mass obtained. Four front modules only; four optional rear modules are excluded."
+    },
+    {
+      "estimate_id": "VISIBLE_CAMERA",
+      "item": "Unselected visible camera candidate",
+      "installed_count": 1,
+      "category": "unselected_electronics",
+      "architecture": "common",
+      "bom_ids": [
+        "S03"
+      ],
+      "unit_mass_g": 4,
+      "unit_planning_range_g": [
+        3,
+        8
+      ],
+      "subtotal_g": 4,
+      "subtotal_planning_range_g": [
+        3,
+        8
+      ],
+      "mass_basis": "small_camera_board_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Camera Module 3-style candidate only. CSI cable belongs to the harness allowance. No visible camera is selected or owned."
+    },
+    {
+      "estimate_id": "TOF_MUX",
+      "item": "Unselected I2C distributor/mux board",
+      "installed_count": 1,
+      "category": "unselected_electronics",
+      "architecture": "common",
+      "bom_ids": [],
+      "unit_mass_g": 3,
+      "unit_planning_range_g": [
+        1.5,
+        6
+      ],
+      "subtotal_g": 3,
+      "subtotal_planning_range_g": [
+        1.5,
+        6
+      ],
+      "mass_basis": "small_breakout_board_estimate",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Planning allowance for a small distributor serving four independent ToF channels. No supplier product is invented as selected."
+    },
+    {
+      "estimate_id": "POWER",
+      "item": "Power/protection regulators, fuse/switch/distribution assembly",
+      "installed_count": 1,
+      "category": "unselected_electronics",
+      "architecture": "common",
+      "bom_ids": [
+        "E04"
+      ],
+      "unit_mass_g": 25,
+      "unit_planning_range_g": [
+        10,
+        50
+      ],
+      "subtotal_g": 25,
+      "subtotal_planning_range_g": [
+        10,
+        50
+      ],
+      "mass_basis": "small_RC_regulator_assembly_allowance",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Assorted drone/RC regulators are owned but unidentified. No exact hardware or count is selected. This row includes regulator boards, fuse and switch; additional wires and mated plugs belong to the harness allowance."
+    },
+    {
+      "estimate_id": "BATTERY",
+      "item": "3S battery candidate consistent with current cradle allocation",
+      "installed_count": 1,
+      "category": "unselected_battery",
+      "architecture": "common",
+      "bom_ids": [
+        "E01"
+      ],
+      "unit_mass_g": 80,
+      "unit_planning_range_g": [
+        56,
+        100
+      ],
+      "subtotal_g": 80,
+      "subtotal_planning_range_g": [
+        56,
+        100
+      ],
+      "mass_basis": "conditional_manufacturer_candidates",
+      "source_ids": [
+        "battery45",
+        "battery75"
+      ],
+      "receiving_mass_measured": false,
+      "note": "Uses 80 g as a planning nominal. Range is the union of 76 +/-20 g and 80 +/-20 g. The owned 3S pack is unidentified. This range is conditional on the compact 850 mAh candidate; it does not bound every 3S battery. Catalog net mass is assumed to include factory leads and plugs. External mating leads belong to the harness allowance."
+    },
+    {
+      "estimate_id": "STRAPS",
+      "item": "Two10mm textile battery straps",
+      "installed_count": 2,
+      "category": "retention_allowances",
+      "architecture": "common",
+      "bom_ids": [
+        "H29"
+      ],
+      "unit_mass_g": 3,
+      "unit_planning_range_g": [
+        1.5,
+        5
+      ],
+      "subtotal_g": 6,
+      "subtotal_planning_range_g": [
+        3.0,
+        10
+      ],
+      "mass_basis": "textile_strap_allowance",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Product unselected; proposed minimum length 180 mm. The printed cradle is excluded here."
+    },
+    {
+      "estimate_id": "HARNESS",
+      "item": "Complete additional harness, connectors, USB adapters/extension, CSI, ties and strain relief consumables",
+      "installed_count": 1,
+      "category": "retention_allowances",
+      "architecture": "common",
+      "bom_ids": [
+        "H02"
+      ],
+      "unit_mass_g": 50,
+      "unit_planning_range_g": [
+        25,
+        90
+      ],
+      "subtotal_g": 50,
+      "subtotal_planning_range_g": [
+        25,
+        90
+      ],
+      "mass_basis": "explicit_whole_harness_allowance",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Includes power pigtails, mated connectors, four ToF branches, UART/GPIO leads, thermal OTG/USB chain, CSI, ties and cable retention consumables. Excludes factory servo and battery leads already treated as part of product masses. A complete wire-length inventory is pending."
+    },
+    {
+      "estimate_id": "CHARGING",
+      "item": "Unselected future charging contact pair",
+      "installed_count": 1,
+      "category": "deferred_equipment_allowances",
+      "architecture": "common",
+      "bom_ids": [
+        "H03"
+      ],
+      "unit_mass_g": 5,
+      "unit_planning_range_g": [
+        2,
+        10
+      ],
+      "subtotal_g": 5,
+      "subtotal_planning_range_g": [
+        2,
+        10
+      ],
+      "mass_basis": "small_contact_pair_allowance",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Provision only. Charging remains deferred; included for full-BOM planning and removable from the estimate if not installed."
+    },
+    {
+      "estimate_id": "WHEEL_READERS",
+      "item": "Future wheel motion readers and targets",
+      "installed_count": 2,
+      "category": "deferred_equipment_allowances",
+      "architecture": "common",
+      "bom_ids": [
+        "S04"
+      ],
+      "unit_mass_g": 2,
+      "unit_planning_range_g": [
+        1,
+        5
+      ],
+      "subtotal_g": 4,
+      "subtotal_planning_range_g": [
+        2,
+        10
+      ],
+      "mass_basis": "small_sensor_and_target_allowance",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Provision only. No reader or target product is selected or installed. Exclude this 4 g nominal row if omitted from the build."
+    },
+    {
+      "estimate_id": "SEAL_ADHESIVE",
+      "item": "Hood gasket, adhesive, threadlocker and small cushioning pads",
+      "installed_count": 1,
+      "category": "retention_allowances",
+      "architecture": "common",
+      "bom_ids": [],
+      "unit_mass_g": 10,
+      "unit_planning_range_g": [
+        4,
+        25
+      ],
+      "subtotal_g": 10,
+      "subtotal_planning_range_g": [
+        4,
+        25
+      ],
+      "mass_basis": "explicit_consumables_allowance",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "No tread adhesive is assumed necessary for the replaceable sleeve. Sealing and cushioning products are unselected. Installed consumables only, not package weight."
+    },
+    {
+      "estimate_id": "MISC_RETENTION",
+      "item": "Unlisted optical/power mounting screws, grommets, board standoffs and small retained hardware",
+      "installed_count": 1,
+      "category": "retention_allowances",
+      "architecture": "common",
+      "bom_ids": [
+        "H01"
+      ],
+      "unit_mass_g": 12,
+      "unit_planning_range_g": [
+        5,
+        30
+      ],
+      "subtotal_g": 12,
+      "subtotal_planning_range_g": [
+        5,
+        30
+      ],
+      "mass_basis": "explicit_missing_hardware_allowance",
+      "source_ids": [],
+      "receiving_mass_measured": false,
+      "note": "Covers presently undefined attachment hardware. It does not replace counted servo, carrier, board or shaftless fasteners, and does not add the harness again."
+    }
+  ],
+  "candidate_purchased_total": {
+    "nominal_g": 715.228,
+    "planning_range_g": [
+      562.3,
+      944.7
+    ]
+  },
+  "category_subtotals": {
+    "actuation": {
+      "nominal_g": 120,
+      "planning_range_g": [
+        116,
+        130
+      ]
+    },
+    "deferred_equipment_allowances": {
+      "nominal_g": 9,
+      "planning_range_g": [
+        4,
+        20
+      ]
+    },
+    "electronics": {
+      "nominal_g": 66.54,
+      "planning_range_g": [
+        57.0,
+        84
+      ]
+    },
+    "fasteners": {
+      "nominal_g": 87.728,
+      "planning_range_g": [
+        70.92,
+        107.9
+      ]
+    },
+    "retention_allowances": {
+      "nominal_g": 78,
+      "planning_range_g": [
+        37.0,
+        155
+      ]
+    },
+    "shaftless_output": {
+      "nominal_g": 149.16,
+      "planning_range_g": [
+        123.88,
+        177.2
+      ]
+    },
+    "transmission": {
+      "nominal_g": 92.8,
+      "planning_range_g": [
+        83.0,
+        106.6
+      ]
+    },
+    "unselected_battery": {
+      "nominal_g": 80,
+      "planning_range_g": [
+        56,
+        100
+      ]
+    },
+    "unselected_electronics": {
+      "nominal_g": 32,
+      "planning_range_g": [
+        14.5,
+        64
+      ]
+    }
+  },
+  "canonical_vs_candidate": {
+    "canonical_revision": "S31 shafted output",
+    "candidate_revision": "NIW3-R1 / NIW4 shaftless output",
+    "warning": "The canonical BOM and parameters still describe the old output shafts, hubs and bearings. Adding them to the shaftless parts double-counts replaced hardware.",
+    "common_total": {
+      "nominal_g": 566.068,
+      "planning_range_g": [
+        438.42,
+        767.5
+      ]
+    },
+    "canonical_output_removed_rows": [
+      {
+        "estimate_id": "OLD_608",
+        "item": "Output 608 bearings",
+        "removed_installed_count": 4,
+        "unit_mass_g": 11,
+        "unit_planning_range_g": [
+          10,
+          13
+        ],
+        "subtotal_g": 44,
+        "subtotal_planning_range_g": [
+          40,
+          52
+        ],
+        "bom_ids": [
+          "M04"
+        ],
+        "source_ids": [
+          "sc608"
+        ],
+        "mass_basis": "catalog_weight_scope_assumption",
+        "included_in_shaftless_total": false
+      },
+      {
+        "estimate_id": "OLD_HYPER",
+        "item": "Hyper wheel hubs",
+        "removed_installed_count": 2,
+        "unit_mass_g": 24,
+        "unit_planning_range_g": [
+          23,
+          25
+        ],
+        "subtotal_g": 48,
+        "subtotal_planning_range_g": [
+          46,
+          50
+        ],
+        "bom_ids": [
+          "M05"
+        ],
+        "source_ids": [
+          "hyper"
+        ],
+        "mass_basis": "manufacturer_catalog",
+        "included_in_shaftless_total": false
+      },
+      {
+        "estimate_id": "OLD_COLLAR",
+        "item": "Output collars",
+        "removed_installed_count": 2,
+        "unit_mass_g": 8,
+        "unit_planning_range_g": [
+          7.5,
+          8.5
+        ],
+        "subtotal_g": 16,
+        "subtotal_planning_range_g": [
+          15.0,
+          17.0
+        ],
+        "bom_ids": [
+          "M06"
+        ],
+        "source_ids": [
+          "collar"
+        ],
+        "mass_basis": "manufacturer_catalog",
+        "included_in_shaftless_total": false
+      },
+      {
+        "estimate_id": "OLD_SHAFT",
+        "item": "8 x150 mm output shafts",
+        "removed_installed_count": 2,
+        "unit_mass_g": 59,
+        "unit_planning_range_g": [
+          58,
+          61
+        ],
+        "subtotal_g": 118,
+        "subtotal_planning_range_g": [
+          116,
+          122
+        ],
+        "bom_ids": [
+          "M07"
+        ],
+        "source_ids": [
+          "shaft150"
+        ],
+        "mass_basis": "manufacturer_catalog",
+        "included_in_shaftless_total": false
+      },
+      {
+        "estimate_id": "OLD_SONIC",
+        "item": "Output Sonic pulley hubs",
+        "removed_installed_count": 2,
+        "unit_mass_g": 14,
+        "unit_planning_range_g": [
+          13.5,
+          15
+        ],
+        "subtotal_g": 28,
+        "subtotal_planning_range_g": [
+          27.0,
+          30
+        ],
+        "bom_ids": [
+          "M16"
+        ],
+        "source_ids": [
+          "sonic"
+        ],
+        "mass_basis": "manufacturer_catalog",
+        "included_in_shaftless_total": false
+      },
+      {
+        "estimate_id": "OLD_3MM_SPACER",
+        "item": "Output 3 mm steel spacers",
+        "removed_installed_count": 2,
+        "unit_mass_g": 0.6,
+        "unit_planning_range_g": [
+          0.5,
+          0.75
+        ],
+        "subtotal_g": 1.2,
+        "subtotal_planning_range_g": [
+          1.0,
+          1.5
+        ],
+        "bom_ids": [
+          "M12"
+        ],
+        "source_ids": [],
+        "mass_basis": "nominal_steel_geometry",
+        "included_in_shaftless_total": false
+      },
+      {
+        "estimate_id": "OLD_6MM_SPACER",
+        "item": "Output 6 mm steel spacers",
+        "removed_installed_count": 2,
+        "unit_mass_g": 1.2,
+        "unit_planning_range_g": [
+          1.1,
+          1.3
+        ],
+        "subtotal_g": 2.4,
+        "subtotal_planning_range_g": [
+          2.2,
+          2.6
+        ],
+        "bom_ids": [
+          "M18"
+        ],
+        "source_ids": [
+          "spacer6"
+        ],
+        "mass_basis": "manufacturer_catalog",
+        "included_in_shaftless_total": false
+      },
+      {
+        "estimate_id": "OLD_2MM_SPACER",
+        "item": "Output 2 mm steel spacers",
+        "removed_installed_count": 2,
+        "unit_mass_g": 0.4,
+        "unit_planning_range_g": [
+          0.35,
+          0.5
+        ],
+        "subtotal_g": 0.8,
+        "subtotal_planning_range_g": [
+          0.7,
+          1.0
+        ],
+        "bom_ids": [
+          "M20"
+        ],
+        "source_ids": [],
+        "mass_basis": "nominal_steel_geometry",
+        "included_in_shaftless_total": false
+      },
+      {
+        "estimate_id": "OLD_M4X10",
+        "item": "Wheel-to-hub M4x10 socket screws",
+        "removed_installed_count": 8,
+        "unit_mass_g": 1.8,
+        "unit_planning_range_g": [
+          1.65,
+          2
+        ],
+        "subtotal_g": 14.4,
+        "subtotal_planning_range_g": [
+          13.2,
+          16
+        ],
+        "bom_ids": [
+          "H04"
+        ],
+        "source_ids": [
+          "m4socket"
+        ],
+        "mass_basis": "manufacturer_catalog",
+        "included_in_shaftless_total": false
+      },
+      {
+        "estimate_id": "OLD_M4X16",
+        "item": "Output-pulley M4x16 button screws",
+        "removed_installed_count": 8,
+        "unit_mass_g": 1.7,
+        "unit_planning_range_g": [
+          1.6,
+          1.9
+        ],
+        "subtotal_g": 13.6,
+        "subtotal_planning_range_g": [
+          12.8,
+          15.2
+        ],
+        "bom_ids": [
+          "H14"
+        ],
+        "source_ids": [
+          "m4x16"
+        ],
+        "mass_basis": "manufacturer_catalog",
+        "included_in_shaftless_total": false
+      },
+      {
+        "estimate_id": "OLD_M3X12",
+        "item": "Output-retainer M3x12 screws",
+        "removed_installed_count": 16,
+        "unit_mass_g": 1.05,
+        "unit_planning_range_g": [
+          0.85,
+          1.3
+        ],
+        "subtotal_g": 16.8,
+        "subtotal_planning_range_g": [
+          13.6,
+          20.8
+        ],
+        "bom_ids": [
+          "H08"
+        ],
+        "source_ids": [],
+        "mass_basis": "steel_fastener_geometry_estimate",
+        "included_in_shaftless_total": false
+      },
+      {
+        "estimate_id": "OLD_M3NUTS",
+        "item": "Output-retainer M3 nuts",
+        "removed_installed_count": 16,
+        "unit_mass_g": 0.35,
+        "unit_planning_range_g": [
+          0.27,
+          0.45
+        ],
+        "subtotal_g": 5.6,
+        "subtotal_planning_range_g": [
+          4.32,
+          7.2
+        ],
+        "bom_ids": [
+          "H11"
+        ],
+        "source_ids": [],
+        "mass_basis": "steel_fastener_geometry_estimate",
+        "included_in_shaftless_total": false
+      }
+    ],
+    "canonical_removed_output_total": {
+      "nominal_g": 308.8,
+      "planning_range_g": [
+        291.82,
+        335.3
+      ]
+    },
+    "candidate_new_output_total": {
+      "nominal_g": 149.16,
+      "planning_range_g": [
+        123.88,
+        177.2
+      ]
+    },
+    "canonical_purchased_total_same_electronics_allowances": {
+      "nominal_g": 874.868,
+      "planning_range_g": [
+        730.24,
+        1102.8
+      ]
+    },
+    "candidate_minus_canonical_nominal_g": -159.64,
+    "candidate_minus_canonical_planning_interval_g": [
+      -211.42,
+      -114.62
+    ],
+    "count_checks": {
+      "input608_retained": 4,
+      "output608_removed": 4,
+      "new6805": 4,
+      "old_outputshafts_in_candidate": 0,
+      "old_outputhubs_in_candidate": 0,
+      "old_outputcollars_in_candidate": 0,
+      "candidateM3plainnuts": 64,
+      "candidateM4plainnuts": 10
+    }
+  },
+  "bom_rows_excluded_from_purchased_mass": [
+    {
+      "bom_id": "M11",
+      "item": "Printed servo bridge and positive REX horn adapter",
+      "reason": "Printed-part scope. The parent study estimates assembled printed mass separately. Coupons, supports and purge waste are not assembled parts."
+    },
+    {
+      "bom_id": "P01",
+      "item": "Printed positive REX input and rigid output pulleys",
+      "reason": "Printed-part scope. The parent study estimates assembled printed mass separately. Coupons, supports and purge waste are not assembled parts."
+    },
+    {
+      "bom_id": "P02",
+      "item": "One rigid wheel print",
+      "reason": "Printed-part scope. The parent study estimates assembled printed mass separately. Coupons, supports and purge waste are not assembled parts."
+    },
+    {
+      "bom_id": "P03",
+      "item": "Barrel frame and single structural hood",
+      "reason": "Printed-part scope. The parent study estimates assembled printed mass separately. Coupons, supports and purge waste are not assembled parts."
+    },
+    {
+      "bom_id": "P04",
+      "item": "Bearing fit coupon",
+      "reason": "Printed-part scope. The parent study estimates assembled printed mass separately. Coupons, supports and purge waste are not assembled parts."
+    },
+    {
+      "bom_id": "P06",
+      "item": "Removable input carriage and bearing-cap set",
+      "reason": "Printed-part scope. The parent study estimates assembled printed mass separately. Coupons, supports and purge waste are not assembled parts."
+    },
+    {
+      "bom_id": "H21",
+      "item": "Shared long M3 hardware kit",
+      "reason": "Purchasing kit only. Count the installed screws and nuts elsewhere, not all 600 pieces or packaging."
+    },
+    {
+      "bom_id": "P07",
+      "item": "Final flexible wheel tread set",
+      "reason": "Printed-part scope. The parent study estimates assembled printed mass separately. Coupons, supports and purge waste are not assembled parts."
+    },
+    {
+      "bom_id": "P08",
+      "item": "Removable electronics ladder",
+      "reason": "Printed-part scope. The parent study estimates assembled printed mass separately. Coupons, supports and purge waste are not assembled parts."
+    },
+    {
+      "bom_id": "P09",
+      "item": "Removable input guard covers",
+      "reason": "Printed-part scope. The parent study estimates assembled printed mass separately. Coupons, supports and purge waste are not assembled parts."
+    },
+    {
+      "bom_id": "P10",
+      "item": "Front skin integrated into single hood",
+      "reason": "Printed-part scope. The parent study estimates assembled printed mass separately. Coupons, supports and purge waste are not assembled parts."
+    },
+    {
+      "bom_id": "P11",
+      "item": "Independent rear battery cradle",
+      "reason": "Printed-part scope. The parent study estimates assembled printed mass separately. Coupons, supports and purge waste are not assembled parts."
+    }
+  ],
+  "uncertainty_priorities": [
+    "Weigh the selected wrapped 3S pack including factory leads. Both documented candidates remain unselected.",
+    "Weigh the actual 6805 and 608 batches. Do not treat NTN 22 g as an exact VXB fact.",
+    "Identify the existing regulators and complete wired power assembly.",
+    "Build and weigh the harness and adapters while avoiding factory-lead duplication.",
+    "Finalize small board and optical mounts and retention products.",
+    "Weigh assembled printed parts after support and brim removal. Sliced filament usage is not all assembled mass."
+  ],
+  "parent_integration": "Add candidate_purchased_total to assembled printed-part mass only. Do not add old S31 output hardware again. If deferred charging contacts and wheel readers are omitted, remove their combined 9 g nominal and the matching range contributions. No physical load capacity is released.",
+  "resource_preservation": "One bounded JSON only. Original BOM, assembly register, parameters, CAD and slices are untouched."
+}

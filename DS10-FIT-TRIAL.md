@@ -1,0 +1,11 @@
+# Current unpowered drive-fit trial: DS10
+
+Use the [DS10 review report](design/drive-stack-redesign-2026-10-18/DS10-review-report.md), [native model](design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo), [selected trial descriptor](design/drive-stack-redesign-2026-10-18/DS10-selected-fit-candidate.json), [parts/assembly register](design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json), [STEP/STL export register](design/drive-stack-redesign-2026-10-18/DS10-export-register.json) and [receiving plan](design/drive-stack-redesign-2026-10-18/DS10-receiving-fit-plan.md).
+
+DS10 supersedes NIW3 and DS4..DS9 for this unpowered one-drive trial. Its native model independently replays with 2,146 features, 41 named views and zero errors. Use views43–47; the default view46 shows the selected fixture. S31 remains the canonical fallback at 2,818 features and40views, with its exact carried source documents, priced BOM and earlier print evidence preserved. Their first-print quantities and wheel estimates do not describe DS10. This separate entry keeps the historical source hashes intact.
+
+The selected design retains the approved purchased48mm8REX input shafts, metal horns, two608 input bearings and provisional24T/48T,3M9mm,210mm belt. Two6906 bearings support a short rotating printed output hub. PETG structure and a thin replaceable TPU skin target quiet indoor use. The conservative nominal hardware width is298.0mm with2.0mm reserved for receiving variation, bearing play and runout; those allowances are not measurements.
+
+Receive actual hardware and assess four source-derived coupons, then the input roof/bearing trial, before larger fixture/wheel prints. For48T pulley service, free the belt and temporarily move the carrier to globalX+1; return it to0 for bare-cartridge withdrawal. Full assembly/service prerequisites and hardware counts are in the trial register.
+
+Physical fit, strength, fatigue, quietness, powered operation and child use remain HOLD. No purchase, print, printer submission or powered test occurred. Run `py -B tools/check_ci.py` for source-bound evidence and regression checks; it does not perform native replay or physical qualification.

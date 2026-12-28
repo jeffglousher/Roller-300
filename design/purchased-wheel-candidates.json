@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "record_kind": "Purchased wheel opportunity and candidate screening",
+  "checked_date_local": "2026-10-15",
+  "status": "open_candidates_not_selected",
+  "purpose": "Compare a purchased wearing wheel or tyre with the current printed rim before committing to the large wheel print.",
+  "baseline": {
+    "revision": "S31",
+    "canonical_model": "Roller-300.nbcad",
+    "canonical_sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+    "rigid_rim_diameter_mm": 230,
+    "provisional_finished_tread_diameter_mm": 246,
+    "rigid_wheel_width_mm": 40,
+    "left_wheel_y_extent_mm": [
+      110,
+      150
+    ],
+    "right_wheel_y_extent_mm": [
+      -150,
+      -110
+    ],
+    "chassis_outside_diameter_mm": 160,
+    "nominal_tread_belly_clearance_mm": 43,
+    "shaft_diameter_mm": 8,
+    "shaft_stock_length_each_mm": 150,
+    "shaft_cutting_permitted": false,
+    "nominal_shaft_envelope_mm": 302,
+    "hub_model": "goBILDA1310-0016-0008",
+    "hub_y_extent_left_mm": [
+      113,
+      135.5
+    ],
+    "mounting_pattern": "Four M4 on a16mm square; authored wheel clearance bores4.4mm, pilot14mm, web4mm",
+    "minimum_checked_wheel_retainer_clearance_mm": 23.8,
+    "source_parameters": "parameters.json",
+    "retained_native_bbox_evidence": "design/battery-corridor-review.json",
+    "selected_print_record": "first-prints/chassis-fit-2026-10-07/selected-wheel.json",
+    "tread_attachment_complete": false,
+    "scope": "Authored dimensions and retained native bounds, not received measurements. The printed PETG rim already anticipates a separate tread.",
+    "bindings": [
+      {
+        "path": "parameters.json",
+        "sha256": "010f77a5e4d98e68fdca154e20a9feb1054ddb6e75fdeff2786a7eca85d15c80"
+      },
+      {
+        "path": "design/battery-corridor-review.json",
+        "sha256": "cf14ca9b9fda135297e52f7dffa0dafa65768d6af0d004767b639ef087c65a71"
+      },
+      {
+        "path": "first-prints/chassis-fit-2026-10-07/selected-wheel.json",
+        "sha256": "38c8e065239f5aa2027d99ca128b6fa8fb0c77012fbaad2c3df085938f6c5c0a"
+      }
+    ],
+    "nominal_shaft_envelope_with_assumed_endplay_mm": 302.4
+  },
+  "sources": [
+    {
+      "id": "ampflow-manufacturer",
+      "url": "https://www.ampflow.com/electric-wheel-motors/",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer"
+    },
+    {
+      "id": "ampflow-seller-price",
+      "url": "https://www.robotmarketplace.com/products/0-10w.html",
+      "checked_date_local": "2026-10-15",
+      "kind": "merchant_first_party_price_and_listing_identity_only"
+    },
+    {
+      "id": "oregon-manufacturer",
+      "url": "https://www.oregonproducts.com/en/wheel%2C-semi-pneumatic%2C-ribbed-tread/p/72-110",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer"
+    },
+    {
+      "id": "oregon-store-price",
+      "url": "https://shop.oregonproducts.com/products/oregon-72-110-wheel",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer_store"
+    },
+    {
+      "id": "superdroid-manufacturer",
+      "url": "https://www.superdroidrobots.com/shop/item.aspx/robot-drive-wheel-10-inch-pneumatic/1516",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer_legacy_listing"
+    },
+    {
+      "id": "ampflow-reducer-retention-conflict",
+      "url": "https://www.ampflow.com/electric-gearmotors/ampflow/",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer",
+      "scope": "End-thread conflict with wheel page only; no motor/gearbox change proposed"
+    },
+    {
+      "id": "battlekits-manufacturer",
+      "url": "https://battlekits.com/wheels/",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer_product_table"
+    },
+    {
+      "id": "battlekits-contact",
+      "url": "https://battlekits.com/contact/",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer_identity"
+    },
+    {
+      "id": "ampflow-contact",
+      "url": "https://www.ampflow.com/contact/",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer_identity"
+    },
+    {
+      "id": "ampflow-10w-drawing",
+      "url": "https://battlekits.com/wheels/drawings/10W.gif",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer_drawing"
+    },
+    {
+      "id": "ampflow-10w-photo",
+      "url": "https://battlekits.com/wheels/pictures/10W.jpg",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer_product_photo"
+    },
+    {
+      "id": "greentyre-spinner",
+      "url": "https://www.greentyre.co.uk/wheelchair-tyres.php",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer_product_table"
+    },
+    {
+      "id": "greentyre-material",
+      "url": "https://greentyre.co.uk/faq.php",
+      "checked_date_local": "2026-10-15",
+      "kind": "primary_manufacturer_material_description"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "AMPFLOW_10_IN_SOLID",
+      "product": "AmpFlow10-inch solid-rubber wheel, sold separately from WheelMotor",
+      "merchant_item_number": "10W",
+      "nominal_inches": {
+        "diameter": 10,
+        "tread_width": 1.5,
+        "shaft_bore": 0.75,
+        "key": 0.25
+      },
+      "converted_nominal_mm": {
+        "diameter": 254,
+        "tread_width": 38.1,
+        "shaft_bore": 19.05,
+        "key": 6.35
+      },
+      "retention": "Two steel discs and spacer, manufacturer wheel page specifies5/16-18 shaft-end screw",
+      "manufacturer_source": "ampflow-manufacturer",
+      "manufacturer_mass_g": 1088.621688,
+      "overall_hub_width_mm": null,
+      "bolt_on_adapter_interface": null,
+      "observed_offer": {
+        "source": "ampflow-seller-price",
+        "price_usd_each": 69,
+        "listing": "Available; stated3\u20139business-day dispatch",
+        "checkout_or_delivery_confirmed": false,
+        "primary_catalog_source": "battlekits-manufacturer",
+        "primary_catalog_price_usd_each": 69
+      },
+      "disposition": "Conditional narrow driven-wheel candidate. Published mass is about1.09kg each; complete hub projections, attachment and adapter remain unresolved before any selection.",
+      "conflicts_or_unknowns": [
+        "Requires positive coupling to our D8 shaft; current keyed bore/end-screw system is incompatible",
+        "Manufacturer reducer page and wheel page disagree on end-screw pitch; do not adopt either for Roller",
+        "Dimensioned body/tyre width excludes visible undimensioned hub projections and retention hardware",
+        "Manufacturer product mass is known; received net mass, included-component breakdown and rotational inertia remain unmeasured",
+        "Hub insert removability without damage and a complete drive-adapter interface remain unknown",
+        "Complete wheel+tread+adapter mass must be compared with printed rim+tread+adapter; selected print estimate includes supports and is not a complete finished wheel mass"
+      ],
+      "nominal_kinematic_inference": {
+        "basis": "Coaxial nominal254mm rollingOD versus246mm baseline; actual loaded rolling radius unknown",
+        "radius_increase_mm": 4,
+        "belly_clearance_mm": 47,
+        "same_rpm_distance_ratio": 1.032520325203252,
+        "same_contact_force_wheel_torque_ratio": 1.032520325203252
+      },
+      "current_pattern_to_vendor_bore_inference": {
+        "basis": "Two-dimensional nominal drawing circle geometry only; no complete bore fit interval or native adapter qualification",
+        "current_hole_center_radius_mm": 11.313708498984761,
+        "current_clearance_hole_radius_mm": 2.2,
+        "candidate_bore_radius_mm": 9.5377,
+        "radial_overlap_if_directly_drilled_mm": 0.4239915010152391,
+        "conclusion": "Existing16mm square/4.4mm holes intersect this bore in a common plane. Do not assume the old wheel hole pattern can be drilled directly into the candidate; develop a different attachment or separate flange geometry."
+      },
+      "manufacturer_sources": [
+        "ampflow-manufacturer",
+        "battlekits-manufacturer",
+        "ampflow-10w-drawing",
+        "ampflow-10w-photo"
+      ],
+      "manufacturer_identity_basis": "BattleKits and AmpFlow contact pages both identify Powerhouse Engineering Inc at the same address.",
+      "manufacturer_mass_basis": {
+        "source": "battlekits-manufacturer",
+        "published_lb_each": 2.4,
+        "converted_pair_g": 2177.243376,
+        "scope": "Published wheel product weight, not received measurement; wheel/insert/disc/key mass breakdown and package contents are not dimensionally itemized."
+      },
+      "drawing_dimensions": {
+        "source": "ampflow-10w-drawing",
+        "nominal_inches": {
+          "diameter": 10.0,
+          "dimensioned_body_width": 1.5,
+          "bore": 0.751,
+          "keyway": 0.251
+        },
+        "converted_nominal_mm": {
+          "diameter": 254,
+          "dimensioned_body_width": 38.1,
+          "bore": 19.0754,
+          "keyway": 6.3754
+        },
+        "printed_general_tolerances": {
+          "three_decimal": ".XXX +.001",
+          "two_decimal": ".XX +/-.020"
+        },
+        "bore_keyway_complete_fit_interval_mm": null,
+        "fit_interval_note": "Three-decimal line lacks a minus bound. Preserve literally; do not silently interpret it as +/- .001. Full fit limits require clarification.",
+        "two_decimal_max_inference_mm": {
+          "diameter": 254.508,
+          "dimensioned_body_width": 38.608
+        },
+        "section_and_width_note": "Front and side orthographic drawing, no axial section. Central hub projects beyond both extension lines of the1.50 body-width dimension. Full hub/disc/spacer/adapter installed width is unknown."
+      },
+      "hub_insert_removable_without_damage": null,
+      "product_photo_observation": "Moulded ribbed wheel, distinct metal centre insert, separate key and two retaining discs. The photo does not establish that the insert is replaceable without damage.",
+      "nominal_dimensions_basis": "Rounded general product-page sizes; the separate primary drawing dimensions retain the more precise nominal bore/keyway. No complete fit interval is inferred."
+    },
+    {
+      "id": "OREGON_72_110",
+      "product": "Oregon72-110 semi-pneumatic replacement wheel",
+      "nominal_inches": {
+        "diameter": 10,
+        "width_from_size_designation": 1.75,
+        "offset_hub_length": 1.5,
+        "bore": 0.5
+      },
+      "converted_nominal_mm": {
+        "diameter": 254,
+        "width_from_size_designation": 44.45,
+        "offset_hub_length": 38.1,
+        "bore": 12.7
+      },
+      "manufacturer_source": "oregon-manufacturer",
+      "net_wheel_mass_g": null,
+      "observed_offer": {
+        "source": "oregon-store-price",
+        "price_usd_each": 25.87,
+        "listing": "Add to Cart displayed; main catalog routes to dealers",
+        "checkout_or_delivery_confirmed": false
+      },
+      "disposition": "Lower-cost commodity-wheel lead; drive conversion and precise offset/web geometry unresolved.",
+      "conflicts_or_unknowns": [
+        "Catalog title says ribbed while specifications say diamond; actual tread and floor marking need verification",
+        "Published2.43lb is weight with packaging, not adopted net wheel mass",
+        "Plastic hub and bearing/plain bore do not establish a positive drive interface",
+        "Actual flange/web section, hub offset and total installed width remain unknown"
+      ]
+    },
+    {
+      "id": "SUPERDROID_TD_109_010",
+      "product": "SuperDroid10-inch pneumatic robot drive wheel",
+      "manufacturer_source": "superdroid-manufacturer",
+      "converted_nominal_mm": {
+        "diameter": 254,
+        "tread_width": 63.5,
+        "overall_width": 76.2,
+        "center_hole": 38.1,
+        "bolt_circle": 70.104,
+        "bolt_hole": 7.62
+      },
+      "bolt_quantity": 4,
+      "manufacturer_mass_g": 1088.621688,
+      "bearing_free_drive_wheel": true,
+      "listing_status": "Not Available on legacy manufacturer page; displayed historical price is not used as a buying assumption",
+      "disposition": "Screened out for the current narrow chassis comparison: excessive width plus unavailable listing."
+    },
+    {
+      "id": "GREENTYRE_SPIN_10",
+      "product": "Greentyre Spinner Spin-10 puncture-proof tyre",
+      "kind": "tyre_only_custom_rim_required",
+      "manufacturer_source": "greentyre-spinner",
+      "published_size_mm": [
+        250,
+        50
+      ],
+      "manufacturer_tyre_mass_g": 780,
+      "published_int_rim_size": "30-32",
+      "rim_size_interpretation": "Retained as published; this is not a documented seat diameter or complete rim section.",
+      "seat_diameter_mm": null,
+      "rim_profile": null,
+      "current_rim_fit_qualified": false,
+      "disposition": "Conditional wider tyre-only alternative. Obtain matching seat/retention section and sourced availability;50mm width requires checking the complete installed envelope.",
+      "conflicts_or_unknowns": [
+        "Manufacturer page provides no complete seat/bead section or fit tolerance",
+        "Positive tyre-to-rim torque retention and fitting/removal method unqualified",
+        "US availability, floor suitability, actual loaded radius and net complete-wheel mass unresolved"
+      ]
+    }
+  ],
+  "next_work": [
+    "Resolve the AmpFlow full axial hub/inner-face section, insert removability, exact bore/keyway fit interval and retention/drive details. Catalogue mass is now recorded; received mass remains a later measurement.",
+    "Evaluate a complete positive-drive interface that preserves the uncut D8 shafts and independent bearings. Do not assume the present16mm-square mounting holes can be drilled directly into the19.0754mm bore wheel.",
+    "Compare complete wheel+tread+adapter mass/cost/service against printed rim+tread; current336.71g print estimate includes supports and is not complete finished wheel mass.",
+    "For tyre-only alternatives obtain a full matching rim-seat section, fit tolerance and torque retention; an approximately10-inch outside diameter does not establish a fit on the present230mm rim.",
+    "Inspect vendor geometry, adapter, both chassis sides, practical running/tool clearances and endplay/width natively before any replacement release; then verify received/PETG fits.",
+    "Keep purchase and selection explicit. Candidate research does not change the canonical model, BOM quantities, selected hardware or staged print manifest."
+  ],
+  "candidate_selected": false,
+  "native_geometry_authored_or_inspected_this_study": true,
+  "physical_fit_qualified": false,
+  "wear_or_traction_test_performed": false,
+  "purchase_made": false,
+  "archived_primary_assets": {
+    "owner": "Roller-300",
+    "project": "Roller-300",
+    "budget_bytes": 524288,
+    "total_bytes": 108057,
+    "release_condition": "Retain while referenced by current wheel decision; replace when superseded by a verified vendor revision",
+    "assets": [
+      {
+        "source_id": "ampflow-10w-drawing",
+        "path": "design/vendor/purchased-wheel/ampflow-10w-drawing.gif",
+        "bytes": 21113,
+        "sha256": "c73de706d01ebe7bf9e6a401eb566dce777a0a85eb027200eae56a00dd3155bd"
+      },
+      {
+        "source_id": "ampflow-10w-photo",
+        "path": "design/vendor/purchased-wheel/ampflow-10w-product.jpg",
+        "bytes": 86944,
+        "sha256": "e4b9ca59ddaf720d6529d661fa5c138a19636413d60af7a98d7ed38886262caf"
+      }
+    ]
+  },
+  "canonical_geometry_changed": false,
+  "native_body_band_review": {
+    "path": "design/purchased-wheel-envelope-review.json",
+    "sha256": "dad18ee5c57627df576b0d891fa4a36fa4c21fc7b1f4b4f9444d3fa26b9fa334",
+    "checked_at_utc": "2026-10-16T04:46:02.010987+00:00",
+    "exact_pair_queries": 396,
+    "trial_summaries": [
+      {
+        "side": "left",
+        "center_y_mm": 130,
+        "all_retained_scope_pass": false,
+        "blocking_current_hub_body_ids": [
+          4
+        ],
+        "excluding_only_current_hub_pass": true,
+        "minimum_excluding_hub_clearance_mm": 0.9959999999999951,
+        "mirrored_body_band_width_mm": 299.008,
+        "known_band_and_uncut_shaft_envelope_lower_bound_mm": 302.4
+      },
+      {
+        "side": "left",
+        "center_y_mm": 132,
+        "all_retained_scope_pass": false,
+        "blocking_current_hub_body_ids": [
+          4
+        ],
+        "excluding_only_current_hub_pass": true,
+        "minimum_excluding_hub_clearance_mm": 2.995999999999995,
+        "mirrored_body_band_width_mm": 303.008,
+        "known_band_and_uncut_shaft_envelope_lower_bound_mm": 303.008
+      },
+      {
+        "side": "left",
+        "center_y_mm": 134,
+        "all_retained_scope_pass": false,
+        "blocking_current_hub_body_ids": [
+          4
+        ],
+        "excluding_only_current_hub_pass": true,
+        "minimum_excluding_hub_clearance_mm": 4.821795930978405,
+        "mirrored_body_band_width_mm": 307.008,
+        "known_band_and_uncut_shaft_envelope_lower_bound_mm": 307.008
+      },
+      {
+        "side": "right",
+        "center_y_mm": -130,
+        "all_retained_scope_pass": false,
+        "blocking_current_hub_body_ids": [
+          21
+        ],
+        "excluding_only_current_hub_pass": true,
+        "minimum_excluding_hub_clearance_mm": 0.9959999999999951,
+        "mirrored_body_band_width_mm": 299.008,
+        "known_band_and_uncut_shaft_envelope_lower_bound_mm": 302.4
+      },
+      {
+        "side": "right",
+        "center_y_mm": -132,
+        "all_retained_scope_pass": false,
+        "blocking_current_hub_body_ids": [
+          21
+        ],
+        "excluding_only_current_hub_pass": true,
+        "minimum_excluding_hub_clearance_mm": 2.995999999999995,
+        "mirrored_body_band_width_mm": 303.008,
+        "known_band_and_uncut_shaft_envelope_lower_bound_mm": 303.008
+      },
+      {
+        "side": "right",
+        "center_y_mm": -134,
+        "all_retained_scope_pass": false,
+        "blocking_current_hub_body_ids": [
+          21
+        ],
+        "excluding_only_current_hub_pass": true,
+        "minimum_excluding_hub_clearance_mm": 4.821795930978407,
+        "mirrored_body_band_width_mm": 307.008,
+        "known_band_and_uncut_shaft_envelope_lower_bound_mm": 307.008
+      }
+    ],
+    "interpretation": "All six filled-body-band trials overlap the existing metal wheel hub; after excluding only that hub every retained obstacle passes the nominal screen. Filled recesses mean that overlap is not proof that the actual vendor wheel collides. Hub projections, attachment, adapter, practical clearance and physical fit remain open.",
+    "preferred_next_interface_trial_center_y_mm": [
+      132,
+      -132
+    ],
+    "preference_basis": "At2mm outward from each current wheel centre, conservative body-band/retainer separation is2.996mm on both sides, versus0.996mm at the current centres. Mirrored body band spans303.008mm before unknown hub/adapter projections. This selects a follow-up study location only, not a product or canonical geometry change.",
+    "complete_vendor_wheel_fit_qualified": false,
+    "canonical_saved_file_unchanged": true
+  }
+}

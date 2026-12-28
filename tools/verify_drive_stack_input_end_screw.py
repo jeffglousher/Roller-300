@@ -1,0 +1,15 @@
+"""Independent filled swept-box proof for the rejected right-end-screw distance witness."""
+import json,zipfile,math
+from verify_drive_stack_chassis_complete import *
+from native_box_audit import NativeBoxAudit
+from native_reference_payload import read_reference
+OUT=STUDY/'native-DS10-input-end-screw-sweep.json';CACHE=ROOT/'work/native-verifier-cache/S31-36d1d909-95eed7b2.zip'
+def main():
+ need(not OUT.exists(),'Existing evidence');frame_ref=json.loads((STUDY/'native-DS4-export-handoff.json').read_text())['exports']['candidate-frame']['STEP'];r={'run_complete':False,'physical_release':'HOLD','inputs':[frame_ref,bind(CACHE),bind(__file__),bind(ROOT/'tools/native_box_audit.py')],'native_boolean_ledger':[],'native_enclosures':[],'method':'No distance query. Native body-minus-filled-box certifies the received reference enclosure; an independently constructed box contains that enclosure swept over X-2..+1 with at least0.125mm padding on every side. Literal empty Common against actual frame qualifies the complete sweep, while the rejected original distance remains failed.'}
+ try:
+  with NativeCadClient(timeout_seconds=300)as c,zipfile.ZipFile(CACHE)as z:
+   empty=json.loads(c.call('cad_project_model',{})['value']);a=NativeBoxAudit(c,r);a.metrics();frame=a.import_step('frame',read_reference(frame_ref),frame_ref);payload=z.read('456.step');body=a.import_step('right input end M4x8',payload,{'path':'memory/456.step','sha256':digest(payload)});need(not a.boolean(frame,frame,'intersect','frame positive')['empty_native_topology']and not a.boolean(body,body,'intersect','screw positive')['empty_native_topology'],'Positive control failed');a.certify_box(body,a.metrics()[body]);need(body in a.boxes,'Source enclosure failed');source=a.boxes[body];low=[math.floor(source['min'][0]-2)-.125,math.floor(source['min'][1])-.125,math.floor(source['min'][2])-.125];high=[math.ceil(source['max'][0]+1)+.125,math.ceil(source['max'][1])+.125,math.ceil(source['max'][2])+.125];mask=a.primitive('independent padded full X sweep',low,[high[i]-low[i]for i in range(3)]);need(not a.boolean(mask,mask,'intersect','swept mask positive')['empty_native_topology'],'Mask positive failed');clear=a.boolean(mask,frame,'intersect','entire padded screw sweep versus frame');need(clear['empty_native_topology'],'Swept mask/frame finding');final=json.loads(c.call('cad_project_model',{})['value']);known=a.attach_actual_history(final);exact_suffix_accounting(empty,final,known,r['actual_filled_box_receipts']);r.update(run_complete=True,qualified=True,domain_X_mm=[-2,1],inflated_sweep_box_mm={'min':low,'max':high},sweep_Common_ledger_id=clear['id'],exact_history_accounted=True,status='COMPLETE RIGHT INPUT-END SCREW CONTINUOUS CLEARANCE BY FILLED SWEEP; INVALID DISTANCE UNUSED')
+  need(all(digest(read_reference(x))==x['sha256']for x in r['inputs']),'Source changed')
+ except BaseException as e:r['failure']={'type':type(e).__name__,'message':str(e)[:1600]};raise
+ finally:save_or_diagnose(r,OUT)
+if __name__=='__main__':main()

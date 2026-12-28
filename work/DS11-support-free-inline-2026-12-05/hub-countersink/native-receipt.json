@@ -1,0 +1,249 @@
+{
+  "status": "recorded with findings",
+  "native_runtime": {
+    "build": "aeb3eabe725be6e2471d51eed641fae97b607bd7",
+    "executable_sha256": "ae2025ca79e43ad364cd5d0fd0035c460983cea1c30d97c380aa5e4005d83ce0",
+    "manifest_sha256": "5f7b0854ef9dac06885ef74033f763e64c0f48e8e028f77076379facf06ed105",
+    "payloads_verified": 64
+  },
+  "native_boolean_ledger": [
+    {
+      "id": 0,
+      "label": "Positive hub Common control",
+      "source_body_id": 2,
+      "scratch_body_id": 15,
+      "tool_body_id": 2,
+      "operation": "intersect",
+      "native_topology_counts": {
+        "faces": 104,
+        "edges": 281
+      },
+      "empty_native_topology": false,
+      "raw_native_topology": null,
+      "full_topology_sha256": "86fd8852f48e917676dc7e896031b13a25e0096673a0333dc4044add53d509f9",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+      "result_metrics": {
+        "id": 15,
+        "triangle_count": 2800,
+        "vertex_count": 8400,
+        "bbox_min": [
+          -43.0,
+          80.0,
+          80.07274627685547
+        ],
+        "bbox_max": [
+          43.0,
+          146.60000610351562,
+          165.92724609375
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "label": "Existing hub and wheel control",
+      "source_body_id": 1,
+      "scratch_body_id": 16,
+      "tool_body_id": 14,
+      "operation": "intersect",
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 16,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "f54d7f1f8c3bba701b0481c9a62f67cab10ed2d3c30cfc44173ff31c33447188",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+      "result_metrics": {
+        "id": 16,
+        "triangle_count": 0,
+        "vertex_count": 0,
+        "bbox_min": null,
+        "bbox_max": null
+      }
+    },
+    {
+      "id": 2,
+      "label": "New hub and wheel",
+      "source_body_id": 2,
+      "scratch_body_id": 17,
+      "tool_body_id": 14,
+      "operation": "intersect",
+      "native_topology_counts": {
+        "faces": 27,
+        "edges": 77
+      },
+      "empty_native_topology": false,
+      "raw_native_topology": null,
+      "full_topology_sha256": "fd4190dc007475ee360ffc690e62848b1fed9da4e7a1465896a042aa3c57a0eb",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+      "result_metrics": {
+        "id": 17,
+        "triangle_count": 388,
+        "vertex_count": 1164,
+        "bbox_min": [
+          -29.0,
+          140.0,
+          94.30574798583984
+        ],
+        "bbox_max": [
+          29.0,
+          142.91000366210938,
+          151.69424438476562
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "label": "M6 tie shank clear through new hub",
+      "source_body_id": 2,
+      "scratch_body_id": 19,
+      "tool_body_id": 18,
+      "operation": "intersect",
+      "native_topology_counts": {
+        "faces": 0,
+        "edges": 0
+      },
+      "empty_native_topology": true,
+      "raw_native_topology": {
+        "body_id": 19,
+        "faces": [],
+        "edges": []
+      },
+      "full_topology_sha256": "2dcc77d47c0f91e81d3add21ab63177b8eb118698f1f4bc47c375fbe07299ca0",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+      "result_metrics": {
+        "id": 19,
+        "triangle_count": 0,
+        "vertex_count": 0,
+        "bbox_min": null,
+        "bbox_max": null
+      }
+    },
+    {
+      "id": 4,
+      "label": "Hub body changed by trial geometry",
+      "source_body_id": 1,
+      "scratch_body_id": 20,
+      "tool_body_id": 2,
+      "operation": "cut",
+      "native_topology_counts": {
+        "faces": 4,
+        "edges": 6
+      },
+      "empty_native_topology": false,
+      "raw_native_topology": null,
+      "full_topology_sha256": "2001243853b6aef9edb9dc504d7b8c9fc2a473cd5525daa74fda413504353be1",
+      "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+      "result_metrics": {
+        "id": 20,
+        "triangle_count": 288,
+        "vertex_count": 864,
+        "bbox_min": [
+          -6.400000095367432,
+          143.0,
+          116.5999984741211
+        ],
+        "bbox_max": [
+          6.400000095367432,
+          143.8000030517578,
+          129.39999389648438
+        ]
+      }
+    }
+  ],
+  "checks": [
+    {
+      "label": "Positive hub Common control",
+      "pass": true,
+      "ledger": 0
+    },
+    {
+      "label": "Existing hub and wheel control",
+      "pass": true,
+      "ledger": 1
+    },
+    {
+      "label": "New hub and wheel",
+      "pass": false,
+      "ledger": 2
+    },
+    {
+      "label": "M6 tie shank clear through new hub",
+      "pass": true,
+      "ledger": 3
+    },
+    {
+      "label": "Hub body changed by trial geometry",
+      "pass": true,
+      "ledger": 4
+    }
+  ],
+  "print_parts": {
+    "hub-ramped-washer-trial": {
+      "stl": {
+        "file": "hub-countersink\\hub-ramped-washer-trial.stl",
+        "sha256": "5ac9b5cc6c0d8c1e9d552a5c59d161b7c0b192eba0998552ae23f4e30bf256ba",
+        "bytes": 310684
+      },
+      "step": {
+        "file": "hub-countersink\\hub-ramped-washer-trial.step",
+        "sha256": "89a52e0598897e9575213a45abfd8394e1fecb05ee8f491b9c5491c7a0fda578",
+        "bytes": 384192
+      },
+      "mesh": {
+        "triangle_count": 6212,
+        "encoding": "binary",
+        "bbox_min_mm": [
+          -42.985015869140625,
+          80.0,
+          80.00374603271484
+        ],
+        "bbox_max_mm": [
+          43.0,
+          146.60000610351562,
+          165.99624633789062
+        ],
+        "connected_components": 1,
+        "boundary_edge_count": 0,
+        "nonmanifold_edge_count": 0,
+        "absolute_signed_mesh_volume_mm3": 82992.6462968864,
+        "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+        "vertex_merge_decimal_places_mm": 5
+      },
+      "orientations": [
+        "outboard down"
+      ]
+    }
+  },
+  "physical_release": false,
+  "scope": "Local pilot and washer-recess print experiment. Retains bearing, receiver and wheel interface datums. Structural adequacy and fastener thickness must be checked anew.",
+  "model": {
+    "file": "hub-countersink\\DS11-hub-ramped-trial.limo",
+    "sha256": "707668c30f94d54d36110132cc17cc933c032504994eac067682742d181ac8f2",
+    "bytes": 83233
+  },
+  "imports": [
+    {
+      "role": "rotating-hub",
+      "body_id": 1,
+      "payload_sha256": "588b0c0816722918853f14ad84ad15f7f382b98fa302fffa30b93bc3b299369e",
+      "file": {
+        "path": "memory/rotating-hub.step",
+        "sha256": "588b0c0816722918853f14ad84ad15f7f382b98fa302fffa30b93bc3b299369e"
+      }
+    },
+    {
+      "role": "wheel-core",
+      "body_id": 14,
+      "payload_sha256": "a3bf05c214fb69c370288855e61196c0582be38faa212577b1d836a56dc2021c",
+      "file": {
+        "path": "memory/wheel-core.step",
+        "sha256": "a3bf05c214fb69c370288855e61196c0582be38faa212577b1d836a56dc2021c"
+      }
+    }
+  ]
+}

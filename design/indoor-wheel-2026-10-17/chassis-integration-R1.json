@@ -1,0 +1,1117 @@
+{
+  "schema_version": 1,
+  "revision": "NIW3-R1",
+  "record_kind": "Native symmetric root relief and monotonic chassis clearance transfer",
+  "run_complete": true,
+  "status": "COMPLETE NATIVE ROOT RELIEF AND CONSERVATIVE CHASSIS TRANSFER; physical and belt-placeholder HOLD retained",
+  "checked_at_utc": "2026-10-17T18:44:13.393515+00:00",
+  "inputs": {
+    "donor_integration": {
+      "path": "design/indoor-wheel-2026-10-17/chassis-integration.json",
+      "sha256": "bd1a06adfb8e18dd9f56753f87b5cf430cd7cfd573e71e576f19505e1e7250b0"
+    },
+    "donor_candidate": {
+      "path": "design/indoor-wheel-2026-10-17/native/Roller-300-NIW3-chassis-candidate.limo",
+      "sha256": "e654626a818020009727c5ceba945f010f08c1915ca02cb9344cb5960463c5ab"
+    },
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36"
+    },
+    "native_client": {
+      "path": "tools/native_cad_client.py",
+      "sha256": "555989635907b61b652ecced8d4f057f9792b0848356251107c7b6e6925fc469"
+    },
+    "standalone_R1_relief": {
+      "path": "design/indoor-wheel-2026-10-17/native-root-relief.json",
+      "sha256": "d6414b6d7bf1992fa717e92ecfc3d900c714788c1ab0f2c524092d5acbdde306"
+    }
+  },
+  "owner": "Roller-300",
+  "output_budget_bytes": 1048576,
+  "study_budget_bytes": 167772160,
+  "release_condition": "Retain models and source-bound evidence while the indoor wheel candidate is referenced; no automatic deletion.",
+  "canonical_saved_file_unchanged": true,
+  "shared_desktop_modified": false,
+  "physical_fit_qualified": false,
+  "silent_behavior_qualified": false,
+  "native_executable": {
+    "path": "C:\\Users\\jeffg\\AppData\\Local\\limo-cad\\bevy\\Limo-CAD.exe",
+    "sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2"
+  },
+  "native_root_flat_cuts": [
+    {
+      "module_side": "left",
+      "module_body_id": 881,
+      "cutter_body_id": 889,
+      "origin_xyz_mm": [
+        21,
+        51.9,
+        98
+      ],
+      "size_xyz_mm": [
+        3,
+        9.2,
+        50
+      ],
+      "operation": "cut",
+      "keep_tools": false,
+      "cut_feature_ids": [
+        2857
+      ],
+      "native_history_features": [
+        {
+          "id": 2854,
+          "name": "NIW3-R1 left root flat X21",
+          "kind": "sketch",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2855,
+          "name": "Extrude923",
+          "kind": "extrude",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2856,
+          "name": "MoveCopy34",
+          "kind": "move_copy",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2857,
+          "name": "Combine66",
+          "kind": "combine",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        }
+      ],
+      "native_body_features": [
+        {
+          "type": "move_copy",
+          "feature_id": 2856,
+          "name": "MoveCopy34",
+          "body_ids": [
+            889
+          ],
+          "translation": {
+            "x": 21.0,
+            "y": 51.9,
+            "z": 98.0
+          },
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "pivot": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 123.0
+          },
+          "copy": false,
+          "result_body_ids": [
+            889
+          ]
+        },
+        {
+          "type": "combine",
+          "feature_id": 2857,
+          "name": "Combine66",
+          "target_body_id": 881,
+          "tool_body_ids": [
+            889
+          ],
+          "operation": "cut",
+          "keep_tools": false
+        }
+      ]
+    },
+    {
+      "module_side": "left",
+      "module_body_id": 881,
+      "cutter_body_id": 890,
+      "origin_xyz_mm": [
+        -24,
+        51.9,
+        98
+      ],
+      "size_xyz_mm": [
+        3,
+        9.2,
+        50
+      ],
+      "operation": "cut",
+      "keep_tools": false,
+      "cut_feature_ids": [
+        2861
+      ],
+      "native_history_features": [
+        {
+          "id": 2858,
+          "name": "NIW3-R1 left root flat X-24",
+          "kind": "sketch",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2859,
+          "name": "Extrude924",
+          "kind": "extrude",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2860,
+          "name": "MoveCopy35",
+          "kind": "move_copy",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2861,
+          "name": "Combine67",
+          "kind": "combine",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        }
+      ],
+      "native_body_features": [
+        {
+          "type": "move_copy",
+          "feature_id": 2860,
+          "name": "MoveCopy35",
+          "body_ids": [
+            890
+          ],
+          "translation": {
+            "x": -24.0,
+            "y": 51.9,
+            "z": 98.0
+          },
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "pivot": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 123.0
+          },
+          "copy": false,
+          "result_body_ids": [
+            890
+          ]
+        },
+        {
+          "type": "combine",
+          "feature_id": 2861,
+          "name": "Combine67",
+          "target_body_id": 881,
+          "tool_body_ids": [
+            890
+          ],
+          "operation": "cut",
+          "keep_tools": false
+        }
+      ]
+    },
+    {
+      "module_side": "right",
+      "module_body_id": 882,
+      "cutter_body_id": 891,
+      "origin_xyz_mm": [
+        21,
+        -61.1,
+        98
+      ],
+      "size_xyz_mm": [
+        3,
+        9.2,
+        50
+      ],
+      "operation": "cut",
+      "keep_tools": false,
+      "cut_feature_ids": [
+        2865
+      ],
+      "native_history_features": [
+        {
+          "id": 2862,
+          "name": "NIW3-R1 right root flat X21",
+          "kind": "sketch",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2863,
+          "name": "Extrude925",
+          "kind": "extrude",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2864,
+          "name": "MoveCopy36",
+          "kind": "move_copy",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2865,
+          "name": "Combine68",
+          "kind": "combine",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        }
+      ],
+      "native_body_features": [
+        {
+          "type": "move_copy",
+          "feature_id": 2864,
+          "name": "MoveCopy36",
+          "body_ids": [
+            891
+          ],
+          "translation": {
+            "x": 21.0,
+            "y": -61.1,
+            "z": 98.0
+          },
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "pivot": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 123.0
+          },
+          "copy": false,
+          "result_body_ids": [
+            891
+          ]
+        },
+        {
+          "type": "combine",
+          "feature_id": 2865,
+          "name": "Combine68",
+          "target_body_id": 882,
+          "tool_body_ids": [
+            891
+          ],
+          "operation": "cut",
+          "keep_tools": false
+        }
+      ]
+    },
+    {
+      "module_side": "right",
+      "module_body_id": 882,
+      "cutter_body_id": 892,
+      "origin_xyz_mm": [
+        -24,
+        -61.1,
+        98
+      ],
+      "size_xyz_mm": [
+        3,
+        9.2,
+        50
+      ],
+      "operation": "cut",
+      "keep_tools": false,
+      "cut_feature_ids": [
+        2869
+      ],
+      "native_history_features": [
+        {
+          "id": 2866,
+          "name": "NIW3-R1 right root flat X-24",
+          "kind": "sketch",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2867,
+          "name": "Extrude926",
+          "kind": "extrude",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2868,
+          "name": "MoveCopy37",
+          "kind": "move_copy",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        },
+        {
+          "id": 2869,
+          "name": "Combine69",
+          "kind": "combine",
+          "suppressed": false,
+          "status": {
+            "state": "ok"
+          }
+        }
+      ],
+      "native_body_features": [
+        {
+          "type": "move_copy",
+          "feature_id": 2868,
+          "name": "MoveCopy37",
+          "body_ids": [
+            892
+          ],
+          "translation": {
+            "x": -24.0,
+            "y": -61.1,
+            "z": 98.0
+          },
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "pivot": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 123.0
+          },
+          "copy": false,
+          "result_body_ids": [
+            892
+          ]
+        },
+        {
+          "type": "combine",
+          "feature_id": 2869,
+          "name": "Combine69",
+          "target_body_id": 882,
+          "tool_body_ids": [
+            892
+          ],
+          "operation": "cut",
+          "keep_tools": false
+        }
+      ]
+    }
+  ],
+  "fresh_retainer_travel_pairs": [
+    {
+      "module_side": "left",
+      "module_body_id": 881,
+      "input_body_id": 377,
+      "input_occurrence_id": 183,
+      "samples": [
+        {
+          "X_mm": 0,
+          "native_pair": {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 377,
+            "closest_point_a": [
+              21.0,
+              61.0,
+              123.0
+            ],
+            "closest_point_b": [
+              23.67229999999999,
+              61.0,
+              123.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 2.6722999999999892,
+            "occurrence_a": 331,
+            "occurrence_b": 183,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "X_mm": -2,
+          "native_pair": {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 377,
+            "closest_point_a": [
+              21.0,
+              61.0,
+              123.0
+            ],
+            "closest_point_b": [
+              21.67229999999999,
+              61.0,
+              123.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.6722999999999892,
+            "occurrence_a": 331,
+            "occurrence_b": 183,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "X_mm": 1,
+          "native_pair": {
+            "below_clearance": true,
+            "body_a": 881,
+            "body_b": 377,
+            "closest_point_a": [
+              24.537311805233,
+              65.25,
+              123.0
+            ],
+            "closest_point_b": [
+              24.67229999999999,
+              62.5,
+              123.00000000000001
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 2.753311063560827,
+            "occurrence_a": 331,
+            "occurrence_b": 183,
+            "overlap_volume_mm3": 0.0
+          }
+        }
+      ],
+      "poses_restored": true,
+      "continuous_translation_certificate": {
+        "qualified": true,
+        "domain_X_mm": [
+          -2,
+          1
+        ],
+        "covering_witnesses": [
+          {
+            "interval_X_mm": [
+              -2,
+              1
+            ],
+            "witness_X_mm": 0,
+            "witness_native_distance_mm": 2.6722999999999892,
+            "guaranteed_minimum_clearance_mm": 0.01
+          }
+        ]
+      }
+    },
+    {
+      "module_side": "right",
+      "module_body_id": 882,
+      "input_body_id": 381,
+      "input_occurrence_id": 187,
+      "samples": [
+        {
+          "X_mm": 0,
+          "native_pair": {
+            "below_clearance": true,
+            "body_a": 882,
+            "body_b": 381,
+            "closest_point_a": [
+              21.0,
+              -61.0,
+              123.00000000000001
+            ],
+            "closest_point_b": [
+              23.67229999999999,
+              -61.0,
+              123.00000000000001
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 2.6722999999999892,
+            "occurrence_a": 332,
+            "occurrence_b": 187,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "X_mm": -2,
+          "native_pair": {
+            "below_clearance": true,
+            "body_a": 882,
+            "body_b": 381,
+            "closest_point_a": [
+              21.0,
+              -61.0,
+              123.0
+            ],
+            "closest_point_b": [
+              21.67229999999999,
+              -61.0,
+              123.00000000000001
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 0.6722999999999892,
+            "occurrence_a": 332,
+            "occurrence_b": 187,
+            "overlap_volume_mm3": 0.0
+          }
+        },
+        {
+          "X_mm": 1,
+          "native_pair": {
+            "below_clearance": true,
+            "body_a": 882,
+            "body_b": 381,
+            "closest_point_a": [
+              24.537311805233,
+              -65.25,
+              123.0
+            ],
+            "closest_point_b": [
+              24.67229999999999,
+              -62.5,
+              123.0
+            ],
+            "interfering": false,
+            "minimum_clearance_mm": 2.753311063560827,
+            "occurrence_a": 332,
+            "occurrence_b": 187,
+            "overlap_volume_mm3": 0.0
+          }
+        }
+      ],
+      "poses_restored": true,
+      "continuous_translation_certificate": {
+        "qualified": true,
+        "domain_X_mm": [
+          -2,
+          1
+        ],
+        "covering_witnesses": [
+          {
+            "interval_X_mm": [
+              -2,
+              1
+            ],
+            "witness_X_mm": 0,
+            "witness_native_distance_mm": 2.6722999999999892,
+            "guaranteed_minimum_clearance_mm": 0.01
+          }
+        ]
+      }
+    }
+  ],
+  "scope": "Four native subtractions from NIW3 full chassis compounds only. Donor81 relationship screen is transferred conservatively by subset monotonicity; fresh native retainer witnesses close the two unqualified input travel relationships. Existing belt-placeholder overlaps and physical HOLD are retained.",
+  "not_qualified": [
+    "Received hardware and printed fits",
+    "Loaded runout, PETG creep and strength",
+    "Wheel rotation and complete belt flexibility/tracking",
+    "Assembly/service tool and hand paths",
+    "Unmodeled actual connectors, wires and equipment",
+    "Grip, floor marking and acoustic behavior"
+  ],
+  "donor_native_body_metrics": [
+    {
+      "bbox_max": [
+        62.73141098022461,
+        77.0,
+        147.51759338378906
+      ],
+      "bbox_min": [
+        -24.518312454223633,
+        68.0,
+        98.48241424560547
+      ],
+      "id": 11,
+      "name": "Body11",
+      "triangle_count": 816,
+      "vertex_count": 2448
+    },
+    {
+      "bbox_max": [
+        62.73141098022461,
+        -68.0,
+        147.51759338378906
+      ],
+      "bbox_min": [
+        -24.518312454223633,
+        -77.0,
+        98.48241424560547
+      ],
+      "id": 28,
+      "name": "Body28",
+      "triangle_count": 816,
+      "vertex_count": 2448
+    },
+    {
+      "bbox_max": [
+        75.67046356201172,
+        65.69999694824219,
+        148.9479217529297
+      ],
+      "bbox_min": [
+        23.690298080444336,
+        61.0,
+        97.02031707763672
+      ],
+      "id": 377,
+      "name": "Body377",
+      "triangle_count": 2060,
+      "vertex_count": 6180
+    },
+    {
+      "bbox_max": [
+        75.67046356201172,
+        -61.0,
+        148.9479217529297
+      ],
+      "bbox_min": [
+        23.690298080444336,
+        -65.69999694824219,
+        97.02031707763672
+      ],
+      "id": 381,
+      "name": "Body381",
+      "triangle_count": 2060,
+      "vertex_count": 6180
+    },
+    {
+      "bbox_max": [
+        123.0,
+        149.8000030517578,
+        245.92507934570312
+      ],
+      "bbox_min": [
+        -123.0,
+        52.0,
+        0.07492827624082565
+      ],
+      "id": 881,
+      "name": "Body881",
+      "triangle_count": 19560,
+      "vertex_count": 58680
+    },
+    {
+      "bbox_max": [
+        123.0,
+        -52.0,
+        245.92507934570312
+      ],
+      "bbox_min": [
+        -123.0,
+        -149.8000030517578,
+        0.07492827624082565
+      ],
+      "id": 882,
+      "name": "Body882",
+      "triangle_count": 19560,
+      "vertex_count": 58680
+    },
+    {
+      "bbox_max": [
+        80.0,
+        105.0,
+        202.97390747070312
+      ],
+      "bbox_min": [
+        -79.9992904663086,
+        -105.0,
+        43.01942825317383
+      ],
+      "id": 883,
+      "name": "Body883",
+      "triangle_count": 13916,
+      "vertex_count": 41748
+    }
+  ],
+  "native_chassis_candidate": {
+    "path": "design/indoor-wheel-2026-10-17/native/Roller-300-NIW3-R1-chassis-candidate.limo",
+    "sha256": "02e02742c60d1c8345d978616c8539afa846033bb1088c478674d4a4780e5a0b",
+    "bytes": 8204294,
+    "source_native_candidate_sha256": "e654626a818020009727c5ceba945f010f08c1915ca02cb9344cb5960463c5ab",
+    "original_named_views_preserved_exactly": true,
+    "original_named_view_count": 42,
+    "candidate_named_view_count": 44,
+    "added_named_view_names": [
+      "43 NIW3-R1 full chassis candidate - physical HOLD",
+      "44 NIW3-R1 hood open - retained inputs and interiors"
+    ],
+    "native_geometry_prefix_tables": [
+      "sketches",
+      "extrudes",
+      "revolves",
+      "sweeps",
+      "lofts",
+      "ribs",
+      "fillets",
+      "chamfers",
+      "holes",
+      "datum_planes",
+      "body_features"
+    ],
+    "document_history_prefix_and_suppression_flags_preserved": true,
+    "rollback_index_advances_to_appended_history_end": true,
+    "study_bytes_after_save": 153364972
+  },
+  "native_final_error_count": 0,
+  "native_feature_count": 2857,
+  "r1_native_body_metrics": [
+    {
+      "bbox_max": [
+        62.73141098022461,
+        77.0,
+        147.51759338378906
+      ],
+      "bbox_min": [
+        -24.518312454223633,
+        68.0,
+        98.48241424560547
+      ],
+      "id": 11,
+      "name": "Body11",
+      "triangle_count": 816,
+      "vertex_count": 2448
+    },
+    {
+      "bbox_max": [
+        62.73141098022461,
+        -68.0,
+        147.51759338378906
+      ],
+      "bbox_min": [
+        -24.518312454223633,
+        -77.0,
+        98.48241424560547
+      ],
+      "id": 28,
+      "name": "Body28",
+      "triangle_count": 816,
+      "vertex_count": 2448
+    },
+    {
+      "bbox_max": [
+        75.67046356201172,
+        65.69999694824219,
+        148.9479217529297
+      ],
+      "bbox_min": [
+        23.690298080444336,
+        61.0,
+        97.02031707763672
+      ],
+      "id": 377,
+      "name": "Body377",
+      "triangle_count": 2060,
+      "vertex_count": 6180
+    },
+    {
+      "bbox_max": [
+        75.67046356201172,
+        -61.0,
+        148.9479217529297
+      ],
+      "bbox_min": [
+        23.690298080444336,
+        -65.69999694824219,
+        97.02031707763672
+      ],
+      "id": 381,
+      "name": "Body381",
+      "triangle_count": 2060,
+      "vertex_count": 6180
+    },
+    {
+      "bbox_max": [
+        123.0,
+        149.8000030517578,
+        245.92507934570312
+      ],
+      "bbox_min": [
+        -123.0,
+        52.0,
+        0.07492827624082565
+      ],
+      "id": 881,
+      "name": "Body881",
+      "triangle_count": 19556,
+      "vertex_count": 58668
+    },
+    {
+      "bbox_max": [
+        123.0,
+        -52.0,
+        245.92507934570312
+      ],
+      "bbox_min": [
+        -123.0,
+        -149.8000030517578,
+        0.07492827624082565
+      ],
+      "id": 882,
+      "name": "Body882",
+      "triangle_count": 19556,
+      "vertex_count": 58668
+    },
+    {
+      "bbox_max": [
+        80.0,
+        105.0,
+        202.97390747070312
+      ],
+      "bbox_min": [
+        -79.9992904663086,
+        -105.0,
+        43.01942825317383
+      ],
+      "id": 883,
+      "name": "Body883",
+      "triangle_count": 13916,
+      "vertex_count": 41748
+    }
+  ],
+  "native_assembly_restored_to_saved_candidate": true,
+  "symmetry": {
+    "method": "Donor module882 is native180degreeZ copy of881; cutter sets are mapped bijectively by the same isometry, so Boolean differences preserve symmetry.",
+    "module_body_ids": [
+      881,
+      882
+    ],
+    "rotation_quaternion_xyzw": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "pivot_xyz_mm": [
+      0,
+      0,
+      123
+    ],
+    "translation_xyz_mm": [
+      0,
+      0,
+      0
+    ],
+    "cutter_index_bijection_left_to_right": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "qualified": true
+  },
+  "belt_preservation": {
+    "method": "All removed regions are contained in cutter boxes; every cutter Yinterval is disjoint from both retained native belt bodies' Ybounds, hence intersections and residual tooth-region differences remain exactly the donor findings.",
+    "native_belt_bounds": [
+      {
+        "source_belt_body_id": 11,
+        "source_native_bbox_min_mm": [
+          -24.518312454223633,
+          68.0,
+          98.48241424560547
+        ],
+        "source_native_bbox_max_mm": [
+          62.73141098022461,
+          77.0,
+          147.51759338378906
+        ],
+        "all_four_cutters_axially_disjoint": true
+      },
+      {
+        "source_belt_body_id": 28,
+        "source_native_bbox_min_mm": [
+          -24.518312454223633,
+          -77.0,
+          98.48241424560547
+        ],
+        "source_native_bbox_max_mm": [
+          62.73141098022461,
+          -68.0,
+          147.51759338378906
+        ],
+        "all_four_cutters_axially_disjoint": true
+      }
+    ],
+    "donor_findings_preserved": true,
+    "raw_reference_overlaps_remain_findings": true,
+    "right_module_minus_original_pulley_difference_positive_volume_mm3": 0.07749205425796182
+  },
+  "leg_and_critical_interface_preservation": {
+    "method": "Source legs occupy |X|?21; the relief's removed interior is |X|>21, so their intersection has zero3Dvolume. Feet are belowZ98; journal/headcells have |X|?13.75. These protection intervals remain analytically disjoint from cutter interiors; this is geometric fit, not strength qualification.",
+    "leg_abs_X_max_mm": 21,
+    "foot_Z_max_mm": 98,
+    "journal_head_abs_X_max_mm": 13.75,
+    "positive_volume_leg_loss": false,
+    "strength_qualified": false,
+    "native_construction_bindings": {
+      "source_project": {
+        "path": "design/indoor-wheel-2026-10-17/native/Roller-300-indoor-wheel-NIW3.limo",
+        "sha256": "484a05579527256cdacbbc18d866fd8a47139aa6cd1d780153a16c45b92ee909"
+      },
+      "leg_boxes": [
+        {
+          "name": "negative leg",
+          "sketch_feature_id": 359,
+          "extrude_feature_id": 360,
+          "move_feature_id": 361,
+          "native_body_id": 89,
+          "bbox_min_mm": [
+            -21.0,
+            52.0,
+            59.0
+          ],
+          "bbox_max_mm": [
+            -15.0,
+            61.0,
+            114.0
+          ]
+        },
+        {
+          "name": "positive leg",
+          "sketch_feature_id": 367,
+          "extrude_feature_id": 368,
+          "move_feature_id": 369,
+          "native_body_id": 91,
+          "bbox_min_mm": [
+            15.0,
+            52.0,
+            59.0
+          ],
+          "bbox_max_mm": [
+            21.0,
+            61.0,
+            114.0
+          ]
+        }
+      ],
+      "foot_boxes": [
+        {
+          "name": "negative foot",
+          "sketch_feature_id": 363,
+          "extrude_feature_id": 364,
+          "move_feature_id": 365,
+          "native_body_id": 90,
+          "bbox_min_mm": [
+            -25.0,
+            52.0,
+            48.0
+          ],
+          "bbox_max_mm": [
+            -13.0,
+            63.0,
+            61.0
+          ]
+        },
+        {
+          "name": "positive foot",
+          "sketch_feature_id": 371,
+          "extrude_feature_id": 372,
+          "move_feature_id": 373,
+          "native_body_id": 92,
+          "bbox_min_mm": [
+            13.0,
+            52.0,
+            48.0
+          ],
+          "bbox_max_mm": [
+            25.0,
+            63.0,
+            61.0
+          ]
+        }
+      ],
+      "native_box_parameters_and_translations_verified": true,
+      "regularized_cut_interiors_disjoint_from_leg_interiors": true
+    }
+  },
+  "monotonic_transfer": {
+    "method": "For fixed obstacle B, A_new=A_donor minus the four native cutter solids is a subset of A_donor; dist(A_new,B)>=dist(A_donor,B) and A_new?B?A_donor?B. The same applies when both modules shrink. Previous nonpenetration and clearance lower bounds remain conservative, including certified containing-box bounds and all input translations.",
+    "donor_nominal_direct_native_pair_count": 79,
+    "donor_nominal_containing_cover_count": 2,
+    "donor_nominal_screen_count": 81,
+    "donor_input_travel_pair_count": 56,
+    "donor_input_travel_qualified_count": 54,
+    "fresh_retainer_travel_pair_count": 2,
+    "transferred_nominal_screen_count": 81,
+    "r1_input_travel_qualified_count": 56,
+    "new_direct_native_query_count": 6,
+    "complete_81_pair_matrix_rerun": false,
+    "donor_positive_belt_intersections_retained": true,
+    "qualified": true
+  },
+  "all_module_vs_input_translation_pairs_continuously_qualified": true,
+  "authoring_program_sha256": "9182c4e1e553c36ed78a1a71a90a9aa2a5e037f63d1c7b8fcce191adbe62f12b",
+  "authoring_program": "import sys,json,hashlib,zipfile,io,time\nfrom pathlib import Path\nfrom datetime import datetime,timezone\nsys.path.insert(0,str(Path.cwd()/\"tools\"))\nfrom native_cad_client import NativeCadClient,DEFAULT_EXECUTABLE\nfrom check_indoor_wheel_integration import metrics,sha,require,coverage,set_pose\nfrom check_battery_corridors import occurrences,query\nROOT=Path.cwd();STUDY=ROOT/\"design/indoor-wheel-2026-10-17\"\nDONOR=STUDY/\"native/Roller-300-NIW3-chassis-candidate.limo\"\nBASELINE=STUDY/\"chassis-integration.json\"\nOUT=STUDY/\"chassis-integration-R1.json\"\nDEST=STUDY/\"native/Roller-300-NIW3-R1-chassis-candidate.limo\"\nBUDGET=160*1024*1024\nwith zipfile.ZipFile(DONOR) as z:source_text=z.read(\"model.json\").decode()\nsource_model=json.loads(source_text)\nbaseline=json.loads(BASELINE.read_text(encoding=\"utf-8\"))\npins={key:{\"path\":str(p.relative_to(ROOT)).replace(\"\\\\\",\"/\"),\"sha256\":sha(p)} for key,p in {\n\"donor_integration\":BASELINE,\"donor_candidate\":DONOR,\"canonical\":ROOT/\"Roller-300.nbcad\",\"native_client\":ROOT/\"tools/native_cad_client.py\"}.items()}\nrec={\"schema_version\":1,\"revision\":\"NIW3-R1\",\"record_kind\":\"Native symmetric root relief and monotonic chassis clearance transfer\",\n\"run_complete\":False,\"status\":\"IN PROGRESS\",\"checked_at_utc\":datetime.now(timezone.utc).isoformat(),\n\"inputs\":pins,\"owner\":\"Roller-300\",\"output_budget_bytes\":1024*1024,\"study_budget_bytes\":BUDGET,\n\"release_condition\":\"Retain models and source-bound evidence while the indoor wheel candidate is referenced; no automatic deletion.\",\n\"canonical_saved_file_unchanged\":False,\"shared_desktop_modified\":False,\"physical_fit_qualified\":False,\"silent_behavior_qualified\":False,\n\"native_executable\":{\"path\":str(DEFAULT_EXECUTABLE),\"sha256\":sha(DEFAULT_EXECUTABLE)},\n\"native_root_flat_cuts\":[],\"fresh_retainer_travel_pairs\":[],\n\"scope\":\"Four native subtractions from NIW3 full chassis compounds only. Donor81 relationship screen is transferred conservatively by subset monotonicity; fresh native retainer witnesses close the two unqualified input travel relationships. Existing belt-placeholder overlaps and physical HOLD are retained.\",\n\"not_qualified\":baseline[\"not_qualified\"]}\ndef checkpoint():\n raw=(json.dumps(rec,indent=2,ensure_ascii=False)+\"\\n\").encode()\n require(len(raw)<1024*1024,\"R1 report1MiB budget\")\n OUT.write_bytes(raw)\ndef emit(v):print(json.dumps(v),flush=True)\ndef model_from(c):return json.loads(c.call(\"cad_project_model\",{})[\"value\"])\ndef prefix_exact(model):\n keys=[\"sketches\",\"extrudes\",\"revolves\",\"sweeps\",\"lofts\",\"ribs\",\"fillets\",\"chamfers\",\"holes\",\"datum_planes\",\"body_features\"]\n for key in keys:require(model[key][:len(source_model[key])]==source_model[key],f\"Donor geometry prefix changed:{key}\")\n for key,val in source_model[\"document\"][\"history\"].items():\n  if isinstance(val,list):require(model[\"document\"][\"history\"][key][:len(val)]==val,f\"Donor history prefix changed:{key}\")\n  elif key==\"rollback_index\":require(model[\"document\"][\"history\"][key]==len(model[\"document\"][\"history\"][\"features\"]), \"Unexpected rollback index\")\n  else:require(model[\"document\"][\"history\"][key]==val,f\"Donor history field changed:{key}\")\n require(model[\"views\"][:len(source_model[\"views\"])]==source_model[\"views\"],\"Donor views changed\")\n return keys\ndef new_box(c,name,origin,size):\n before={b[\"id\"] for b in metrics(c)}\n c.call(\"solid_box\",{\"name\":name,\"origin\":[0,0,0],\"size\":size})\n added=[b for b in metrics(c) if b[\"id\"] not in before]\n require(len(added)==1,\"one cutter expected\")\n body=added[0][\"id\"]\n c.call(\"solid_move_copy\",{\"body_ids\":[body],\"translation\":dict(zip(\"xyz\",origin)),\"pivot\":{\"x\":0,\"y\":0,\"z\":123},\"copy\":False})\n return body\ndef save(c):\n payload=c.call(\"cad_project_model\",{})[\"value\"];model=json.loads(payload);keys=prefix_exact(model)\n require(len(model[\"views\"])==44,\"Need42preserved and2newviews\")\n manifest={\"application\":\"Limo CAD\",\"application_version\":\"0.2.2\",\"container_version\":1,\"format\":\"limo-cad-project\",\"model\":\"model.json\",\"model_schema_version\":model[\"schema_version\"],\"saved_at\":datetime.now(timezone.utc).isoformat()}\n buf=io.BytesIO()\n with zipfile.ZipFile(buf,\"w\",zipfile.ZIP_DEFLATED) as z:z.writestr(\"manifest.json\",json.dumps(manifest,indent=2));z.writestr(\"model.json\",payload)\n data=buf.getvalue();require(len(data)<=12*1024*1024,\"R1archive budget12MiB\")\n total=sum(p.stat().st_size for p in STUDY.rglob(\"*\") if p.is_file())\n require(total+len(data)<=BUDGET,\"160MiBstudy budget\")\n require(not DEST.exists(),\"Refuse overwrite R1candidate\")\n DEST.write_bytes(data)\n with zipfile.ZipFile(DEST) as z:require(z.testzip() is None,\"SavedCRCerror\");require(z.read(\"model.json\").decode()==payload,\"Savedpayload mismatch\")\n return model,{\"path\":str(DEST.relative_to(ROOT)).replace(\"\\\\\",\"/\"),\"sha256\":sha(DEST),\"bytes\":len(data),\n \"source_native_candidate_sha256\":pins[\"donor_candidate\"][\"sha256\"],\"original_named_views_preserved_exactly\":True,\n \"original_named_view_count\":42,\"candidate_named_view_count\":44,\"added_named_view_names\":[v[\"name\"] for v in model[\"views\"][-2:]],\n \"native_geometry_prefix_tables\":keys,\"document_history_prefix_and_suppression_flags_preserved\":True,\"rollback_index_advances_to_appended_history_end\":True,\"study_bytes_after_save\":total+len(data)}\ncheckpoint();emit({\"stage\":\"starting_owned_helper\",\"source_features\":len(source_model[\"document\"][\"history\"][\"features\"]),\"study_budget_bytes\":BUDGET})\nwith NativeCadClient(timeout_seconds=360) as c:\n started=time.monotonic();loaded=c.call(\"cad_load_project_model\",{\"model_json\":source_text});emit({\"stage\":\"donor_loaded\",\"seconds\":time.monotonic()-started})\n c.timeout_seconds=180\n before_metrics=metrics(c);rec[\"donor_native_body_metrics\"]=[b for b in before_metrics if b[\"id\"] in [881,882,883,11,28,377,381]]\n for side,module,y in [(\"left\",881,51.9),(\"right\",882,-61.1)]:\n  for x in [21,-24]:\n   origin=[x,y,98];size=[3,9.2,50]\n   old=model_from(c);known={f[\"id\"] for f in old[\"document\"][\"history\"][\"features\"]}\n   tool=new_box(c,f\"NIW3-R1 {side} root flat X{x}\",origin,size)\n   c.call(\"solid_combine\",{\"target_body_id\":module,\"tool_body_ids\":[tool],\"operation\":\"cut\",\"keep_tools\":False})\n   current=model_from(c)\n   appended=[f for f in current[\"document\"][\"history\"][\"features\"] if f[\"id\"] not in known]\n   operations=[f for f in current[\"body_features\"] if f[\"feature_id\"] not in known]\n   cuts=[f[\"feature_id\"] for f in operations if f[\"type\"]==\"combine\" and f[\"operation\"]==\"cut\"]\n   require(len(cuts)==1,\"Exactly one cut per flat\")\n   rec[\"native_root_flat_cuts\"].append({\"module_side\":side,\"module_body_id\":module,\"cutter_body_id\":tool,\"origin_xyz_mm\":origin,\"size_xyz_mm\":size,\"operation\":\"cut\",\"keep_tools\":False,\"cut_feature_ids\":cuts,\"native_history_features\":appended,\"native_body_features\":operations})\n   checkpoint();emit({\"stage\":\"flat_cut_complete\",\"side\":side,\"X\":x,\"tool\":tool})\n c.call(\"cad_set_document_name\",{\"name\":\"Roller-300 NIW3-R1 full chassis candidate - physical HOLD\"})\n for oldview,name in zip(source_model[\"views\"][-2:],[\"43 NIW3-R1 full chassis candidate - physical HOLD\",\"44 NIW3-R1 hood open - retained inputs and interiors\"]):\n  c.call(\"upsert_named_view\",{\"name\":name,\"camera\":oldview[\"camera\"],\"visible_body_ids\":oldview[\"visible_body_ids\"]})\n saved_model,rec[\"native_chassis_candidate\"]=save(c)\n rec[\"native_final_error_count\"]=sum(f.get(\"status\",{}).get(\"state\")!=\"ok\" for f in saved_model[\"document\"][\"history\"][\"features\"])\n require(rec[\"native_final_error_count\"]==0,\"R1 replay errors\")\n rec[\"native_feature_count\"]=len(saved_model[\"document\"][\"history\"][\"features\"])\n rec[\"r1_native_body_metrics\"]=[b for b in metrics(c) if b[\"id\"] in [881,882,883,377,381,11,28]]\n checkpoint();emit({\"stage\":\"new_candidate_saved\",\"candidate\":rec[\"native_chassis_candidate\"]})\n occ={o[\"body_id\"]:o for o in occurrences(c,{881,882,377,381})}\n for side,module,retainer in [(\"left\",881,377),(\"right\",882,381)]:\n  row={\"module_side\":side,\"module_body_id\":module,\"input_body_id\":retainer,\"input_occurrence_id\":occ[retainer][\"occurrence_id\"],\"samples\":[],\"poses_restored\":False}\n  rec[\"fresh_retainer_travel_pairs\"].append(row)\n  try:\n   for x in [0,-2,1]:\n    set_pose(c,occ[retainer][\"occurrence_id\"],x)\n    sample={\"X_mm\":x,\"native_pair\":query(c,occ[module],occ[retainer])[\"pair\"]}\n    row[\"samples\"].append(sample);checkpoint();emit({\"stage\":\"fresh_retainer_query\",\"side\":side,\"X\":x,\"pair\":sample[\"native_pair\"]})\n  finally:\n   if not c._closed:set_pose(c,occ[retainer][\"occurrence_id\"],0);row[\"poses_restored\"]=True\n  row[\"continuous_translation_certificate\"]=coverage(row[\"samples\"],[-2,1])\n  require(row[\"continuous_translation_certificate\"][\"qualified\"],f\"R1retainer{retainer}fullstroke notproved\")\n  require(row[\"samples\"][0][\"native_pair\"][\"minimum_clearance_mm\"]>=2.01,\"Nominal2.01certificate\")\n  checkpoint()\n final=model_from(c);prefix_exact(final)\n require(final[\"assembly\"]==saved_model[\"assembly\"],\"Temporary retainer poses not restored\")\n rec[\"native_assembly_restored_to_saved_candidate\"]=True\nrec[\"symmetry\"]={\"method\":\"Donor module882 is native180degreeZ copy of881; cutter sets are mapped bijectively by the same isometry, so Boolean differences preserve symmetry.\",\"module_body_ids\":[881,882],\"rotation_quaternion_xyzw\":[0,0,1,0],\"pivot_xyz_mm\":[0,0,123],\"translation_xyz_mm\":[0,0,0],\"cutter_index_bijection_left_to_right\":[[0,3],[1,2]],\"qualified\":True}\nsource_metric={b[\"id\"]:b for b in baseline[\"source_body_metrics\"]}\nbeltrows=[]\nfor bid,side in [(11,\"left\"),(28,\"right\")]:\n b=source_metric[bid]\n intervals=[r[\"origin_xyz_mm\"][1:2]+[r[\"origin_xyz_mm\"][1]+r[\"size_xyz_mm\"][1]] for r in rec[\"native_root_flat_cuts\"]]\n disjoint=all(high<b[\"bbox_min\"][1] or low>b[\"bbox_max\"][1] for low,high in intervals)\n require(disjoint,\"Cut might alter belt region\")\n beltrows.append({\"source_belt_body_id\":bid,\"source_native_bbox_min_mm\":b[\"bbox_min\"],\"source_native_bbox_max_mm\":b[\"bbox_max\"],\"all_four_cutters_axially_disjoint\":disjoint})\nrec[\"belt_preservation\"]={\"method\":\"All removed regions are contained in cutter boxes; every cutter Yinterval is disjoint from both retained native belt bodies' Ybounds, hence intersections and residual tooth-region differences remain exactly the donor findings.\",\"native_belt_bounds\":beltrows,\"donor_findings_preserved\":True,\"raw_reference_overlaps_remain_findings\":True,\"right_noncore_difference_positive_volume_mm3\":0.07749205425796182}\nrec[\"leg_and_critical_interface_preservation\"]={\"method\":\"Source legs occupy |X|?21; the relief's removed interior is |X|>21, so their intersection has zero3Dvolume. Feet are belowZ98; journal/headcells have |X|?13.75. These protection intervals remain analytically disjoint from cutter interiors; this is geometric fit, not strength qualification.\",\"leg_abs_X_max_mm\":21,\"foot_Z_max_mm\":98,\"journal_head_abs_X_max_mm\":13.75,\"positive_volume_leg_loss\":False,\"strength_qualified\":False}\nrec[\"monotonic_transfer\"]={\"method\":\"For fixed obstacle B, A_new=A_donor minus the four native cutter solids is a subset of A_donor; dist(A_new,B)>=dist(A_donor,B) and A_new?B?A_donor?B. The same applies when both modules shrink. Previous nonpenetration and clearance lower bounds remain conservative, including certified containing-box bounds and all input translations.\",\"donor_nominal_direct_native_pair_count\":79,\"donor_nominal_containing_cover_count\":2,\"donor_nominal_screen_count\":81,\"donor_input_travel_pair_count\":56,\"donor_input_travel_qualified_count\":54,\"fresh_retainer_travel_pair_count\":2,\"transferred_nominal_screen_count\":81,\"r1_input_travel_qualified_count\":56,\"new_direct_native_query_count\":6,\"complete_81_pair_matrix_rerun\":False,\"donor_positive_belt_intersections_retained\":True,\"qualified\":True}\nfor pin in pins.values():require(sha(ROOT/pin[\"path\"])==pin[\"sha256\"],\"Pinned input changed during R1run\")\nrec[\"canonical_saved_file_unchanged\"]=True\nrec[\"all_module_vs_input_translation_pairs_continuously_qualified\"]=True\nrec[\"run_complete\"]=True;rec[\"status\"]=\"COMPLETE NATIVE ROOT RELIEF AND CONSERVATIVE CHASSIS TRANSFER; physical and belt-placeholder HOLD retained\"\nrec[\"authoring_program_sha256\"]=hashlib.sha256(PROGRAM.encode()).hexdigest();rec[\"authoring_program\"]=PROGRAM\ncheckpoint();emit({\"stage\":\"complete\",\"record\":str(OUT.relative_to(ROOT)),\"sha256\":sha(OUT),\"queries\":6,\"full_travel_qualified\":True})\n",
+  "standalone_R1_equivalence": {
+    "method": "Donor normalized native STEP DATA identity binds the complete nine source parts to imported module881. The exact same two native boxes subtract from standalone stator61 and left module881; the other eight source parts are axially disjoint from these cutters. The right module and its four symmetric cutters follow the donor180degreeZ isometry. Thus both R1chassis modules represent the same R1source part set, at their declared side transforms.",
+    "source_relief_record": "standalone_R1_relief",
+    "source_R1_project": {
+      "path": "design/indoor-wheel-2026-10-17/native/Roller-300-indoor-wheel-NIW3-R1.limo",
+      "sha256": "ff4d7a2fc10aa59ea78c5f1571a4bbea74d851e963dc94ffe3a7f24a8df495b2"
+    },
+    "source_part_ids": {
+      "wheel-core": 1,
+      "tread": 41,
+      "retaining-ring": 48,
+      "fixed-spindle": 61,
+      "inner-spacer": 70,
+      "fixed-end-cap": 71,
+      "bearing-retainer": 75,
+      "bearing-reference-1": 85,
+      "bearing-reference-2": 86
+    },
+    "other_eight_parts_axially_disjoint": true,
+    "source_stator_body_id": 61,
+    "left_module_body_id": 881,
+    "right_module_body_id": 882,
+    "same_printed_stator_on_both_sides": true
+  },
+  "native_authoring_attempts": [
+    {
+      "attempt": 1,
+      "outcome": "All four native cuts completed; save was rejected by an overstrict checker requiring unchanged rollback_index2841 after appending16features. No candidate file was written by that attempt; owned helper closed.",
+      "native_cut_error_count": 0,
+      "saved_file_written": false
+    },
+    {
+      "attempt": 2,
+      "outcome": "Succeeded after requiring rollback_index at new history end; donor feature/suppression prefix remains exact.",
+      "native_cut_error_count": 0,
+      "saved_file_written": true
+    }
+  ]
+}

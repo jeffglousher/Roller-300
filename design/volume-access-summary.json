@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "record_kind": "Current volume and assembly-access study",
+  "checked_date_local": "2026-10-14",
+  "checked_at_utc": "2026-10-14T10:18:35.849083+00:00",
+  "revision": "S31",
+  "canonical_model": "Roller-300.nbcad",
+  "canonical_sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "volume_source": {
+    "path": "design/native-volume-estimate.json",
+    "sha256": "52611936acdb35c6f4322ce07c41b52c6b9d8ee9877d06e6d4b81b6fdf7183d6"
+  },
+  "access_source": {
+    "path": "design/assembly-access-review.json",
+    "sha256": "1979025c5392617d8cea3a2490266eaf1e29d3289e1e697469cde33adf1e6f4f"
+  },
+  "nominal_cylinder_capacity_L": 3.810626225098275,
+  "partial_modeled_occupied_upper_bound_L": 0.623900676404809,
+  "partial_modeled_unoccupied_lower_bound_L": 3.186725548693466,
+  "partial_modeled_unoccupied_lower_bound_percent": 83.62734523014733,
+  "precision": "Conservative summed native cylinder intersections, not an exact assembly union or a complete populated free-space measurement. Overlaps may make used space smaller. These bounds apply only to modeled items inside the nominal cylinder.",
+  "included": "Interior portions of printed frame/supports/hood/guards/cassette/cradle and nominal rigid drives; conservative Pi bare allocation, Pixracer datum sheet and unselected battery-body allocation.",
+  "excluded_from_baseline": [
+    "External wheel/tread/outboard portions outside the cylinder",
+    "Alternative fixture373",
+    "Duplicate Pi datum540",
+    "Retired UART825 and unselected connector/distributor boxes826..829"
+  ],
+  "missing_from_complete_occupancy": [
+    "Complete cables, cut lengths, bends, slack, service loops and parked disconnected plugs",
+    "Pi GPIO header/socket and complete accessories",
+    "Pixracer actual height/case/grommets/plugged ports",
+    "Full selected power/protection/distribution hardware",
+    "Thermal/ToF/visible camera connected envelopes and independent mounts",
+    "Actual straps, gasket/screw seals and unresolved fastener stacks"
+  ],
+  "cable_and_connector_allowance_scenarios": [
+    {
+      "assumed_budget_mL": 100,
+      "partial_unoccupied_lower_bound_after_budget_L": 3.0867255486934657,
+      "scope": "Illustrative wire/connector packing budget only, not a measured installed loom. Baseline excludes HOLD connector boxes, so this budget includes them without an extra deduction. Other missing hardware and service corridors are not covered."
+    },
+    {
+      "assumed_budget_mL": 200,
+      "partial_unoccupied_lower_bound_after_budget_L": 2.9867255486934656,
+      "scope": "Illustrative wire/connector packing budget only, not a measured installed loom. Baseline excludes HOLD connector boxes, so this budget includes them without an extra deduction. Other missing hardware and service corridors are not covered."
+    },
+    {
+      "assumed_budget_mL": 300,
+      "partial_unoccupied_lower_bound_after_budget_L": 2.886725548693466,
+      "scope": "Illustrative wire/connector packing budget only, not a measured installed loom. Baseline excludes HOLD connector boxes, so this budget includes them without an extra deduction. Other missing hardware and service corridors are not covered."
+    }
+  ],
+  "service_corridor_volume_quantified": false,
+  "assembly_graph_acyclic": true,
+  "assembly_order_refined": "Fixed mounts, empty cradle and fixed loom; isolated pack dry-fit/remove; guards; cassette/boundaries; final isolated pack and retained-cassette swap; hood last.",
+  "routine_access_target": "Hood only before releasing the target's own retention/leads; unknown fixed-equipment targets remain open.",
+  "explicit_exceptions": [
+    "microSD: hood plus Pi",
+    "Input drive: hood plus guard, with further belt-dependent removals unresolved",
+    "Output shaft overhaul: hood plus guard and wheel, then hub/collar/belt release"
+  ],
+  "priority_access_work": [
+    "Select complete connected hardware and define each fixed item/branch service operation",
+    "Give distributor connectors real grip/release access;0.18/0.39mm planning grips do not establish finger access",
+    "Preserve every driver, nut-centering, strap/tie and detached-tail corridor",
+    "Demonstrate guard-nut control and closed-belt reverse service on real hardware"
+  ],
+  "physical_fit_qualified": false,
+  "complete_assembly_ready": false,
+  "powered_test_release": false,
+  "battery_position_review": {
+    "path": "design/battery-corridor-review.json",
+    "sha256": "cf14ca9b9fda135297e52f7dffa0dafa65768d6af0d004767b639ef087c65a71",
+    "baseline_native_volume_unchanged": true,
+    "scope": "Larger body alternatives and their handling corridors are not a new populated volume estimate. New holder, complete wires/straps and actual pack remain undefined."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "run_complete": true,
+  "scope": "Independent terminal source/scope closure of the completed native1326/756 matrix; findings remain unresolved by this receipt. Original failed report preserved.",
+  "created_at_utc": "2026-11-08T20:42:31.973927+00:00",
+  "native_matrix_report": {
+    "path": "design/drive-stack-redesign-2026-10-18/native-DS9-chassis-complete.r2.json",
+    "sha256": "a2401ee0a1d6327e1ab1dfc823fa521df9c07f1fbcb6154aaf33620dad41b031",
+    "bytes": 1188471
+  },
+  "all_original_bound_inputs_match_at_closure": true,
+  "all66_source_controls_and_exact_history_accounts_pass": true,
+  "all_pair_context_poses_restored": true,
+  "complete_nominal_relationship_count": 1326,
+  "complete_input_travel_relationship_count": 756,
+  "native_runtime_sha256": "95eed7b23fe6651b687168d1f3d592763020e74d3a9efb0ed657f374956f65f2",
+  "original_terminal_error": {
+    "type": "TypeError",
+    "message": "'WindowsPath' object is not subscriptable"
+  },
+  "diagnosis": "The final guard used ROOT[x[path]] rather than ROOT/x[path]. This independent closure executed the intended slash-path hash checks on every original input before the source-only correction. No native result, historical hash, pose or distance was edited.",
+  "nominal_findings": [
+    "left:wheel-pulley:retained:11",
+    "right:wheel-pulley:retained:28",
+    "frame:retained:437",
+    "frame:retained:440",
+    "frame:retained:456",
+    "frame:retained:461",
+    "frame:retained:505",
+    "frame:retained:558",
+    "frame:retained:575",
+    "frame:retained:664",
+    "module:left:bearing-housing:inboard-housing-cap",
+    "module:left:bearing-housing:bearing-reference-1"
+  ],
+  "unqualified_travel": [
+    "left:bearing-housing:retained:378",
+    "left:bearing-housing:retained:437",
+    "left:inboard-housing-cap:retained:378",
+    "right:bearing-housing:retained:382",
+    "right:bearing-housing:retained:440",
+    "right:inboard-housing-cap:retained:382",
+    "frame:retained:12",
+    "frame:retained:29",
+    "frame:retained:378",
+    "frame:retained:382",
+    "frame:retained:437",
+    "frame:retained:440",
+    "frame:retained:456"
+  ],
+  "physical_release": "HOLD"
+}

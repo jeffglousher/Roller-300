@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller-300 wheel mounting</title>
+<style>
+html{color-scheme:light dark}html,body{margin:0;background:transparent;color:var(--foreground,CanvasText);font-family:var(--font-sans,system-ui,sans-serif)}
+*{box-sizing:border-box}b{font-weight:500}main{width:100%;font-size:14px;line-height:1.5}p{margin:10px 0}h2{font-size:18px;font-weight:500;margin:0 0 12px}h3{font-size:15px;font-weight:500;margin:18px 0 6px}
+.muted{color:var(--muted-foreground,GrayText)}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.controls button{font:inherit;color:var(--foreground,CanvasText);background:transparent;border:1px solid var(--border,GrayText);border-radius:var(--radius,8px);padding:8px 12px}.controls button[aria-pressed=true]{background:var(--primary,CanvasText);color:var(--primary-foreground,Canvas)}
+figure{margin:0}svg{display:block;width:100%;overflow:visible}.drawing text{fill:var(--foreground,CanvasText);font-size:13px}.drawing .structure{fill:var(--chart-2,currentColor);fill-opacity:.22;stroke:var(--foreground,CanvasText);stroke-width:1}.drawing .rotor{fill:var(--chart-1,currentColor);fill-opacity:.26;stroke:var(--foreground,CanvasText);stroke-width:1}.drawing .metal{fill:var(--muted,ButtonFace);stroke:var(--foreground,CanvasText);stroke-width:1}.drawing .outline{stroke:var(--border,GrayText);stroke-width:1;fill:none}.drawing .axis{stroke:var(--muted-foreground,GrayText);stroke-width:1;stroke-dasharray:4 4}.drawing .dim{stroke:var(--foreground,CanvasText);stroke-width:1;fill:none}.drawing .load{stroke:var(--foreground,CanvasText);stroke-width:2;fill:none}.drawing .number{fill:var(--foreground,CanvasText);stroke:none}.drawing .numbertext{fill:var(--background,Canvas);font-size:12px;font-weight:500}.key{display:grid;grid-template-columns:1fr 1fr;gap:7px 20px;margin:6px 0 12px}.key p{margin:0}.row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.pattern{flex:0 0 210px}.pattern-note{flex:1 1 240px}.note{padding-left:12px;border-left:3px solid var(--warning,CanvasText);margin:16px 0}.verification{margin-top:16px;padding-top:12px;border-top:1px solid var(--border,GrayText)}@media(max-width:460px){.key{grid-template-columns:1fr}.row{gap:8px}.pattern{flex-basis:210px}.pattern-note{flex-basis:100%}}
+</style></head><body><main id="wheel-mount">
+<h2>A wider bearing span still needs a strong stationary support</h2>
+<p>The wheel and belt pulley rotate together around two bearings. The bearings transfer wheel loads into a fixed journal, then through the printed support and bolts into the chassis.</p>
+<div class="controls" role="group" aria-label="Mount design"><button id="baseline" type="button" aria-pressed="false">Existing mount</button><button id="candidate" type="button" aria-pressed="true">NM1 mount prototype</button></div>
+<figure><svg id="mount-section" class="drawing" role="img" aria-labelledby="section-title section-desc"></svg><figcaption class="muted">Projected engineering schematic from native dimensions. Local clearance relief is omitted.</figcaption></figure>
+<div class="key"><p><b>1.</b> Rotating pulley and hollow wheel tube</p><p><b>2.</b> Two 25 x 37 x 7 mm bearings</p><p><b>3.</b> Fixed printed journal and end cap</p><p><b>4.</b> Support transfers load into the frame</p></div>
+<p id="design-detail" aria-live="polite"></p>
+<h3>Chassis attachment, viewed from above</h3>
+<div class="row"><figure class="pattern"><svg id="bolt-pattern" class="drawing" role="img" aria-label="M4 mounting bolt arrangement"></svg></figure><div class="pattern-note"><p id="bolt-detail"></p><p class="muted">Bolt spacing gives the base a lever arm against wheel overturning. Washers spread contact pressure; they do not stop PETG creep.</p></div></div>
+<div class="note"><b>The journal remains the strength hold.</b> Both bearings still sit on a cantilevered printed journal. Its bending screen is concerning under rough handling, before belt preload, printing defects or impact peaks are included.</div>
+<p><b>Axial retention also needs a fit trial:</b> the stack has 0.1 mm nominal axial freedom and the journal has 0.2 mm diametral bearing clearance. Radial play, race seating and free rotation must be measured; the M3 ties still need a validated locking arrangement.</p>
+<p id="proof-status" class="verification muted">Saved-model export, local assembly and hardware routes passed. All 79 checked chassis relationships and 56 carrier-travel certificates passed. Minimum static gap: 0.2 mm. Physical fit, axial locking and strength remain open.</p>
+</main><script>
+(()=>{
+const root=document.getElementById('wheel-mount'), section=document.getElementById('mount-section'), pattern=document.getElementById('bolt-pattern');let selected='candidate';
+function draw(){
+ const candidate=selected==='candidate', w=Math.max(300,Math.round(root.clientWidth)), h=296, x=y=>20+(y-25)/(153-25)*(w-40), z=v=>246-(v-45)*1.7;
+ const rect=(y0,y1,z0,z1,cls)=>`<rect class="${cls}" x="${x(y0)}" y="${z(z1)}" width="${x(y1)-x(y0)}" height="${z(z0)-z(z1)}"/>`;
+ const line=(x1,y1,x2,y2,cls='dim')=>`<path class="${cls}" d="M${x1},${y1}L${x2},${y2}"/>`;
+ const num=(n,y,v)=>`<circle class="number" cx="${x(y)}" cy="${z(v)}" r="10"/><text class="numbertext" x="${x(y)}" y="${z(v)+4}" text-anchor="middle">${n}</text>`;
+ section.setAttribute('viewBox',`0 0 ${w} ${h}`);section.setAttribute('height',h);
+ let a=`<title id="section-title">${candidate?'NM1 prototype':'Existing'} wheel support</title><desc id="section-desc">Two bearings have a 68 millimeter axial span on a fixed printed journal. ${candidate?'The revised support extends inward and uses two mounting bolt rows.':'The narrow support uses a single mounting bolt row.'} The journal remains a cantilever.</desc>`;
+ a+=line(x(69),32,x(144),32)+line(x(72.5),26,x(72.5),39)+line(x(140.5),26,x(140.5),39)+`<text x="${(x(72.5)+x(140.5))/2}" y="19" text-anchor="middle">68 mm bearing span</text>`;
+ a+=rect(candidate?30:52,candidate?98:63,48,59,'structure');
+ a+=rect(candidate?30:52,61,59,114,'structure');
+ if(candidate)a+=`<path class="structure" d="M${x(52)},${z(98)}L${x(61)},${z(98)}L${x(98)},${z(59)}L${x(52)},${z(59)}Z"/>`;
+ a+=rect(candidate?30:52,61,102,144,'structure');
+ a+=rect(61,69,109.25,117,'structure')+rect(61,69,129,136.75,'structure');
+ a+=rect(61,144.1,110.6,117,'structure')+rect(61,144.1,129,135.4,'structure');
+ a+=rect(144.1,145.9,109.25,119,'structure')+rect(144.1,145.9,127,136.75,'structure');
+ a+=rect(65.25,79.75,98.5,104.5,'rotor')+rect(65.25,79.75,141.5,147.5,'rotor');
+ a+=rect(75.8,137.2,102,104,'rotor')+rect(75.8,137.2,142,144,'rotor');
+ a+=rect(132,144,93,104,'rotor')+rect(132,144,142,153,'rotor');
+ for(const y0 of[69,137])a+=rect(y0,y0+7,104.5,110.5,'metal')+rect(y0,y0+7,135.5,141.5,'metal');
+ a+=line(x(27),z(123),x(151),z(123),'axis');
+ for(const y of(candidate?[57.5,92.5]:[57.5]))a+=line(x(y),z(43.5),x(y),z(65),'load');
+ a+=line(x(28),z(46),x(103),z(46),'dim');
+ a+=line(x(149),z(157),x(149),z(141),'load')+`<path class="load" d="M${x(149)-4},${z(144)}L${x(149)},${z(141)}L${x(149)+4},${z(144)}"/>`;
+ a+=num(1,105,149)+num(2,72.5,136.5)+num(3,115,123)+num(4,candidate?44:56.5,82);
+ a+=`<text x="${x(27)}" y="282">Toward vehicle center</text><text x="${x(151)}" y="282" text-anchor="end">Wheel side</text>`;
+ section.innerHTML=a;
+ const ph=candidate?190:105,pw=210;pattern.setAttribute('viewBox',`0 0 ${pw} ${ph}`);pattern.setAttribute('height',ph);
+ let p=`<title>${candidate?'Four':'Two'} M4 chassis bolts</title>`;for(const xx of[32,107.6])p+=`<rect class="structure" x="${xx}" y="${candidate?20:28}" width="28.4" height="${candidate?136:40}"/>`;
+ const ys=candidate?[75,145]:[48];for(const yy of ys)for(const xx of[46,122])p+=`<circle class="metal" cx="${xx}" cy="${yy}" r="${candidate?12:7.5}"/><circle fill="var(--foreground,CanvasText)" cx="${xx}" cy="${yy}" r="4"/>`;
+ p+=`<path class="dim" d="M46,16V22M46,19H122M122,16V22"/><text x="84" y="12" text-anchor="middle">38 mm</text>`;
+ if(candidate)p+=`<path class="dim" d="M153,75H163M158,75V145M153,145H163"/><text x="168" y="107">35</text><text x="168" y="123">mm</text>`;
+ p+=`<text x="84" y="${candidate?181:91}" text-anchor="middle">${candidate?'Two bolt rows':'One bolt row'}</text>`;pattern.innerHTML=p;
+ document.getElementById('design-detail').textContent=candidate?'Prototype: the upper support is 31 mm deep along the wheel axis, with continuous legs, lower webs and longer feet. Local relief clears nearby chassis parts; strength remains unqualified.':'Existing: two 6 mm-wide legs are only 9 mm deep along the wheel axis. The single bolt row gives little leverage against wheel overturning.';
+ document.getElementById('bolt-detail').textContent=candidate?'Prototype: four M4x25 bolts per wheel, captive M4 nyloc nuts and 12 mm wide steel washers beneath both heads and nuts. Rows are 35 mm apart, with matching 14 mm frame pads.':'Two M4x16 bolts per wheel at one axial position. Their 38 mm transverse spacing helps in another bending direction, but does not provide an axial bolt-row lever arm.';
+ root.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.id===selected)));
+ }
+ root.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{selected=b.id;draw()}));new ResizeObserver(draw).observe(root);draw();
+ // Exercise the actual controls and inspect their rendered state, then restore.
+ document.getElementById('baseline').click();const baseOK=document.getElementById('bolt-detail').textContent.includes('Two M4');document.getElementById('candidate').click();const candidateOK=document.getElementById('bolt-detail').textContent.includes('four M4')&&document.getElementById('candidate').getAttribute('aria-pressed')==='true';document.getElementById('candidate').click();
+ console.info(JSON.stringify({controls_pass:baseOK&&candidateOK,svg_count:root.querySelectorAll('svg').length,overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth}));
+})();
+</script></body></html>

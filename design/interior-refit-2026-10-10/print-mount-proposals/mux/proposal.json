@@ -1,0 +1,465 @@
+{
+  "record_kind": "Unadopted nominal mux mount proposal with source-dimensioned electronics next steps",
+  "created_at_utc": "2026-10-12T12:08:37.934108+00:00",
+  "engineering_checked_date_local": "2026-10-12",
+  "units": "mm",
+  "canonical_or_desktop_modified": false,
+  "first_article_policy": "Unpowered one-drive receiving and mechanical assembly print sequence remains independent of electronics selection. This electronics candidate does not delay the first receiving print.",
+  "dated_primary_sources": [
+    {
+      "id": "camera-standard-mechanical",
+      "url": "https://datasheets.raspberrypi.com/camera/camera-module-3-standard-mechanical-drawing.pdf",
+      "checked_date_local": "2026-10-10",
+      "archive": "design/interior-refit-2026-10-10/sources/pi-camera-3-standard-mechanical.pdf",
+      "sha256": "bde27f5ab38dd46aa05713bbb17c6e8acc4cb1d48ff9109df511256f6fbc66ac"
+    },
+    {
+      "id": "camera-cable",
+      "url": "https://www.raspberrypi.com/products/camera-cable/",
+      "checked_date_local": "2026-10-10",
+      "archive": "design/interior-refit-2026-10-10/sources/pi-camera-cable-official-product-claims.json",
+      "archive_kind": "claim capture only; original HTML blocked",
+      "sha256": "f576c1d46570f6a99e7601bd0d9ee7d4f1c87b5d1b2c34758aa83530fb2850bb"
+    },
+    {
+      "id": "thermal-sell-sheet",
+      "url": "https://web-file.topdon.com/topdon-web/information_download/TC002C-Duo-Sell-Sheet.pdf",
+      "checked_date_local": "2026-10-10",
+      "archive": "design/interior-refit-2026-10-10/sources/topdon-tc002c-duo-sell-sheet.pdf",
+      "sha256": "a34bdbc28ce64a989c2f15c42b9543b71b541d0df1a89cc556ac7416ca19112b"
+    },
+    {
+      "id": "tof-supplier-reference",
+      "url": "https://easyelecmodule.com/product/tof400c-tof-sensor/",
+      "checked_date_local": "2026-10-10",
+      "archive": "design/interior-refit-2026-10-10/sources/tof400c-supplier.html",
+      "sha256": "cdea4a1d12658c90917c2e70debbe85f761817d1f3cf186d967c3f2351678fbc"
+    },
+    {
+      "id": "tof-supplier-interface-review",
+      "url": "https://easyelecmodule.com/product/tof400c-tof-sensor/",
+      "checked_date_local": "2026-10-11",
+      "basis": "Supplier module reference inspected for electrical/communication claims; not verified owned ACEIRMC revision."
+    },
+    {
+      "id": "optical-mux-5664-step",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit_CAD_Parts/main/5664%20PCA9546%20Stemma%20QT/5664%20PCA9546%20Stemma%20QT.step",
+      "checked_date_local": "2026-10-11",
+      "basis": "Manufacturer STEP discovery from its guide and GitHub asset directory. Native import/geometry inspection not performed by this research task."
+    },
+    {
+      "id": "thermal-user-manual-current",
+      "url": "https://web-file.topdon.com/topdon-web/information_download/TC002C-Duo_User_Manual.pdf",
+      "checked_date_local": "2026-10-11",
+      "basis": "Current primary TOPDON manual; English p4,7-10 visually inspected, Windows and mobile extension topology only. No geometric dimensions inferred from drawings."
+    },
+    {
+      "id": "optical-mux-5664-pcb",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-PCA9546-PCB/main/PCA9546%20STEMMA%20QT.brd",
+      "checked_date_local": "2026-10-11",
+      "format": "EagleCAD 9.6.2 board XML",
+      "bytes": 672317,
+      "sha256": "e09a1099ee51120c0297e3e1a7923ae8fe1f78ac21fc67883ad08785556886fd",
+      "basis": "Manufacturer layout coordinates and pad drill values, not a received measurement. Original remains in TEMP; permanent asset retention coordinated with root."
+    },
+    {
+      "id": "optical-mux-5664-CAD-license",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit_CAD_Parts/main/LICENSE",
+      "checked_date_local": "2026-10-11",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2016 Adafruit Industries",
+      "retention_requirement": "Keep the complete copyright and license permission notice with retained CAD_Parts STEP copies or substantial portions. This is the CAD asset repository license, not the separate PCB-design repository license."
+    },
+    {
+      "id": "candidate-m25-nut",
+      "url": "https://www.accu.co.uk/hexagon-nuts/7886-HPN-M2-5-A2",
+      "checked_date_local": "2026-10-11",
+      "basis": "Published candidate dimensions reused from current board-retention-validation.json; not selected or received hardware."
+    },
+    {
+      "id": "candidate-m25-cap-head",
+      "url": "https://www.accu.co.uk/metric-cap-head-screws/3961-SSCF-M2-5-5-A4",
+      "checked_date_local": "2026-10-11",
+      "basis": "Published candidate dimensions reused from current board-retention-validation.json; not selected or received hardware."
+    }
+  ],
+  "mux_mount": {
+    "status": "Native-authored separate candidate, with one closed STEP/STL; not integrated into canonical frame and not printer released.",
+    "model": "Adafruit PCA9546 STEMMA QT #5664 candidate, not selected or purchased.",
+    "native_evidence": {
+      "path": "C:\\Users\\jeffg\\AppData\\Local\\Temp\\roller300-mux-retained-print-candidate.json",
+      "sha256": "f226da79b08faa2ff3280a3680a98a7f55fdbf576daa5e0147260506438a8e6d"
+    },
+    "native_exports": [
+      {
+        "file": "design/interior-refit-2026-10-10/print-mount-proposals/mux/mux-mount-candidate.step",
+        "sha256": "abdca7c4996a66571733dc661745912df7b80ae75f830a27575ea466a7bb508a",
+        "bytes": 475521
+      },
+      {
+        "file": "design/interior-refit-2026-10-10/print-mount-proposals/mux/mux-mount-candidate.stl",
+        "sha256": "0e590fe11a067b3018d9d185500ea72c2f1fb6cfddbc92dc8e4252c7c4c6b320",
+        "bytes": 1094183
+      }
+    ],
+    "geometry": {
+      "fixed_shell_root_bounds_XYZ_mm": [
+        [
+          -77,
+          -52.5,
+          126
+        ],
+        [
+          -26,
+          -48.5,
+          128.5
+        ]
+      ],
+      "shell_join_or_positive_attachment_required": true,
+      "top_M2_5_screw_axes_XY_mm": [
+        [
+          -44.46,
+          -38.64
+        ],
+        [
+          -29.093,
+          -38.64
+        ]
+      ],
+      "D1_8_pin_axes_XY_mm": [
+        [
+          -44.46,
+          -58.96
+        ],
+        [
+          -29.22,
+          -58.96
+        ]
+      ],
+      "board_seat_Z_mm": 132,
+      "pin_height_above_seat_mm": 1.2,
+      "mount_uses_two_board_screws_and_no_added_chassis_fastener_set_if_integrated": true,
+      "nut_pocket_AF_mm": 5.4,
+      "nut_pocket_Z_mm": [
+        128.8,
+        131
+      ],
+      "nut_load_direction": "-Y",
+      "keeper_thickness_mm": 0.6,
+      "keeper_arm_air_gap_mm": 0,
+      "keepers_floor_supported_from_Z_mm": 126,
+      "screw_channels_D_mm": 2.9,
+      "changed_regions": [
+        [
+          [
+            -48.96,
+            -46.64,
+            126
+          ],
+          [
+            -39.96,
+            -35.44,
+            131.5
+          ]
+        ],
+        [
+          [
+            -33.593,
+            -46.64,
+            126
+          ],
+          [
+            -24.593,
+            -35.44,
+            131.5
+          ]
+        ]
+      ],
+      "complete_JP1_pigtail_route_qualified": false,
+      "unloaded_nut_retention_physical_fit_qualified": false
+    },
+    "native_nominal_qualification": {
+      "source_hole_registration": "Two sourced D2.5 holes accept D2.4 source gauges at 0.05 radial clearance; the two D2.032 holes accept D1.8 pins at 0.116 radial clearance.",
+      "manufacturer_compound_step_seats_and_pins_no_overlap": true,
+      "four_maximum_and_minimum_DIN934_nut_gauges_fit": true,
+      "sampled_unloaded_nut_retention": {
+        "count": 40,
+        "passed": true,
+        "scope": "Ten rigid translations per maximum/minimum nut in each of two cells: loaded fit, outward0.5/1/2, up0.5/1, side+/-0.5, back0.5 and down0.5. These finite checks demonstrate the sampled straight directions are blocked; they do not prove every rotating/angled escape path or PETG insertion, handling, fatigue or positive physical captivity."
+      },
+      "full_rigid_cradle_and_pack_lift_cover_scope": {
+        "range_Z_mm": [
+          0,
+          140
+        ],
+        "pair_count": 14,
+        "minimum_cradle_lower_bound_mm": 0.44,
+        "requires_cradle_or_P08_removal": false
+      },
+      "static_external_scope": {
+        "total_external_pairs": 69,
+        "retained_prior_native_scopes_with_positive_conservative_bounds": 68,
+        "fresh_pack_pair": 1,
+        "minimum_transfer_lower_bound_mm": 1.309929249364482,
+        "claim_is_not_69_fresh_exact_queries": true
+      },
+      "addition_and_removal_locality": [
+        {
+          "direction": "new_minus_old",
+          "bound_kind": "additional_material",
+          "bounded_regions_XYZ_mm": [
+            [
+              [
+                -48.96,
+                -46.64,
+                126
+              ],
+              [
+                -39.96,
+                -35.44,
+                131.5
+              ]
+            ],
+            [
+              [
+                -33.593,
+                -46.64,
+                126
+              ],
+              [
+                -24.593,
+                -35.44,
+                131.5
+              ]
+            ]
+          ],
+          "native_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "difference_outside_regions_empty": true
+        },
+        {
+          "direction": "old_minus_new",
+          "bound_kind": "removed_material",
+          "bounded_regions_XYZ_mm": [
+            [
+              [
+                -49.06,
+                -46.84,
+                125.9
+              ],
+              [
+                -39.86,
+                -35.339999999999996,
+                132.1
+              ]
+            ],
+            [
+              [
+                -33.693000000000005,
+                -46.84,
+                125.9
+              ],
+              [
+                -24.493,
+                -35.339999999999996,
+                132.1
+              ]
+            ]
+          ],
+          "native_counts": {
+            "faces": 0,
+            "edges": 0,
+            "mesh_positions": 0,
+            "mesh_indices": 0
+          },
+          "difference_outside_regions_empty": true
+        }
+      ],
+      "native_feature_errors": 0
+    },
+    "installation_and_service": [
+      "Load its two proposed M2.5 DIN934 nuts through the accessible -Y mouths; printed keeper insertion and retention need PETG receiving qualification.",
+      "Seat the manufacturer board on its two screw collars and two locating-pin collars; pins are 1.2 high above the Z132 contact plane.",
+      "Use only its own two top-access M2.5 screws to retain the board. The side-rail fork is fixed to the frame, so P08, Pi, Pixracer and battery cradle need not move for board service.",
+      "Keep the upstream SH socket unused; soldered JP1 pigtail exits the open row toward +Y and reaches the distinct above-cassette I2C disconnect, with a separate logic-power crossing.",
+      "For replacement disconnect reachable upstream crossings, release its two screws, then lift the board on independently restrained verified sensor loops and unplug the four SH branches in the open hatch. Actual lead length/grip/strain relief is unqualified."
+    ],
+    "next_native_integration": "After first-article fixture readiness, integrate only the validated shell-root finger into actual frame32 by native authoring and join. No extra chassis screw set is needed if integrated; independently held printed support requires a separately designed positive attachment.",
+    "remaining_gates": [
+      "Native canonical join and preservation/obstacle proof updates",
+      "PETG 0.4 mm keeper insertion/release and fatigue",
+      "Received board/pin/nut/screw stack and actual screw length/head",
+      "Top-screw handle and comfortable branch grip",
+      "Selected SH terminal/wire build and JP1 pigtail strain relief",
+      "Sensor loops, separate regulated mux/sensor power and electrical protocol qualification"
+    ],
+    "candidate_hardware": {
+      "selected_hardware": null,
+      "nut": {
+        "reference": "Accu HPN-M2.5-A2 DIN934",
+        "across_flats_max_mm": 5,
+        "across_flats_min_mm": 4.82,
+        "height_max_mm": 2,
+        "height_min_mm": 1.75,
+        "pitch_mm": 0.45,
+        "url": "https://www.accu.co.uk/hexagon-nuts/7886-HPN-M2-5-A2",
+        "checked_date_local": "2026-10-11"
+      },
+      "cap_head": {
+        "reference": "Accu SSCF-M2.5-5-A4 DIN912/ISO4762 head dimensions only",
+        "diameter_max_mm": 4.5,
+        "height_max_mm": 2.5,
+        "hex_key_AF_mm": 2,
+        "selected_screw_length_mm": null,
+        "url": "https://www.accu.co.uk/metric-cap-head-screws/3961-SSCF-M2-5-5-A4",
+        "checked_date_local": "2026-10-11"
+      }
+    },
+    "native_CAD_drawing": {
+      "file": "design/interior-refit-2026-10-10/print-mount-proposals/mux/native-drawing.svg",
+      "sha256": "6cd7b8f8340240f9b0ce3d25705c8e57fe572c6a3833ec25a5cb3490e848ee00",
+      "bytes": 105217
+    },
+    "native_CAD_drawing_visual_review": "Four views inspected: top, side, underside and isometric; labels and geometry separate from the title block. SVG authored/rendered by the installed CAD application; browser only rasterized the exported SVG for review."
+  },
+  "remaining_mounts": [
+    {
+      "id": "E04",
+      "state": "No regulator/protection/actuator-disconnect/charging hardware selected; no sourced physical mounting geometry.",
+      "can_finish_nominal_now": "Keep independently reachable fixed-side branch retention and open interchangeable mounting rails. Do not commit a closed regulator pocket or call zero quantity/mass.",
+      "required_before_component_mount_release": [
+        "Select candidate products using 3S input and required branch loads",
+        "Manufacturer board/case/mounting and mated-terminal drawings",
+        "Accessible isolation/disconnect and independent replacement corridor",
+        "Complete harness sizing and receiving verification"
+      ],
+      "blocks_unpowered_first_article": false
+    },
+    {
+      "id": "S03",
+      "state": "Camera Module3 Standard is fully dimensioned as a candidate; user camera selection remains open.",
+      "source_supported_adapter_dimensions": {
+        "PCB_XY_mm": [
+          25,
+          23.862
+        ],
+        "PCB_thickness_mm": 1.12,
+        "overall_depth_mm": 11.3,
+        "mount_holes_XY_mm": [
+          [
+            2,
+            2
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            2,
+            14.5
+          ],
+          [
+            23,
+            14.5
+          ]
+        ],
+        "hole_D_mm": 2.2,
+        "lens_center_XY_mm": [
+          12.5,
+          14.4
+        ],
+        "lens_module_XY_mm": [
+          10.8,
+          10.8
+        ],
+        "rear_connector_projection_mm": 2.75
+      },
+      "can_finish_nominal_now": "Independent front-facing adapter for the published pattern with open rear FFC/latch access and broad ribbon restraint, retaining calibration when the service skin is removed. Avoid sharing skin-release screws as its sole retention. If reduced to two screws, add positive removable retention at the two remaining corners; pins alone do not prevent lifting.",
+      "required_before_release": [
+        "Native placement/adapter and full field-of-view clearance",
+        "Selected camera and mini22-to15 cable",
+        "Selected screw/contact stack",
+        "Actual ribbon path/loop/bend and latch handling"
+      ],
+      "blocks_unpowered_first_article": false
+    },
+    {
+      "id": "S01",
+      "state": "Owned TOF400C face20x12; supplier family16mm mounting span/D2 holes/9.6mm hood reference. Exact received depth, mounting-hole vertical datums and wired stack unknown.",
+      "can_finish_nominal_now": "Open rear adapters with adjustable mounting channels and individually disconnectable sensor branches. Leave rear solder/components and optical hood open; locate exact apertures only from received hood/lens datums.",
+      "required_before_release": [
+        "Owned-revision hole/hood/total-depth identification",
+        "Actual wire attachment and bend/connector stack",
+        "Native optical and complete service placement",
+        "3.3V I2C levels/pullups/protocol/current qualification"
+      ],
+      "blocks_unpowered_first_article": false
+    },
+    {
+      "id": "S02",
+      "state": "Owned TC002C Duo catalog71x42x14; axes/plug inclusion/lens center/mated extension undefined and FOV references conflict.",
+      "can_finish_nominal_now": "Open adjustable body supports and a separately replaceable optical adapter, with accessible extension strain relief. Keep lens/plug side unobstructed; no final aperture from an invented centered lens.",
+      "required_before_release": [
+        "Body-axis, lens-center/protrusion and integrated USB-C datums",
+        "Chosen complete mated extension",
+        "Native installed/optical/service checks",
+        "Pi/Linux acquisition qualification"
+      ],
+      "blocks_unpowered_first_article": false
+    },
+    {
+      "id": "E01",
+      "state": "3S pack requirement;32x65x25 candidate allocation and independent two-strap cradle already authored.",
+      "can_finish_nominal_now": "Use the existing receiving cradle/strap trial and its nominal envelope; no new battery pocket is needed. Select lead landing after body/exit and real connectors are known.",
+      "required_before_release": [
+        "Wrapped body/lead exit and mated XT30/balance",
+        "Selected straps and actual retention handling",
+        "Complete lead disconnect and pack replacement tests"
+      ],
+      "blocks_unpowered_first_article": false
+    },
+    {
+      "id": "E02/E03",
+      "state": "Four retained M2.5 mounts per board are authored. Pi Zero2W bare-board default/no added header/case; OG Pixracer no added case. Native0.2mm sheets are references only.",
+      "can_finish_nominal_now": "Maintain the current independently removable board interfaces and use conservative published complete-board height allocations for connector development. Do not replace missing PCB/contact-plane dimensions with the reference-sheet thickness.",
+      "required_before_release": [
+        "Actual board/accessory/contact stack, selected screw lengths/heads",
+        "Complete Pixracer plugs and Pi USB/CSI/microSD handling",
+        "Printed nut/keeper and installation/service qualification"
+      ],
+      "blocks_unpowered_first_article": false
+    }
+  ],
+  "physical_print_or_powered_test": false,
+  "frozen_native_baseline": {
+    "revision": "S29",
+    "sha256": "6d5f23d2cdf6bca129a64fd365f4c606f9b20ed3f1b906123fca6e27ebf2c0fc",
+    "features": 2688,
+    "views": 37,
+    "current_canonical_binding": false
+  },
+  "installed": false,
+  "selected": false,
+  "print_released": false,
+  "files": [
+    {
+      "file": "design/interior-refit-2026-10-10/print-mount-proposals/mux/mux-mount-candidate.step",
+      "sha256": "abdca7c4996a66571733dc661745912df7b80ae75f830a27575ea466a7bb508a",
+      "bytes": 475521
+    },
+    {
+      "file": "design/interior-refit-2026-10-10/print-mount-proposals/mux/mux-mount-candidate.stl",
+      "sha256": "0e590fe11a067b3018d9d185500ea72c2f1fb6cfddbc92dc8e4252c7c4c6b320",
+      "bytes": 1094183
+    },
+    {
+      "file": "design/interior-refit-2026-10-10/print-mount-proposals/mux/native-drawing.svg",
+      "sha256": "6cd7b8f8340240f9b0ce3d25705c8e57fe572c6a3833ec25a5cb3490e848ee00",
+      "bytes": 105217
+    }
+  ]
+}

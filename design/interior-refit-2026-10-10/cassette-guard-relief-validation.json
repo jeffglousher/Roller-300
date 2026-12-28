@@ -1,0 +1,3334 @@
+{
+  "schema_version": 1,
+  "record_kind": "Current guard edge relief and rigid cassette lift against guards",
+  "revision": "S29",
+  "source": "Roller-300.nbcad",
+  "source_sha256": "6d5f23d2cdf6bca129a64fd365f4c606f9b20ed3f1b906123fca6e27ebf2c0fc",
+  "features": 2688,
+  "feature_errors": 0,
+  "native_named_views": 37,
+  "checked_date_local": "2026-10-11",
+  "status": "saved_native_reliefs_pass_scoped_cassette_clearance",
+  "canonical_binding_verified": true,
+  "native_executable_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+  "source_geometry": [
+    {
+      "semantic_body_id": 505,
+      "native_import_body_id": 1,
+      "STEP_sha256": "d61b3d357263473d63996aed7fe1c89c771fa8c98ab5f45e5caeeb22333091cb"
+    },
+    {
+      "semantic_body_id": 558,
+      "native_import_body_id": 2,
+      "STEP_sha256": "75e45e808edb7a551a94eca89c229ea308a9512f2ecd709b1c5b32cf8fb3fa43"
+    },
+    {
+      "semantic_body_id": 575,
+      "native_import_body_id": 3,
+      "STEP_sha256": "f43ef7b2ff3be5d050cf333fd601aa8071a7e70f62780a4faa24029f4210d4ef"
+    }
+  ],
+  "guard_reliefs": [
+    {
+      "semantic_body_id": 558,
+      "STEP_sha256": "aba875f0459db7e2f38a2818e03279b87f134c4f19b86b5032c9e27c95e94db7",
+      "manifold_solid_brep_count": 1,
+      "closed_shell_count": 1,
+      "cut_min_mm": [
+        6.5,
+        62.7,
+        151
+      ],
+      "cut_max_mm": [
+        23,
+        68,
+        170
+      ],
+      "native_helper_body_id": 4
+    },
+    {
+      "semantic_body_id": 575,
+      "STEP_sha256": "4b618397edeb9d77a0e0f1a97ada86093495c74e956412cba130833ef61829ab",
+      "manifold_solid_brep_count": 1,
+      "closed_shell_count": 1,
+      "cut_min_mm": [
+        16,
+        -69.5,
+        151
+      ],
+      "cut_max_mm": [
+        23,
+        -62.7,
+        170
+      ],
+      "native_helper_body_id": 6
+    }
+  ],
+  "cut_scope": "Two open-edge XY notches through Z151..170. No added reinforcement, screw, mounting plate or relocated board datum.",
+  "closed_native_geometry": {
+    "each_guard_manifold_solid_brep_count": 1,
+    "each_guard_closed_shell_count": 1,
+    "native_feature_errors": 0
+  },
+  "screw_and_keeper_region_preservation": [
+    {
+      "semantic_body_id": 558,
+      "native_difference_metric": {
+        "bbox_max": [
+          23.0,
+          68.0,
+          163.6999969482422
+        ],
+        "bbox_min": [
+          6.5,
+          64.30000305175781,
+          156.0
+        ],
+        "id": 2,
+        "name": "Body2",
+        "triangle_count": 12,
+        "vertex_count": 36
+      },
+      "screw_keeper_protected_X_bounds_mm": [
+        -19,
+        -5
+      ],
+      "minimum_X_separation_from_protected_region_mm": 11.5,
+      "screw_and_keeper_regions_unchanged": true
+    },
+    {
+      "semantic_body_id": 575,
+      "native_difference_metric": {
+        "bbox_max": [
+          23.0,
+          -64.30000305175781,
+          163.6999969482422
+        ],
+        "bbox_min": [
+          16.0,
+          -69.5,
+          156.0
+        ],
+        "id": 3,
+        "name": "Body3",
+        "triangle_count": 12,
+        "vertex_count": 36
+      },
+      "screw_keeper_protected_X_bounds_mm": [
+        -19,
+        -5
+      ],
+      "minimum_X_separation_from_protected_region_mm": 21.0,
+      "screw_and_keeper_regions_unchanged": true
+    }
+  ],
+  "filled_anchor_sweep_checks": [
+    {
+      "label": "positive inner tie",
+      "sweep_min_mm": [
+        7,
+        59,
+        150
+      ],
+      "sweep_max_mm": [
+        13,
+        67.5,
+        238.5
+      ],
+      "fixed_semantic_body_id": 558,
+      "native_exact_pair": {
+        "below_clearance": true,
+        "body_a": 4,
+        "body_b": 8,
+        "closest_point_a": [
+          6.5,
+          64.3,
+          163.7
+        ],
+        "closest_point_b": [
+          7.0,
+          64.3,
+          163.7
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.5,
+        "occurrence_a": 4,
+        "occurrence_b": 6,
+        "overlap_volume_mm3": 0.0
+      }
+    },
+    {
+      "label": "positive inner tie",
+      "sweep_min_mm": [
+        7,
+        59,
+        150
+      ],
+      "sweep_max_mm": [
+        13,
+        67.5,
+        238.5
+      ],
+      "fixed_semantic_body_id": 575,
+      "native_exact_pair": {
+        "below_clearance": true,
+        "body_a": 6,
+        "body_b": 8,
+        "closest_point_a": [
+          -5.2,
+          -63.2,
+          156.0
+        ],
+        "closest_point_b": [
+          7.0,
+          59.0,
+          156.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 122.8074916281576,
+        "occurrence_a": 5,
+        "occurrence_b": 6,
+        "overlap_volume_mm3": 0.0
+      }
+    },
+    {
+      "label": "positive outer tie",
+      "sweep_min_mm": [
+        16.5,
+        59,
+        150
+      ],
+      "sweep_max_mm": [
+        22.5,
+        67.5,
+        238.5
+      ],
+      "fixed_semantic_body_id": 558,
+      "native_exact_pair": {
+        "below_clearance": true,
+        "body_a": 4,
+        "body_b": 9,
+        "closest_point_a": [
+          23.000000000000004,
+          64.3,
+          163.7
+        ],
+        "closest_point_b": [
+          22.5,
+          64.3,
+          163.7
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.5,
+        "occurrence_a": 4,
+        "occurrence_b": 7,
+        "overlap_volume_mm3": 0.0
+      }
+    },
+    {
+      "label": "positive outer tie",
+      "sweep_min_mm": [
+        16.5,
+        59,
+        150
+      ],
+      "sweep_max_mm": [
+        22.5,
+        67.5,
+        238.5
+      ],
+      "fixed_semantic_body_id": 575,
+      "native_exact_pair": {
+        "below_clearance": true,
+        "body_a": 6,
+        "body_b": 9,
+        "closest_point_a": [
+          16.0,
+          -64.29999999999998,
+          163.7
+        ],
+        "closest_point_b": [
+          16.5,
+          59.0,
+          163.7
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 123.30101378334241,
+        "occurrence_a": 5,
+        "occurrence_b": 7,
+        "overlap_volume_mm3": 0.0
+      }
+    },
+    {
+      "label": "negative outer tie",
+      "sweep_min_mm": [
+        16.5,
+        -69,
+        150
+      ],
+      "sweep_max_mm": [
+        22.5,
+        -61,
+        238.5
+      ],
+      "fixed_semantic_body_id": 558,
+      "native_exact_pair": {
+        "below_clearance": true,
+        "body_a": 4,
+        "body_b": 10,
+        "closest_point_a": [
+          23.000000000000004,
+          64.3,
+          163.7
+        ],
+        "closest_point_b": [
+          22.5,
+          -61.0,
+          163.7
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 125.30099760177491,
+        "occurrence_a": 4,
+        "occurrence_b": 8,
+        "overlap_volume_mm3": 0.0
+      }
+    },
+    {
+      "label": "negative outer tie",
+      "sweep_min_mm": [
+        16.5,
+        -69,
+        150
+      ],
+      "sweep_max_mm": [
+        22.5,
+        -61,
+        238.5
+      ],
+      "fixed_semantic_body_id": 575,
+      "native_exact_pair": {
+        "below_clearance": true,
+        "body_a": 6,
+        "body_b": 10,
+        "closest_point_a": [
+          23.0,
+          -64.3,
+          163.7
+        ],
+        "closest_point_b": [
+          22.5,
+          -64.3,
+          163.7
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.5,
+        "occurrence_a": 5,
+        "occurrence_b": 8,
+        "overlap_volume_mm3": 0.0
+      }
+    }
+  ],
+  "full_rigid_P08_lift_against_guards": {
+    "moving_semantic_body_id": 505,
+    "stationary_semantic_body_ids": [
+      558,
+      575
+    ],
+    "translation_direction": [
+      0,
+      0,
+      1
+    ],
+    "translation_range_mm": [
+      0,
+      80
+    ],
+    "samples": [
+      {
+        "z_mm": 0,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                -6.5,
+                60.5,
+                153.0
+              ],
+              "closest_point_b": [
+                -5.8,
+                63.2,
+                153.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 2.7892651361962733,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                153.0
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                156.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 3.0413812651491097,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 1,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                154.0
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                156.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 2.0615528128088303,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                154.0
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                156.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 2.0615528128088303,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 5,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                158.0
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                158.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                158.0
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                158.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 10,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                160.0
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                160.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                160.0
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                160.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 20,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                170.0
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 6.3198101237299955,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                170.0
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 6.3198101237299955,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 40,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                190.0
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 26.304752422328566,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                190.0
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 26.304752422328566,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 80,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                230.0
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 66.30188534272612,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                230.0
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 66.30188534272612,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 2.5,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                155.5
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                156.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.7071067811865476,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                155.5
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                156.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.7071067811865476,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 1.25,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                154.25
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                156.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 1.8200274723201295,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                154.25
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                156.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 1.8200274723201295,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 3.75,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                156.75
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                156.75
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                156.75
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                156.75
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 3.125,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                156.125
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                156.125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                156.125
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                156.125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 2.8125,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                155.8125
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                156.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5340002340823456,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                155.8125
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                156.0
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5340002340823456,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 3.4375,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                156.4375
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                156.4375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                156.4375
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                156.4375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 4.375,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                157.375
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                157.375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                157.375
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                157.375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 4.0625,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                157.0625
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                157.0625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                157.0625
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                157.0625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 4.6875,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                157.6875
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                157.6875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                157.6875
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                157.6875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 7.5,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                157.5
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                157.5
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                157.5
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                157.5
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 6.25,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                7.0,
+                67.5,
+                159.25
+              ],
+              "closest_point_b": [
+                7.0,
+                68.0,
+                159.25
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                156.25
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                156.25
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 5.625,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                158.625
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                158.625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                158.625
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                158.625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 5.3125,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                158.3125
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                158.3125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                158.3125
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                158.3125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 5.9375,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                158.9375
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                158.9375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                22.5,
+                -69.0,
+                158.9375
+              ],
+              "closest_point_b": [
+                23.0,
+                -69.0,
+                158.9375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 6.875,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                156.875
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                156.875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                156.875
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                156.875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 6.5625,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                156.5625
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                156.5625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                156.5625
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                156.5625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 7.1875,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                157.1875
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                157.1875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                157.1875
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                157.1875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 8.75,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                158.75
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                158.75
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                158.75
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                158.75
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 8.125,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                158.125
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                158.125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                158.125
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                158.125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 7.8125,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                157.8125
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                157.8125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                157.8125
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                157.8125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 8.4375,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                158.4375
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                158.4375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                158.4375
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                158.4375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 9.375,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                159.375
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                159.375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                159.375
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                159.375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 9.0625,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                159.0625
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                159.0625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                159.0625
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                159.0625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 9.6875,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                159.6875
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                159.6875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                159.6875
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                159.6875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 15.0,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                165.0
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 1.3928388277184225,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                165.0
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 1.3928388277184225,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 12.5,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                162.5
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                162.5
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                162.5
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                162.5
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 11.25,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                161.25
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                161.25
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                161.25
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                161.25
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 10.625,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                7.0,
+                67.5,
+                163.625
+              ],
+              "closest_point_b": [
+                7.0,
+                68.0,
+                163.625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                160.625
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                160.625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 10.3125,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                7.0,
+                67.5,
+                163.3125
+              ],
+              "closest_point_b": [
+                7.0,
+                68.0,
+                163.3125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                160.3125
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                160.3125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 10.9375,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                160.9375
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                160.9375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                160.9375
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                160.9375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 11.875,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                161.875
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                161.875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                161.875
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                161.875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 11.5625,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                161.5625
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                161.5625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                161.5625
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                161.5625
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 12.1875,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                162.1875
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                162.1875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                162.1875
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                162.1875
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 13.75,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                163.75
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5024937810560456,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                163.75
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5024937810560456,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 13.125,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                163.125
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                163.125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                163.125
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                163.125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 12.8125,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                162.8125
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                162.8125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                162.8125
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                162.8125
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 13.4375,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                163.4375
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                163.4375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                163.4375
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                163.4375
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.5,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 14.375,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                164.375
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.8400148808205812,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                164.375
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 0.8400148808205812,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 17.5,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                167.5
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 3.8327535793473713,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                167.5
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 3.8327535793473713,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 30.0,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                180.0
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 16.307666908543368,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                180.0
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 16.307666908543368,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "z_mm": 60.0,
+        "pairs": [
+          {
+            "fixed_semantic_body_id": 558,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 4,
+              "closest_point_a": [
+                22.5,
+                67.5,
+                210.0
+              ],
+              "closest_point_b": [
+                23.0,
+                67.5,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 46.30269970530877,
+              "occurrence_a": 1,
+              "occurrence_b": 4,
+              "overlap_volume_mm3": 0.0
+            }
+          },
+          {
+            "fixed_semantic_body_id": 575,
+            "native_exact_pair": {
+              "below_clearance": true,
+              "body_a": 1,
+              "body_b": 6,
+              "closest_point_a": [
+                16.5,
+                -69.0,
+                210.0
+              ],
+              "closest_point_b": [
+                16.0,
+                -69.0,
+                163.7
+              ],
+              "interfering": false,
+              "minimum_clearance_mm": 46.30269970530877,
+              "occurrence_a": 1,
+              "occurrence_b": 5,
+              "overlap_volume_mm3": 0.0
+            }
+          }
+        ]
+      }
+    ],
+    "native_exact_pair_count": 96,
+    "intervals": [
+      {
+        "interval_mm": [
+          0,
+          2.5
+        ],
+        "midpoint_mm": 1.25,
+        "minimum_clearance_mm": 1.8200274723201295,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 1.25,
+        "positive_clearance_lower_bound_mm": 0.5600274723201295,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          2.5,
+          3.125
+        ],
+        "midpoint_mm": 2.8125,
+        "minimum_clearance_mm": 0.5340002340823456,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.21150023408234564,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          3.125,
+          3.75
+        ],
+        "midpoint_mm": 3.4375,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          3.75,
+          4.375
+        ],
+        "midpoint_mm": 4.0625,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          4.375,
+          5.0
+        ],
+        "midpoint_mm": 4.6875,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          5.0,
+          5.625
+        ],
+        "midpoint_mm": 5.3125,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          5.625,
+          6.25
+        ],
+        "midpoint_mm": 5.9375,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          6.25,
+          6.875
+        ],
+        "midpoint_mm": 6.5625,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          6.875,
+          7.5
+        ],
+        "midpoint_mm": 7.1875,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          7.5,
+          8.125
+        ],
+        "midpoint_mm": 7.8125,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          8.125,
+          8.75
+        ],
+        "midpoint_mm": 8.4375,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          8.75,
+          9.375
+        ],
+        "midpoint_mm": 9.0625,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          9.375,
+          10.0
+        ],
+        "midpoint_mm": 9.6875,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          10.0,
+          10.625
+        ],
+        "midpoint_mm": 10.3125,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          10.625,
+          11.25
+        ],
+        "midpoint_mm": 10.9375,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          11.25,
+          11.875
+        ],
+        "midpoint_mm": 11.5625,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          11.875,
+          12.5
+        ],
+        "midpoint_mm": 12.1875,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          12.5,
+          13.125
+        ],
+        "midpoint_mm": 12.8125,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          13.125,
+          13.75
+        ],
+        "midpoint_mm": 13.4375,
+        "minimum_clearance_mm": 0.5,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.3125,
+        "positive_clearance_lower_bound_mm": 0.1775,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          13.75,
+          15.0
+        ],
+        "midpoint_mm": 14.375,
+        "minimum_clearance_mm": 0.8400148808205812,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 0.625,
+        "positive_clearance_lower_bound_mm": 0.20501488082058117,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          15.0,
+          20.0
+        ],
+        "midpoint_mm": 17.5,
+        "minimum_clearance_mm": 3.8327535793473713,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 2.5,
+        "positive_clearance_lower_bound_mm": 1.3227535793473715,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          20.0,
+          40.0
+        ],
+        "midpoint_mm": 30.0,
+        "minimum_clearance_mm": 16.307666908543368,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 10.0,
+        "positive_clearance_lower_bound_mm": 6.297666908543366,
+        "certified": true
+      },
+      {
+        "interval_mm": [
+          40.0,
+          80
+        ],
+        "midpoint_mm": 60.0,
+        "minimum_clearance_mm": 46.30269970530877,
+        "numeric_margin_mm": 0.01,
+        "translation_radius_mm": 20.0,
+        "positive_clearance_lower_bound_mm": 26.29269970530877,
+        "certified": true
+      }
+    ],
+    "numeric_margin_mm": 0.01,
+    "minimum_refinement_interval_mm": 0.15625,
+    "continuous_rigid_geometry_passed": true,
+    "minimum_positive_clearance_lower_bound_mm": 0.1775,
+    "method": "At each interval midpoint, minimum native exact separation to both guards minus 0.01mm numeric margin and half the translation interval gives a positive lower bound. Every interval covering0..80mm is positive.",
+    "native_queried_body_registrations": [
+      {
+        "semantic_body_id": 505,
+        "native_body_id": 1,
+        "native_occurrence_id": 1,
+        "STEP_sha256": "d61b3d357263473d63996aed7fe1c89c771fa8c98ab5f45e5caeeb22333091cb",
+        "registration_scope": "Owned isolated guard-relief helper; native import and queried assembly occurrence."
+      },
+      {
+        "semantic_body_id": 558,
+        "native_body_id": 4,
+        "native_occurrence_id": 4,
+        "STEP_sha256": "aba875f0459db7e2f38a2818e03279b87f134c4f19b86b5032c9e27c95e94db7",
+        "registration_scope": "Owned isolated guard-relief helper; native copy/cut/export body and queried assembly occurrence."
+      },
+      {
+        "semantic_body_id": 575,
+        "native_body_id": 6,
+        "native_occurrence_id": 5,
+        "STEP_sha256": "4b618397edeb9d77a0e0f1a97ada86093495c74e956412cba130833ef61829ab",
+        "registration_scope": "Owned isolated guard-relief helper; native copy/cut/export body and queried assembly occurrence."
+      }
+    ]
+  },
+  "complete_chassis_or_connected_service_qualified": false,
+  "physical_fit": false,
+  "powered_test": false,
+  "open_gates": [
+    "All other retained fixed-chassis pairs along complete lift",
+    "Actual cable ties and tie-head envelopes outside plastic anchors",
+    "Connected leads, plugs and bundle release",
+    "Actual print accuracy and hand/tool access"
+  ],
+  "scope": "Exact current P08 versus the two candidate modified guards only. Six additional conservative filled anchor prisms cover full80mm +Z local sweeps. The0.5mm plastic clearance does not include installed tie heads or cables. Board references are thin nominal sheets; populated PCB and connector handling remain unqualified.",
+  "geometry_transfer_certificate": {
+    "path": "design/interior-refit-2026-10-10/cassette-geometry-equivalence.json",
+    "sha256": "221389807bb556c384962f8cb892a027de1d3398d8d20735f33384e2c6783e93"
+  },
+  "final_added_pad_guard_sweeps": {
+    "passed": true,
+    "count": 6,
+    "cassette_translation_Z_mm": [
+      0,
+      80
+    ],
+    "minimum_clearance_mm": 1.5999999999999943,
+    "records": [
+      {
+        "anchor": "A04",
+        "fixed_guard_body": 558,
+        "prism_min_mm": [
+          2,
+          57.3,
+          150
+        ],
+        "prism_max_mm": [
+          13,
+          62.7,
+          233
+        ],
+        "native_exact_pair": {
+          "below_clearance": true,
+          "body_a": 9,
+          "body_b": 14,
+          "closest_point_a": [
+            6.5,
+            64.3,
+            163.7
+          ],
+          "closest_point_b": [
+            6.5,
+            62.7,
+            163.7
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 1.5999999999999943,
+          "occurrence_a": 9,
+          "occurrence_b": 14,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      {
+        "anchor": "A04",
+        "fixed_guard_body": 575,
+        "prism_min_mm": [
+          2,
+          57.3,
+          150
+        ],
+        "prism_max_mm": [
+          13,
+          62.7,
+          233
+        ],
+        "native_exact_pair": {
+          "below_clearance": true,
+          "body_a": 10,
+          "body_b": 14,
+          "closest_point_a": [
+            -5.2,
+            -63.2,
+            156.0
+          ],
+          "closest_point_b": [
+            2.0,
+            57.3,
+            156.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 120.714912086287,
+          "occurrence_a": 10,
+          "occurrence_b": 14,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      {
+        "anchor": "A05",
+        "fixed_guard_body": 558,
+        "prism_min_mm": [
+          11.5,
+          57.3,
+          150
+        ],
+        "prism_max_mm": [
+          22.5,
+          62.7,
+          233
+        ],
+        "native_exact_pair": {
+          "below_clearance": true,
+          "body_a": 9,
+          "body_b": 15,
+          "closest_point_a": [
+            23.0,
+            64.3,
+            156.0
+          ],
+          "closest_point_b": [
+            22.5,
+            62.7,
+            156.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 1.6763054614240156,
+          "occurrence_a": 9,
+          "occurrence_b": 15,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      {
+        "anchor": "A05",
+        "fixed_guard_body": 575,
+        "prism_min_mm": [
+          11.5,
+          57.3,
+          150
+        ],
+        "prism_max_mm": [
+          22.5,
+          62.7,
+          233
+        ],
+        "native_exact_pair": {
+          "below_clearance": true,
+          "body_a": 10,
+          "body_b": 15,
+          "closest_point_a": [
+            16.0,
+            -64.3,
+            156.0
+          ],
+          "closest_point_b": [
+            16.0,
+            57.3,
+            156.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 121.59999999999998,
+          "occurrence_a": 10,
+          "occurrence_b": 15,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      {
+        "anchor": "A03",
+        "fixed_guard_body": 558,
+        "prism_min_mm": [
+          -29,
+          -73.5,
+          150
+        ],
+        "prism_max_mm": [
+          -23,
+          -62.5,
+          233
+        ],
+        "native_exact_pair": {
+          "below_clearance": true,
+          "body_a": 16,
+          "body_b": 9,
+          "closest_point_a": [
+            -23.0,
+            -62.5,
+            156.0
+          ],
+          "closest_point_b": [
+            -5.8,
+            63.2,
+            156.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 126.87131275430235,
+          "occurrence_a": 16,
+          "occurrence_b": 9,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      {
+        "anchor": "A03",
+        "fixed_guard_body": 575,
+        "prism_min_mm": [
+          -29,
+          -73.5,
+          150
+        ],
+        "prism_max_mm": [
+          -23,
+          -62.5,
+          233
+        ],
+        "native_exact_pair": {
+          "below_clearance": true,
+          "body_a": 16,
+          "body_b": 10,
+          "closest_point_a": [
+            -23.0,
+            -64.3,
+            156.0
+          ],
+          "closest_point_b": [
+            -17.7,
+            -64.3,
+            156.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 5.300000000000001,
+          "occurrence_a": 16,
+          "occurrence_b": 10,
+          "overlap_volume_mm3": 0.0
+        }
+      }
+    ],
+    "scope": "Final505 is a native-verified subset of originald61 plus3 pad regions. All6 full cassette-direction pad swept prisms versus final guards pass. Originald61 full native continuous guard proof transfers by union/subset."
+  }
+}

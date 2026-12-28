@@ -1,0 +1,152 @@
+{
+  "revision": "S31",
+  "canonical_model": "Roller-300.nbcad",
+  "canonical_sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "printer": {
+    "name": "Bambu X2D",
+    "material": "PETG",
+    "nozzle_mm": 0.4,
+    "layer_height_mm": 0.2,
+    "walls": 5,
+    "infill_percent": 15,
+    "infill_pattern": "gyroid"
+  },
+  "article": "Unpowered, roof-open, one drive",
+  "stages": [
+    {
+      "order": 1,
+      "name": "Small receiving-fit gate",
+      "project": "first-prints/receiving-fit-gate-2026-10-06/Roller-300-small-fit-gate.3mf",
+      "sha256": "f180923b46ecce317e92434c337b2a468cb258a4eff7e72ce8628ad95386ea88",
+      "reference_grams_including_supports": 25.4811954498291,
+      "reference_seconds": 4567.048828125,
+      "gate": "Print first; verify keyed bores, nut/head seats and hardware receiving fits.",
+      "physical_print": false
+    },
+    {
+      "order": 2,
+      "name": "Carrier roof and bearing trial",
+      "project": "first-prints/carrier-roof-trial-2026-10-06/Roller-300-carrier-roof-trial.3mf",
+      "sha256": "e9e594cbadcb05bc3dd69df95a29f70676f9796038dc24e67cba1bd9a5220606",
+      "reference_grams_including_supports": 55.048553466796875,
+      "reference_seconds": 8543.80712890625,
+      "gate": "HOLD until receiving gate passes; verify bearing seats, unsupported roofs and nut insertion.",
+      "physical_print": false
+    },
+    {
+      "order": 3,
+      "name": "Corrected remaining four-part one-drive fixture plate",
+      "project": "first-prints/one-drive-fit-current-2026-10-12/Roller-300-one-drive-remaining-PETG.3mf",
+      "sha256": "3f6360fd61feb1ec97fd32a82744ed6f598b5aed88cb710c63232a468761adab",
+      "reference_grams_including_supports": 212.72,
+      "reference_seconds": 22509,
+      "gate": "HOLD until receiving and carrier trials pass. Print these four remaining pieces; reuse all passing earlier parts. Reprint any failed/revised earlier piece separately.",
+      "physical_print": false,
+      "native_body_ids": [
+        373,
+        9,
+        383,
+        378
+      ],
+      "reused_gate_body_ids": [
+        376,
+        377,
+        367,
+        10,
+        301,
+        437
+      ],
+      "validation": "first-prints/one-drive-fit-current-2026-10-12/project-validation.json"
+    },
+    {
+      "order": 4,
+      "name": "Selected open-face wheel, outboard down",
+      "project": "first-prints/chassis-fit-2026-10-07/outboard-down/Roller-300-wheel-open-fit.3mf",
+      "sha256": "49aff353152fd969ce95039b4033b7fee2abc18eb95a5ce0f70a2a688d776943",
+      "reference_grams_including_supports": 336.7090148925781,
+      "reference_seconds": 31108.98046875,
+      "gate": "HOLD until receiving/carrier fits pass; tread attachment is unfinished.",
+      "physical_print": false
+    }
+  ],
+  "current_definition_meshes": "first-prints/meshes/manifest.json",
+  "new_holder_layouts": [
+    {
+      "project": "design/interior-refit-2026-10-10/native/09-print-guards-HOLD-unsliced.3mf",
+      "sha256": "953bbcbfcb28c33992ed2dd5b2cbe738b9d7367e0291d75756ffcd65b1e30be5",
+      "native_bodies": [
+        558,
+        575
+      ],
+      "saved_view": "30 Print - removable guards TOP DOWN HOLD",
+      "status": "Original native bed-position reference; separate sliced fit project after interior receiving gate passes",
+      "source_sha256": "3e7ac8fe621c1da40d0b688711d06f410644346015d43f0add0ff2bc212c73da",
+      "revision": "S30",
+      "fit_project": "first-prints/current-holder-fit-2026-10-12/P09-s29-PETG.3mf",
+      "fit_project_sha256": "0e38660653e6b2f2b02fd6a31ca71f9836b8fdd3e991a2de38144d0ded01d552"
+    },
+    {
+      "project": "design/interior-refit-2026-10-10/native/10-print-carrier-HOLD-unsliced.3mf",
+      "sha256": "c6bd08f1667e6af7c26efd854f84cf56af651be6c7b06f170ea72da83c251f98",
+      "native_bodies": [
+        505
+      ],
+      "saved_view": "31 Print - updated electronics UNDERSIDE DOWN HOLD",
+      "status": "Original native bed-position reference; separate sliced fit project after interior receiving gate passes",
+      "source_sha256": "3e7ac8fe621c1da40d0b688711d06f410644346015d43f0add0ff2bc212c73da",
+      "revision": "S30",
+      "fit_project": "first-prints/current-holder-fit-2026-10-12/P08-cassette-s29-PETG.3mf",
+      "fit_project_sha256": "71bf4b01373026d25d4f1756b6bcc522995066b4d402c1c0df9ce0603bd152f0"
+    },
+    {
+      "project": "design/interior-refit-2026-10-10/native/11-print-cradle-HOLD-unsliced.3mf",
+      "sha256": "a0aae059d700659368e6932132d451b3476fafce8bc0201bf223fffd502b988c",
+      "native_bodies": [
+        664
+      ],
+      "saved_view": "32 Print - rear battery cradle FLOOR DOWN HOLD",
+      "status": "Original native bed-position reference; separate sliced fit project after interior receiving gate passes",
+      "source_sha256": "3e7ac8fe621c1da40d0b688711d06f410644346015d43f0add0ff2bc212c73da",
+      "revision": "S30",
+      "fit_project": "first-prints/current-holder-fit-2026-10-12/P11-s29-PETG.3mf",
+      "fit_project_sha256": "dfa77c10b83607f7e6b17b371b7fd7ade06386012016a9d4d8d6ad24225574b2"
+    },
+    {
+      "project": "design/interior-refit-2026-10-10/native/HOLD-single-hood-front-down.3mf",
+      "sha256": "86a6e8ed28151e810e4dedb24147a1ce3b5aedf44d6dfeec4746cdb83be3cc3a",
+      "native_bodies": [
+        461
+      ],
+      "saved_view": "40 Print - single structural hood FRONT DOWN HOLD",
+      "status": "UNSLICED HOLD; bed positioning only; no print release",
+      "source_sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+      "revision": "S31",
+      "physical_print": false
+    }
+  ],
+  "note": "Estimates include the selected staged kit with passing earlier pieces reused. The old ten-part stage3 is a geometry/placement baseline, not the selected print. Interior coupons and holder candidates are separate fit work. S31 changes only the full-vehicle hood. First-article stage geometry, project bytes, estimates and physical gates remain unchanged; only P08/P09/P11 remain active sliced holder candidates.",
+  "physical_print": false,
+  "powered_release": false,
+  "interior_receiving_gate": "first-prints/interior-fit-gate-2026-10-12/README.md",
+  "interior_holder_fit_projects": "first-prints/current-holder-fit-2026-10-12/holder-project-validation.json",
+  "retained_first_article_source": {
+    "revision": "S30",
+    "source_sha256": "3e7ac8fe621c1da40d0b688711d06f410644346015d43f0add0ff2bc212c73da",
+    "hood_transfer": "design/interior-refit-2026-10-10/hood-source-transfer-validation.json"
+  },
+  "retired_holder_layouts": [
+    {
+      "project": "design/interior-refit-2026-10-10/native/12-print-front-panel-HOLD-unsliced.3mf",
+      "sha256": "8dbb3fef8a4d2a16c5597853f5da23cdd62c131e531f8f6ba7e92786d4dc6e84",
+      "native_bodies": [
+        591
+      ],
+      "saved_view": "33 Print - front service skin FRONT DOWN HOLD",
+      "status": "Retired P10 separate skin; consumed into the current single P03 hood. Retained source/placement reference only.",
+      "source_sha256": "3e7ac8fe621c1da40d0b688711d06f410644346015d43f0add0ff2bc212c73da",
+      "revision": "S30",
+      "fit_project": "first-prints/current-holder-fit-2026-10-12/P10-s29-PETG.3mf",
+      "fit_project_sha256": "8920fb43992b828e0c07ff2238b51d329c90f1c5a2e43266367bfc2c8cbea046"
+    }
+  ]
+}

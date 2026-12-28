@@ -1,0 +1,259 @@
+{
+  "scope": "Support centerlines in declared protected interiors. Housing bed axis from exact export and selected rigid transform. Arc chords sampled at <=2 degrees. Zero in an inscribed square clears that square only.",
+  "physical_fit": false,
+  "prior_carrier_protected_slice": {
+    "positive_extrusion_features": {
+      "Support": 22657,
+      "Outer wall": 43315,
+      "Inner wall": 96003,
+      "Gap infill": 13141,
+      "Internal solid infill": 10568,
+      "Sparse infill": 93285,
+      "Floating vertical shell": 1706,
+      "Top surface": 2098,
+      "Support interface": 9544,
+      "Support transition": 2084,
+      "Overhang wall": 4178,
+      "Bridge": 2769
+    },
+    "regions": [
+      {
+        "name": "carrier-roof protected pocket1",
+        "box_min_mm": [
+          108.8878382,
+          82.74999840000001,
+          44.65
+        ],
+        "box_max_mm": [
+          119.787838,
+          110.35,
+          47.85
+        ],
+        "support_segments": 0,
+        "part_segments": 4605,
+        "part_layers_mm": [
+          44.8,
+          45.0,
+          45.2,
+          45.4,
+          45.6,
+          45.8,
+          46.0,
+          46.2,
+          46.4,
+          46.6,
+          46.8,
+          47.0,
+          47.2,
+          47.4,
+          47.6,
+          47.8
+        ],
+        "features": [
+          "Gap infill",
+          "Inner wall",
+          "Outer wall",
+          "Overhang wall"
+        ]
+      },
+      {
+        "name": "carrier-roof protected pocket2",
+        "box_min_mm": [
+          139.88783872000002,
+          82.74999840000001,
+          44.65
+        ],
+        "box_max_mm": [
+          150.78783948,
+          110.35,
+          47.85
+        ],
+        "support_segments": 0,
+        "part_segments": 4540,
+        "part_layers_mm": [
+          44.8,
+          45.0,
+          45.2,
+          45.4,
+          45.6,
+          45.8,
+          46.0,
+          46.2,
+          46.4,
+          46.6,
+          46.8,
+          47.0,
+          47.2,
+          47.4,
+          47.6,
+          47.8
+        ],
+        "features": [
+          "Gap infill",
+          "Inner wall",
+          "Outer wall",
+          "Overhang wall"
+        ]
+      }
+    ],
+    "method": "Positive-extrusion centerline intersects specified closed boxes; G2/G3 arcs sampled at <=2degree steps.",
+    "physical_fit": false,
+    "project_sha256": "e9e594cbadcb05bc3dd69df95a29f70676f9796038dc24e67cba1bd9a5220606"
+  },
+  "trials": [
+    {
+      "positive_extrusion_features": {
+        "Support": 36141,
+        "Brim": 545,
+        "Outer wall": 50655,
+        "Inner wall": 182369,
+        "Gap infill": 7275,
+        "Bottom surface": 476,
+        "Internal solid infill": 5946,
+        "Sparse infill": 105464,
+        "Floating vertical shell": 10166,
+        "Bridge": 2528,
+        "Top surface": 1133,
+        "Overhang wall": 1686,
+        "Support transition": 613,
+        "Support interface": 658
+      },
+      "regions": [
+        {
+          "name": "inboard D47.2 seat free central square",
+          "box_min_mm": [
+            114,
+            128.500732421875,
+            25.35
+          ],
+          "box_max_mm": [
+            142,
+            156.500732421875,
+            34.4
+          ],
+          "support_segments": 0,
+          "part_segments": 0,
+          "part_layers_mm": [],
+          "features": []
+        },
+        {
+          "name": "outboard D47.2 seat free central square",
+          "box_min_mm": [
+            114,
+            128.500732421875,
+            0.4
+          ],
+          "box_max_mm": [
+            142,
+            156.500732421875,
+            9.1
+          ],
+          "support_segments": 0,
+          "part_segments": 0,
+          "part_layers_mm": [],
+          "features": []
+        },
+        {
+          "name": "internal through bore central square",
+          "box_min_mm": [
+            114,
+            128.500732421875,
+            9.8
+          ],
+          "box_max_mm": [
+            142,
+            156.500732421875,
+            24.5
+          ],
+          "support_segments": 0,
+          "part_segments": 0,
+          "part_layers_mm": [],
+          "features": []
+        }
+      ],
+      "method": "Positive-extrusion centerline intersects specified closed boxes; G2/G3 arcs sampled at <=2degree steps.",
+      "physical_fit": false,
+      "full_radius_bore_audit": {
+        "axis_xy_mm": [
+          128,
+          142.500732421875
+        ],
+        "centerline_inside_wall_guard_mm": 0.05,
+        "regions": [
+          {
+            "zone": "outboard 6906 seat",
+            "z_range_mm": [
+              0.35,
+              9.5
+            ],
+            "nominal_radius_mm": 23.6,
+            "segments": 0,
+            "nearest_support_radius_mm": null
+          },
+          {
+            "zone": "interbearing through bore",
+            "z_range_mm": [
+              9.95,
+              24.95
+            ],
+            "nominal_radius_mm": 20.5,
+            "segments": 0,
+            "nearest_support_radius_mm": null
+          },
+          {
+            "zone": "inboard 6906 seat",
+            "z_range_mm": [
+              25.55,
+              34.4
+            ],
+            "nominal_radius_mm": 23.6,
+            "segments": 0,
+            "nearest_support_radius_mm": null
+          }
+        ],
+        "scope": "Positive support centerlines in full circular, axially inset nominal seat and passage regions. Numerical arc error excluded from positive findings. No bead-width or print result inferred."
+      },
+      "plate_metadata": {
+        "index": "1",
+        "extruder_type": "0 1",
+        "nozzle_volume_type": "0 0",
+        "printer_model_id": "",
+        "nozzle_diameters": "0.4,0.4",
+        "timelapse_type": "0",
+        "prediction": "6270",
+        "weight": "52.77",
+        "pause_count": "0",
+        "first_layer_time": "0.000000",
+        "outside": "false",
+        "support_used": "true",
+        "label_object_enabled": "false",
+        "support_material_on_wipe_tower": "false",
+        "enable_filament_dynamic_map": "false",
+        "has_filament_switcher": "false",
+        "multi_nozzle_diameter_mode": "0",
+        "filament_maps": "1",
+        "limit_filament_maps": "0"
+      },
+      "plate_warnings": [],
+      "slicer_only_bore_blocker": true,
+      "role": "bearing-housing",
+      "orientation": "outboard down",
+      "support_enabled": true,
+      "print_bounds_mm": [
+        [
+          96.0,
+          160.0
+        ],
+        [
+          81.500732421875,
+          174.499267578125
+        ],
+        [
+          0.0,
+          37.899993896484375
+        ]
+      ],
+      "project_sha256": "7e80e90928b6d989c1f99094ddd78035ba33341583f7bf2e6406c3aaf4c0a9b0"
+    }
+  ]
+}

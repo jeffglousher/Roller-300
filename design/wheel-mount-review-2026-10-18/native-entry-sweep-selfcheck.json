@@ -1,0 +1,1270 @@
+{
+  "run_complete": true,
+  "owner": "Roller-300",
+  "method": "Independent native exported mesh volume/closedness check for the three-strip radial sweep constructor before the final receiving run.",
+  "constructor": "tools/verify_wheel_nut_entry.py",
+  "constructor_sha256": "e7e9d432f6f9b533a1aa2b7b6b5d042846cff420055b3e91f4b89d26294af68c",
+  "native_export_sha256": "f21b85c2111a4b80d35ac94c307523dee182c4eefd8829ee57de848e79a2f8da",
+  "native_export_bytes": 4408,
+  "mesh_review": {
+    "triangle_count": 20,
+    "encoding": "ASCII",
+    "bbox_min_mm": [
+      106.82457733154297,
+      137.10000610351562,
+      120.25
+    ],
+    "bbox_max_mm": [
+      118.17542266845703,
+      139.5,
+      125.75
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 128.87309144739993,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+  },
+  "expected_convex_hull_volume_mm3": 128.87344431475023,
+  "formula": "(regular hex area sqrt(3)/2*AF^2 + radial translation length5*hex transverse widthAF)*nutheight2.4",
+  "native_witness_geometry": {
+    "sketches": [
+      {
+        "feature_id": 1,
+        "name": "AUDIT radial Minkowski envelope selfcheck support strip0",
+        "plane": {
+          "type": "origin_plane",
+          "plane": "xy"
+        },
+        "basis": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "u": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "dimension_style": "aligned",
+        "grid_snap": true,
+        "snapshot": {
+          "offset_sides": {},
+          "reference_edges": [],
+          "entities": [
+            [
+              1,
+              {
+                "type": "point",
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0
+                }
+              }
+            ],
+            [
+              2,
+              {
+                "type": "point",
+                "position": {
+                  "x": 40.0,
+                  "y": 0.0
+                }
+              }
+            ],
+            [
+              3,
+              {
+                "type": "point",
+                "position": {
+                  "x": 40.0,
+                  "y": 2.4
+                }
+              }
+            ],
+            [
+              4,
+              {
+                "type": "point",
+                "position": {
+                  "x": 0.0,
+                  "y": 2.4
+                }
+              }
+            ],
+            [
+              5,
+              {
+                "type": "line",
+                "start": 1,
+                "end": 2
+              }
+            ],
+            [
+              6,
+              {
+                "type": "line",
+                "start": 2,
+                "end": 3
+              }
+            ],
+            [
+              7,
+              {
+                "type": "line",
+                "start": 3,
+                "end": 4
+              }
+            ],
+            [
+              8,
+              {
+                "type": "line",
+                "start": 4,
+                "end": 1
+              }
+            ]
+          ],
+          "generated_points": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "constraints": [
+            [
+              1,
+              {
+                "type": "horizontal",
+                "entity": 5
+              }
+            ],
+            [
+              2,
+              {
+                "type": "horizontal",
+                "entity": 7
+              }
+            ],
+            [
+              3,
+              {
+                "type": "vertical",
+                "entity": 6
+              }
+            ],
+            [
+              4,
+              {
+                "type": "vertical",
+                "entity": 8
+              }
+            ],
+            [
+              5,
+              {
+                "type": "distance",
+                "from": 1,
+                "to": 2,
+                "value": 40.0
+              }
+            ],
+            [
+              6,
+              {
+                "type": "distance",
+                "from": 1,
+                "to": 4,
+                "value": 2.4
+              }
+            ],
+            [
+              7,
+              {
+                "type": "fix",
+                "entity": 1
+              }
+            ]
+          ],
+          "fix_targets": {
+            "7": [
+              0.0,
+              0.0
+            ]
+          },
+          "params": {
+            "params": [
+              {
+                "id": 1,
+                "name": "d1",
+                "kind": "length",
+                "expression": null,
+                "value": 40.0
+              },
+              {
+                "id": 2,
+                "name": "d2",
+                "kind": "length",
+                "expression": null,
+                "value": 2.4
+              }
+            ],
+            "next_id": 2,
+            "next_name": 2
+          },
+          "dim_params": {
+            "5": 1,
+            "6": 2
+          },
+          "dim_placements": {
+            "5": {
+              "x": 20.0,
+              "y": -10.0
+            },
+            "6": {
+              "x": -1.5,
+              "y": 1.2
+            }
+          },
+          "dim_modes": {
+            "5": "driving",
+            "6": "driving"
+          },
+          "next_entity": 8,
+          "next_constraint": 7
+        },
+        "profile_identities": {
+          "next": 1,
+          "records": [
+            {
+              "id": 0,
+              "key": [
+                [
+                  [
+                    {
+                      "entity": 5
+                    }
+                  ],
+                  1
+                ],
+                [
+                  [
+                    {
+                      "entity": 6
+                    }
+                  ],
+                  1
+                ],
+                [
+                  [
+                    {
+                      "entity": 7
+                    }
+                  ],
+                  1
+                ],
+                [
+                  [
+                    {
+                      "entity": 8
+                    }
+                  ],
+                  1
+                ]
+              ],
+              "shape": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  40000000,
+                  0
+                ],
+                [
+                  40000000,
+                  2400000
+                ],
+                [
+                  0,
+                  2400000
+                ]
+              ]
+            }
+          ]
+        },
+        "entity_id_high_water": 8
+      },
+      {
+        "feature_id": 4,
+        "name": "AUDIT radial Minkowski envelope selfcheck support strip1",
+        "plane": {
+          "type": "origin_plane",
+          "plane": "xy"
+        },
+        "basis": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "u": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "dimension_style": "aligned",
+        "grid_snap": true,
+        "snapshot": {
+          "offset_sides": {},
+          "reference_edges": [],
+          "entities": [
+            [
+              1,
+              {
+                "type": "point",
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0
+                }
+              }
+            ],
+            [
+              2,
+              {
+                "type": "point",
+                "position": {
+                  "x": 40.0,
+                  "y": 0.0
+                }
+              }
+            ],
+            [
+              3,
+              {
+                "type": "point",
+                "position": {
+                  "x": 40.0,
+                  "y": 2.4
+                }
+              }
+            ],
+            [
+              4,
+              {
+                "type": "point",
+                "position": {
+                  "x": 0.0,
+                  "y": 2.4
+                }
+              }
+            ],
+            [
+              5,
+              {
+                "type": "line",
+                "start": 1,
+                "end": 2
+              }
+            ],
+            [
+              6,
+              {
+                "type": "line",
+                "start": 2,
+                "end": 3
+              }
+            ],
+            [
+              7,
+              {
+                "type": "line",
+                "start": 3,
+                "end": 4
+              }
+            ],
+            [
+              8,
+              {
+                "type": "line",
+                "start": 4,
+                "end": 1
+              }
+            ]
+          ],
+          "generated_points": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "constraints": [
+            [
+              1,
+              {
+                "type": "horizontal",
+                "entity": 5
+              }
+            ],
+            [
+              2,
+              {
+                "type": "horizontal",
+                "entity": 7
+              }
+            ],
+            [
+              3,
+              {
+                "type": "vertical",
+                "entity": 6
+              }
+            ],
+            [
+              4,
+              {
+                "type": "vertical",
+                "entity": 8
+              }
+            ],
+            [
+              5,
+              {
+                "type": "distance",
+                "from": 1,
+                "to": 2,
+                "value": 40.0
+              }
+            ],
+            [
+              6,
+              {
+                "type": "distance",
+                "from": 1,
+                "to": 4,
+                "value": 2.4
+              }
+            ],
+            [
+              7,
+              {
+                "type": "fix",
+                "entity": 1
+              }
+            ]
+          ],
+          "fix_targets": {
+            "7": [
+              0.0,
+              0.0
+            ]
+          },
+          "params": {
+            "params": [
+              {
+                "id": 1,
+                "name": "d1",
+                "kind": "length",
+                "expression": null,
+                "value": 40.0
+              },
+              {
+                "id": 2,
+                "name": "d2",
+                "kind": "length",
+                "expression": null,
+                "value": 2.4
+              }
+            ],
+            "next_id": 2,
+            "next_name": 2
+          },
+          "dim_params": {
+            "5": 1,
+            "6": 2
+          },
+          "dim_placements": {
+            "5": {
+              "x": 20.0,
+              "y": -10.0
+            },
+            "6": {
+              "x": -1.5,
+              "y": 1.2
+            }
+          },
+          "dim_modes": {
+            "5": "driving",
+            "6": "driving"
+          },
+          "next_entity": 8,
+          "next_constraint": 7
+        },
+        "profile_identities": {
+          "next": 1,
+          "records": [
+            {
+              "id": 0,
+              "key": [
+                [
+                  [
+                    {
+                      "entity": 5
+                    }
+                  ],
+                  1
+                ],
+                [
+                  [
+                    {
+                      "entity": 6
+                    }
+                  ],
+                  1
+                ],
+                [
+                  [
+                    {
+                      "entity": 7
+                    }
+                  ],
+                  1
+                ],
+                [
+                  [
+                    {
+                      "entity": 8
+                    }
+                  ],
+                  1
+                ]
+              ],
+              "shape": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  40000000,
+                  0
+                ],
+                [
+                  40000000,
+                  2400000
+                ],
+                [
+                  0,
+                  2400000
+                ]
+              ]
+            }
+          ]
+        },
+        "entity_id_high_water": 8
+      },
+      {
+        "feature_id": 9,
+        "name": "AUDIT radial Minkowski envelope selfcheck support strip2",
+        "plane": {
+          "type": "origin_plane",
+          "plane": "xy"
+        },
+        "basis": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "u": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "dimension_style": "aligned",
+        "grid_snap": true,
+        "snapshot": {
+          "offset_sides": {},
+          "reference_edges": [],
+          "entities": [
+            [
+              1,
+              {
+                "type": "point",
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0
+                }
+              }
+            ],
+            [
+              2,
+              {
+                "type": "point",
+                "position": {
+                  "x": 40.0,
+                  "y": 0.0
+                }
+              }
+            ],
+            [
+              3,
+              {
+                "type": "point",
+                "position": {
+                  "x": 40.0,
+                  "y": 2.4
+                }
+              }
+            ],
+            [
+              4,
+              {
+                "type": "point",
+                "position": {
+                  "x": 0.0,
+                  "y": 2.4
+                }
+              }
+            ],
+            [
+              5,
+              {
+                "type": "line",
+                "start": 1,
+                "end": 2
+              }
+            ],
+            [
+              6,
+              {
+                "type": "line",
+                "start": 2,
+                "end": 3
+              }
+            ],
+            [
+              7,
+              {
+                "type": "line",
+                "start": 3,
+                "end": 4
+              }
+            ],
+            [
+              8,
+              {
+                "type": "line",
+                "start": 4,
+                "end": 1
+              }
+            ]
+          ],
+          "generated_points": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "constraints": [
+            [
+              1,
+              {
+                "type": "horizontal",
+                "entity": 5
+              }
+            ],
+            [
+              2,
+              {
+                "type": "horizontal",
+                "entity": 7
+              }
+            ],
+            [
+              3,
+              {
+                "type": "vertical",
+                "entity": 6
+              }
+            ],
+            [
+              4,
+              {
+                "type": "vertical",
+                "entity": 8
+              }
+            ],
+            [
+              5,
+              {
+                "type": "distance",
+                "from": 1,
+                "to": 2,
+                "value": 40.0
+              }
+            ],
+            [
+              6,
+              {
+                "type": "distance",
+                "from": 1,
+                "to": 4,
+                "value": 2.4
+              }
+            ],
+            [
+              7,
+              {
+                "type": "fix",
+                "entity": 1
+              }
+            ]
+          ],
+          "fix_targets": {
+            "7": [
+              0.0,
+              0.0
+            ]
+          },
+          "params": {
+            "params": [
+              {
+                "id": 1,
+                "name": "d1",
+                "kind": "length",
+                "expression": null,
+                "value": 40.0
+              },
+              {
+                "id": 2,
+                "name": "d2",
+                "kind": "length",
+                "expression": null,
+                "value": 2.4
+              }
+            ],
+            "next_id": 2,
+            "next_name": 2
+          },
+          "dim_params": {
+            "5": 1,
+            "6": 2
+          },
+          "dim_placements": {
+            "5": {
+              "x": 20.0,
+              "y": -10.0
+            },
+            "6": {
+              "x": -1.5,
+              "y": 1.2
+            }
+          },
+          "dim_modes": {
+            "5": "driving",
+            "6": "driving"
+          },
+          "next_entity": 8,
+          "next_constraint": 7
+        },
+        "profile_identities": {
+          "next": 1,
+          "records": [
+            {
+              "id": 0,
+              "key": [
+                [
+                  [
+                    {
+                      "entity": 5
+                    }
+                  ],
+                  1
+                ],
+                [
+                  [
+                    {
+                      "entity": 6
+                    }
+                  ],
+                  1
+                ],
+                [
+                  [
+                    {
+                      "entity": 7
+                    }
+                  ],
+                  1
+                ],
+                [
+                  [
+                    {
+                      "entity": 8
+                    }
+                  ],
+                  1
+                ]
+              ],
+              "shape": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  40000000,
+                  0
+                ],
+                [
+                  40000000,
+                  2400000
+                ],
+                [
+                  0,
+                  2400000
+                ]
+              ]
+            }
+          ]
+        },
+        "entity_id_high_water": 8
+      }
+    ],
+    "extrudes": [
+      {
+        "feature_id": 2,
+        "name": "Extrude1",
+        "source_face": null,
+        "source_face_key": null,
+        "source_face_signature": null,
+        "source_face_basis": null,
+        "sketch_name": "AUDIT radial Minkowski envelope selfcheck support strip0",
+        "profile_indices": [
+          0
+        ],
+        "operation": "new_body",
+        "extent": {
+          "type": "distance",
+          "distance": 5.5
+        },
+        "taper_angle_deg": 0.0,
+        "flip": false,
+        "target_body_ids": [],
+        "to_face_basis": null,
+        "new_body_ids": [
+          1
+        ]
+      },
+      {
+        "feature_id": 5,
+        "name": "Extrude2",
+        "source_face": null,
+        "source_face_key": null,
+        "source_face_signature": null,
+        "source_face_basis": null,
+        "sketch_name": "AUDIT radial Minkowski envelope selfcheck support strip1",
+        "profile_indices": [
+          0
+        ],
+        "operation": "new_body",
+        "extent": {
+          "type": "distance",
+          "distance": 9.830127018922193
+        },
+        "taper_angle_deg": 0.0,
+        "flip": false,
+        "target_body_ids": [],
+        "to_face_basis": null,
+        "new_body_ids": [
+          2
+        ]
+      },
+      {
+        "feature_id": 10,
+        "name": "Extrude3",
+        "source_face": null,
+        "source_face_key": null,
+        "source_face_signature": null,
+        "source_face_basis": null,
+        "sketch_name": "AUDIT radial Minkowski envelope selfcheck support strip2",
+        "profile_indices": [
+          0
+        ],
+        "operation": "new_body",
+        "extent": {
+          "type": "distance",
+          "distance": 9.830127018922193
+        },
+        "taper_angle_deg": 0.0,
+        "flip": false,
+        "target_body_ids": [],
+        "to_face_basis": null,
+        "new_body_ids": [
+          3
+        ]
+      }
+    ],
+    "body_features": [
+      {
+        "type": "move_copy",
+        "feature_id": 3,
+        "name": "MoveCopy1",
+        "body_ids": [
+          1
+        ],
+        "translation": {
+          "x": -20.0,
+          "y": 137.1,
+          "z": 120.25
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": false,
+        "result_body_ids": [
+          1
+        ]
+      },
+      {
+        "type": "move_copy",
+        "feature_id": 6,
+        "name": "MoveCopy2",
+        "body_ids": [
+          2
+        ],
+        "translation": {
+          "x": -20.0,
+          "y": 137.1,
+          "z": 118.08493649053891
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": false,
+        "result_body_ids": [
+          2
+        ]
+      },
+      {
+        "type": "move_copy",
+        "feature_id": 7,
+        "name": "MoveCopy3",
+        "body_ids": [
+          2
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          0.49999999999999994,
+          0.0,
+          0.8660254037844387
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": false,
+        "result_body_ids": [
+          2
+        ]
+      },
+      {
+        "type": "combine",
+        "feature_id": 8,
+        "name": "Combine1",
+        "target_body_id": 1,
+        "tool_body_ids": [
+          2
+        ],
+        "operation": "intersect",
+        "keep_tools": false
+      },
+      {
+        "type": "move_copy",
+        "feature_id": 11,
+        "name": "MoveCopy4",
+        "body_ids": [
+          3
+        ],
+        "translation": {
+          "x": -20.0,
+          "y": 137.1,
+          "z": 118.08493649053891
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": false,
+        "result_body_ids": [
+          3
+        ]
+      },
+      {
+        "type": "move_copy",
+        "feature_id": 12,
+        "name": "MoveCopy5",
+        "body_ids": [
+          3
+        ],
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation": [
+          0.0,
+          -0.49999999999999994,
+          0.0,
+          0.8660254037844387
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": false,
+        "result_body_ids": [
+          3
+        ]
+      },
+      {
+        "type": "combine",
+        "feature_id": 13,
+        "name": "Combine2",
+        "target_body_id": 1,
+        "tool_body_ids": [
+          3
+        ],
+        "operation": "intersect",
+        "keep_tools": false
+      },
+      {
+        "type": "move_copy",
+        "feature_id": 14,
+        "name": "MoveCopy6",
+        "body_ids": [
+          1
+        ],
+        "translation": {
+          "x": 112.5,
+          "y": 0.0,
+          "z": -0.0
+        },
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pivot": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 123.0
+        },
+        "copy": false,
+        "result_body_ids": [
+          1
+        ]
+      }
+    ]
+  },
+  "native_history": {
+    "features": [
+      {
+        "id": 1,
+        "name": "AUDIT radial Minkowski envelope selfcheck support strip0",
+        "kind": "sketch",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Extrude1",
+        "kind": "extrude",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 3,
+        "name": "MoveCopy1",
+        "kind": "move_copy",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 4,
+        "name": "AUDIT radial Minkowski envelope selfcheck support strip1",
+        "kind": "sketch",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 5,
+        "name": "Extrude2",
+        "kind": "extrude",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 6,
+        "name": "MoveCopy2",
+        "kind": "move_copy",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 7,
+        "name": "MoveCopy3",
+        "kind": "move_copy",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 8,
+        "name": "Combine1",
+        "kind": "combine",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 9,
+        "name": "AUDIT radial Minkowski envelope selfcheck support strip2",
+        "kind": "sketch",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Extrude3",
+        "kind": "extrude",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 11,
+        "name": "MoveCopy4",
+        "kind": "move_copy",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 12,
+        "name": "MoveCopy5",
+        "kind": "move_copy",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 13,
+        "name": "Combine2",
+        "kind": "combine",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      },
+      {
+        "id": 14,
+        "name": "MoveCopy6",
+        "kind": "move_copy",
+        "suppressed": false,
+        "status": {
+          "state": "ok"
+        }
+      }
+    ],
+    "rollback_index": 14
+  },
+  "native_error_count": 0,
+  "source_models_loaded_or_changed": false,
+  "gui_touched": false,
+  "physical_release": "HOLD"
+}

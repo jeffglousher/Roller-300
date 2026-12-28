@@ -1,0 +1,1627 @@
+{
+  "schema_version": 1,
+  "revision": "NIW4-organic-light-R2-prototype",
+  "run_complete": true,
+  "status": "FINAL LIGHTER ORGANIC GEOMETRIC PROTOTYPE COMPLETE; loads, physical fit and quietness HOLD",
+  "owner": "Roller-300",
+  "native_output_budget_bytes": 33554432,
+  "new_study_budget_bytes": 67108864,
+  "inputs": {
+    "source_light_record": {
+      "path": "design/indoor-wheel-2026-10-18/native-organic-light-prototype.json",
+      "sha256": "70044cab472c28c6c68425e9c83188137731b5f97bdd9cecd10678c5d2f9c321"
+    },
+    "source_light_native": {
+      "path": "design/indoor-wheel-2026-10-18/native/NIW4-organic-light-prototype.limo",
+      "sha256": "c4fd8b5354768c4af73a3d773df21cbec60ca921a82e2d0910538c52b88d2bcc",
+      "bytes": 2069460
+    },
+    "donor_native": {
+      "path": "design/indoor-wheel-2026-10-17/native/Roller-300-indoor-wheel-NIW3-R1.limo",
+      "sha256": "ff4d7a2fc10aa59ea78c5f1571a4bbea74d851e963dc94ffe3a7f24a8df495b2"
+    },
+    "donor_internal_validation": {
+      "path": "design/indoor-wheel-2026-10-17/native-validation.json",
+      "sha256": "0a89d2e48b8eaf1d6e9e1c2f765dd8e93df54369e3949681c1d28762ba807845"
+    },
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36"
+    },
+    "authoring_tool": {
+      "path": "tools/finish_organic_wheel_hardware.py",
+      "sha256": "6020798a2b51e3098da0de88a173d28523963c2ac73f6fac61c645f3f5fd35ed"
+    },
+    "shared_helper": {
+      "path": "tools/design_organic_wheel.py",
+      "sha256": "5170cc967c129299f8c60db4868ba628c72bcd64bea1f4c3fd2da9aea41c72c7"
+    },
+    "native_hex_helper": {
+      "path": "tools/restore_organic_wheel_hardware.py",
+      "sha256": "79fdcd38d2d473a55476c3d1714e1b8b79898dcf3cbda3d270204bfdb424795c"
+    }
+  },
+  "parts": {
+    "wheel-core": 1,
+    "tread": 41,
+    "retaining-ring": 48,
+    "fixed-spindle": 61,
+    "inner-spacer": 70,
+    "fixed-end-cap": 71,
+    "bearing-retainer": 75,
+    "bearing-reference-1": 85,
+    "bearing-reference-2": 86
+  },
+  "native_build": {
+    "executable_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+    "runtime_manifest_sha256": "ea89b27952a6b4ae46aab2752acc2c125d1e708fac7a6eaa81761d685c5be153",
+    "payload_file_count": 63,
+    "all_payload_hashes_match": true,
+    "source_revision": "eb71c32dba4b15aea7973d2511466d3325dc0ff2"
+  },
+  "physical_fit_qualified": false,
+  "strength_qualified": false,
+  "silent_behavior_qualified": false,
+  "known_load_limit_kg": null,
+  "FEA_performed": false,
+  "inherited_native_pocket_defects": [
+    {
+      "source_sketch_feature_id": 329,
+      "name": "NIW1 bearing cap nut 2",
+      "actual_native_points_XZ_mm": [
+        {
+          "x": -10.0,
+          "y": 100.0
+        },
+        {
+          "x": -10.767949192431116,
+          "y": 104.34936490538902
+        },
+        {
+          "x": -14.232050807568871,
+          "y": 104.34936490538902
+        },
+        {
+          "x": -15.96410161513775,
+          "y": 101.34936490538902
+        },
+        {
+          "x": -14.232050807568873,
+          "y": 98.34936490538902
+        },
+        {
+          "x": -10.383974596215559,
+          "y": 102.17468245269451
+        }
+      ]
+    },
+    {
+      "source_sketch_feature_id": 341,
+      "name": "NIW1 bearing cap nut 3",
+      "actual_native_points_XZ_mm": [
+        {
+          "x": -9.035898384862255,
+          "y": 144.65063509461095
+        },
+        {
+          "x": -10.0,
+          "y": 150.0
+        },
+        {
+          "x": -9.517949192431129,
+          "y": 147.32531754730547
+        },
+        {
+          "x": -14.232050807568887,
+          "y": 147.65063509461095
+        },
+        {
+          "x": -15.964101615137766,
+          "y": 144.65063509461095
+        },
+        {
+          "x": -14.23205080756889,
+          "y": 141.65063509461095
+        },
+        {
+          "x": -10.0,
+          "y": 141.65063509461095
+        }
+      ]
+    }
+  ],
+  "correction_reason": "The organic roots refilled existing cap screw/nut voids. Actual inherited nut2/3 polygons are also snap-distorted, so subtraction alone leaves overcut lobes. Three local diameter13mm bosses rebuild those regions, then trueAF6.05 pockets and exact screw bores are cut. This is the final hardware correction to the same12mm light geometry, not another strength variant.",
+  "previous_export_failure": "The first exact-nominal restoration saved a native model but native STL topology export rejected two vertex identities8.5634e-7mm apart atY132 in nut2. That failed model and witness are retained; neither was sliced as final geometry.",
+  "boss_repair": {
+    "diameter_mm": 13,
+    "center_radius_mm": 25,
+    "Y_interval_mm": [
+      131.9,
+      135.8
+    ],
+    "minimum_global_radius_mm": 18.5,
+    "protected_shoulder_opening_radius_mm": 17.5,
+    "outboard_bearing_seat_starts_Y_mm": 137
+  },
+  "nut_pocket": {
+    "across_flats_mm": 6.05,
+    "previous_intended_across_flats_mm": 6,
+    "Y_interval_mm": [
+      131.85,
+      135.85
+    ],
+    "nominal_AF6_design_witness_per_flat_clearance_mm": 0.025,
+    "geometry_is_hexagonal_for_antirotation": true,
+    "received_fit_qualified": false
+  },
+  "focused_native_pairs": [
+    {
+      "other_name": "tread",
+      "other_body_id": 41,
+      "native_query": {
+        "stationary": {
+          "body_id": 41,
+          "occurrence_id": 41,
+          "name": "Body41"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 41,
+          "body_b": 1,
+          "closest_point_a": [
+            121.0,
+            111.35,
+            123.0
+          ],
+          "closest_point_b": [
+            121.0,
+            111.19999999999999,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.15000000000000568,
+          "occurrence_a": 41,
+          "occurrence_b": 1,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "intentional_donor_contact": false
+    },
+    {
+      "other_name": "retaining-ring",
+      "other_body_id": 48,
+      "native_query": {
+        "stationary": {
+          "body_id": 48,
+          "occurrence_id": 48,
+          "name": "Body48"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 48,
+          "closest_point_a": [
+            -55.80000000000005,
+            146.8,
+            222.59292143521043
+          ],
+          "closest_point_b": [
+            -55.80000000000005,
+            146.8,
+            222.59292143521043
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 48,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "intentional_donor_contact": true
+    },
+    {
+      "other_name": "fixed-spindle",
+      "other_body_id": 61,
+      "native_query": {
+        "stationary": {
+          "body_id": 61,
+          "occurrence_id": 61,
+          "name": "Body61"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 61,
+          "closest_point_a": [
+            18.5,
+            65.25,
+            123.0
+          ],
+          "closest_point_b": [
+            18.5,
+            61.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 4.25,
+          "occurrence_a": 1,
+          "occurrence_b": 61,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "intentional_donor_contact": false
+    },
+    {
+      "other_name": "inner-spacer",
+      "other_body_id": 70,
+      "native_query": {
+        "stationary": {
+          "body_id": 70,
+          "occurrence_id": 70,
+          "name": "Body70"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 70,
+          "closest_point_a": [
+            17.5,
+            137.0,
+            123.0
+          ],
+          "closest_point_b": [
+            13.75,
+            137.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 3.7499999999999734,
+          "occurrence_a": 1,
+          "occurrence_b": 70,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "intentional_donor_contact": false
+    },
+    {
+      "other_name": "fixed-end-cap",
+      "other_body_id": 71,
+      "native_query": {
+        "stationary": {
+          "body_id": 71,
+          "occurrence_id": 71,
+          "name": "Body71"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 71,
+          "closest_point_a": [
+            18.5,
+            144.0,
+            123.0
+          ],
+          "closest_point_b": [
+            13.75,
+            144.1,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 4.751052514969709,
+          "occurrence_a": 1,
+          "occurrence_b": 71,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "intentional_donor_contact": false
+    },
+    {
+      "other_name": "bearing-retainer",
+      "other_body_id": 75,
+      "native_query": {
+        "stationary": {
+          "body_id": 75,
+          "occurrence_id": 75,
+          "name": "Body75"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 75,
+          "closest_point_a": [
+            26.7,
+            144.00000000000003,
+            123.0
+          ],
+          "closest_point_b": [
+            26.7,
+            144.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 75,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "intentional_donor_contact": true
+    },
+    {
+      "other_name": "bearing-reference-1",
+      "other_body_id": 85,
+      "native_query": {
+        "stationary": {
+          "body_id": 85,
+          "occurrence_id": 85,
+          "name": "Body85"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 85,
+          "closest_point_a": [
+            18.5,
+            76.0,
+            123.0
+          ],
+          "closest_point_b": [
+            18.5,
+            76.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 85,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "intentional_donor_contact": true
+    },
+    {
+      "other_name": "bearing-reference-2",
+      "other_body_id": 86,
+      "native_query": {
+        "stationary": {
+          "body_id": 86,
+          "occurrence_id": 86,
+          "name": "Body86"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 86,
+          "closest_point_a": [
+            18.5,
+            144.0,
+            123.0
+          ],
+          "closest_point_b": [
+            18.5,
+            144.0,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 86,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "intentional_donor_contact": true
+    },
+    {
+      "other_name": "candidate-frame",
+      "other_body_id": 96,
+      "native_query": {
+        "stationary": {
+          "body_id": 96,
+          "occurrence_id": 96,
+          "name": "Body96"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 96,
+          "closest_point_a": [
+            3.6521739130434705,
+            105.0,
+            102.32001872078013
+          ],
+          "closest_point_b": [
+            4.0,
+            105.0,
+            100.35049669418775
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 1.9999999999999907,
+          "occurrence_a": 1,
+          "occurrence_b": 96,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "intentional_donor_contact": false
+    }
+  ],
+  "void_witness_pairs": [
+    {
+      "witness": {
+        "role": "screw-bore",
+        "index": 1,
+        "body_id": 137,
+        "kind": "cylinder",
+        "diameter_mm": 3.4,
+        "center_XZ_mm": [
+          25.0,
+          123.0
+        ],
+        "Y_interval_mm": [
+          130,
+          144.1
+        ]
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 137,
+          "occurrence_id": 137,
+          "name": "Body137"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 137,
+          "closest_point_a": [
+            26.7,
+            144.00000000000003,
+            123.0
+          ],
+          "closest_point_b": [
+            26.7,
+            144.00000000000003,
+            123.0
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 137,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "native_witness_body_metrics": {
+        "bbox_max": [
+          26.700000762939453,
+          144.10000610351562,
+          124.69999694824219
+        ],
+        "bbox_min": [
+          23.299999237060547,
+          130.0,
+          121.30000305175781
+        ],
+        "id": 137,
+        "name": "Body137",
+        "triangle_count": 140,
+        "vertex_count": 420
+      }
+    },
+    {
+      "witness": {
+        "role": "nut-cell",
+        "index": 1,
+        "body_id": 138,
+        "kind": "hexagonal-prism",
+        "across_flats_mm": 6,
+        "center_XZ_mm": [
+          25.0,
+          123.0
+        ],
+        "Y_interval_mm": [
+          131.9,
+          135.8
+        ]
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 138,
+          "occurrence_id": 138,
+          "name": "Body138"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 138,
+          "closest_point_a": [
+            21.514248052605964,
+            131.9,
+            122.98749947546862
+          ],
+          "closest_point_b": [
+            21.535898990538904,
+            131.90000000000003,
+            122.99999965031242
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.02500034968758266,
+          "occurrence_a": 1,
+          "occurrence_b": 138,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "native_witness_body_metrics": {
+        "bbox_max": [
+          28.464099884033203,
+          135.8000030517578,
+          126.0
+        ],
+        "bbox_min": [
+          21.535898208618164,
+          131.89999389648438,
+          120.0
+        ],
+        "id": 138,
+        "name": "Body138",
+        "triangle_count": 20,
+        "vertex_count": 60
+      }
+    },
+    {
+      "witness": {
+        "role": "screw-bore",
+        "index": 2,
+        "body_id": 139,
+        "kind": "cylinder",
+        "diameter_mm": 3.4,
+        "center_XZ_mm": [
+          -12.499999999999995,
+          101.34936490538902
+        ],
+        "Y_interval_mm": [
+          130,
+          144.1
+        ]
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 139,
+          "occurrence_id": 139,
+          "name": "Body139"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 139,
+          "closest_point_a": [
+            -14.023174557170586,
+            135.85,
+            102.10430812735221
+          ],
+          "closest_point_b": [
+            -14.023174557170588,
+            135.85,
+            102.10430812735221
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 139,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "native_witness_body_metrics": {
+        "bbox_max": [
+          -10.800000190734863,
+          144.10000610351562,
+          103.04936218261719
+        ],
+        "bbox_min": [
+          -14.199999809265137,
+          130.0,
+          99.64936828613281
+        ],
+        "id": 139,
+        "name": "Body139",
+        "triangle_count": 140,
+        "vertex_count": 420
+      }
+    },
+    {
+      "witness": {
+        "role": "nut-cell",
+        "index": 2,
+        "body_id": 140,
+        "kind": "hexagonal-prism",
+        "across_flats_mm": 6,
+        "center_XZ_mm": [
+          -12.499999999999995,
+          101.34936490538902
+        ],
+        "Y_interval_mm": [
+          131.9,
+          135.8
+        ]
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 140,
+          "occurrence_id": 140,
+          "name": "Body140"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 140,
+          "closest_point_a": [
+            -10.767949798107775,
+            131.90000000000003,
+            104.37436490538903
+          ],
+          "closest_point_b": [
+            -10.767949798107775,
+            131.90000000000003,
+            104.34936455570144
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.02500034968758266,
+          "occurrence_a": 1,
+          "occurrence_b": 140,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "native_witness_body_metrics": {
+        "bbox_max": [
+          -9.035900115966797,
+          135.8000030517578,
+          104.349365234375
+        ],
+        "bbox_min": [
+          -15.96410083770752,
+          131.89999389648438,
+          98.349365234375
+        ],
+        "id": 140,
+        "name": "Body140",
+        "triangle_count": 20,
+        "vertex_count": 60
+      }
+    },
+    {
+      "witness": {
+        "role": "screw-bore",
+        "index": 3,
+        "body_id": 141,
+        "kind": "cylinder",
+        "diameter_mm": 3.4,
+        "center_XZ_mm": [
+          -12.50000000000001,
+          144.65063509461095
+        ],
+        "Y_interval_mm": [
+          130,
+          144.1
+        ]
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 141,
+          "occurrence_id": 141,
+          "name": "Body141"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 141,
+          "closest_point_a": [
+            -11.084612712779732,
+            144.0,
+            145.5922713445372
+          ],
+          "closest_point_b": [
+            -11.084612712779727,
+            144.0,
+            145.5922713445372
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 1.7763568394002505e-15,
+          "occurrence_a": 1,
+          "occurrence_b": 141,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "native_witness_body_metrics": {
+        "bbox_max": [
+          -10.800000190734863,
+          144.10000610351562,
+          146.3506317138672
+        ],
+        "bbox_min": [
+          -14.199999809265137,
+          130.0,
+          142.9506378173828
+        ],
+        "id": 141,
+        "name": "Body141",
+        "triangle_count": 140,
+        "vertex_count": 420
+      }
+    },
+    {
+      "witness": {
+        "role": "nut-cell",
+        "index": 3,
+        "body_id": 142,
+        "kind": "hexagonal-prism",
+        "across_flats_mm": 6,
+        "center_XZ_mm": [
+          -12.50000000000001,
+          144.65063509461095
+        ],
+        "Y_interval_mm": [
+          131.9,
+          135.8
+        ]
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 142,
+          "occurrence_id": 142,
+          "name": "Body142"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 142,
+          "closest_point_a": [
+            -10.767949798107791,
+            131.90000000000003,
+            147.67563509461095
+          ],
+          "closest_point_b": [
+            -10.767949798107791,
+            131.90000000000003,
+            147.65063474492337
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.02500034968757709,
+          "occurrence_a": 1,
+          "occurrence_b": 142,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "native_witness_body_metrics": {
+        "bbox_max": [
+          -9.035900115966797,
+          135.8000030517578,
+          147.650634765625
+        ],
+        "bbox_min": [
+          -15.96410083770752,
+          131.89999389648438,
+          141.650634765625
+        ],
+        "id": 142,
+        "name": "Body142",
+        "triangle_count": 20,
+        "vertex_count": 60
+      }
+    },
+    {
+      "witness": {
+        "role": "bearing-cap-recess",
+        "body_id": 143,
+        "kind": "cylinder",
+        "diameter_mm": 60.4,
+        "center_XZ_mm": [
+          0,
+          123
+        ],
+        "Y_interval_mm": [
+          144,
+          147.3
+        ]
+      },
+      "native_query": {
+        "stationary": {
+          "body_id": 143,
+          "occurrence_id": 143,
+          "name": "Body143"
+        },
+        "exact": true,
+        "pair": {
+          "below_clearance": true,
+          "body_a": 1,
+          "body_b": 143,
+          "closest_point_a": [
+            10.561481356266846,
+            144.0,
+            94.70697768775439
+          ],
+          "closest_point_b": [
+            10.561481356266846,
+            144.0,
+            94.70697768775439
+          ],
+          "interfering": false,
+          "minimum_clearance_mm": 0.0,
+          "occurrence_a": 1,
+          "occurrence_b": 143,
+          "overlap_volume_mm3": 0.0
+        }
+      },
+      "native_witness_body_metrics": {
+        "bbox_max": [
+          30.200000762939453,
+          147.3000030517578,
+          153.18161010742188
+        ],
+        "bbox_min": [
+          -30.126434326171875,
+          144.0,
+          92.81839752197266
+        ],
+        "id": 143,
+        "name": "Body143",
+        "triangle_count": 176,
+        "vertex_count": 528
+      }
+    }
+  ],
+  "repair_operations": [
+    {
+      "index": 1,
+      "center_XZ_mm": [
+        25.0,
+        123.0
+      ],
+      "boss_tool_body_id": 127,
+      "bore_tool_body_id": 128,
+      "hex_tool_body_id": 129
+    },
+    {
+      "index": 2,
+      "center_XZ_mm": [
+        -12.499999999999995,
+        101.34936490538902
+      ],
+      "boss_tool_body_id": 130,
+      "bore_tool_body_id": 131,
+      "hex_tool_body_id": 132
+    },
+    {
+      "index": 3,
+      "center_XZ_mm": [
+        -12.50000000000001,
+        144.65063509461095
+      ],
+      "boss_tool_body_id": 133,
+      "bore_tool_body_id": 134,
+      "hex_tool_body_id": 135
+    }
+  ],
+  "native_sections": [
+    {
+      "radial_X_mm": 45,
+      "method": "Identical native spline control points and same radial trims as deep comparison; reuse its explicitly sampled CAD-tessellation widths, with12mm native extrusion depth.",
+      "sampled_tangential_widths_mm": [
+        6.918091273203586
+      ],
+      "axial_depth_mm": 12,
+      "sampled_rectangular_lateral_I_mm4": [
+        996.2051433413166
+      ]
+    },
+    {
+      "radial_X_mm": 85,
+      "method": "Identical native spline control points and same radial trims as deep comparison; reuse its explicitly sampled CAD-tessellation widths, with12mm native extrusion depth.",
+      "sampled_tangential_widths_mm": [
+        5.776196997238273,
+        5.776196997238259
+      ],
+      "axial_depth_mm": 12,
+      "sampled_rectangular_lateral_I_mm4": [
+        831.7723676023112,
+        831.7723676023093
+      ]
+    }
+  ],
+  "cap_recess_tool_body_id": 136,
+  "native_body_metrics_after": [
+    {
+      "bbox_max": [
+        122.0,
+        146.8000030517578,
+        244.92567443847656
+      ],
+      "bbox_min": [
+        -122.0,
+        65.25,
+        1.0743191242218018
+      ],
+      "id": 1,
+      "name": "Body1",
+      "triangle_count": 20122,
+      "vertex_count": 60366
+    },
+    {
+      "bbox_max": [
+        123.0,
+        146.64999389648438,
+        245.92507934570312
+      ],
+      "bbox_min": [
+        -123.0,
+        111.3499984741211,
+        0.07492827624082565
+      ],
+      "id": 41,
+      "name": "Body41",
+      "triangle_count": 864,
+      "vertex_count": 2592
+    },
+    {
+      "bbox_max": [
+        122.0,
+        149.8000030517578,
+        244.92567443847656
+      ],
+      "bbox_min": [
+        -122.0,
+        146.8000030517578,
+        1.0743191242218018
+      ],
+      "id": 48,
+      "name": "Body48",
+      "triangle_count": 2456,
+      "vertex_count": 7368
+    },
+    {
+      "bbox_max": [
+        25.0,
+        144.10000610351562,
+        145.0
+      ],
+      "bbox_min": [
+        -25.0,
+        52.0,
+        48.120094299316406
+      ],
+      "id": 61,
+      "name": "Body61",
+      "triangle_count": 3218,
+      "vertex_count": 9654
+    },
+    {
+      "bbox_max": [
+        13.75,
+        137.0,
+        136.75
+      ],
+      "bbox_min": [
+        -13.75,
+        76.0,
+        109.25
+      ],
+      "id": 70,
+      "name": "Body70",
+      "triangle_count": 288,
+      "vertex_count": 864
+    },
+    {
+      "bbox_max": [
+        13.75,
+        145.89999389648438,
+        136.75
+      ],
+      "bbox_min": [
+        -13.75,
+        144.10000610351562,
+        109.25
+      ],
+      "id": 71,
+      "name": "Body71",
+      "triangle_count": 804,
+      "vertex_count": 2412
+    },
+    {
+      "bbox_max": [
+        30.0,
+        147.0,
+        152.98171997070312
+      ],
+      "bbox_min": [
+        -29.926921844482422,
+        144.0,
+        93.01827239990234
+      ],
+      "id": 75,
+      "name": "Body75",
+      "triangle_count": 768,
+      "vertex_count": 2304
+    },
+    {
+      "bbox_max": [
+        18.5,
+        76.0,
+        141.5
+      ],
+      "bbox_min": [
+        -18.5,
+        69.0,
+        104.5
+      ],
+      "id": 85,
+      "name": "Body85",
+      "triangle_count": 288,
+      "vertex_count": 864
+    },
+    {
+      "bbox_max": [
+        18.5,
+        144.0,
+        141.5
+      ],
+      "bbox_min": [
+        -18.5,
+        137.0,
+        104.5
+      ],
+      "id": 86,
+      "name": "Body86",
+      "triangle_count": 288,
+      "vertex_count": 864
+    },
+    {
+      "bbox_max": [
+        80.0,
+        105.0,
+        202.97390747070312
+      ],
+      "bbox_min": [
+        -79.9992904663086,
+        -105.0,
+        43.01942825317383
+      ],
+      "id": 96,
+      "name": "Body96",
+      "triangle_count": 14468,
+      "vertex_count": 43404
+    }
+  ],
+  "native_void_witness_project": {
+    "path": "design/indoor-wheel-2026-10-18/native/NIW4-organic-light-R2-void-witness.limo",
+    "sha256": "165b00018c9990a6bfa6cbe77cf90e272b2211099a0454c1b32c617f646952ed",
+    "bytes": 2079890,
+    "witnesses_are_construction_tools_not_installed_parts": true
+  },
+  "native_operations": [
+    {
+      "type": "move_copy",
+      "feature_id": 503,
+      "name": "MoveCopy143",
+      "body_ids": [
+        127
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 133.85000000000002,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        127
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 504,
+      "name": "Combine119",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        127
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 507,
+      "name": "MoveCopy144",
+      "body_ids": [
+        128
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 137.05,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        128
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 508,
+      "name": "Combine120",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        128
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 511,
+      "name": "MoveCopy145",
+      "body_ids": [
+        129
+      ],
+      "translation": {
+        "x": 25.0,
+        "y": 133.85,
+        "z": 123.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        129
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 512,
+      "name": "Combine121",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        129
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 515,
+      "name": "MoveCopy146",
+      "body_ids": [
+        130
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 133.85000000000002,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        130
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 516,
+      "name": "Combine122",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        130
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 519,
+      "name": "MoveCopy147",
+      "body_ids": [
+        131
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 137.05,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        131
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 520,
+      "name": "Combine123",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        131
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 523,
+      "name": "MoveCopy148",
+      "body_ids": [
+        132
+      ],
+      "translation": {
+        "x": -12.499999999999995,
+        "y": 133.85,
+        "z": 101.34936490538902
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        132
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 524,
+      "name": "Combine124",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        132
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 527,
+      "name": "MoveCopy149",
+      "body_ids": [
+        133
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 133.85000000000002,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        133
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 528,
+      "name": "Combine125",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        133
+      ],
+      "operation": "join",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 531,
+      "name": "MoveCopy150",
+      "body_ids": [
+        134
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 137.05,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        134
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 532,
+      "name": "Combine126",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        134
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 535,
+      "name": "MoveCopy151",
+      "body_ids": [
+        135
+      ],
+      "translation": {
+        "x": -12.50000000000001,
+        "y": 133.85,
+        "z": 144.65063509461095
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        135
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 536,
+      "name": "Combine127",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        135
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    },
+    {
+      "type": "move_copy",
+      "feature_id": 539,
+      "name": "MoveCopy152",
+      "body_ids": [
+        136
+      ],
+      "translation": {
+        "x": 0.0,
+        "y": 145.65,
+        "z": 0.0
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "pivot": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 123.0
+      },
+      "copy": false,
+      "result_body_ids": [
+        136
+      ]
+    },
+    {
+      "type": "combine",
+      "feature_id": 540,
+      "name": "Combine128",
+      "target_body_id": 1,
+      "tool_body_ids": [
+        136
+      ],
+      "operation": "cut",
+      "keep_tools": false
+    }
+  ],
+  "source_views_preserved_exactly": true,
+  "native_error_count": 0,
+  "native_feature_count": 540,
+  "native_project": {
+    "path": "design/indoor-wheel-2026-10-18/native/NIW4-organic-light-R2-prototype.limo",
+    "sha256": "c20011493f53593442baf6e1f1297625723314ef2d7b7c03fa76b984d3af2319",
+    "bytes": 2076026
+  },
+  "added_named_views": [
+    "13 NIW4L-R2 corrected organic rotor inboard",
+    "14 NIW4L-R2 corrected wheel assembly",
+    "15 NIW4L-R2 rebuilt cap hardware roots"
+  ],
+  "native_STL_export_evidence": {
+    "path": "design/indoor-wheel-2026-10-18/native/NIW4-organic-light-R2-native-export.zip",
+    "sha256": "a8977b44b8d45932ccba5eab10fa9715029762e122de08492773da562a1b3540",
+    "member": "native-ASCII-export.stl",
+    "native_member_sha256": "68547e2c89a8d919d4caa0d8126512bb236b3db543d6a198a8505f1da6e5abcf",
+    "native_member_bytes": 6530104,
+    "binary_serialization_geometry_proof": {
+      "current_encoding": "binary",
+      "retained_encoding": "ASCII",
+      "current_triangle_count": 26432,
+      "retained_triangle_count": 26432,
+      "ordered_float32_vertices_match": true,
+      "signed_zero_normalized": true,
+      "ordered_vertex_payload_sha256": "781910d3a06d1f6de48b0f4c858a90d0bbaad6a29f7a62b21aea1e3698aa6f67",
+      "retained_vertex_payload_sha256": "781910d3a06d1f6de48b0f4c858a90d0bbaad6a29f7a62b21aea1e3698aa6f67",
+      "facet_normals_match": false,
+      "whole_export_bytes_match": false
+    }
+  },
+  "rotor_STL": {
+    "path": "design/indoor-wheel-2026-10-18/native/NIW4-organic-light-R2-rotor.stl",
+    "sha256": "e19cce6edc68f710251244bf13222d771dbb16782cdf13f7c0e051f327587004",
+    "bytes": 1321684,
+    "mesh_review": {
+      "triangle_count": 26432,
+      "encoding": "binary",
+      "bbox_min_mm": [
+        -121.98509979248047,
+        65.25,
+        1.0037254095077515
+      ],
+      "bbox_max_mm": [
+        122.0,
+        146.8000030517578,
+        244.99627685546875
+      ],
+      "connected_components": 1,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "absolute_signed_mesh_volume_mm3": 225869.8824712234,
+      "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+      "vertex_merge_decimal_places_mm": 5
+    }
+  },
+  "chassis_added_material_axial_screen": {
+    "source_screen": {
+      "path": "design/indoor-wheel-2026-10-17/chassis-integration.json",
+      "sha256": "bd1a06adfb8e18dd9f56753f87b5cf430cd7cfd573e71e576f19505e1e7250b0"
+    },
+    "retained_source_body_ids": [
+      5,
+      10,
+      11,
+      12,
+      22,
+      27,
+      28,
+      29,
+      301,
+      309,
+      367,
+      368,
+      377,
+      378,
+      381,
+      382,
+      437,
+      440,
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      461,
+      505,
+      540,
+      541,
+      558,
+      575,
+      663,
+      664,
+      689
+    ],
+    "candidate_frame_body_id": 883,
+    "source_obstacle_max_Y_mm": 105.0,
+    "source_obstacle_min_Y_mm": -105.0,
+    "added_left_Y_interval_mm": [
+      131.9,
+      144
+    ],
+    "added_right_Y_interval_mm": [
+      -144,
+      -131.9
+    ],
+    "native_mesh_bbox_extra_allowance_mm": 0.2,
+    "left_conservative_axial_gap_mm": 26.700000000000006,
+    "right_conservative_axial_gap_mm": 26.700000000000006,
+    "scope": "Focused additive-material axial screen against retained S31 obstacles and the candidate frame; donor material/findings remain as recorded. This is not a new81-pair native matrix or a physical clearance allowance."
+  },
+  "approximate_added_solid_volume_mm3": 66506.5052663651,
+  "design_hardware_voids_qualified": true,
+  "canonical_saved_file_unchanged": true,
+  "native_output_bytes": 28901950,
+  "study_output_bytes": 51516422
+}

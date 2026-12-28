@@ -1,0 +1,663 @@
+{
+  "schema": "roller300.assembled-mass-and-loads.v1",
+  "date_local": "2026-10-18",
+  "status": "Planning estimate and proposed engineering targets, not structural/child-safety qualification",
+  "scope": "Full two-drive shaftless organic-wheel candidate with compact3S candidate, electronics and harness allowances. No external payload or child carried.",
+  "printed_rows": [
+    {
+      "item": "Candidate full frame",
+      "installed_count": 1,
+      "unit_mass_g": 483.17334901864547,
+      "subtotal_g": 483.17334901864547,
+      "planning_range_g": [
+        393.2806329221533,
+        561.8294756030762
+      ],
+      "basis": "Unsliced engineering estimate from native mesh; density1.28g/cm3. Fractions account for shell-dominated shapes; not infill percentage. Frame is unchanged NIW3 candidate.",
+      "sources": [
+        {
+          "path": "design/indoor-wheel-2026-10-17/native/niw3/candidate-frame.stl",
+          "sha256": "6be56db531ca33a1d6a8488acc171d486a65641952f326558c40623407539882"
+        }
+      ]
+    },
+    {
+      "item": "Single structural hood",
+      "installed_count": 1,
+      "unit_mass_g": 210.33151044627454,
+      "subtotal_g": 210.33151044627454,
+      "planning_range_g": [
+        197.1857910433824,
+        219.095323381536
+      ],
+      "basis": "Unsliced engineering estimate from native mesh; density1.28g/cm3. Fractions account for shell-dominated shapes; not infill percentage. Frame is unchanged NIW3 candidate.",
+      "sources": [
+        {
+          "path": "design/interior-refit-2026-10-10/native/HOLD-single-hood-definition.stl",
+          "sha256": "36252087008587c7f631c6e5f4c73ba1cfa6bbd4fce9dd51e960661d6e280f50"
+        }
+      ]
+    },
+    {
+      "item": "Two retained printed input assemblies (six pieces each)",
+      "installed_count": 2,
+      "unit_mass_g": 67.45740917863877,
+      "subtotal_g": 134.91481835727754,
+      "planning_range_g": [
+        121.42333652154979,
+        141.66055927514142
+      ],
+      "basis": "Carrier object-only G-code mass; five small pieces estimated fully solid from checked native-derived project meshes. No old output pulley, bearing caps or fixture.",
+      "sources": [
+        {
+          "path": "first-prints/receiving-fit-gate-2026-10-06/Roller-300-small-fit-gate.3mf",
+          "sha256": "f180923b46ecce317e92434c337b2a468cb258a4eff7e72ce8628ad95386ea88"
+        },
+        {
+          "path": "first-prints/one-drive-fit-current-2026-10-12/Roller-300-one-drive-remaining-PETG.3mf",
+          "sha256": "3f6360fd61feb1ec97fd32a82744ed6f598b5aed88cb710c63232a468761adab"
+        },
+        {
+          "path": "first-prints/carrier-roof-trial-2026-10-06/Roller-300-carrier-roof-trial.3mf",
+          "sha256": "e9e594cbadcb05bc3dd69df95a29f70676f9796038dc24e67cba1bd9a5220606"
+        }
+      ]
+    },
+    {
+      "item": "Electronics cassette",
+      "installed_count": 1,
+      "unit_mass_g": 11.631335550480939,
+      "subtotal_g": 11.631335550480939,
+      "planning_range_g": [
+        11.049768772956892,
+        12.212902328004986
+      ],
+      "basis": "Object-only positive G-code deposition; supports, startup and brim excluded",
+      "sources": [
+        {
+          "path": "first-prints/current-holder-fit-2026-10-12/P08-cassette-s29-PETG.3mf",
+          "sha256": "71bf4b01373026d25d4f1756b6bcc522995066b4d402c1c0df9ce0603bd152f0"
+        }
+      ]
+    },
+    {
+      "item": "Both internal guard roofs",
+      "installed_count": 1,
+      "unit_mass_g": 23.0004332182857,
+      "subtotal_g": 23.0004332182857,
+      "planning_range_g": [
+        21.850411557371412,
+        24.150454879199987
+      ],
+      "basis": "Object-only positive G-code deposition; supports, startup and brim excluded",
+      "sources": [
+        {
+          "path": "first-prints/current-holder-fit-2026-10-12/P09-s29-PETG.3mf",
+          "sha256": "0e38660653e6b2f2b02fd6a31ca71f9836b8fdd3e991a2de38144d0ded01d552"
+        }
+      ]
+    },
+    {
+      "item": "Battery cradle",
+      "installed_count": 1,
+      "unit_mass_g": 9.98441414922962,
+      "subtotal_g": 9.98441414922962,
+      "planning_range_g": [
+        9.48519344176814,
+        10.4836348566911
+      ],
+      "basis": "Object-only positive G-code deposition; supports, startup and brim excluded",
+      "sources": [
+        {
+          "path": "first-prints/current-holder-fit-2026-10-12/P11-s29-PETG.3mf",
+          "sha256": "dfa77c10b83607f7e6b17b371b7fd7ade06386012016a9d4d8d6ad24225574b2"
+        }
+      ]
+    },
+    {
+      "item": "Unfinished printed optical/power/harness mounts",
+      "installed_count": 1,
+      "unit_mass_g": 35,
+      "subtotal_g": 35,
+      "planning_range_g": [
+        15,
+        65
+      ],
+      "basis": "Explicit completion allowance for unmodeled printed mounts; purchased-mass allowances cover their metal fasteners/equipment separately",
+      "sources": []
+    },
+    {
+      "item": "Two organic wheel modules including thin TPU skins",
+      "installed_count": 2,
+      "unit_mass_g": 378.23567481598184,
+      "subtotal_g": 756.4713496319637,
+      "planning_range_g": [
+        718.6477821503654,
+        794.2949171135618
+      ],
+      "basis": "Hardware-corrected organic core object-only actual slice minus retained donor core object-only slice; other six printed parts are retained object-only slices. No bearings/metal hardware counted here.",
+      "sources": [
+        {
+          "path": "design/indoor-wheel-2026-10-18/native/NIW4-organic-light-R2-rotor.stl",
+          "sha256": "e19cce6edc68f710251244bf13222d771dbb16782cdf13f7c0e051f327587004"
+        }
+      ]
+    }
+  ],
+  "printed_details": {
+    "Candidate full frame": {
+      "source": {
+        "path": "design/indoor-wheel-2026-10-17/native/niw3/candidate-frame.stl",
+        "sha256": "6be56db531ca33a1d6a8488acc171d486a65641952f326558c40623407539882"
+      },
+      "native_mesh_volume_mm3": 438929.27781490324,
+      "fully_solid_PETG_HF_reference_g": 561.8294756030762,
+      "assumed_solid_fraction_low_nominal_high": [
+        0.7,
+        0.86,
+        1
+      ],
+      "sliced": false
+    },
+    "Single structural hood": {
+      "source": {
+        "path": "design/interior-refit-2026-10-10/native/HOLD-single-hood-definition.stl",
+        "sha256": "36252087008587c7f631c6e5f4c73ba1cfa6bbd4fce9dd51e960661d6e280f50"
+      },
+      "native_mesh_volume_mm3": 171168.22139182498,
+      "fully_solid_PETG_HF_reference_g": 219.095323381536,
+      "assumed_solid_fraction_low_nominal_high": [
+        0.9,
+        0.96,
+        1
+      ],
+      "sliced": false
+    },
+    "retained_input_parts": {
+      "small_part_names": [
+        "servo-upper-bridge",
+        "input-rex-pulley",
+        "servo-horn-rex-adapter",
+        "input-inboard-bearing-retainer",
+        "input-outboard-bearing-retainer"
+      ],
+      "small_native_solid_mass_g": 23.75680997399102,
+      "carrier": {
+        "source": {
+          "path": "first-prints/carrier-roof-trial-2026-10-06/Roller-300-carrier-roof-trial.3mf",
+          "sha256": "e9e594cbadcb05bc3dd69df95a29f70676f9796038dc24e67cba1bd9a5220606"
+        },
+        "object_g": 43.700599204647745,
+        "density_g_cm3": 1.27,
+        "deposited_features_g": {
+          "Custom": 0.0,
+          "Support": 8.824990265156487,
+          "Outer wall": 8.07569651498123,
+          "Inner wall": 25.31132570207772,
+          "Gap infill": 1.9756891131330496,
+          "Internal solid infill": 3.3225021338814686,
+          "Sparse infill": 1.6440073931191403,
+          "Floating vertical shell": 0.3664130777308207,
+          "Top surface": 1.057899442416141,
+          "Support interface": 1.8510536062042204,
+          "Support transition": 0.6631888023725295,
+          "Overhang wall": 0.4685714629353912,
+          "Bridge": 1.4784943643727806
+        }
+      }
+    },
+    "Electronics cassette": {
+      "source": {
+        "path": "first-prints/current-holder-fit-2026-10-12/P08-cassette-s29-PETG.3mf",
+        "sha256": "71bf4b01373026d25d4f1756b6bcc522995066b4d402c1c0df9ce0603bd152f0"
+      },
+      "object_g": 11.631335550480939,
+      "density_g_cm3": 1.27,
+      "deposited_features_g": {
+        "Custom": 0.0,
+        "Brim": 0.4025481043124217,
+        "Outer wall": 3.5740161892632316,
+        "Inner wall": 5.499726430882775,
+        "Gap infill": 0.5033839231492122,
+        "Bottom surface": 0.11359246265111357,
+        "Internal solid infill": 0.7932450413504816,
+        "Sparse infill": 0.20242954127093243,
+        "Floating vertical shell": 0.02975722397479479,
+        "Bridge": 0.19581728982652583,
+        "Top surface": 0.635161123509928,
+        "Overhang wall": 0.08420632460194359
+      }
+    },
+    "Both internal guard roofs": {
+      "source": {
+        "path": "first-prints/current-holder-fit-2026-10-12/P09-s29-PETG.3mf",
+        "sha256": "0e38660653e6b2f2b02fd6a31ca71f9836b8fdd3e991a2de38144d0ded01d552"
+      },
+      "object_g": 23.0004332182857,
+      "density_g_cm3": 1.27,
+      "deposited_features_g": {
+        "Custom": 0.0,
+        "Brim": 0.31316041457888916,
+        "Outer wall": 1.9980292006573384,
+        "Inner wall": 7.909521256093158,
+        "Bottom surface": 0.888650230884361,
+        "Gap infill": 0.03940136473234099,
+        "Internal solid infill": 4.764348647296667,
+        "Sparse infill": 4.78178076605332,
+        "Overhang wall": 0.01687958317731196,
+        "Floating vertical shell": 0.08938130539384993,
+        "Bridge": 1.3516149911487902,
+        "Top surface": 1.1608258728485612
+      }
+    },
+    "Battery cradle": {
+      "source": {
+        "path": "first-prints/current-holder-fit-2026-10-12/P11-s29-PETG.3mf",
+        "sha256": "dfa77c10b83607f7e6b17b371b7fd7ade06386012016a9d4d8d6ad24225574b2"
+      },
+      "object_g": 9.98441414922962,
+      "density_g_cm3": 1.27,
+      "deposited_features_g": {
+        "Custom": 0.0,
+        "Support": 0.06420950357048104,
+        "Brim": 0.19260734158512938,
+        "Outer wall": 1.927207231812884,
+        "Inner wall": 2.926280971288083,
+        "Gap infill": 0.06503513004379166,
+        "Bottom surface": 0.492505497084551,
+        "Internal solid infill": 2.5899747288605295,
+        "Sparse infill": 0.5755437319013457,
+        "Floating vertical shell": 0.021018223739325034,
+        "Bridge": 0.7227235946772711,
+        "Top surface": 0.6595672933247272,
+        "Support transition": 0.008441868790083582,
+        "Support interface": 0.004929198987693581,
+        "Overhang wall": 0.004557746497111085
+      }
+    },
+    "selected_native_proof": {
+      "path": "design/indoor-wheel-2026-10-18/native-organic-light-R2-prototype.json",
+      "sha256": "d6a2d050eb4bc84d15ccb00ff0870290ce0c0ec6c0d4466c76a24c4ef230141f"
+    },
+    "selected_slice_proof": {
+      "path": "design/indoor-wheel-2026-10-18/slicing/organic-light-r2-core-uniform/slice-report.json",
+      "sha256": "9ac574f39d0bb392a44af6f711ffd3636cc9348bc061a80a45c94eba502f701f"
+    },
+    "organic_core_slice": {
+      "source": {
+        "path": "design/indoor-wheel-2026-10-18/slicing/organic-light-r2-core-uniform/assembled-sliced.3mf",
+        "sha256": "0232eaa3f73376344b07ca26e8f7d579245c02a7515568262a3846340076ec5b"
+      },
+      "object_g": 230.20642302608425,
+      "density_g_cm3": 1.28,
+      "deposited_features_g": {
+        "Custom": 0.0,
+        "Support": 35.0690122987676,
+        "Outer wall": 46.31942155541305,
+        "Inner wall": 149.24725478673173,
+        "Bottom surface": 0.5989964354732977,
+        "Gap infill": 4.579944739630864,
+        "Internal solid infill": 7.525860983207685,
+        "Sparse infill": 12.202829821495172,
+        "Support transition": 1.2963509042937655,
+        "Support interface": 2.543155865201733,
+        "Floating vertical shell": 1.4041278213455712,
+        "Bridge": 3.3779115493107104,
+        "Overhang wall": 1.184896130377242,
+        "Top surface": 3.765179203098929
+      }
+    },
+    "donor_module_object_only": {
+      "wheel-core": {
+        "source": {
+          "path": "design/indoor-wheel-2026-10-17/slicing/niw3/wheel-core/wheel-core-sliced.3mf",
+          "sha256": "ca9dde6623c58bb36dd4b3ccbb13ad43d025872116948698045e078b380c05a9"
+        },
+        "object_g": 172.32906468052784,
+        "density_g_cm3": 1.28,
+        "deposited_features_g": {
+          "Custom": 0.0,
+          "Support": 28.567020713112196,
+          "Outer wall": 38.443571508607015,
+          "Inner wall": 112.54998657606804,
+          "Bottom surface": 0.5989966817741619,
+          "Gap infill": 3.9866843434036237,
+          "Internal solid infill": 5.408943325768613,
+          "Sparse infill": 5.0657040449849235,
+          "Support transition": 0.7291331607149417,
+          "Floating vertical shell": 0.8041269401611021,
+          "Support interface": 1.4354266575816512,
+          "Bridge": 2.198826395218796,
+          "Overhang wall": 0.5213599401187915,
+          "Top surface": 2.750864924422781
+        }
+      },
+      "tread": {
+        "source": {
+          "path": "design/indoor-wheel-2026-10-17/slicing/niw3/tread/tread-sliced.3mf",
+          "sha256": "d1a5cc20bc126afb54acc218ed9db0429b3a830ae69b802b17713db27cffa1b4"
+        },
+        "object_g": 65.58508247104938,
+        "density_g_cm3": 1.26,
+        "deposited_features_g": {
+          "Custom": 0.0,
+          "Brim": 0.51512636783436,
+          "Outer wall": 25.030495300531474,
+          "Inner wall": 27.745956932036844,
+          "Gap infill": 12.56451790530093,
+          "Overhang wall": 0.0037568607531703367,
+          "Top surface": 0.24035547242695435
+        }
+      },
+      "retaining-ring": {
+        "source": {
+          "path": "design/indoor-wheel-2026-10-17/slicing/niw3/retaining-ring/retaining-ring-sliced.3mf",
+          "sha256": "b7b1c1cbe5332ca5e7e7ec09802dc677b64cb130d1acde18726a90a20810aadc"
+        },
+        "object_g": 24.631485393051324,
+        "density_g_cm3": 1.28,
+        "deposited_features_g": {
+          "Custom": 0.0,
+          "Brim": 0.5081325677287012,
+          "Outer wall": 2.1775194616475413,
+          "Inner wall": 8.739054650642206,
+          "Gap infill": 0.037328650839136265,
+          "Bottom surface": 1.210265765913299,
+          "Internal solid infill": 6.788913496554923,
+          "Sparse infill": 1.5584038785197738,
+          "Floating vertical shell": 0.2578001587818054,
+          "Top surface": 2.000733599057253,
+          "Bridge": 1.8614657310953864
+        }
+      },
+      "fixed-spindle": {
+        "source": {
+          "path": "design/indoor-wheel-2026-10-17/slicing/niw3-r1/fixed-spindle/fixed-spindle-sliced.3mf",
+          "sha256": "0989d122c5ca4f9894ebba1d3446093bb238aad02e52b8eb4b0b1937e937fd91"
+        },
+        "object_g": 44.804626014553335,
+        "density_g_cm3": 1.28,
+        "deposited_features_g": {
+          "Custom": 0.0,
+          "Support": 0.1631746303035338,
+          "Brim": 0.26692662178560567,
+          "Outer wall": 8.054744798971187,
+          "Inner wall": 28.79377664917318,
+          "Gap infill": 0.3812999685782102,
+          "Bottom surface": 0.233941609834272,
+          "Internal solid infill": 1.9072102053703446,
+          "Top surface": 0.6352805243480315,
+          "Sparse infill": 3.975900829763204,
+          "Floating vertical shell": 0.34133974694479,
+          "Support transition": 0.011717609668731472,
+          "Support interface": 0.021661822328756568,
+          "Overhang wall": 0.06739647535676335,
+          "Bridge": 0.41373520621335447
+        }
+      },
+      "inner-spacer": {
+        "source": {
+          "path": "design/indoor-wheel-2026-10-17/slicing/niw3/inner-spacer/inner-spacer-sliced.3mf",
+          "sha256": "58e6a966cf789fc1658369bb4ab5436468bf5f44915b1c55ad3f0c32faff913a"
+        },
+        "object_g": 6.690276896930832,
+        "density_g_cm3": 1.28,
+        "deposited_features_g": {
+          "Custom": 0.0,
+          "Brim": 0.05448960196600787,
+          "Outer wall": 4.628938168603542,
+          "Gap infill": 2.06133872832729
+        }
+      },
+      "fixed-end-cap": {
+        "source": {
+          "path": "design/indoor-wheel-2026-10-17/slicing/niw3/fixed-end-cap/fixed-end-cap-sliced.3mf",
+          "sha256": "a32f3310286328b230d9b88e53c30129e02539d95218ce80e722c51421435984"
+        },
+        "object_g": 1.066883903831742,
+        "density_g_cm3": 1.28,
+        "deposited_features_g": {
+          "Custom": 0.0,
+          "Brim": 0.05448907857667178,
+          "Outer wall": 0.13357268387024146,
+          "Inner wall": 0.45597223303393225,
+          "Gap infill": 0.011950671861330708,
+          "Bottom surface": 0.04025101059098819,
+          "Internal solid infill": 0.23640668124442343,
+          "Sparse infill": 0.00478387089466888,
+          "Bridge": 0.04401553457221356,
+          "Floating vertical shell": 0.008524749992946282,
+          "Top surface": 0.13140646777099707
+        }
+      },
+      "bearing-retainer": {
+        "source": {
+          "path": "design/indoor-wheel-2026-10-17/slicing/niw3/bearing-retainer/bearing-retainer-sliced.3mf",
+          "sha256": "e1e43a2cb54272b9456003827138288d3720728e771ca92ee11c7d455f8bb314"
+        },
+        "object_g": 5.250897110480923,
+        "density_g_cm3": 1.28,
+        "deposited_features_g": {
+          "Custom": 0.0,
+          "Brim": 0.12258381688299244,
+          "Outer wall": 0.46643386223409605,
+          "Inner wall": 1.9399413119183895,
+          "Gap infill": 0.008390392871611658,
+          "Bottom surface": 0.24748803420611934,
+          "Internal solid infill": 1.4072661561675746,
+          "Sparse infill": 0.3462520021648389,
+          "Floating vertical shell": 0.027599027806907525,
+          "Bridge": 0.39454291949790915,
+          "Top surface": 0.41298340361347613
+        }
+      }
+    },
+    "organic_mass_delta_per_module_g": 57.87735834555642
+  },
+  "purchased_source": {
+    "path": "design/indoor-wheel-2026-10-18/purchased-mass-estimate.json",
+    "sha256": "33c79f88aa38ea942aaf857b7f7f389cef22316f0aa4d8f255e86820160e0ee9"
+  },
+  "purchased_totals": {
+    "nominal_g": 715.228,
+    "planning_range_g": [
+      562.3,
+      944.7
+    ]
+  },
+  "printed_total_g": 1664.5072103721575,
+  "printed_planning_range_g": [
+    1487.9229164095473,
+    1828.7272674372116
+  ],
+  "mass_uncertainty": "Planning endpoint sums, not a probability distribution or guaranteed bound. Frame/hood are unsliced; selected battery, complete cabling, physical wall density and receiving hardware remain unweighed. No support/purge waste becomes vehicle mass.",
+  "physical_mass_measured": false,
+  "strength_qualified": false,
+  "design_mass_kg": 3.0,
+  "design_mass_basis": "Rounded upward planning envelope for assembled robot plus reserve. This is an engineering input, never a3kg payload or child/rider rating.",
+  "proposed_load_cases": [
+    {
+      "case": "Static weight",
+      "per_wheel_N": 14.709975,
+      "assumption": "Equal two-wheel support; check imbalance separately"
+    },
+    {
+      "case": "One-wheel obstacle repetition",
+      "radial_N": 200,
+      "multiple_of_full_vehicle_weight": 6.798108086519521,
+      "assumption": "All robot inertia reacted at one wheel; independently selected screening target, not empirical terrain limit",
+      "proposed_cycles": 10000
+    },
+    {
+      "case": "Child pressing/brief stepping",
+      "radial_N": 500,
+      "equivalent_kgf": 50.98581064889642,
+      "hold_seconds": 10,
+      "assumption": "Engineer-selected single-wheel proof target; partial/full small-child weight can exceed vehicle weight. No jumping/riding claim."
+    },
+    {
+      "case": "Side push or wheel snag",
+      "axial_at_contact_N": 150,
+      "rim_bending_moment_Nm": 18.45,
+      "bearing_radial_couple_N": 271.3235294117647,
+      "assumption": "Force at ground-contact radius123mm, bearing center spacing68mm; combined stress/axial load sharing still unqualified"
+    },
+    {
+      "case": "Drive stall screen",
+      "torque_Nm": 7,
+      "rim_tangent_force_N": 56.91056910569106,
+      "assumption": "Rounded above published6V ideal2:1stall estimate6.8646Nm; not continuous torque, limiter setting or forced-hand-rotation abuse bound"
+    }
+  ],
+  "drop_sensitivity": [
+    {
+      "height_m": 0.05,
+      "stopping_stroke_mm": 2,
+      "energy_J_before_contact": 1.4709975000000002,
+      "average_contact_N": 764.9187,
+      "linear_ramp_peak_N": 1529.8374
+    },
+    {
+      "height_m": 0.05,
+      "stopping_stroke_mm": 5,
+      "energy_J_before_contact": 1.4709975000000002,
+      "average_contact_N": 323.61945000000003,
+      "linear_ramp_peak_N": 647.2389000000001
+    },
+    {
+      "height_m": 0.05,
+      "stopping_stroke_mm": 10,
+      "energy_J_before_contact": 1.4709975000000002,
+      "average_contact_N": 176.5197,
+      "linear_ramp_peak_N": 353.0394
+    },
+    {
+      "height_m": 0.15,
+      "stopping_stroke_mm": 2,
+      "energy_J_before_contact": 4.4129925,
+      "average_contact_N": 2235.9162,
+      "linear_ramp_peak_N": 4471.8324
+    },
+    {
+      "height_m": 0.15,
+      "stopping_stroke_mm": 5,
+      "energy_J_before_contact": 4.4129925,
+      "average_contact_N": 912.01845,
+      "linear_ramp_peak_N": 1824.0369
+    },
+    {
+      "height_m": 0.15,
+      "stopping_stroke_mm": 10,
+      "energy_J_before_contact": 4.4129925,
+      "average_contact_N": 470.7192,
+      "linear_ramp_peak_N": 941.4384
+    },
+    {
+      "height_m": 0.3,
+      "stopping_stroke_mm": 2,
+      "energy_J_before_contact": 8.825985,
+      "average_contact_N": 4442.41245,
+      "linear_ramp_peak_N": 8884.8249
+    },
+    {
+      "height_m": 0.3,
+      "stopping_stroke_mm": 5,
+      "energy_J_before_contact": 8.825985,
+      "average_contact_N": 1794.61695,
+      "linear_ramp_peak_N": 3589.2339
+    },
+    {
+      "height_m": 0.3,
+      "stopping_stroke_mm": 10,
+      "energy_J_before_contact": 8.825985,
+      "average_contact_N": 912.01845,
+      "linear_ramp_peak_N": 1824.0369
+    },
+    {
+      "height_m": 0.92,
+      "stopping_stroke_mm": 2,
+      "energy_J_before_contact": 27.066354,
+      "average_contact_N": 13562.59695,
+      "linear_ramp_peak_N": 27125.1939
+    },
+    {
+      "height_m": 0.92,
+      "stopping_stroke_mm": 5,
+      "energy_J_before_contact": 27.066354,
+      "average_contact_N": 5442.69075,
+      "linear_ramp_peak_N": 10885.3815
+    },
+    {
+      "height_m": 0.92,
+      "stopping_stroke_mm": 10,
+      "energy_J_before_contact": 27.066354,
+      "average_contact_N": 2736.05535,
+      "linear_ramp_peak_N": 5472.1107
+    }
+  ],
+  "drop_method": "Energy F_average=m*g*(1+h/delta); triangular elastic force ramp F_peak\u22482*F_average. Assumes full3kg inertial mass reaches one wheel, known stopping stroke and no other contacts. Stroke is a sensitivity input, not inferred from2mmTPU thickness. Actual dynamics and damage require test.",
+  "structural_qualification": "Proposed proof loads are not demonstrated capacity. Validate rib roots, rim, retaining flange, cap nuts, hollow rotor tube, bearings and fixed spindle/frame together. PETG layer adhesion, creep, impact/notch sensitivity and build orientation are unresolved.",
+  "child_use_scope": "Intended for rough handling as a toy; age range remains unspecified. No compliance claim. Use controlled fixtures/weights and isolated battery for development tests, not a child as test load.",
+  "assembled_total_g": 2379.7352103721573,
+  "assembled_planning_range_g": [
+    2050.222916409547,
+    2773.4272674372114
+  ],
+  "radial_bearing_reactions": [
+    {
+      "radial_contact_load_N": 200,
+      "contact_Y_mm": 111.35,
+      "inboard_signed_N": 85.73529411764707,
+      "outboard_signed_N": 114.26470588235293,
+      "basis": "Rigid statics at bearing centersY72.5/140.5. Negative means reaction reversal; no bearing/journal load rating inferred."
+    },
+    {
+      "radial_contact_load_N": 200,
+      "contact_Y_mm": 129,
+      "inboard_signed_N": 33.823529411764696,
+      "outboard_signed_N": 166.1764705882353,
+      "basis": "Rigid statics at bearing centersY72.5/140.5. Negative means reaction reversal; no bearing/journal load rating inferred."
+    },
+    {
+      "radial_contact_load_N": 200,
+      "contact_Y_mm": 146.65,
+      "inboard_signed_N": -18.08823529411768,
+      "outboard_signed_N": 218.08823529411768,
+      "basis": "Rigid statics at bearing centersY72.5/140.5. Negative means reaction reversal; no bearing/journal load rating inferred."
+    },
+    {
+      "radial_contact_load_N": 500,
+      "contact_Y_mm": 111.35,
+      "inboard_signed_N": 214.33823529411768,
+      "outboard_signed_N": 285.6617647058823,
+      "basis": "Rigid statics at bearing centersY72.5/140.5. Negative means reaction reversal; no bearing/journal load rating inferred."
+    },
+    {
+      "radial_contact_load_N": 500,
+      "contact_Y_mm": 129,
+      "inboard_signed_N": 84.55882352941177,
+      "outboard_signed_N": 415.44117647058823,
+      "basis": "Rigid statics at bearing centersY72.5/140.5. Negative means reaction reversal; no bearing/journal load rating inferred."
+    },
+    {
+      "radial_contact_load_N": 500,
+      "contact_Y_mm": 146.65,
+      "inboard_signed_N": -45.220588235294144,
+      "outboard_signed_N": 545.2205882352941,
+      "basis": "Rigid statics at bearing centersY72.5/140.5. Negative means reaction reversal; no bearing/journal load rating inferred."
+    }
+  ],
+  "combined_bearing_screen": {
+    "radial_contact_load_N": 500,
+    "contact_Y_mm": 146.65,
+    "simultaneous_axial_contact_force_N": 150,
+    "outboard_conservative_radial_N": 816.5441176470588,
+    "inboard_conservative_signed_radial_N": -316.54411764705884,
+    "direct_axial_load_N": 150,
+    "basis": "Coincident maximum radial edge load and lateral contact load in the adverse bending direction; no credit for favorable sharing. Axial load must be carried by a defined locating bearing/retainer; distribution is unqualified."
+  },
+  "analysis_program": {
+    "path": "tools/estimate_roller_mass.py",
+    "sha256": "2815ed889afc77ff6bda81be599520203106c54c42e7ff65d5f0491faff9f066"
+  }
+}

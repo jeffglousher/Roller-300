@@ -1,0 +1,173 @@
+{
+  "schema": "roller300.DS2-assembly-review.v1",
+  "owner": "/root/tpu_print_review",
+  "date_local": "2026-10-18",
+  "run_complete": true,
+  "status": "READ-ONLY SCRIPT REVIEW COMPLETE; concrete DS2 findings require DS3 correction and native proof",
+  "output_budget_bytes": 30720,
+  "physical_release": "HOLD",
+  "reviewed_snapshot": {
+    "script_path": "tools/design_drive_stack.py",
+    "observed_sha256_at_review": "427d8db4124bc5048a70758bc36f7307576bdf03684c23f1e55863fc55f2cef8",
+    "observed_bytes_at_review": 15677,
+    "historical_capture_only": true,
+    "scope": "This is a review of that authoring source, not a current-file hash binding after the owner applies fixes. Native DS2 was still authoring; no saved-candidate validity or final hardware acceptance is claimed.",
+    "critical_excerpts": [
+      "rotor = a.ring(...,30,8,94,128.2)",
+      "male = hex_prism(...,25.5,78.5,94.2)",
+      "a.bore(male,...,8,77.9,93.9)",
+      "a.combine(rotor,male)",
+      "pulley contact land OD35.5,Y93.6..94; spacer OD35.5/ID30.3,Y103..119; outboard shoulder OD35.5,Y128..133.2"
+    ]
+  },
+  "method": "Read native-author source and its immutable helper definitions; calculate axial stacks, conservative sharp nut outlines and insertion envelopes. No CAD, runtime, GUI, model or old-file changes.",
+  "findings": [
+    {
+      "id": "DS2-A01",
+      "severity": "blocker",
+      "finding": "The male-hex union refills the central M6 passage.",
+      "geometry": "Male spansY78.5..94.2 but its D8 bore endsY93.9. Union with the D30/ID8 journal startingY94 leaves a solid plug throughY93.9..94.2.",
+      "counterexample": "A D6 M6 rod along the declaredY65.4..145.4 centerline intersects the unbored0.3mm male end, even though both original ring and male features were named as clearances.",
+      "minimal_correction": "Reapply a continuous central clearance bore after all rotating-hub unions, or extend the male bore beyond its completeY extent. Validate the actual continuous M6 envelope against the final rotor.",
+      "status": "Sent to parent; DS3 proof required"
+    },
+    {
+      "id": "DS2-A02",
+      "severity": "race-interface finding",
+      "finding": "OD35.5 inner-ring contact surfaces exceed the NSK6906 reference maximum shaft-abutment diameter34.",
+      "affected_faces": ["Pulley land atY94", "Spacer endsY103 and119", "Rotating shoulder atY128"],
+      "reference": {"bearing": "NSK6906 open reference", "da_min_mm": 32, "da_max_mm": 34, "Da_max_mm": 45, "ra_max_mm": 0.3},
+      "interpretation": "This is a concrete conflict with that published reference, not proof of the exact QJZ sealed race/seal profile. Oversize contact can touch seal or non-inner-ring surfaces; a full25mm-wide annulus reference cannot establish inner-ring-only clamping.",
+      "correction_gate": "Select permitted contact annuli from the actual bearing drawing/received faces, then verify the final contact dimensions. Do not transfer a load rating or seal geometry between brands.",
+      "status": "Sent to parent; actual-bearing contact remains unqualified"
+    },
+    {
+      "id": "DS2-A03",
+      "severity": "known blocker",
+      "finding": "New housing legs are unioned after the inherited M4 mounting voids and refill outer-row hardware space.",
+      "geometry": "Legs atX20..28/-28..-20,Y90..111,Z58.8..113 cross the outer-rowY92.5 bolt-cap area and nyloc channelZ58.8..60.9.",
+      "status": "Known parent/native-owner finding; reapply all four bolt, washer and nut receiving cuts after new unions and run full hardware envelopes. No acceptance from old NM1 hardware proof."
+    },
+    {
+      "id": "DS2-A04",
+      "severity": "assembly-order constraint",
+      "finding": "Wheel coupling nuts should be loaded before axle insertion and before the rear stationary cap obstructs a straight axial approach.",
+      "counterexample": "An AF7 sharp M4 nut atR33 has an inward corner radius33-7/sqrt(3)=28.9585mm. An axial approach throughY128.4..132 crosses the rear cap annulusR20.5..30 for some cells. Loaded nuts atY133..136.2 are beyond the cap; the seated fit and the insertion route are different claims.",
+      "practical_sequence": "Preload the six M4 nuts into the rotating flange on the bench, control them temporarily, then insert the axle from outboard. Demonstrate retention while fitting the wheel and tightening its bolts. Off-screw captivity is not provided by a plain open pocket.",
+      "status": "No unconditional in-place nut loading claim"
+    },
+    {
+      "id": "DS2-A05",
+      "severity": "specific tolerance counterexample",
+      "finding": "The nominal0.5mm hex-end gap is not a complete inner-ring clamp tolerance budget.",
+      "nominal": "Male tipY78.5 and female socket floorY78 give0.5mm clearance when the inner stack is exactly9+16+9=34mm betweenY94 and128.",
+      "counterexample": "If the printed16mm spacer is15.4mm and both bearings remain9mm, stack length is33.4mm. Seating at the outboardY128 shoulder moves the pulley land to94.6 and its socket floor to78.6; the male tip78.5 hard-bottoms0.1mm before the bearing stack is clamped.",
+      "gate": "Measure bearing widths and spacer, preserve a positive minimum male-tip/socket-floor gap under the actual clamp stack and verify free rotation after tightening. Do not remove unexplained endplay by extra torque.",
+      "status": "Receiving/endplay coupon requirement"
+    }
+  ],
+  "nominal_fastener_stacks": {
+    "wheel_coupling": {
+      "quantity": 6,
+      "bolt": "M4x16 ISO7380-1 internal-hex button head",
+      "head_D_height_mm": [7.6, 2.2],
+      "underhead_seat_Y_mm": 145.3,
+      "tip_Y_mm": 129.3,
+      "head_top_Y_mm": 147.5,
+      "plain_DIN934_M4_AF_height_mm": [7, 3.2],
+      "loaded_nut_Y_mm": [133, 136.2],
+      "projection_beyond_nut_mm": 3.7,
+      "bores_and_seats": "D4.4 through wheel/flange and D8 head recess; nominal pilotD48 in wheelID48.3 gives0.3mm diametral clearance.",
+      "tip_clearance_screen": "D4 screw atR33 has minimum radial reach31mm, outside theR30 rear cap by1mm nominal. Do not extend this simple screen to a substituted washer, nut or tool.",
+      "limits": "Verify actual screw-length tolerance and full usable thread; preload/control nuts before axle insertion. M4 head variants with integral flange are not size-equivalent."
+    },
+    "central_clamp": {
+      "quantity": 1,
+      "bolt": "M6x80 ISO7380-1 internal-hex button head",
+      "head_D_height_mm": [10.5, 3.3],
+      "standard_washer_OD_ID_nominal_thickness_mm": [12, 6.4, 1.6],
+      "washer_Y_mm": [143.8, 145.4],
+      "underhead_seat_Y_mm": 145.4,
+      "tip_Y_mm": 65.4,
+      "head_top_Y_mm": 148.7,
+      "nominal_margin_to_ring_Y149p8_mm": 1.1,
+      "plain_DIN934_M6_AF_height_mm": [10, 5],
+      "loaded_nut_Y_mm": [69, 74],
+      "projection_beyond_nut_mm": 3.6,
+      "recess_D_mm": 13,
+      "washer_recess_radial_gap_mm": 0.5,
+      "support_face": "D8 hub bore means the washer bears onR4..6, not its fullR3.2..6 annulus; actual bearing area/preload and creep are not qualified.",
+      "limits": "OD18 wide M6 washers do not fitD13; use the declared standard washer only.1.6mm is nominal thickness, not a complete supplier tolerance envelope. Actual head/length/thread variant and socket access remain receiving gates. DS2-A01 currently blocks this bolt passage."
+    },
+    "housing_caps": {
+      "quantity": 6,
+      "bolt": "M3x16 ISO7380-1 internal-hex button head",
+      "head_D_height_mm": [5.7, 1.65],
+      "DS2_axes_radius_mm": 26.3,
+      "DS2_axis_angles_degrees": [60, 180, 300],
+      "front": {"underhead_Y_mm": 92.1, "tip_Y_mm": 108.1, "head_Y_mm": [90.45, 92.1], "nut_cavity_Y_mm": [103.8, 106.6], "loaded_AF5p5_h2p4_nut_Y_mm": [103.8, 106.2], "thread_projection_mm": 1.9},
+      "rear": {"underhead_Y_mm": 130.2, "tip_Y_mm": 114.2, "head_Y_mm": [130.2, 131.85], "nut_cavity_Y_mm": [115.7, 118.5], "loaded_AF5p5_h2p4_nut_Y_mm": [116.1, 118.5], "thread_projection_mm": 1.9},
+      "seat_direction": "Front screw pulls its nut toward the inboard103.8floor; rear screw pulls its nut toward the outboard118.5floor. Do not center both nuts arbitrarily in their cavities.",
+      "entry_analysis": "For ideal regular hexes,60/180/300degree radial directions preserve global60degree hex symmetry. The6.2mm transverse radial mouth exceeds the5.5mm nut flat-to-flat width in that direction. Actual sketch geometry and continuous translated nut hull must still be checked; the old hex helper previously produced distorted receiving cells.",
+      "nominal_DS2_lip": "D6.4 head recess atR26.3 reachesR29.5 in aR30 cap, leaving0.5mm radial material. A larger housing/bolt radius changes this and requires fresh checks.",
+      "limits": "DS3 may enlarge housing/bolt radius. Use final report axes and actual nut-floor direction for all witnesses; do not reuse DS2 coordinates blindly."
+    },
+    "floor_mounts": {
+      "quantity": 4,
+      "axes_XY_mm": [[-19, 57.5], [19, 57.5], [-19, 92.5], [19, 92.5]],
+      "bolt": "M4x25 socket screw, wide steel washer below frame and below DIN985 M4nyloc",
+      "nominal_tip_Z_mm": 67.5,
+      "upper_washer_seat_Z_mm": 54.5,
+      "nominal_nut_seat_Z_mm": 55.5,
+      "nominal_nut_top_Z_mm": 60.5,
+      "max_top_washer_nut_top_Z_mm": 60.6,
+      "limits": "Re-cut after all housing-leg unions. Source-bound nominal/max-envelope void checks are needed against both housing and modified frame; old empty-void proof does not transfer through additive legs."
+    }
+  },
+  "positive_drive_and_inner_clamp": {
+    "pulley_to_axle": "AF25.5 male in AF25.8 socket, nominal0.3mm across-flat clearance. This is a positive torque interface, not a friction clutch; backlash, printed corner stresses and fit remain untested.",
+    "male_inboard_tip_Y_mm": 78.5,
+    "female_socket_floor_Y_mm": 78,
+    "nominal_end_gap_mm": 0.5,
+    "axle_to_wheel": "Six broad torque keys at30degree offset from sixM4 bolts. Keys should transmit torque; bolts clamp the axial interface and retain the wheel. Do not claim full torque capacity from bolt quantity alone.",
+    "pilot": "D48 rotating pilot intoD48.3 wheel hub, endingY146.6 versus wheel146.8; nominal0.2mm pilot setback.",
+    "inner_ring_stack": "Pulley landY94 ->9mm inboard inner ring ->16mm spacerY103..119 ->9mm outboard inner ring -> rotor shoulderY128. Central M6 clamps this34mm rotating stack.",
+    "outer_ring_stack": "Housing/caps locate outer rings separately; inner-ring clamping must not simultaneously clamp both outer rings or rub seals."
+  },
+  "outer_race_endplay_and_installation": {
+    "bearing_reference_Y_mm": [[94, 103], [119, 128]],
+    "locating_seat_Y_mm": [93.9, 103.1],
+    "nominal_locating_clearance_each_side_mm": 0.1,
+    "rear_floating_seat_Y_mm": [118.6, 128.4],
+    "nominal_rear_clearance_each_side_mm": 0.4,
+    "housing_seat_D_mm": 47.2,
+    "rotating_journal_D_mm": 30,
+    "race_contact_limit": "Plain full annulus references cannot show actual seal, cage, chamfer or inner/outer ring contact. Requalify the rotating-inner fit; nominal line-on-line diameter is not a printable fit specification.",
+    "nominal_assembly_sequence": [
+      "Load radial cap nuts and floor nuts/washers on the bench before access is obstructed; prove temporary handling or provide retention.",
+      "With caps absent, install the front bearing from inboard and rear bearing from outboard using outer-ring tools into the housing seats.",
+      "Place the inner spacer between bearings and align it. It is OD35.5/ID30.3 in DS2; verify that the corrected contact diameter still spans the proper inner-ring face.",
+      "Preload six wheel-flange nuts into the rotating hub; insert the axle from outboard. The AF25.5 male corner diameter is29.4449, below the nominal30mm bearing bore, while the outboardD35.5 shoulder stops atY128.",
+      "Install the outboard stationary cap over its smaller shoulder before the large wheel blocks cap screw access, or prove the alternate full driver path. Rear cap endsY132, flange startsY133:1mm nominal axial separation.",
+      "Bench-load M6nut in the pulley, preload closed belt, slide pulley hex from inboard, then install M6washer/bolt from outboard and set the measured inner-stack clamp.",
+      "Install wheel on pilot/keys and sixM4 bolts, then tread/ring as appropriate; measure endplay, width and free rotation before mounting/closing the chassis."
+    ],
+    "sequence_limits": "This is a logical bench sequence, not a certified whole-chassis path. Spacer support, finger handling, cap-driver room and reverse bearing removal still need actual native routes/coupons/physical demonstration. Nominal locating/floating gaps do not establish bearing internal clearance or permissible preload."
+  },
+  "printing_review": {
+    "rotating_axle": "Horizontal axle orientation is a reasonable layer-continuity experiment, but requires supports and calibrated round journals/hex cleanup. Fit and straightness must be measured after support removal.",
+    "wheel": "Outer face flat on the bed remains a manufacturing concept; verify support under the new central hub/backing and preserve nut-mouth access.",
+    "limits": "No new slice, support estimate, printed strength, endurance, grip or silence qualification in this review."
+  },
+  "sources": {
+    "NSK6906": "https://www.nsk.com/ph-en/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6906-apn.html",
+    "NSK_retrieval": "Official page fetched read-only via Python urllib after web-reader timeout; table explicitly gives da32..34,Da_max45,ra_max0.3. It describes an open reference, not the selectedQJZ2RS variant.",
+    "NTN6906": "https://eshop.ntn-snr.com/en/product/6906-NTN/6906",
+    "ISO7380_1_reference": "https://eshop.wurth.be/Product-categorieen/ISO-7380-1-roestvast-staal-A4-blank/31033511180204.cyid/3103.cgid/nl/NL/EUR/",
+    "DIN934_reference": "https://eshop.wuerth.de/Product-categories/DIN-934-stainless-steel-A2-plain/14013512120105.cyid/1401.cgid/en/US/EUR/",
+    "M6_standard_washer_reference": "https://marketplacemedia.witglobal.net/source/marketplace/stmedia/wuerth/documents/documents/std.lang.all/29208639.pdf",
+    "limits": "Published reference dimensions support witness assumptions, not supplier-lot certification. Use ISO7380-1 internal-hex style; flange-head7380-2 and other drive/head variants can have larger envelopes. Actual screw length, head shape, nut/washer tolerances and received bearing faces remain gates."
+  },
+  "next_proof": "After the DS3 ready signal, a separate read-only owned helper will construct conservative hardware envelopes and complete native Common checks with contained/disjoint controls against all relevant physical parts. It will not infer physical fit, race-face validity, clamp preload or strength from empty intersections.",
+  "preservation": {"old_files_changed": false, "models_authored": false, "native_runtime_or_GUI_used": false, "printer_commands": false}
+}

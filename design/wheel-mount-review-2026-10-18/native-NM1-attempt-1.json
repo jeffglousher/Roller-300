@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "revision": "NM1",
+  "run_complete": false,
+  "status": "FAILED AUTHOR ATTEMPT: first deep-leg native union produced a feature error; no final candidate saved",
+  "created_at_utc": "2026-10-18T14:05:22.678317+00:00",
+  "owner": "Roller-300",
+  "native_output_budget_bytes": 20971520,
+  "study_output_budget_bytes": 33554432,
+  "release_condition": "Retain candidate and native evidence while referenced; no source/model cleanup by age or name.",
+  "inputs": {
+    "native_source": {
+      "path": "design/indoor-wheel-2026-10-18/native/NIW4-organic-light-R2-prototype.limo",
+      "sha256": "c20011493f53593442baf6e1f1297625723314ef2d7b7c03fa76b984d3af2319",
+      "bytes": 2076026
+    },
+    "source_proof": {
+      "path": "design/indoor-wheel-2026-10-18/native-organic-light-R2-prototype.json",
+      "sha256": "d6a2d050eb4bc84d15ccb00ff0870290ce0c0ec6c0d4466c76a24c4ef230141f",
+      "bytes": 37783
+    },
+    "canonical": {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+      "bytes": 5887308
+    },
+    "authoring_tool": {
+      "path": "design/wheel-mount-review-2026-10-18/authoring/design-wheel-mount-attempt-1.py",
+      "sha256": "399d47773151dc3c0052da86f747b3f00d0422424678fd05ab4b2b0f54ef4829",
+      "bytes": 17370
+    },
+    "native_client": {
+      "path": "tools/native_cad_client.py",
+      "sha256": "555989635907b61b652ecced8d4f057f9792b0848356251107c7b6e6925fc469",
+      "bytes": 17799
+    },
+    "native_frame_crop": {
+      "path": "design/wheel-mount-review-2026-10-18/native-local-frame-inspection.json",
+      "sha256": "66c7396fd5fb461c82df7bf3bd20c3d3bb4e90ead0fd5ba1dbcf3f1a2949f694",
+      "bytes": 86523
+    }
+  },
+  "native_build": {
+    "executable": "C:\\Users\\jeffg\\AppData\\Local\\limo-cad\\bevy\\Limo-CAD.exe",
+    "executable_sha256": "75204bb41aa2ce1ad97cfd16c99495c74d4c9e3fdcfe8e46ba7e23eef0f461a2",
+    "runtime_manifest_sha256": "ea89b27952a6b4ae46aab2752acc2c125d1e708fac7a6eaa81761d685c5be153",
+    "all_payload_hashes_match": true
+  },
+  "parts": {
+    "wheel-core": 1,
+    "tread": 41,
+    "retaining-ring": 48,
+    "fixed-spindle": 61,
+    "inner-spacer": 70,
+    "fixed-end-cap": 71,
+    "bearing-retainer": 75,
+    "bearing-reference-1": 85,
+    "bearing-reference-2": 86
+  },
+  "candidate_frame_body_id": 96,
+  "physical_fit_qualified": false,
+  "strength_qualified": false,
+  "FEA_performed": false,
+  "journal_cantilever_eliminated": false,
+  "silent_behavior_qualified": false,
+  "mount_rows_per_side_xy_mm": [
+    [
+      -19,
+      57.5
+    ],
+    [
+      19,
+      57.5
+    ],
+    [
+      -19,
+      92.5
+    ],
+    [
+      19,
+      92.5
+    ]
+  ],
+  "design": {
+    "upper_leg_X_intervals_mm": [
+      [
+        -21,
+        -12
+      ],
+      [
+        12,
+        21
+      ]
+    ],
+    "upper_leg_Y_mm": [
+      30,
+      61
+    ],
+    "upper_leg_Z_mm": [
+      59,
+      123
+    ],
+    "inboard_extended_root": {
+      "OD_mm": 44,
+      "ID_mm": 8,
+      "Y_mm": [
+        30,
+        54
+      ]
+    },
+    "lower_web_X_intervals_mm": [
+      [
+        -26,
+        -18
+      ],
+      [
+        18,
+        26
+      ]
+    ],
+    "lower_web_YZ_vertices_mm": [
+      [
+        30,
+        59
+      ],
+      [
+        98,
+        59
+      ],
+      [
+        30,
+        98
+      ]
+    ],
+    "floor_bars_X_intervals_mm": [
+      [
+        -26,
+        -12
+      ],
+      [
+        12,
+        26
+      ]
+    ],
+    "floor_bar_Y_mm": [
+      30,
+      98
+    ],
+    "floor_bar_blank_Z_mm": [
+      46,
+      59
+    ],
+    "foot_top_local_nut_boss_mm": 66,
+    "washer_pad_D_mm": 14,
+    "washer_top_Z_mm": 43.5,
+    "pad_top_Z_mm": 50,
+    "nut_AF_max_mm": 7,
+    "nut_height_max_mm": 5,
+    "nut_slot_width_Y_mm": 7.4,
+    "nut_slot_Z_mm": [
+      54.5,
+      59.8
+    ],
+    "bolt_through_bore_D_mm": 4.4,
+    "bolt_bore_Z_mm": [
+      39,
+      68
+    ],
+    "nut_insertion": "side entry in +X for positive foot, -X for negative foot; original Y mouths filled by new support then recut in X",
+    "nut_retention": "Installed screw prevents nut escape; no off-screw keeper or physical fit claim.",
+    "planned_hardware": "M4x20 socket screws, DIN9021/ISO7093 M4 OD12/t1 washer below pad, DIN985 M4 nylon-insert nut; received dimensions/length tolerance HOLD"
+  },
+  "native_component_pairs": [],
+  "native_sections": [],
+  "native_hardware_void_pairs": [],
+  "exports": {},
+  "failure": {
+    "stage": "first negative-X continuous leg join",
+    "native_error_count": 1,
+    "source_saved_file_unchanged": true,
+    "canonical_saved_file_unchanged": true,
+    "owned_helper_closed": true,
+    "diagnostic_followup_pending": true
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "record_kind": "local_sliced_indoor_wheel_three_part_review",
+  "parts": {
+    "wheel-core": {
+      "source_sha256": "e01da807f85a2862d01e538ccaa9cd7f39a89816a97f230fe5bcf4d7defac495",
+      "sliced_project_sha256": "56b767d5c9982bdd715544d1b23fd0838ad28581cd22611ad246ade0a9b4c8c5",
+      "grams_including_supports_and_brim": 204.6,
+      "seconds": 19146.0,
+      "material_cost_usd": 4.704,
+      "maximum_native_to_slice_coordinate_error_mm": 8.594770008585328e-06,
+      "rotation_x_degrees": 90
+    },
+    "tread": {
+      "source_sha256": "3be0a27d67407653f45bc2e4348a47d52d287dd786536399b9708003cd24ce1a",
+      "sliced_project_sha256": "7eabf6193814d2c3cae3ce545aa735a5a530166ac229a89abca91efb46d3c5d6",
+      "grams_including_supports_and_brim": 66.84,
+      "seconds": 4561.0,
+      "material_cost_usd": 2.606,
+      "maximum_native_to_slice_coordinate_error_mm": 8.696293974708169e-06,
+      "rotation_x_degrees": 90
+    },
+    "retaining-ring": {
+      "source_sha256": "77c8d2f6df5fdfee349da7ccb542ac0277fbfd462e03fea728290a23acaf9481",
+      "sliced_project_sha256": "7fa71a424a065437e9230c2698f2949c842b8375de8d8023c5ff64ee87947f20",
+      "grams_including_supports_and_brim": 25.16,
+      "seconds": 2759.0,
+      "material_cost_usd": 0.578,
+      "maximum_native_to_slice_coordinate_error_mm": 8.58736956388384e-06,
+      "rotation_x_degrees": 90
+    }
+  },
+  "three_part_mass_g": 296.6,
+  "three_part_seconds": 26466.0,
+  "three_part_material_cost_usd": 7.888,
+  "includes": [
+    "wheel-core",
+    "TPU tread",
+    "retaining ring",
+    "their supports/brims"
+  ],
+  "excludes": [
+    "stationary spindle and feet",
+    "bearing retainers/caps/spacers",
+    "bearings and all hardware",
+    "electricity",
+    "failed prints",
+    "labor"
+  ],
+  "native_CLI_geometry_previews_inspected": [
+    "wheel-core/plate_1.png",
+    "wheel-core/top_1.png",
+    "tread/plate_1.png",
+    "tread/top_1.png",
+    "retaining-ring/plate_1.png",
+    "retaining-ring/top_1.png"
+  ],
+  "GUI_layer_review_completed": false,
+  "review_findings": [
+    "Core support rises to67mm under pulley flange and~40mm around rim; support removal/access must be qualified.",
+    "TPU sparse-infill paths absent; sampled centerline and flow-derived bead widths show no intended central annular void. This does not qualify actual fusion.",
+    "TPU aligned seam/scarf disabled in official preset: inspect/trim seam and test for once-per-revolution clicks.",
+    "0.2mm slicing rounds35.5mm tread width to35.6mm; receiving-fit axial clearance remains unqualified."
+  ],
+  "physical_print": false,
+  "printer_submission": false,
+  "status": "SLICED CANDIDATE HOLD; native geometry/profile/price/main-nozzle checks pass; physical fits/noise/grip untested",
+  "retained_slicing_bytes": 8676911,
+  "temporary_import_export_probe_projects_removed": 4,
+  "profile_probe_failure_and_bisection_results_retained": true
+}

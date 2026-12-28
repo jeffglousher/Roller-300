@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wheel bore and belt drive concept</title>
+<style>
+html,body{margin:0;background:transparent;color:var(--foreground);font-family:var(--font-sans,system-ui,sans-serif)}
+*{box-sizing:border-box}
+main{width:100%;padding:0}
+h2,h3{font-size:1rem;font-weight:500;margin:0 0 12px}
+p{margin:8px 0;line-height:1.5}
+.size-layout{display:grid;grid-template-columns:minmax(270px,1.1fr) minmax(230px,1fr);align-items:center;gap:22px}
+.size-chart{display:block;width:100%;height:270px}
+.size-chart text{fill:var(--foreground);font-family:inherit;font-size:13px}
+.numbers{display:grid;gap:16px}
+.number{display:grid;grid-template-columns:16px 1fr;gap:10px;align-items:start}
+.swatch{width:12px;height:12px;margin-top:4px;border-radius:50%}
+.shaft{background:var(--chart-1)}
+.bore{border:3px solid var(--chart-2)}
+.pitch{border:2px dashed var(--muted-foreground)}
+.minor{color:var(--muted-foreground);font-size:.875rem}
+.value{font-size:1.15rem;font-weight:500;font-variant-numeric:tabular-nums}
+.gap{margin-top:8px;color:var(--foreground)}
+.section{margin-top:26px;padding-top:20px;border-top:1px solid var(--border)}
+.torque-flow{display:grid;grid-template-columns:1fr 25px 1fr 25px 1.4fr 25px 1fr;align-items:center;gap:5px;margin:18px 0}
+.part{text-align:center;padding:9px 0}
+.part small{display:block;color:var(--muted-foreground);margin-top:5px;font-size:.85rem}
+.arrow{text-align:center;color:var(--chart-1)}
+.combined{border-bottom:3px solid var(--chart-2)}
+.support{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0 18px}
+.support .line{flex:1;min-width:35px;height:5px;background:var(--chart-1)}
+.support-label{text-align:center}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.facts p{margin:0}
+a{color:var(--foreground);text-underline-offset:3px}
+.source{margin-top:20px}
+@media(max-width:580px){.size-layout{grid-template-columns:1fr;gap:4px}.size-chart{height:255px}.numbers{gap:12px}.torque-flow{grid-template-columns:1fr;gap:0;margin:10px 0}.part{padding:5px 0}.arrow{transform:rotate(90deg);line-height:20px}.combined{border-bottom:0;border-left:3px solid var(--chart-2)}.facts{grid-template-columns:1fr}.support{gap:8px}}
+</style>
+</head>
+<body>
+<main id="wheel-concept">
+<h2>One 8 mm shaft inside the purchased wheel’s opening</h2>
+<div class="size-layout">
+  <svg id="size-chart" class="size-chart" role="img" aria-label="To-scale end view: 8 millimetre shaft inside a 19.0754 millimetre wheel bore, with a 45.84 millimetre pulley pitch circle for scale."></svg>
+  <div class="numbers">
+    <div class="number"><span class="swatch shaft"></span><div><div>Our shaft</div><div class="value">Ø8 mm</div></div></div>
+    <div class="number"><span class="swatch bore"></span><div><div>Purchased wheel’s bore</div><div class="value">Ø19.08 mm</div><div class="minor">0.751 inch nominal • 2.38× shaft diameter</div></div></div>
+    <div class="number"><span class="swatch pitch"></span><div><div>48T / 3 mm belt pulley</div><div class="value">Ø45.84 mm pitch circle</div><div class="minor">Scale reference; not its outside diameter</div></div></div>
+    <div class="gap"><span class="value">5.54 mm</span> nominal gap per side<div class="minor">Available radial space for a new interface; fit limits unconfirmed</div></div>
+  </div>
+</div>
+<div class="minor">End view is to scale. The shaded annulus is the space between bore and shaft. The keyway is omitted; its nominal width is 6.38 mm. Wheel hub outside diameter and total axial length remain unknown.</div>
+
+<section class="section" aria-label="Conceptual belt-led wheel redesign">
+<h3>Use the belt to drive a new wheel carrier</h3>
+<div class="torque-flow" role="img" aria-label="Conceptual torque path from the 24 tooth motor pulley, through the timing belt, into a combined 48 tooth pulley and wheel carrier, then the purchased wheel.">
+ <div class="part">Motor pulley<small>24 teeth</small></div><div class="arrow" aria-hidden="true">→</div>
+ <div class="part">Timing belt<small>Toothed drive</small></div><div class="arrow" aria-hidden="true">→</div>
+ <div class="part combined">Pulley + wheel carrier<small>48 teeth · positive wheel coupling</small></div><div class="arrow" aria-hidden="true">→</div>
+ <div class="part">Purchased wheel<small>Replaceable wearing part</small></div>
+</div>
+<div class="support"><span class="line"></span><span class="support-label">8 mm shaft + independent bearings<br><span class="minor">Support arrangement to redesign</span></span><span class="line"></span></div>
+<div class="facts">
+ <p><strong>Keep:</strong> the 24T:48T reduction, toothed belt and separately supported wheel.</p>
+ <p><strong>Resolve:</strong> the present outer bearing separates pulley and wheel; direct wheel drive needs a new support layout and aligned belt plane.</p>
+</div>
+<p class="minor">Engineering concept only. A centring sleeve alone does not provide a drive connection. Current Ø22 mm-OD 608 bearings do not fit directly inside the Ø19.08 mm wheel bore.</p>
+</section>
+<div class="source minor">Dimensions: <a href="https://battlekits.com/wheels/drawings/10W.gif" target="_blank" rel="noreferrer">10W manufacturer drawing</a> · <a href="https://battlekits.com/wheels/" target="_blank" rel="noreferrer">manufacturer wheel page</a> · Roller-300 S31 shaft and pulley parameters. Pulley pitch diameter and radial gap are calculated.</div>
+</main>
+<script>
+(()=>{
+ const chart=document.getElementById('size-chart');
+ const shaft=8, bore=.751*25.4, pitch=48*3/Math.PI;
+ const gap=(bore-shaft)/2;
+ console.assert(Math.abs(bore-19.0754)<1e-10,'bore conversion');
+ console.assert(Math.abs(gap-5.5377)<1e-10,'radial gap');
+ console.assert(Math.abs(pitch-45.83662361046586)<1e-10,'pulley pitch diameter');
+ function draw(){
+  const width=chart.getBoundingClientRect().width;
+  const height=chart.getBoundingClientRect().height;
+  const s=Math.min((width-48)/pitch,(height-50)/pitch);
+  const x=width/2,y=height/2-5, ro=bore*s/2,rs=shaft*s/2,rp=pitch*s/2;
+  chart.setAttribute('viewBox',`0 0 ${width} ${height}`);
+  chart.innerHTML=`<title>Wheel bore compared with one shaft</title><desc>Circle diameters are proportional. The shaft is 8 mm, the bore is 19.0754 mm, and the 48 tooth pulley pitch circle is 45.8366 mm. This drawing does not represent the unknown outside of the wheel hub.</desc>
+   <defs><pattern id="space-hatch" patternUnits="userSpaceOnUse" width="7" height="7"><path d="M0 7L7 0" stroke="var(--chart-2)" stroke-width="1" opacity=".4"/></pattern></defs>
+   <circle cx="${x}" cy="${y}" r="${rp}" fill="none" stroke="var(--muted-foreground)" stroke-width="1.5" stroke-dasharray="7 5"/>
+   <circle cx="${x}" cy="${y}" r="${ro}" fill="url(#space-hatch)" stroke="var(--chart-2)" stroke-width="2.5"/>
+   <circle cx="${x}" cy="${y}" r="${rs}" fill="var(--chart-1)"/>
+   <text x="${x}" y="${height-3}" text-anchor="middle">Same centre · same scale</text>`;
+ }
+ new ResizeObserver(draw).observe(chart);draw();
+ console.log(JSON.stringify({bore_mm:bore,shaft_mm:shaft,radial_gap_mm:gap,pulley_pitch_diameter_mm:pitch}));
+})();
+</script>
+</body>
+</html>

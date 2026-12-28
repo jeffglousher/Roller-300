@@ -1,0 +1,1631 @@
+{
+  "predecessor_project_sha256": "fcb709b07bd8313767a034dac4c902ee9abb0d527dba53ead447aa36b374cb16",
+  "refinement_tool": "tools/refine_indoor_wheel.py",
+  "refinement_tool_sha256": "e828ca7d9e40793f31ac86f62aabb78b60f6f65f0f584491562034a343f88549",
+  "parts": {
+    "wheel-core": 1,
+    "tread": 41,
+    "retaining-ring": 48,
+    "fixed-spindle": 61,
+    "inner-spacer": 70,
+    "fixed-end-cap": 71,
+    "bearing-retainer": 75,
+    "bearing-reference-1": 85,
+    "bearing-reference-2": 86
+  },
+  "candidate_frame_body_id": 96,
+  "native_body_metrics": [
+    {
+      "bbox_max": [
+        122.0,
+        146.8000030517578,
+        244.92567443847656
+      ],
+      "bbox_min": [
+        -122.0,
+        65.25,
+        1.0743191242218018
+      ],
+      "id": 1,
+      "name": "Body1",
+      "triangle_count": 10582,
+      "vertex_count": 31746
+    },
+    {
+      "bbox_max": [
+        123.0,
+        146.64999389648438,
+        245.92507934570312
+      ],
+      "bbox_min": [
+        -123.0,
+        111.3499984741211,
+        0.07492827624082565
+      ],
+      "id": 41,
+      "name": "Body41",
+      "triangle_count": 864,
+      "vertex_count": 2592
+    },
+    {
+      "bbox_max": [
+        122.0,
+        149.8000030517578,
+        244.92567443847656
+      ],
+      "bbox_min": [
+        -122.0,
+        146.8000030517578,
+        1.0743191242218018
+      ],
+      "id": 48,
+      "name": "Body48",
+      "triangle_count": 2456,
+      "vertex_count": 7368
+    },
+    {
+      "bbox_max": [
+        25.0,
+        144.10000610351562,
+        144.93017578125
+      ],
+      "bbox_min": [
+        -25.0,
+        52.0,
+        48.120094299316406
+      ],
+      "id": 61,
+      "name": "Body61",
+      "triangle_count": 3222,
+      "vertex_count": 9666
+    },
+    {
+      "bbox_max": [
+        13.75,
+        137.0,
+        136.75
+      ],
+      "bbox_min": [
+        -13.75,
+        76.0,
+        109.25
+      ],
+      "id": 70,
+      "name": "Body70",
+      "triangle_count": 288,
+      "vertex_count": 864
+    },
+    {
+      "bbox_max": [
+        13.75,
+        145.89999389648438,
+        136.75
+      ],
+      "bbox_min": [
+        -13.75,
+        144.10000610351562,
+        109.25
+      ],
+      "id": 71,
+      "name": "Body71",
+      "triangle_count": 804,
+      "vertex_count": 2412
+    },
+    {
+      "bbox_max": [
+        30.0,
+        147.0,
+        152.98171997070312
+      ],
+      "bbox_min": [
+        -29.926921844482422,
+        144.0,
+        93.01827239990234
+      ],
+      "id": 75,
+      "name": "Body75",
+      "triangle_count": 768,
+      "vertex_count": 2304
+    },
+    {
+      "bbox_max": [
+        18.5,
+        76.0,
+        141.5
+      ],
+      "bbox_min": [
+        -18.5,
+        69.0,
+        104.5
+      ],
+      "id": 85,
+      "name": "Body85",
+      "triangle_count": 288,
+      "vertex_count": 864
+    },
+    {
+      "bbox_max": [
+        18.5,
+        144.0,
+        141.5
+      ],
+      "bbox_min": [
+        -18.5,
+        137.0,
+        104.5
+      ],
+      "id": 86,
+      "name": "Body86",
+      "triangle_count": 288,
+      "vertex_count": 864
+    },
+    {
+      "bbox_max": [
+        80.0,
+        105.0,
+        202.97390747070312
+      ],
+      "bbox_min": [
+        -79.9992904663086,
+        -105.0,
+        43.01942825317383
+      ],
+      "id": 96,
+      "name": "Body96",
+      "triangle_count": 14468,
+      "vertex_count": 43404
+    }
+  ],
+  "native_error_count": 0,
+  "intentional_contacts": [
+    "bearing races and shoulders",
+    "bolted cap faces",
+    "curved chassis foot seats"
+  ],
+  "nominal_common_inner_race_endplay_mm": 0.1,
+  "nominal_tread_axial_freedom_mm": 0.3,
+  "nominal_tread_diametral_land_clearance_mm": 0.4,
+  "fasteners": {
+    "axial_ties": {
+      "per_wheel": 3,
+      "nominal": "M3x90 DIN912",
+      "head_seat_y": 59,
+      "nut_seat_y": 145.3,
+      "max_nut_height_mm": 2.4,
+      "nominal_tip_y": 149,
+      "assumed_length_tolerance_mm": 0.8,
+      "minimum_thread_projection_mm": 0.5,
+      "maximum_tip_y": 149.8,
+      "received_dimensions_qualified": false
+    },
+    "bearing_cap": {
+      "per_wheel": 3,
+      "nominal": "M3x16 ISO7380",
+      "seat_y": 147
+    },
+    "tread_flange": {
+      "per_wheel": 6,
+      "nominal": "M3x8 ISO7380",
+      "seat_y": 148.2
+    },
+    "frame_feet": {
+      "per_wheel": 2,
+      "nominal": "M4x16",
+      "axes_xy": [
+        [
+          -19,
+          57.5
+        ],
+        [
+          19,
+          57.5
+        ]
+      ],
+      "side_load_M4_nuts": true
+    }
+  },
+  "complete_chassis_integration_qualified": false,
+  "physical_fit_or_sound_qualified": false,
+  "canonical_sha256_after": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "revision": "NIW3",
+  "project": "design/indoor-wheel-2026-10-17/native/Roller-300-indoor-wheel-NIW3.limo",
+  "project_sha256": "484a05579527256cdacbbc18d866fd8a47139aa6cd1d780153a16c45b92ee909",
+  "finalization_tool": "tools/finalize_indoor_wheel.py",
+  "finalization_tool_sha256": "7b6d843bee50db8bb89122d6d03bb1110953e0f0f6a80173e1f7b63d036161ba",
+  "exact_pairs": [
+    {
+      "stationary": {
+        "body_id": 41,
+        "occurrence_id": 41,
+        "name": "Body41"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 41,
+        "body_b": 1,
+        "closest_point_a": [
+          121.0,
+          111.35,
+          123.0
+        ],
+        "closest_point_b": [
+          121.0,
+          111.19999999999999,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.15000000000000568,
+        "occurrence_a": 41,
+        "occurrence_b": 1,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "wheel-core",
+      "second_name": "tread"
+    },
+    {
+      "stationary": {
+        "body_id": 48,
+        "occurrence_id": 48,
+        "name": "Body48"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 1,
+        "body_b": 48,
+        "closest_point_a": [
+          -55.80000000000005,
+          146.8,
+          222.59292143521043
+        ],
+        "closest_point_b": [
+          -55.80000000000005,
+          146.8,
+          222.59292143521043
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.0,
+        "occurrence_a": 1,
+        "occurrence_b": 48,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "wheel-core",
+      "second_name": "retaining-ring"
+    },
+    {
+      "stationary": {
+        "body_id": 61,
+        "occurrence_id": 61,
+        "name": "Body61"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 1,
+        "body_b": 61,
+        "closest_point_a": [
+          18.5,
+          65.25,
+          123.0
+        ],
+        "closest_point_b": [
+          18.5,
+          61.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 4.25,
+        "occurrence_a": 1,
+        "occurrence_b": 61,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "wheel-core",
+      "second_name": "fixed-spindle"
+    },
+    {
+      "stationary": {
+        "body_id": 70,
+        "occurrence_id": 70,
+        "name": "Body70"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 1,
+        "body_b": 70,
+        "closest_point_a": [
+          17.5,
+          137.0,
+          123.0
+        ],
+        "closest_point_b": [
+          13.75,
+          137.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 3.7499999999999734,
+        "occurrence_a": 1,
+        "occurrence_b": 70,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "wheel-core",
+      "second_name": "inner-spacer"
+    },
+    {
+      "stationary": {
+        "body_id": 71,
+        "occurrence_id": 71,
+        "name": "Body71"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 1,
+        "body_b": 71,
+        "closest_point_a": [
+          18.5,
+          144.0,
+          123.0
+        ],
+        "closest_point_b": [
+          13.75,
+          144.1,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 4.751052514969709,
+        "occurrence_a": 1,
+        "occurrence_b": 71,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "wheel-core",
+      "second_name": "fixed-end-cap"
+    },
+    {
+      "stationary": {
+        "body_id": 75,
+        "occurrence_id": 75,
+        "name": "Body75"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 1,
+        "body_b": 75,
+        "closest_point_a": [
+          -10.800000000000011,
+          144.0,
+          144.65063509461095
+        ],
+        "closest_point_b": [
+          -10.800000000000011,
+          144.0,
+          144.65063509461095
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.0,
+        "occurrence_a": 1,
+        "occurrence_b": 75,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "wheel-core",
+      "second_name": "bearing-retainer"
+    },
+    {
+      "stationary": {
+        "body_id": 85,
+        "occurrence_id": 85,
+        "name": "Body85"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 1,
+        "body_b": 85,
+        "closest_point_a": [
+          18.5,
+          76.0,
+          123.0
+        ],
+        "closest_point_b": [
+          18.5,
+          76.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.0,
+        "occurrence_a": 1,
+        "occurrence_b": 85,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "wheel-core",
+      "second_name": "bearing-reference-1"
+    },
+    {
+      "stationary": {
+        "body_id": 86,
+        "occurrence_id": 86,
+        "name": "Body86"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 1,
+        "body_b": 86,
+        "closest_point_a": [
+          18.5,
+          144.0,
+          123.0
+        ],
+        "closest_point_b": [
+          18.5,
+          144.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.0,
+        "occurrence_a": 1,
+        "occurrence_b": 86,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "wheel-core",
+      "second_name": "bearing-reference-2"
+    },
+    {
+      "stationary": {
+        "body_id": 96,
+        "occurrence_id": 96,
+        "name": "Body96"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 1,
+        "body_b": 96,
+        "closest_point_a": [
+          3.6521739130434705,
+          105.0,
+          102.32001872078013
+        ],
+        "closest_point_b": [
+          4.0,
+          105.0,
+          100.35049669418775
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 1.9999999999999907,
+        "occurrence_a": 1,
+        "occurrence_b": 96,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "wheel-core",
+      "second_name": "candidate-frame"
+    },
+    {
+      "stationary": {
+        "body_id": 48,
+        "occurrence_id": 48,
+        "name": "Body48"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 41,
+        "body_b": 48,
+        "closest_point_a": [
+          121.0,
+          146.65,
+          123.0
+        ],
+        "closest_point_b": [
+          121.0,
+          146.8,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.15000000000000568,
+        "occurrence_a": 41,
+        "occurrence_b": 48,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "tread",
+      "second_name": "retaining-ring"
+    },
+    {
+      "stationary": {
+        "body_id": 61,
+        "occurrence_id": 61,
+        "name": "Body61"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 41,
+        "body_b": 61,
+        "closest_point_a": [
+          -20.697368421052648,
+          111.35,
+          3.7833109818796657
+        ],
+        "closest_point_b": [
+          -13.0,
+          63.0,
+          48.12009615390789
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 66.05090839647853,
+        "occurrence_a": 41,
+        "occurrence_b": 61,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "tread",
+      "second_name": "fixed-spindle"
+    },
+    {
+      "stationary": {
+        "body_id": 70,
+        "occurrence_id": 70,
+        "name": "Body70"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 41,
+        "body_b": 70,
+        "closest_point_a": [
+          -104.09625353488954,
+          113.1,
+          183.09999999999997
+        ],
+        "closest_point_b": [
+          -11.907849302036032,
+          113.1,
+          129.875
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 106.44999999999997,
+        "occurrence_a": 41,
+        "occurrence_b": 70,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "tread",
+      "second_name": "inner-spacer"
+    },
+    {
+      "stationary": {
+        "body_id": 71,
+        "occurrence_id": 71,
+        "name": "Body71"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 41,
+        "body_b": 71,
+        "closest_point_a": [
+          -104.09625353488954,
+          145.1,
+          183.09999999999997
+        ],
+        "closest_point_b": [
+          -11.907849302036032,
+          145.1,
+          129.875
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 106.44999999999999,
+        "occurrence_a": 41,
+        "occurrence_b": 71,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "tread",
+      "second_name": "fixed-end-cap"
+    },
+    {
+      "stationary": {
+        "body_id": 75,
+        "occurrence_id": 75,
+        "name": "Body75"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 41,
+        "body_b": 75,
+        "closest_point_a": [
+          -2.6645352591003757e-14,
+          145.10000000000002,
+          2.799999999999968
+        ],
+        "closest_point_b": [
+          -5.510910596163089e-15,
+          145.10000000000002,
+          93.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 90.19999999999999,
+        "occurrence_a": 41,
+        "occurrence_b": 75,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "tread",
+      "second_name": "bearing-retainer"
+    },
+    {
+      "stationary": {
+        "body_id": 85,
+        "occurrence_id": 85,
+        "name": "Body85"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 41,
+        "body_b": 85,
+        "closest_point_a": [
+          -2.1316282072803006e-14,
+          113.1,
+          243.2
+        ],
+        "closest_point_b": [
+          1.1327982892113017e-15,
+          76.0,
+          141.5
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 108.25571578443328,
+        "occurrence_a": 41,
+        "occurrence_b": 85,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "tread",
+      "second_name": "bearing-reference-1"
+    },
+    {
+      "stationary": {
+        "body_id": 86,
+        "occurrence_id": 86,
+        "name": "Body86"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 41,
+        "body_b": 86,
+        "closest_point_a": [
+          -2.5757174171303632e-14,
+          144.0,
+          243.2
+        ],
+        "closest_point_b": [
+          -2.975026901901778e-15,
+          144.0,
+          141.5
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 101.69999999999999,
+        "occurrence_a": 41,
+        "occurrence_b": 86,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "tread",
+      "second_name": "bearing-reference-2"
+    },
+    {
+      "stationary": {
+        "body_id": 96,
+        "occurrence_id": 96,
+        "name": "Body96"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 41,
+        "body_b": 96,
+        "closest_point_a": [
+          -104.09625353488956,
+          113.1,
+          62.900000000000006
+        ],
+        "closest_point_b": [
+          -69.2820323027551,
+          105.0,
+          83.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 41.007926063140516,
+        "occurrence_a": 41,
+        "occurrence_b": 96,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "tread",
+      "second_name": "candidate-frame"
+    },
+    {
+      "stationary": {
+        "body_id": 61,
+        "occurrence_id": 61,
+        "name": "Body61"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 48,
+        "body_b": 61,
+        "closest_point_a": [
+          18.815789473684188,
+          146.8,
+          14.621191801708775
+        ],
+        "closest_point_b": [
+          13.0,
+          63.0,
+          48.12009615390789
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 90.4347278427928,
+        "occurrence_a": 48,
+        "occurrence_b": 61,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "retaining-ring",
+      "second_name": "fixed-spindle"
+    },
+    {
+      "stationary": {
+        "body_id": 70,
+        "occurrence_id": 70,
+        "name": "Body70"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 48,
+        "body_b": 70,
+        "closest_point_a": [
+          110.0,
+          146.8,
+          123.0
+        ],
+        "closest_point_b": [
+          13.75,
+          137.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 96.74762270981132,
+        "occurrence_a": 48,
+        "occurrence_b": 70,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "retaining-ring",
+      "second_name": "inner-spacer"
+    },
+    {
+      "stationary": {
+        "body_id": 71,
+        "occurrence_id": 71,
+        "name": "Body71"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 48,
+        "body_b": 71,
+        "closest_point_a": [
+          110.0,
+          146.8,
+          123.0
+        ],
+        "closest_point_b": [
+          13.75,
+          145.9,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 96.25420770023511,
+        "occurrence_a": 48,
+        "occurrence_b": 71,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "retaining-ring",
+      "second_name": "fixed-end-cap"
+    },
+    {
+      "stationary": {
+        "body_id": 75,
+        "occurrence_id": 75,
+        "name": "Body75"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 48,
+        "body_b": 75,
+        "closest_point_a": [
+          110.0,
+          146.8,
+          123.0
+        ],
+        "closest_point_b": [
+          30.0,
+          146.8,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 79.99999999999999,
+        "occurrence_a": 48,
+        "occurrence_b": 75,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "retaining-ring",
+      "second_name": "bearing-retainer"
+    },
+    {
+      "stationary": {
+        "body_id": 85,
+        "occurrence_id": 85,
+        "name": "Body85"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 48,
+        "body_b": 85,
+        "closest_point_a": [
+          110.0,
+          146.8,
+          123.0
+        ],
+        "closest_point_b": [
+          18.5,
+          76.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 115.69308535949762,
+        "occurrence_a": 48,
+        "occurrence_b": 85,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "retaining-ring",
+      "second_name": "bearing-reference-1"
+    },
+    {
+      "stationary": {
+        "body_id": 86,
+        "occurrence_id": 86,
+        "name": "Body86"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 48,
+        "body_b": 86,
+        "closest_point_a": [
+          110.0,
+          146.8,
+          123.0
+        ],
+        "closest_point_b": [
+          18.5,
+          144.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 91.5428315052577,
+        "occurrence_a": 48,
+        "occurrence_b": 86,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "retaining-ring",
+      "second_name": "bearing-reference-2"
+    },
+    {
+      "stationary": {
+        "body_id": 96,
+        "occurrence_id": 96,
+        "name": "Body96"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 48,
+        "body_b": 96,
+        "closest_point_a": [
+          110.0,
+          146.8,
+          123.0
+        ],
+        "closest_point_b": [
+          80.0,
+          105.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 51.45133623143305,
+        "occurrence_a": 48,
+        "occurrence_b": 96,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "retaining-ring",
+      "second_name": "candidate-frame"
+    },
+    {
+      "stationary": {
+        "body_id": 70,
+        "occurrence_id": 70,
+        "name": "Body70"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 61,
+        "body_b": 70,
+        "closest_point_a": [
+          12.4,
+          97.0,
+          123.0
+        ],
+        "closest_point_b": [
+          12.6,
+          97.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.1999999999999836,
+        "occurrence_a": 61,
+        "occurrence_b": 70,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "fixed-spindle",
+      "second_name": "inner-spacer"
+    },
+    {
+      "stationary": {
+        "body_id": 71,
+        "occurrence_id": 71,
+        "name": "Body71"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 61,
+        "body_b": 71,
+        "closest_point_a": [
+          -7.55,
+          144.1,
+          123.0
+        ],
+        "closest_point_b": [
+          -7.55,
+          144.1,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.0,
+        "occurrence_a": 61,
+        "occurrence_b": 71,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "fixed-spindle",
+      "second_name": "fixed-end-cap"
+    },
+    {
+      "stationary": {
+        "body_id": 75,
+        "occurrence_id": 75,
+        "name": "Body75"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 75,
+        "body_b": 61,
+        "closest_point_a": [
+          17.5,
+          144.0,
+          123.0
+        ],
+        "closest_point_b": [
+          12.4,
+          144.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 5.1,
+        "occurrence_a": 75,
+        "occurrence_b": 61,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "fixed-spindle",
+      "second_name": "bearing-retainer"
+    },
+    {
+      "stationary": {
+        "body_id": 85,
+        "occurrence_id": 85,
+        "name": "Body85"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 61,
+        "body_b": 85,
+        "closest_point_a": [
+          13.75,
+          69.0,
+          123.0
+        ],
+        "closest_point_b": [
+          13.75,
+          69.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.0,
+        "occurrence_a": 61,
+        "occurrence_b": 85,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "fixed-spindle",
+      "second_name": "bearing-reference-1"
+    },
+    {
+      "stationary": {
+        "body_id": 86,
+        "occurrence_id": 86,
+        "name": "Body86"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 61,
+        "body_b": 86,
+        "closest_point_a": [
+          12.4,
+          144.0,
+          123.0
+        ],
+        "closest_point_b": [
+          12.5,
+          144.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.09999999999998734,
+        "occurrence_a": 61,
+        "occurrence_b": 86,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "fixed-spindle",
+      "second_name": "bearing-reference-2"
+    },
+    {
+      "stationary": {
+        "body_id": 96,
+        "occurrence_id": 96,
+        "name": "Body96"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 96,
+        "body_b": 61,
+        "closest_point_a": [
+          -21.142374512097245,
+          58.00023140836295,
+          50.0
+        ],
+        "closest_point_b": [
+          -21.142374512097245,
+          58.00023140836295,
+          50.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.0,
+        "occurrence_a": 96,
+        "occurrence_b": 61,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "fixed-spindle",
+      "second_name": "candidate-frame"
+    },
+    {
+      "stationary": {
+        "body_id": 71,
+        "occurrence_id": 71,
+        "name": "Body71"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 70,
+        "body_b": 71,
+        "closest_point_a": [
+          13.75,
+          137.0,
+          123.0
+        ],
+        "closest_point_b": [
+          13.75,
+          144.1,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 7.099999999999994,
+        "occurrence_a": 70,
+        "occurrence_b": 71,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "inner-spacer",
+      "second_name": "fixed-end-cap"
+    },
+    {
+      "stationary": {
+        "body_id": 75,
+        "occurrence_id": 75,
+        "name": "Body75"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 75,
+        "body_b": 70,
+        "closest_point_a": [
+          17.5,
+          144.0,
+          123.0
+        ],
+        "closest_point_b": [
+          13.75,
+          137.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 7.941190087134295,
+        "occurrence_a": 75,
+        "occurrence_b": 70,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "inner-spacer",
+      "second_name": "bearing-retainer"
+    },
+    {
+      "stationary": {
+        "body_id": 85,
+        "occurrence_id": 85,
+        "name": "Body85"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 85,
+        "body_b": 70,
+        "closest_point_a": [
+          13.75,
+          76.0,
+          123.0
+        ],
+        "closest_point_b": [
+          13.75,
+          76.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.0,
+        "occurrence_a": 85,
+        "occurrence_b": 70,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "inner-spacer",
+      "second_name": "bearing-reference-1"
+    },
+    {
+      "stationary": {
+        "body_id": 86,
+        "occurrence_id": 86,
+        "name": "Body86"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 86,
+        "body_b": 70,
+        "closest_point_a": [
+          13.75,
+          137.0,
+          123.0
+        ],
+        "closest_point_b": [
+          13.75,
+          137.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.0,
+        "occurrence_a": 86,
+        "occurrence_b": 70,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "inner-spacer",
+      "second_name": "bearing-reference-2"
+    },
+    {
+      "stationary": {
+        "body_id": 96,
+        "occurrence_id": 96,
+        "name": "Body96"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 96,
+        "body_b": 70,
+        "closest_point_a": [
+          4.0,
+          105.0,
+          100.35049669418775
+        ],
+        "closest_point_b": [
+          2.391304347826082,
+          105.0,
+          109.45953606717745
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 9.24999999999999,
+        "occurrence_a": 96,
+        "occurrence_b": 70,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "inner-spacer",
+      "second_name": "candidate-frame"
+    },
+    {
+      "stationary": {
+        "body_id": 75,
+        "occurrence_id": 75,
+        "name": "Body75"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 75,
+        "body_b": 71,
+        "closest_point_a": [
+          17.5,
+          145.9,
+          123.0
+        ],
+        "closest_point_b": [
+          13.75,
+          145.9,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 3.7499999999999787,
+        "occurrence_a": 75,
+        "occurrence_b": 71,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "fixed-end-cap",
+      "second_name": "bearing-retainer"
+    },
+    {
+      "stationary": {
+        "body_id": 85,
+        "occurrence_id": 85,
+        "name": "Body85"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 85,
+        "body_b": 71,
+        "closest_point_a": [
+          12.5,
+          76.0,
+          123.0
+        ],
+        "closest_point_b": [
+          12.5,
+          144.1,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 68.1,
+        "occurrence_a": 85,
+        "occurrence_b": 71,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "fixed-end-cap",
+      "second_name": "bearing-reference-1"
+    },
+    {
+      "stationary": {
+        "body_id": 86,
+        "occurrence_id": 86,
+        "name": "Body86"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 86,
+        "body_b": 71,
+        "closest_point_a": [
+          12.5,
+          144.0,
+          123.0
+        ],
+        "closest_point_b": [
+          12.5,
+          144.1,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.09999999999999432,
+        "occurrence_a": 86,
+        "occurrence_b": 71,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "fixed-end-cap",
+      "second_name": "bearing-reference-2"
+    },
+    {
+      "stationary": {
+        "body_id": 96,
+        "occurrence_id": 96,
+        "name": "Body96"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 96,
+        "body_b": 71,
+        "closest_point_a": [
+          4.0,
+          105.0,
+          100.35049669418775
+        ],
+        "closest_point_b": [
+          2.391304347826082,
+          144.1,
+          109.45953606717745
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 40.17925459736653,
+        "occurrence_a": 96,
+        "occurrence_b": 71,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "fixed-end-cap",
+      "second_name": "candidate-frame"
+    },
+    {
+      "stationary": {
+        "body_id": 85,
+        "occurrence_id": 85,
+        "name": "Body85"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 75,
+        "body_b": 85,
+        "closest_point_a": [
+          17.5,
+          144.0,
+          123.0
+        ],
+        "closest_point_b": [
+          17.5,
+          76.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 68.0,
+        "occurrence_a": 75,
+        "occurrence_b": 85,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "bearing-retainer",
+      "second_name": "bearing-reference-1"
+    },
+    {
+      "stationary": {
+        "body_id": 86,
+        "occurrence_id": 86,
+        "name": "Body86"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 75,
+        "body_b": 86,
+        "closest_point_a": [
+          17.5,
+          144.0,
+          123.0
+        ],
+        "closest_point_b": [
+          17.5,
+          144.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 0.0,
+        "occurrence_a": 75,
+        "occurrence_b": 86,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "bearing-retainer",
+      "second_name": "bearing-reference-2"
+    },
+    {
+      "stationary": {
+        "body_id": 96,
+        "occurrence_id": 96,
+        "name": "Body96"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 96,
+        "body_b": 75,
+        "closest_point_a": [
+          4.0,
+          105.0,
+          100.35049669418775
+        ],
+        "closest_point_b": [
+          4.0,
+          144.0,
+          100.35049669418775
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 39.0,
+        "occurrence_a": 96,
+        "occurrence_b": 75,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "bearing-retainer",
+      "second_name": "candidate-frame"
+    },
+    {
+      "stationary": {
+        "body_id": 86,
+        "occurrence_id": 86,
+        "name": "Body86"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 85,
+        "body_b": 86,
+        "closest_point_a": [
+          18.5,
+          76.0,
+          123.0
+        ],
+        "closest_point_b": [
+          18.5,
+          137.0,
+          123.0
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 61.0,
+        "occurrence_a": 85,
+        "occurrence_b": 86,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "bearing-reference-1",
+      "second_name": "bearing-reference-2"
+    },
+    {
+      "stationary": {
+        "body_id": 96,
+        "occurrence_id": 96,
+        "name": "Body96"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 96,
+        "body_b": 85,
+        "closest_point_a": [
+          -3.552713678800501e-15,
+          76.0,
+          96.0
+        ],
+        "closest_point_b": [
+          -3.398394867633905e-15,
+          76.0,
+          104.5
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 8.5,
+        "occurrence_a": 96,
+        "occurrence_b": 85,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "bearing-reference-1",
+      "second_name": "candidate-frame"
+    },
+    {
+      "stationary": {
+        "body_id": 96,
+        "occurrence_id": 96,
+        "name": "Body96"
+      },
+      "exact": true,
+      "pair": {
+        "below_clearance": true,
+        "body_a": 96,
+        "body_b": 86,
+        "closest_point_a": [
+          4.0,
+          105.0,
+          100.35049669418775
+        ],
+        "closest_point_b": [
+          3.2173913043478195,
+          137.0,
+          104.78192125402057
+        ],
+        "interfering": false,
+        "minimum_clearance_mm": 32.31485726411305,
+        "occurrence_a": 96,
+        "occurrence_b": 86,
+        "overlap_volume_mm3": 0.0
+      },
+      "first_name": "bearing-reference-2",
+      "second_name": "candidate-frame"
+    }
+  ],
+  "overlap_count": 0,
+  "nominal_internal_and_frame_no_penetration": true,
+  "frame_change_scope": {
+    "outer_aperture_diameter_mm": 46,
+    "aperture_y_mm": [
+      96.5,
+      105.1
+    ],
+    "flat_M4_seat_diameter_mm": 10,
+    "flat_M4_head_plane_z_mm": 43.5,
+    "pad_inner_plane_z_mm": 50,
+    "mounts_xy_mm": [
+      [
+        -19,
+        57.5
+      ],
+      [
+        19,
+        57.5
+      ]
+    ],
+    "M4x16_nominal_tip_z_mm": 59.5,
+    "nut_upper_seat_z_mm": 58.1,
+    "nut_height_max_mm": 3.2,
+    "nominal_projection_mm": 1.4
+  },
+  "finished_wheel_envelope_mm": {
+    "outside_diameter": 246,
+    "axial_range_left": [
+      110,
+      149.8
+    ],
+    "axial_width": 39.8,
+    "nominal_mirrored_span": 299.6,
+    "span_including_0p1mm_outward_play_each": 299.8,
+    "printed_tolerance_and_runout_qualified": false
+  },
+  "tread_axial_range_mm": [
+    111.35,
+    146.65
+  ],
+  "tread_contact_width_mm": 35.3,
+  "flange_M3x8_head_seat_y_mm": 148.0,
+  "source_S31_unchanged": true
+}

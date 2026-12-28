@@ -1,0 +1,960 @@
+{
+  "schema": "roller300.drive-stack-architecture-audit.v1",
+  "owner": "Roller-300 /root/indoor_design_audit",
+  "created_at_utc": "2026-10-18T23:22:47.888506+00:00",
+  "run_complete": true,
+  "status": "READ-ONLY ARCHITECTURE SCREEN COMPLETE; native packaging, fits and structural qualification OPEN",
+  "maximum_output_bytes": 100000,
+  "source_evidence": [
+    {
+      "path": "README.md",
+      "sha256": "3cf84829640b5669ca91f69b21f2f7c45632e173ba919ce186841df08e8d388d",
+      "bytes": 6902
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "e208ffc9d0b6997fdc3f66a1c0340ed649d1170df70b9d4bdf0e2cfed2b5fd91",
+      "bytes": 43081
+    },
+    {
+      "path": "parameters.json",
+      "sha256": "010f77a5e4d98e68fdca154e20a9feb1054ddb6e75fdeff2786a7eca85d15c80",
+      "bytes": 63403
+    },
+    {
+      "path": "test-record.json",
+      "sha256": "700a64df6b357f5c128c5d7934abfc44b457469b2161f1d2471d2f8c269057f3",
+      "bytes": 59822
+    },
+    {
+      "path": "design/indoor-wheel-2026-10-18/README.md",
+      "sha256": "efea59a01d896a7b4fe3cc8218381722b414a86fddcc0b0925fb2e59d98ba72d",
+      "bytes": 8560
+    },
+    {
+      "path": "design/wheel-mount-review-2026-10-18/README.md",
+      "sha256": "b777af84e9d1f954898c26d312d2faeb5c9bb9cd577f570d2f5c8e97350aa2dc",
+      "bytes": 20335
+    },
+    {
+      "path": "design/wheel-mount-review-2026-10-18/mechanical-audit.json",
+      "sha256": "052edd035b7c7aa9b8b60b749768a012ec836831c8aebd9688cd8120f812f765",
+      "bytes": 53930
+    },
+    {
+      "path": "design/wheel-mount-review-2026-10-18/mechanical-audit-final-overlay.json",
+      "sha256": "6e4092bed3d33ecd564756553090b500ae5b56c7a3c3f0f4b646efe59a4dbd7a",
+      "bytes": 21400
+    },
+    {
+      "path": "design/wheel-mount-review-2026-10-18/assembly-final.json",
+      "sha256": "423dbad7af0d24b093439e96ba3c8ea1eb5ea0d884df7fdaed121dcb80d22738",
+      "bytes": 14354
+    },
+    {
+      "path": "design/wheel-mount-review-2026-10-18/native-NM1-final2.json",
+      "sha256": "78624c9a982cb56717393aefa6fb075d591c85e665bc909d155181053f17d25c",
+      "bytes": 137101
+    },
+    {
+      "path": "tools/design_indoor_wheel.py",
+      "sha256": "f634f44761b02e648827e014a1f06ab97323cbb34dfc0d09866fb141d9015137",
+      "bytes": 14750
+    },
+    {
+      "path": "tools/rebuild_wheel_mount.py",
+      "sha256": "c2b42e0490d9bc30edbbdb004eb99800db1a1e079f64d3e924659514c321bf7f",
+      "bytes": 19142
+    },
+    {
+      "path": "Roller-300.nbcad",
+      "sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+      "bytes": 5887308
+    }
+  ],
+  "instruction_precedence": {
+    "current_authorized_scope": "Purchased48mm REX input shafts and metal servo horn retained. Output bearing size/type, belt and output support topology are open; printed structural parts preferred.",
+    "historical_root_registers": "README/PLAN/parameters/test-record describe S31 fallback and older24/48 stack. Those historical constraints do not prohibit this newly authorized separate redesign. None was edited."
+  },
+  "basis": {
+    "vehicle_planning_mass_kg": 3,
+    "radial_targets_N": [
+      200,
+      500
+    ],
+    "side_contact_target_N": 150,
+    "drive_target_Nm": 7,
+    "wheel_contact_radius_mm": 123,
+    "axle_Z_mm": 123,
+    "contact_Y_mm": [
+      129,
+      146.65
+    ],
+    "adverse_side_contact_couple_Nmm": 18450,
+    "width_target_mm": 300,
+    "old_nominal_width_with_play_mm": 299.8,
+    "published_servo_stall_Nm_6V": 3.4323,
+    "ideal_2_to_1_output_stall_Nm": 6.8646,
+    "target_note": "Targets are unqualified engineering inputs, not continuous servo limits, impact/drop ratings, payload permission or printed-material allowables.",
+    "continuum_assumptions": [
+      "Rigid reaction balance, small deflection, homogeneous net sections.",
+      "No layer/infill, creep, notch, ovalization, bolt preload or fatigue factor included.",
+      "Axial150N is additional to its18.45Nm offset couple; one locating bearing must accept axial load unless sharing is explicitly engineered.",
+      "No factor of safety, bearing life or approved production fit calculated."
+    ]
+  },
+  "current_architecture": {
+    "6805_bearing_centers_Y_mm": [
+      72.5,
+      140.5
+    ],
+    "span_mm": 68,
+    "bearing_outer_rings_rotate": true,
+    "inner_rings_on_fixed_journal": true,
+    "printed_fixed_journal_OD_ID_mm": [
+      24.8,
+      12
+    ],
+    "first_unreinforced_section_Y_mm": 69,
+    "rotating_tube_OD_ID_mm": [
+      42,
+      38
+    ],
+    "rotating_tube_Y_mm": [
+      75.8,
+      137.2
+    ],
+    "NM1_floor_bolt_rows_Y_mm": [
+      57.5,
+      92.5
+    ],
+    "unchanged_journal_net_section": {
+      "OD_mm": 24.8,
+      "center_bore_mm": 12,
+      "three_old_M3_bores_included": true,
+      "A_mm2": 342.7163425801106,
+      "I_mm4": 16365.67732769739,
+      "S_mm3": 1319.8126877175314,
+      "J_mm4": 32731.35465539478
+    },
+    "worst_target_net_journal_bending_MPa": 43.39630959227306,
+    "finding": "Two wheel bearings on one long stationary journal do not create two independent chassis supports. NM1 improves root/feet but leaves that journal bending/creep gate."
+  },
+  "critical_topology_counterexample": {
+    "claim_rejected": "A broad stationary root can simply be extended toY100 inside the unchanged closed rotating tube.",
+    "reason": "A fixed radial support would cross the continuous rotating tube that carries torque from the inboard pulley to the wheel. A larger local fixed boss alone does not solve this topology.",
+    "valid_ways_to_change_topology": [
+      "Move/support bearing outer rings in a fixed housing around a rotating axle.",
+      "Move the belt plane outboard of a fixed support and redesign torque path.",
+      "Provide a genuine external fork return path around the rotating wheel."
+    ],
+    "earlier_inboard_short_root_suggestion_qualified": "Only feasible after resolving this tube/support crossing; it is not a cleared improvement."
+  },
+  "diameter_only_stationary_journal_screen": {
+    "formula": "I=pi/64*(D^4-d^4-3*h^4)-1.5*(pi*h^2/4)*R^2; S=2I/D, h3.4,R9.25,d12; demand=(500*77.65+18450)/S.",
+    "rows": [
+      {
+        "OD_mm": 24.8,
+        "center_bore_mm": 12,
+        "three_old_M3_bores_included": true,
+        "A_mm2": 342.7163425801106,
+        "I_mm4": 16365.67732769739,
+        "S_mm3": 1319.8126877175314,
+        "J_mm4": 32731.35465539478,
+        "bearing_bore_mm": 25,
+        "same_77p65mm_overhang_plus_18p45Nm_MPa": 43.39630959227306,
+        "meaning": "Same old three bores and Y69 section used only to isolate diameter effect; no new fits or load path authored."
+      },
+      {
+        "OD_mm": 29.8,
+        "center_bore_mm": 12,
+        "three_old_M3_bores_included": true,
+        "A_mm2": 557.130041187614,
+        "I_mm4": 36508.23620913279,
+        "S_mm3": 2450.217195243811,
+        "J_mm4": 73016.47241826558,
+        "bearing_bore_mm": 30,
+        "same_77p65mm_overhang_plus_18p45Nm_MPa": 23.375478758037527,
+        "meaning": "Same old three bores and Y69 section used only to isolate diameter effect; no new fits or load path authored."
+      },
+      {
+        "OD_mm": 34.8,
+        "center_bore_mm": 12,
+        "three_old_M3_bores_included": true,
+        "A_mm2": 810.8136479649895,
+        "I_mm4": 69789.62279127364,
+        "S_mm3": 4010.8978615674505,
+        "J_mm4": 139579.24558254727,
+        "bearing_bore_mm": 35,
+        "same_77p65mm_overhang_plus_18p45Nm_MPa": 14.279845056342833,
+        "meaning": "Same old three bores and Y69 section used only to isolate diameter effect; no new fits or load path authored."
+      },
+      {
+        "OD_mm": 39.8,
+        "center_bore_mm": 12,
+        "three_old_M3_bores_included": true,
+        "A_mm2": 1103.7671629122376,
+        "I_mm4": 120966.40470119577,
+        "S_mm3": 6078.71380408019,
+        "J_mm4": 241932.80940239155,
+        "bearing_bore_mm": 40,
+        "same_77p65mm_overhang_plus_18p45Nm_MPa": 9.422223491021331,
+        "meaning": "Same old three bores and Y69 section used only to isolate diameter effect; no new fits or load path authored."
+      }
+    ],
+    "limitation": "Increasing bearing bore without changing root position still leaves the same77.65mm overhang and layer/creep problems; tube, seats and pulley must all change."
+  },
+  "recommended_native_scout": {
+    "architecture": "Two bearings with fixed outer rings in a broad printed housing, supporting a short printed rotating axle/hub; wheel and output pulley rotate with axle.",
+    "provisional_first_reference": "Superseded by selected_next_native_scout6906: lower mass/cost candidate within the same fixed-outer-race/rotating-axle topology.35mm/6007 dimensions remain retained comparison only.",
+    "bearing_Y_intervals_mm": [
+      [
+        92,
+        106
+      ],
+      [
+        114,
+        128
+      ]
+    ],
+    "centers_Y_mm": [
+      99,
+      121
+    ],
+    "span_mm": 22,
+    "fixed_housing_provisional_OD_mm": 74,
+    "housing_Y_envelope_scout_mm": [
+      91,
+      129
+    ],
+    "printed_rotating_axle_comparison_OD_ID_mm": [
+      34.8,
+      12
+    ],
+    "section_without_new_fastener_cuts": {
+      "OD_mm": 34.8,
+      "center_bore_mm": 12,
+      "three_old_M3_bores_included": false,
+      "A_mm2": 838.051256271613,
+      "I_mm4": 70974.5608936429,
+      "S_mm3": 4078.997752508213,
+      "J_mm4": 141949.1217872858
+    },
+    "shaft_fit_recipe_selected": false,
+    "old0p2_diametral_clearance_reused_as_receiving_spec": false,
+    "dimension_meaning": "34.8 is a conservative section-comparison diameter only. It is not permission to use0.2mm diametral clearance on a rotating loaded inner ring. Final dimensions require calibrated coupons and positive anti-creep retention.",
+    "load_path": "TPU/rim -> wheel web/hub -> rotating35mm axle -> bearing inner rings -> rolling elements -> fixed outer rings -> broad housing -> continuous saddle/4M4 frame interface.",
+    "old_parts_to_retire_or_replace": [
+      "Stationary24.8journal and long inner spacer/endcap ties.",
+      "Current wheel-mounted bearing outer seats/retainer and long42/38 torque tube.",
+      "Old output608 pedestal aroundY98..105, only after exact new-frame design."
+    ],
+    "keep_where_possible": [
+      "246mm smooth outer diameter and replaceable thin2mm TPU skin.",
+      "TPU keys/removable wear flange and outer rim land.",
+      "Organic wheel ribs outside the redesigned central hub.",
+      "Metal servo horn and purchased48mm REX input, independently supported input bearings."
+    ],
+    "required_native_checks": [
+      "Whole stationary housing/feet against retained39S31 obstacles and all input travel; Y91start does not prove guard/cable clearance.",
+      "Old pedestal removal must preserve a connected frame and real mounting load path.",
+      "Stationary housing cap ends before spinning hub/spokes; check actual organic geometry nearY132 and all rotations.",
+      "Exact rotating axle/pulley/shoulder/retainer geometry, bearing race-specific contacts, native Boolean containment closure.",
+      "Worst metal head/nut/endplay envelope <=300mm including both sides.",
+      "Connected closed native solids, sections and export validity separately from replay-error count."
+    ],
+    "material_floor_and_foot_proofs_from_NM1": "Not automatically transferable through a new housing/frame topology. Preserve only exact unchanged geometry and recheck modified interfaces.",
+    "current_next_scout_key": "selected_next_native_scout"
+  },
+  "short35_rotating_axle_load_screen": {
+    "formula": "Rout=(Fz*(Ycontact-99)+Mside)/22; Rin=Fz-Rout. Section atY121 has M=Fz*(Ycontact-121)+Mside; stress=M/S.",
+    "rows": [
+      {
+        "radial_N": 200,
+        "contact_Y_mm": 129,
+        "adverse_side_couple_Nmm": 0,
+        "outboard_bearing_signed_radial_N": 272.72727272727275,
+        "inboard_bearing_signed_radial_N": -72.72727272727275,
+        "outer_support_bending_Nmm": 1600,
+        "gross_axle_bending_MPa": 0.3922532193150009
+      },
+      {
+        "radial_N": 200,
+        "contact_Y_mm": 129,
+        "adverse_side_couple_Nmm": 18450,
+        "outboard_bearing_signed_radial_N": 1111.3636363636363,
+        "inboard_bearing_signed_radial_N": -911.3636363636363,
+        "outer_support_bending_Nmm": 20050,
+        "gross_axle_bending_MPa": 4.915423154541106
+      },
+      {
+        "radial_N": 200,
+        "contact_Y_mm": 146.65,
+        "adverse_side_couple_Nmm": 0,
+        "outboard_bearing_signed_radial_N": 433.18181818181824,
+        "inboard_bearing_signed_radial_N": -233.18181818181824,
+        "outer_support_bending_Nmm": 5130.000000000001,
+        "gross_axle_bending_MPa": 1.257661884428722
+      },
+      {
+        "radial_N": 200,
+        "contact_Y_mm": 146.65,
+        "adverse_side_couple_Nmm": 18450,
+        "outboard_bearing_signed_radial_N": 1271.8181818181818,
+        "inboard_bearing_signed_radial_N": -1071.8181818181818,
+        "outer_support_bending_Nmm": 23580.0,
+        "gross_axle_bending_MPa": 5.780831819654826
+      },
+      {
+        "radial_N": 500,
+        "contact_Y_mm": 129,
+        "adverse_side_couple_Nmm": 0,
+        "outboard_bearing_signed_radial_N": 681.8181818181819,
+        "inboard_bearing_signed_radial_N": -181.81818181818187,
+        "outer_support_bending_Nmm": 4000,
+        "gross_axle_bending_MPa": 0.9806330482875023
+      },
+      {
+        "radial_N": 500,
+        "contact_Y_mm": 129,
+        "adverse_side_couple_Nmm": 18450,
+        "outboard_bearing_signed_radial_N": 1520.4545454545455,
+        "inboard_bearing_signed_radial_N": -1020.4545454545455,
+        "outer_support_bending_Nmm": 22450,
+        "gross_axle_bending_MPa": 5.503802983513607
+      },
+      {
+        "radial_N": 500,
+        "contact_Y_mm": 146.65,
+        "adverse_side_couple_Nmm": 0,
+        "outboard_bearing_signed_radial_N": 1082.9545454545457,
+        "inboard_bearing_signed_radial_N": -582.9545454545457,
+        "outer_support_bending_Nmm": 12825.000000000004,
+        "gross_axle_bending_MPa": 3.1441547110718053
+      },
+      {
+        "radial_N": 500,
+        "contact_Y_mm": 146.65,
+        "adverse_side_couple_Nmm": 18450,
+        "outboard_bearing_signed_radial_N": 1921.590909090909,
+        "inboard_bearing_signed_radial_N": -1421.590909090909,
+        "outer_support_bending_Nmm": 31275.000000000004,
+        "gross_axle_bending_MPa": 7.667324646297909
+      }
+    ],
+    "worst_bending_MPa": 7.667324646297909,
+    "old_stationary_net_comparison_MPa": 43.39630959227306,
+    "new_to_old_nominal_bending_demand_ratio": 0.17668149016208318,
+    "drive_torsional_shear_at_7Nm_MPa": 0.8580539172515645,
+    "axial_direct_stress_at150N_MPa": 0.1789866656454064,
+    "meaning": "Nominal demand falls from43.4 to7.67MPa in these particular sections/load cases. This is not a strength multiplier or an allowable. New fastener/key cuts, printed fatigue under rotating bending and hub-root notches remain unscreened.",
+    "rotating_bending_counterexample": "Under a fixed floor load each material point on the rotating axle cycles between tension and compression once per revolution; a static pull test alone does not qualify repeated service."
+  },
+  "bearing_size_and_mass_tradeoff": {
+    "window_Y_mm": [
+      92,
+      128
+    ],
+    "window_assumption": "Packaging comparison only; actual seats/housing are not authored or cleared.",
+    "comparison_load": "500N atY146.65 plus adverse18.45Nm couple, axial150N not included in radial rows.",
+    "references": [
+      {
+        "designation_dimensional_reference": "6805",
+        "dimensions_ID_OD_B_mm": [
+          25,
+          37,
+          7
+        ],
+        "approx_open_reference_mass_g_each": 21,
+        "pair_mass_g_per_wheel": 42,
+        "two_wheel_bearing_mass_delta_vs_four_6805_g": 0,
+        "catalogue_reference_static_radial_rating_N": 3150,
+        "source": "https://www.nsk.com/jp-ja/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6805-apn.html",
+        "same_92_to_128_window_comparison": {
+          "centers_Y_mm": [
+            95.5,
+            124.5
+          ],
+          "span_mm": 29.0,
+          "outboard_radial_reaction_N": 1518.103448275862,
+          "inboard_radial_reaction_N": -1018.1034482758621,
+          "housing_projected_pressure_R_over_OD_B_MPa": 5.861403275196379,
+          "shaft_projected_pressure_R_over_ID_B_MPa": 8.67487684729064
+        },
+        "rating_transfer_to_printed_seat": false
+      },
+      {
+        "designation_dimensional_reference": "6806",
+        "dimensions_ID_OD_B_mm": [
+          30,
+          42,
+          7
+        ],
+        "approx_open_reference_mass_g_each": 24,
+        "pair_mass_g_per_wheel": 48,
+        "two_wheel_bearing_mass_delta_vs_four_6805_g": 12,
+        "catalogue_reference_static_radial_rating_N": 3650,
+        "source": "https://www.nsk.com/eu-tr/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6806-apn.html",
+        "same_92_to_128_window_comparison": {
+          "centers_Y_mm": [
+            95.5,
+            124.5
+          ],
+          "span_mm": 29.0,
+          "outboard_radial_reaction_N": 1518.103448275862,
+          "inboard_radial_reaction_N": -1018.1034482758621,
+          "housing_projected_pressure_R_over_OD_B_MPa": 5.163617171006334,
+          "shaft_projected_pressure_R_over_ID_B_MPa": 7.229064039408867
+        },
+        "rating_transfer_to_printed_seat": false
+      },
+      {
+        "designation_dimensional_reference": "6807",
+        "dimensions_ID_OD_B_mm": [
+          35,
+          47,
+          7
+        ],
+        "approx_open_reference_mass_g_each": 27,
+        "pair_mass_g_per_wheel": 54,
+        "two_wheel_bearing_mass_delta_vs_four_6805_g": 24,
+        "catalogue_reference_static_radial_rating_N": 4100,
+        "source": "https://www.nsk.com/th-th/engineering/6807-apn.html",
+        "same_92_to_128_window_comparison": {
+          "centers_Y_mm": [
+            95.5,
+            124.5
+          ],
+          "span_mm": 29.0,
+          "outboard_radial_reaction_N": 1518.103448275862,
+          "inboard_radial_reaction_N": -1018.1034482758621,
+          "housing_projected_pressure_R_over_OD_B_MPa": 4.614296195367362,
+          "shaft_projected_pressure_R_over_ID_B_MPa": 6.196340605207601
+        },
+        "rating_transfer_to_printed_seat": false
+      },
+      {
+        "designation_dimensional_reference": "6907",
+        "dimensions_ID_OD_B_mm": [
+          35,
+          55,
+          10
+        ],
+        "approx_open_reference_mass_g_each": 75,
+        "pair_mass_g_per_wheel": 150,
+        "two_wheel_bearing_mass_delta_vs_four_6805_g": 216,
+        "catalogue_reference_static_radial_rating_N": 7250,
+        "source": "https://www.nsk.com/ph-en/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6907-apn.html",
+        "same_92_to_128_window_comparison": {
+          "centers_Y_mm": [
+            97.0,
+            123.0
+          ],
+          "span_mm": 26.0,
+          "outboard_radial_reaction_N": 1664.423076923077,
+          "inboard_radial_reaction_N": -1164.423076923077,
+          "housing_projected_pressure_R_over_OD_B_MPa": 3.0262237762237763,
+          "shaft_projected_pressure_R_over_ID_B_MPa": 4.7554945054945055
+        },
+        "rating_transfer_to_printed_seat": false
+      },
+      {
+        "designation_dimensional_reference": "6007",
+        "dimensions_ID_OD_B_mm": [
+          35,
+          62,
+          14
+        ],
+        "approx_open_reference_mass_g_each": 151,
+        "pair_mass_g_per_wheel": 302,
+        "two_wheel_bearing_mass_delta_vs_four_6805_g": 520,
+        "catalogue_reference_static_radial_rating_N": 10300,
+        "source": "https://www.nsk.com/ph-en/engineering/6007-dgbb-sr.html",
+        "same_92_to_128_window_comparison": {
+          "centers_Y_mm": [
+            99.0,
+            121.0
+          ],
+          "span_mm": 22.0,
+          "outboard_radial_reaction_N": 1921.590909090909,
+          "inboard_radial_reaction_N": -1421.590909090909,
+          "housing_projected_pressure_R_over_OD_B_MPa": 2.2138144113950564,
+          "shaft_projected_pressure_R_over_ID_B_MPa": 3.9216141001855287
+        },
+        "rating_transfer_to_printed_seat": false
+      },
+      {
+        "designation_dimensional_reference": "6808",
+        "dimensions_ID_OD_B_mm": [
+          40,
+          52,
+          7
+        ],
+        "approx_open_reference_mass_g_each": 31,
+        "pair_mass_g_per_wheel": 62,
+        "two_wheel_bearing_mass_delta_vs_four_6805_g": 40,
+        "catalogue_reference_static_radial_rating_N": 5550,
+        "source": "https://www.nsk.com/engineering/6808-apn.html",
+        "same_92_to_128_window_comparison": {
+          "centers_Y_mm": [
+            95.5,
+            124.5
+          ],
+          "span_mm": 29.0,
+          "outboard_radial_reaction_N": 1518.103448275862,
+          "inboard_radial_reaction_N": -1018.1034482758621,
+          "housing_projected_pressure_R_over_OD_B_MPa": 4.170613868889731,
+          "shaft_projected_pressure_R_over_ID_B_MPa": 5.42179802955665
+        },
+        "rating_transfer_to_printed_seat": false
+      },
+      {
+        "designation_dimensional_reference": "6006",
+        "dimensions_ID_OD_B_mm": [
+          30,
+          55,
+          13
+        ],
+        "approx_open_reference_mass_g_each": 116,
+        "pair_mass_g_per_wheel": 232,
+        "two_wheel_bearing_mass_delta_vs_four_6805_g": 380,
+        "catalogue_reference_static_radial_rating_N": 8300,
+        "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103c_partc.pdf",
+        "same_92_to_128_window_comparison": {
+          "centers_Y_mm": [
+            98.5,
+            121.5
+          ],
+          "span_mm": 23.0,
+          "outboard_radial_reaction_N": 1848.9130434782608,
+          "inboard_radial_reaction_N": -1348.9130434782608,
+          "housing_projected_pressure_R_over_OD_B_MPa": 2.585892368501064,
+          "shaft_projected_pressure_R_over_ID_B_MPa": 4.740802675585284
+        },
+        "rating_transfer_to_printed_seat": false
+      },
+      {
+        "designation_dimensional_reference": "6008",
+        "dimensions_ID_OD_B_mm": [
+          40,
+          68,
+          15
+        ],
+        "approx_open_reference_mass_g_each": 190,
+        "pair_mass_g_per_wheel": 380,
+        "two_wheel_bearing_mass_delta_vs_four_6805_g": 676,
+        "catalogue_reference_static_radial_rating_N": 11500,
+        "source": "https://www.nsk.com/eu-pl/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6008-dgbb-sr.html",
+        "same_92_to_128_window_comparison": {
+          "centers_Y_mm": [
+            99.5,
+            120.5
+          ],
+          "span_mm": 21.0,
+          "outboard_radial_reaction_N": 2001.1904761904761,
+          "inboard_radial_reaction_N": -1501.1904761904761,
+          "housing_projected_pressure_R_over_OD_B_MPa": 1.9619514472455648,
+          "shaft_projected_pressure_R_over_ID_B_MPa": 3.3353174603174605
+        },
+        "rating_transfer_to_printed_seat": false
+      }
+    ],
+    "6007_mass_counterexample": "Four6007 open references add520g relative to four6805 references, before housing/axle material. Do not silently retain the old3kg mass estimate after adding that weight.",
+    "6807_counterexample": "A35bore thin pair retains the same axle section, weighs54g per wheel instead of302g, and can use29mm span in this axial window. It has higher projected polymer seat pressure and less race/shoulder contact width; that must be tested.",
+    "6907_middle_option": "35x55x10 gives150g per pair,26mm span and intermediate seat pressure. It is a comparison option within the same topology, not a requested extra CAD variant.",
+    "projected_pressure_note": "R/(diameter*width) is only average projected bearing demand; it does not model Hertz stress, ring deformation, uneven print contact, preload or creep. Catalogue steel-bearing ratings do not rate PETG housings.",
+    "selection_status": "Exact sealed variant, price, availability, race/seal shoulders and received dimensions are unselected. Open-reference masses and ratings must not be silently transferred to another variant."
+  },
+  "belt_and_pulley_screen": {
+    "current_belt": "210-3M-09",
+    "current_teeth": [
+      24,
+      48
+    ],
+    "current_C_mm": 49.6723,
+    "current_belt_Y_mm": [
+      68,
+      77
+    ],
+    "input_purchased_shaft_length_mm": 48,
+    "pitch_radius_formula": "teeth*3/(2*pi)",
+    "tension_difference_formula": "T/r",
+    "cases": [
+      {
+        "output_teeth": 48,
+        "input_teeth": 24,
+        "pitch_radii_mm": [
+          22.91831180523293,
+          11.459155902616464
+        ],
+        "pitch_circle_nonoverlap_min_C_mm": 34.37746770784939,
+        "at_current_C_input_pitch_outer_extent_X_mm": 61.131455902616466,
+        "at_current_C_pitch_length_mm": 210.0000871035331,
+        "current_C_pitch_circles_separate": true,
+        "output_tension_difference_at_7Nm_N": 305.4326190990077
+      },
+      {
+        "output_teeth": 64,
+        "input_teeth": 32,
+        "pitch_radii_mm": [
+          30.557749073643905,
+          15.278874536821952
+        ],
+        "pitch_circle_nonoverlap_min_C_mm": 45.83662361046586,
+        "at_current_C_input_pitch_outer_extent_X_mm": 64.95117453682195,
+        "at_current_C_pitch_length_mm": 248.0824350104074,
+        "current_C_pitch_circles_separate": true,
+        "output_tension_difference_at_7Nm_N": 229.07446432425576
+      },
+      {
+        "output_teeth": 80,
+        "input_teeth": 40,
+        "pitch_radii_mm": [
+          38.197186342054884,
+          19.098593171027442
+        ],
+        "pitch_circle_nonoverlap_min_C_mm": 57.29577951308232,
+        "at_current_C_input_pitch_outer_extent_X_mm": 68.77089317102744,
+        "at_current_C_pitch_length_mm": null,
+        "current_C_pitch_circles_separate": false,
+        "output_tension_difference_at_7Nm_N": 183.25957145940458
+      }
+    ],
+    "body_inner_radius_mm": 76,
+    "80_40_counterexample": "Pitch circles alone requireC>57.296mm and input outer pitch extent>76.394mm, already beyond76mm body inner radius before tooth/flange/wall clearance. Growing pulley diameter can force a chassis/input relocation.",
+    "64_32_option": "AtcurrentC the circles separate and input outer pitch extent is64.951mm. Exact pitch length is about248mm, so the210belt cannot be reused; select an actual purchasable tooth count and recalculateC/guards/tension travel.",
+    "48_35_stub_option": {
+      "provisional_tooth_root_diameter_mm": 43.8,
+      "root_diameter_source": "Parent architecture estimate; not a fresh native measurement by this audit.",
+      "example_separate_pulley_bore_mm": 35.2,
+      "remaining_radial_root_wall_mm": 4.299999999999997,
+      "status": "Plausible4.3mm radial wall only. Actual tooth roots, positive key/bolt cuts, layer orientation, teeth, seams and7Nm transmission must be inspected; no friction-only attachment credit."
+    },
+    "larger_bearing_coincident_with_pulley": "6807OD47 exceeds48T pitchD45.837;6007OD62 is larger still. Bearings must be axially staggered beyond the belt plane. That does not require enlarging the pulley if only the35mm axle crosses it.",
+    "belt_resultant_note": "305.43N is tight-minus-slack tension, not a selected total radial resultant. Pretension and routing are unknown.",
+    "illustrative_X_belt_resultant_sensitivities_for_6007_layout": [
+      {
+        "illustrative_belt_resultant_N": 305.4326190990077,
+        "inboard_signed_X_reaction_N": 673.3400921046306,
+        "outboard_signed_X_reaction_N": -367.9074730056229,
+        "inboard_journal_bending_Nmm": 8093.964406123704,
+        "inboard_journal_nominal_bending_MPa": 1.9843022470769078,
+        "resultant_with_worst_wheel_side_case_at_inboard_N": 1572.9931952953227,
+        "resultant_with_worst_wheel_side_case_at_outboard_N": 1956.4936827381298
+      },
+      {
+        "illustrative_belt_resultant_N": 500,
+        "inboard_signed_X_reaction_N": 1102.2727272727273,
+        "outboard_signed_X_reaction_N": -602.2727272727273,
+        "inboard_journal_bending_Nmm": 13250.0,
+        "inboard_journal_nominal_bending_MPa": 3.2483469724523513,
+        "resultant_with_worst_wheel_side_case_at_inboard_N": 1798.867943485339,
+        "resultant_with_worst_wheel_side_case_at_outboard_N": 2013.7636554266628
+      },
+      {
+        "illustrative_belt_resultant_N": 800,
+        "inboard_signed_X_reaction_N": 1763.6363636363637,
+        "outboard_signed_X_reaction_N": -963.6363636363637,
+        "inboard_journal_bending_Nmm": 21200.0,
+        "inboard_journal_nominal_bending_MPa": 5.197355155923763,
+        "resultant_with_worst_wheel_side_case_at_inboard_N": 2265.244784995744,
+        "resultant_with_worst_wheel_side_case_at_outboard_N": 2149.67594376993
+      }
+    ],
+    "seized_bearing_abuse": "Rotating output axle normally carries drive torque. A seized bearing can transfer abnormal torque into the stationary housing/frame; no overload release currently exists."
+  },
+  "true_double_supported_fork": {
+    "disposition": "Potentially strongest topology for axle bending; second-stage alternative if compact housing fails, not a drop-in300mm solution.",
+    "current_outermost_abs_Y_mm": 149.9,
+    "available_extra_space_to150_mm": 0.1,
+    "illustrative_outboard_arm": {
+      "running_gap_mm": 1,
+      "arm_thickness_mm": 6,
+      "minimum_outside_abs_Y_if_added_externally_mm": 156.9,
+      "mirrored_width_mm": 313.8
+    },
+    "width_preserving_changes_needed": [
+      "Move/narrow wheel/tread inward or recess an adequately thick outboard arm and its fasteners.",
+      "Provide a real structural return path to chassis around the rotating wheel envelope. A cap attached only to the existing cantilever tip is not an independent fork support."
+    ],
+    "return_path_counterexample": "A crossbar at the foot height cuts across the spinning spoke/rim disc unless routed radially outsideR123 or through a proved axial opening. Wrapping around the rim can increase body height/length or reduce ground clearance.",
+    "simple_beam_sensitivity": {
+      "illustrative_support_span_mm": 45,
+      "central_radial_load_N": 500,
+      "ideal_simply_supported_central_radial_peak_M_Nmm": 5625.0,
+      "excluded": "18.45Nm side couple, outboard arm bending, crossbar torsion, mounting bolts, ground strikes and actual load position."
+    },
+    "no_clearance_or_strength_claim": true
+  },
+  "retention_service_and_print_review": {
+    "bearing_axial_scheme": "Choose a locating bearing/shoulder pair carrying bidirectional150N axial target and deliberate nonlocating freedom at the other outer ring; do not clamp both races accidentally or preload by bottoming a printed cap.",
+    "manufacturer_abutment_reference_6007": {
+      "shaft_shoulder_Da_range_mm": [
+        40,
+        41.5
+      ],
+      "housing_abutment_max_bore_mm": 57,
+      "max_fillet_radius_mm": 1,
+      "source": "https://www.nsk.com/ph-en/engineering/6007-dgbb-sr.html",
+      "note": "Exact purchased sealed race/seal faces still control; generic annular bearing solids cannot prove them."
+    },
+    "fit_and_creep": "Rotating inner-ring loading demands an engineered fit/anti-creep method. Standard metal shaft fits cannot be copied blindly onto PETG; press force, bearing clearance, temperature and creep need receiving tests.",
+    "service_order": [
+      "Bench-build housing/bearings and rotating axle/pulley module.",
+      "Demonstrate closed-belt installation at reducedC and reverse removal with purchased input shaft and metal horn retained.",
+      "Use removable housing cap/module interface so wheel, bearings and TPU can be replaced independently where practical.",
+      "Demonstrate tool access and positively retained fasteners without friction-only torque transfer."
+    ],
+    "print_orientation_tradeoff": [
+      "Axle along buildZ gives round support-free journals but bending tensions cross layer bonds.",
+      "Axle in bedXY can align longer filament paths with bending tension; horizontal round lands require support/finishing and actual roundness checks.",
+      "No orientation or infill/perimeter recipe is strength-qualified; use representative journal/hub transition coupons and rotating-bending cycles.",
+      "Fixed housing should support bearings circumferentially; avoid relying on an unqualified split clamp that ovalizes races."
+    ],
+    "quietness": "Thin smooth TPU skin can be preserved independently of the support topology. Bearing clearance, preload, seals, tooth quality, tension and imbalance can still add noise; no acoustic result exists."
+  },
+  "next_decision_gate": [
+    "Native scout the selected6906/30mm rotating-stub fixed-housing arrangement;35mm rows are retained comparison, not another requested variant.",
+    "Measure native packaging and actual added material; verify exact selected6906 variant, bearing mass and printed seat demand before purchase/freeze.",
+    "Choose exact bearing and retention interfaces, then source-bind full nominal clearance/travel/containment/connected-solid proofs.",
+    "Print small bearing/axle/retention coupons first, then unpowered module.",
+    "Qualify temperature/creep, reversal,150N axial/side,200N repeated/500N brief and7Nm drive in explicit combinations before child handling."
+  ],
+  "qualification": {
+    "native_geometry_authored": false,
+    "native_geometry_or_GUI_changed": false,
+    "new_native_clearance_or_section_query_run": false,
+    "old_CAD_or_proofs_modified": false,
+    "physical_print_performed": false,
+    "physical_release": "HOLD",
+    "strength_qualified": false,
+    "quietness_qualified": false,
+    "scope": "Architecture/statics/mass/packaging screens from pinned existing evidence and manufacturer references only. Root owns any subsequent native design."
+  },
+  "external_primary_sources_checked_date_local": "2026-10-18",
+  "external_primary_sources": {
+    "NSK_6805": "https://www.nsk.com/jp-ja/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6805-apn.html",
+    "NSK_6806": "https://www.nsk.com/eu-tr/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6806-apn.html",
+    "NSK_6807": "https://www.nsk.com/th-th/engineering/6807-apn.html",
+    "NSK_6808": "https://www.nsk.com/engineering/6808-apn.html",
+    "NSK_6907": "https://www.nsk.com/ph-en/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6907-apn.html",
+    "NSK_6006": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103c_partc.pdf",
+    "NSK_6007": "https://www.nsk.com/ph-en/engineering/6007-dgbb-sr.html",
+    "NSK_6008": "https://www.nsk.com/eu-pl/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6008-dgbb-sr.html",
+    "NSK_fit": "https://www.nsk.com/tools-resources/abc-bearings/fits-and-internal-clearance/",
+    "NSK_locating_float": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/TI%20Choosing%20Bearing%20and%20Arrangement.pdf",
+    "NTN_6906": "https://eshop.ntn-snr.com/en/product/6906-NTN/6906",
+    "NSK_6906": "https://www.nsk.com/ph-en/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6906-apn.html"
+  },
+  "coordination": {
+    "native_runtime_notice_read": "9633c926-bd8c-4170-98fe-fd91d607d116",
+    "notice_source": "urn:uuid:7d4d54df-5cb0-4ef8-a339-97bb08056485",
+    "receipt_id": "45dff07f-1ae5-4fca-bd0b-3f24d79040c4",
+    "runtime_changes_made": false
+  },
+  "selected_next_native_scout": {
+    "selection_source": "Parent architecture coordination after comparative mass/price research; this replaces6007 as first native scout, not the topology recommendation.",
+    "architecture": "Two fixed outer races in a printed housing, short printed rotating axle/hub, inboard belt pulley drives axle.",
+    "bearing_dimensional_reference": "6906;30x47x9mm",
+    "purchasing_candidate_from_parent": "QJZ6906; price/stock/selectedvariant evidence owned by root and not independently verified in this audit.",
+    "bearing_Y_intervals_mm": [
+      [
+        94,
+        103
+      ],
+      [
+        119,
+        128
+      ]
+    ],
+    "centers_Y_mm": [
+      98.5,
+      123.5
+    ],
+    "span_mm": 25,
+    "housing_nominal_OD_mm": 60,
+    "provisional_housing_Y_envelope_mm": [
+      92,
+      130
+    ],
+    "axle_comparison_OD_ID_mm": [
+      29.8,
+      8
+    ],
+    "axle_A_mm2": 647.1995025660333,
+    "axle_I_mm4": 38509.9884014354,
+    "axle_S_mm3": 2584.5629799621074,
+    "axle_J_mm4": 77019.9768028708,
+    "wheel_coupling_flange_OD_mm": 72,
+    "wheel_coupling_flange_Y_mm": [
+      133,
+      138
+    ],
+    "wheel_coupling_pilot_nominal_D_mm": 48,
+    "axle_path_Y_mm": [
+      67,
+      144.8
+    ],
+    "retained_belt_Y_mm": [
+      68,
+      77
+    ],
+    "retained_teeth": [
+      24,
+      48
+    ],
+    "retained_nominal_C_mm": 49.6723,
+    "fit_status": "29.8 is only the requested comparison section. A rotating loaded inner ring cannot simply inherit the prior0.2mm diametral clearance as an engineered fit; root must design and receive anti-creep/retention geometry.",
+    "load_rows": [
+      {
+        "radial_N": 200,
+        "contact_Y_mm": 129,
+        "adverse_side_couple_Nmm": 0,
+        "outboard_signed_radial_reaction_N": 244.0,
+        "inboard_signed_radial_reaction_N": -44.0,
+        "outboard_support_bending_Nmm": 1100.0,
+        "nominal_axle_bending_MPa": 0.4256038674732264
+      },
+      {
+        "radial_N": 200,
+        "contact_Y_mm": 129,
+        "adverse_side_couple_Nmm": 18450,
+        "outboard_signed_radial_reaction_N": 982.0,
+        "inboard_signed_radial_reaction_N": -782.0,
+        "outboard_support_bending_Nmm": 19550.0,
+        "nominal_axle_bending_MPa": 7.564141462819616
+      },
+      {
+        "radial_N": 200,
+        "contact_Y_mm": 146.65,
+        "adverse_side_couple_Nmm": 0,
+        "outboard_signed_radial_reaction_N": 385.20000000000005,
+        "inboard_signed_radial_reaction_N": -185.20000000000005,
+        "outboard_support_bending_Nmm": 4630.000000000001,
+        "nominal_axle_bending_MPa": 1.79140536945549
+      },
+      {
+        "radial_N": 200,
+        "contact_Y_mm": 146.65,
+        "adverse_side_couple_Nmm": 18450,
+        "outboard_signed_radial_reaction_N": 1123.2,
+        "inboard_signed_radial_reaction_N": -923.2,
+        "outboard_support_bending_Nmm": 23080.0,
+        "nominal_axle_bending_MPa": 8.929942964801878
+      },
+      {
+        "radial_N": 500,
+        "contact_Y_mm": 129,
+        "adverse_side_couple_Nmm": 0,
+        "outboard_signed_radial_reaction_N": 610.0,
+        "inboard_signed_radial_reaction_N": -110.0,
+        "outboard_support_bending_Nmm": 2750.0,
+        "nominal_axle_bending_MPa": 1.0640096686830662
+      },
+      {
+        "radial_N": 500,
+        "contact_Y_mm": 129,
+        "adverse_side_couple_Nmm": 18450,
+        "outboard_signed_radial_reaction_N": 1348.0,
+        "inboard_signed_radial_reaction_N": -848.0,
+        "outboard_support_bending_Nmm": 21200.0,
+        "nominal_axle_bending_MPa": 8.202547264029455
+      },
+      {
+        "radial_N": 500,
+        "contact_Y_mm": 146.65,
+        "adverse_side_couple_Nmm": 0,
+        "outboard_signed_radial_reaction_N": 963.0000000000001,
+        "inboard_signed_radial_reaction_N": -463.0000000000001,
+        "outboard_support_bending_Nmm": 11575.000000000004,
+        "nominal_axle_bending_MPa": 4.478513423638725
+      },
+      {
+        "radial_N": 500,
+        "contact_Y_mm": 146.65,
+        "adverse_side_couple_Nmm": 18450,
+        "outboard_signed_radial_reaction_N": 1701.0,
+        "inboard_signed_radial_reaction_N": -1201.0,
+        "outboard_support_bending_Nmm": 30025.000000000004,
+        "nominal_axle_bending_MPa": 11.617051018985114
+      }
+    ],
+    "worst_nominal_bending_MPa": 11.617051018985114,
+    "torsional_shear_at7Nm_MPa": 1.3541941237784478,
+    "axial_direct_stress_at150N_MPa": 0.23176779247399934,
+    "comparison_to_old_stationary_journal_nominal_demand_ratio": 0.2676967495193091,
+    "reference_bearing_tradeoffs": {
+      "NTN_open_mass_g": 48,
+      "NSK_open_mass_g": 52,
+      "NTN_static_radial_rating_N": 5000,
+      "NSK_static_radial_rating_N": 5000,
+      "mass_sources": [
+        "https://eshop.ntn-snr.com/en/product/6906-NTN/6906",
+        "https://www.nsk.com/ph-en/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6906-apn.html"
+      ],
+      "four_bearing_delta_vs_21_to22g_old_reference_g": [
+        104,
+        108
+      ],
+      "QJZ_mass_and_ratings_transferred": false,
+      "projected_outboard_housing_demand_R_over47x9_MPa": 4.0212765957446805,
+      "projected_outboard_axle_demand_R_over30x9_MPa": 6.3,
+      "note": "Reference masses vary by manufacturer/variant. The104..108g increment uses48g NTN against21..22g old references; actual QJZ mass/race profile/clearance are not measured."
+    },
+    "bearing_abutment_reference": {
+      "minimum_inner_shoulder_D_mm": 32,
+      "NSK_maximum_inner_shoulder_D_mm": 34,
+      "maximum_housing_abutment_bore_mm": 45,
+      "maximum_fillet_mm": 0.3,
+      "source": [
+        "https://eshop.ntn-snr.com/en/product/6906-NTN/6906",
+        "https://www.nsk.com/ph-en/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6906-apn.html"
+      ],
+      "limitation": "These are reference metal-part geometry; exact selected sealed bearings and print tolerances control."
+    },
+    "belt_500N_resultant_sensitivity": {
+      "selected_actual_resultant": false,
+      "belt_force_plane_Y_mm": 72.5,
+      "inboard_signed_X_reaction_N": 1020,
+      "outboard_signed_X_reaction_N": -520,
+      "inboard_nominal_bending_Nmm": 13000,
+      "inboard_nominal_bending_MPa": 5.029863888319949,
+      "bearing_inboard_combined_radial_resultant_with_adverse_wheel_case_N": 1575.6906422264492,
+      "bearing_outboard_combined_radial_resultant_with_adverse_wheel_case_N": 1778.7076769385126,
+      "note": "Wheel and belt bend in different planes and peak at different axial sections; do not sum their scalar peak stresses as if coincident. Pretension/routing remain unknown."
+    },
+    "counterexamples_and_required_checks": [
+      "1701N outward and-1201N inward radial reactions mean one bearing pulls opposite the other; full circumferential fixed seats/caps must carry both signs.",
+      "Short rotating axle still has repeated rotating bending, PETG creep and hub/key/retention notches;11.6MPa is demand, not capacity.",
+      "The housing endingY130 is only3mm from flangeY133, before tolerances/running gap and organic ribs. Check actual moving envelope.",
+      "Existing pedestal aroundY98..105 must be locally retired; no unguarded frame weakening or old floor proof transfer.",
+      "47mm bearingOD is axially outside belt plane, so only30mm axle needs to pass through retained48T pulley. Verify positive torque attachment and tooth-root residual wall.",
+      "Check full39 retained obstacle roster, all input travel, shoulder/seal faces, endplay, connected mesh and300mm worst stack."
+    ],
+    "native_fit_qualified": false,
+    "strength_qualified": false,
+    "physical_release": "HOLD",
+    "unchanged_global_mount_demand_counterexample": {
+      "finding": "Shortening the axle bending arm does not remove whole-module overturning demand at the chassis. The new housing/legs/feet/frame still carry the same external wheel wrench at unchanged wheel and floor datums.",
+      "floor_reference_Z_mm": 50,
+      "retained_floor_row_Y_mm": [
+        57.5,
+        92.5
+      ],
+      "row_span_mm": 35,
+      "row_centroid_Y_mm": 75,
+      "radial500N_outer146p65_base_moment_about_row_centroid_Nmm": 35825,
+      "ground_side150N_additional_base_moment_magnitude_Nmm": 7500,
+      "upper_rim_side150N_additional_base_moment_magnitude_Nmm": 29400,
+      "adverse_ground_combined_base_moment_Nmm": 43325,
+      "adverse_upper_rim_combined_base_moment_Nmm": 65225,
+      "adverse_ground_signed_row_reactions_N": {
+        "Y57p5": -987.8571428571429,
+        "Y92p5": 1487.857142857143
+      },
+      "illustrative500N_X_belt_force_at_Z123_base_Y_axis_moment_Nmm": 36500,
+      "scope": "Group equilibrium screen only; no equal-sharing bolt/washer contact, friction, pull-through, root stiffness or chassis capacity assumed. New actual housing/leg sections must be checked."
+    }
+  },
+  "review_selection_updated_at_utc": "2026-10-18T23:23:50.427570+00:00"
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "record_kind": "Current critical-electronics bench installation proposal",
+  "checked_date_local": "2026-10-13",
+  "checked_at_utc": "2026-10-13T14:04:20.383756+00:00",
+  "revision": "S31",
+  "source": "Roller-300.nbcad",
+  "source_sha256": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "harness_source": {
+    "path": "design/interior-refit-2026-10-10/harness-register.json",
+    "sha256": "7b119e1f34abfb898aa92f87800ea154b3dc5afddca9e02cb5e7254dff75d085"
+  },
+  "confirmed_configuration": {
+    "Pi": "Zero 2 W with GPIO header",
+    "Pixracer": "Original Pixracer; exact case/grommet/port configuration open",
+    "battery": "3S; pack unselected",
+    "power_module_owned": null,
+    "power_regulators_available": true,
+    "power_inventory_source": "parts-sources.json",
+    "power_inventory_scope": "Assorted drone/RC regulators available; models, ratings and wired envelopes unknown. None selected; complete E04 assembly ownership unconfirmed.",
+    "component_selection_milestone": "design/component-selection-milestone.json"
+  },
+  "installation_architecture": {
+    "control_cassette": "Bench-build Pi and Pixracer on P08, connect and restrain internal telemetry, then install with two chassis screws.",
+    "individual_boards": "Four top-access screws each, retained nuts prepared on the bench; no added subplate.",
+    "Pi_interface": {
+      "id": "C_GPIO10",
+      "branch_ids": [
+        "L04",
+        "L07"
+      ],
+      "status": "Proposed grouped header loom; exact socket, orientation guide and wire build unselected",
+      "pitch_mm": 2.54,
+      "rows": 2,
+      "positions_per_row": 5,
+      "physical_pin_range": [
+        1,
+        10
+      ],
+      "wire_count": 6,
+      "proposed_pin_map": [
+        {
+          "physical_pin": 1,
+          "signal": "NC"
+        },
+        {
+          "physical_pin": 2,
+          "signal": "NC"
+        },
+        {
+          "physical_pin": 3,
+          "signal": "I2C SDA"
+        },
+        {
+          "physical_pin": 4,
+          "signal": "NC"
+        },
+        {
+          "physical_pin": 5,
+          "signal": "I2C SCL"
+        },
+        {
+          "physical_pin": 6,
+          "signal": "UART ground"
+        },
+        {
+          "physical_pin": 7,
+          "signal": "NC"
+        },
+        {
+          "physical_pin": 8,
+          "signal": "Pi UART TX"
+        },
+        {
+          "physical_pin": 9,
+          "signal": "I2C ground"
+        },
+        {
+          "physical_pin": 10,
+          "signal": "Pi UART RX"
+        }
+      ],
+      "parts": null,
+      "selected": false,
+      "installed": false,
+      "native_mated_envelope_positioned": false,
+      "source_ids": [
+        "pi-gpio-header-2026-10-13"
+      ],
+      "orientation_requirement": "Locate pin1 positively and prevent reversal or one-row/one-column offset. A plain unshrouded header is not inherently keyed.",
+      "power_requirement": "GPIO loom supplies no Pi power; pins1/2/4 remain unwired. Pi uses its separately regulated USB power input.",
+      "ownership": "Pi-end socket and split UART/I2C loom belong to P08. UART remains internal; reachable C_I2C4 detaches the fixed optical branch before whole-cassette movement.",
+      "wired_header_physical_pins": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "socket_contact_numbering": "Unassigned: map selected socket contact/cavity numbers and mating view to Pi physical pins using its actual drawing before manufacture."
+    },
+    "power_module": "Separately accessible fixed module; target two chassis fasteners after exact hardware and wired envelope are selected.",
+    "battery": "Independent cradle and separately releasable straps/leads.",
+    "fixed_optics": "Independently registered devices with one reachable fixed I2C boundary; no loom on hood."
+  },
+  "bench_installation_sequence": [
+    "Preload and center eight retained nuts with P08 off the chassis; verify actual captivity before inversion.",
+    "Fit microSD before Pi mounting; resolve actual board/grommet and screw-bearing stacks.",
+    "Install both boards using their own four top screws.",
+    "Fit the grouped GPIO loom, internal Pi/Pixracer telemetry and board-side regulated power pigtails.",
+    "Label every branch at both ends; strain-relieve behind housings without tying across a mating seam.",
+    "Demonstrate each individual board disconnect/replacement with its neighbor installed; no extra board subplate."
+  ],
+  "individual_disconnect_contract": {
+    "Pi": {
+      "required_branch_ids": [
+        "L02",
+        "L04"
+      ],
+      "conditional_branch_ids": [
+        "L06",
+        "L07",
+        "L08",
+        "L09"
+      ],
+      "shared_GPIO_disconnect": "C_GPIO10 releases L04 and fitted L07 together"
+    },
+    "Pixracer": {
+      "required_branch_ids": [
+        "L03",
+        "L04"
+      ],
+      "conditional_branch_ids": [
+        "L05"
+      ],
+      "extra_actual_ports_must_be_audited": true
+    }
+  },
+  "power_candidate_record": "knowledge/components/e04-power.md",
+  "rejected_station": {
+    "body_reference": 826,
+    "proposed_bounds_mm": [
+      [
+        -15.75,
+        -73,
+        164
+      ],
+      [
+        -8.25,
+        -63,
+        168
+      ]
+    ],
+    "guard_driver_axis_xy_mm": [
+      -12,
+      -67
+    ],
+    "guard_head_seat_z_mm": 160.5,
+    "reason": "Proposed housing covers the straight guard driver axis above the head seat. No mount or relocation adopted.",
+    "basis": "Published existing native guard datums and planning-box coordinates; no new native geometry qualification."
+  },
+  "required_next_geometry": [
+    "Exact Pi header, grouped mating socket, positive orientation guide, wire exit and grip/extraction envelope",
+    "Selected complete power hardware and independently removable mount",
+    "Actual plugged Pixracer board and screw/grommet stack"
+  ],
+  "native_geometry_changed": false,
+  "hardware_quantities_changed": false,
+  "native_complete_header_fit_qualified": false,
+  "physical_assembly_demonstrated": false,
+  "electrical_design_released": false,
+  "purchase_made": false,
+  "powered_test": false,
+  "sources": [
+    {
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio-and-the-40-pin-header",
+      "checked_date_local": "2026-10-13"
+    },
+    {
+      "url": "https://www.pololu.com/product/2851",
+      "checked_date_local": "2026-10-13"
+    },
+    {
+      "url": "https://www.pololu.com/file/0J1436/d24v50f5-step-down-voltage-regulator-dimensions.pdf",
+      "checked_date_local": "2026-10-13"
+    }
+  ]
+}

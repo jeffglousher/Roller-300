@@ -1,0 +1,398 @@
+{
+  "schema": "roller300.indoor-wheel.manufacturing-research.v1",
+  "study_date": "2026-10-18",
+  "authoring_agent": "wheel_belt_review",
+  "scope": "Official X2D routing, PETG HF / TPU for AMS co-print manufacturing and current removable-sleeve interface. Read-only research; no CAD, slicer, printer or purchasing action.",
+  "release": "HOLD - no physical print, material-pair bond, quietness, traction or durability qualification",
+  "output_budget_bytes": 1048576,
+  "local_inputs": {
+    "donor_requirements": {
+      "path": "design/indoor-wheel-2026-10-17/requirements.json",
+      "sha256": "1830a6ccfdd5cbefa9911e5bdcf2a3ecc11418949dfba754d4447e9cac484c6f"
+    },
+    "donor_report": {
+      "path": "design/indoor-wheel-2026-10-17/README.md",
+      "sha256": "422743988ccdd5551ea478cf5651520186022658ddcdb13f270bd616bcdb264b"
+    }
+  },
+  "sources": {
+    "x2d_tpu": {
+      "url": "https://wiki.bambulab.com/en/x2d/manual/tpu-printing-guide",
+      "retrieved_utc": "2026-10-18T12:31:44.213978+00:00",
+      "http_status": 200,
+      "title": "TPU Printing Guide for X2D | Bambu Lab Wiki",
+      "created_at": "2026-04-14T13:21:37.578Z",
+      "updated_at": "2026-09-11T04:00:32.650Z",
+      "response_bytes": 65272,
+      "response_sha256": "311487358bee66aad08b4a51cb6feb8b83150285c85757662cdeff7f1cebe6ae",
+      "content_text_sha256": "487e07a006c25338d6f8a2d80894fee9ea81e8e971c4752270ac7d6e62e12162",
+      "source_class": "primary manufacturer documentation",
+      "raw_response_retained": false
+    },
+    "x2d_compatibility": {
+      "url": "https://wiki.bambulab.com/en/x2d/manual/filament-compatibility",
+      "retrieved_utc": "2026-10-18T12:31:44.230124+00:00",
+      "http_status": 200,
+      "title": "X2D Filament Compatibility Guide | Bambu Lab Wiki",
+      "created_at": "2026-04-14T13:21:40.718Z",
+      "updated_at": "2026-06-04T07:38:04.211Z",
+      "response_bytes": 172618,
+      "response_sha256": "554623e41a67064178379109463ea8ef49f41201b4f8b8d57887f5729c89b86d",
+      "content_text_sha256": "5295c18a19cb5abce68b4e67b68495268e3eba2230a97ab833b09b32665a70ab",
+      "source_class": "primary manufacturer documentation",
+      "raw_response_retained": false
+    },
+    "x2d_architecture": {
+      "url": "https://blog.bambulab.com/two-extruders-one-purpose-what-is-x2d-direct-drive-extrusion-and-auxiliary-extrusion/",
+      "retrieved_utc": "2026-10-18T12:31:44.138246+00:00",
+      "http_status": 200,
+      "title": "Two extruders, one purpose: what is X2D Direct Drive Extrusion and Auxiliary Extrusion?",
+      "created_at": null,
+      "updated_at": null,
+      "response_bytes": 44137,
+      "response_sha256": "c7e73186d03bf9e724ba4f6cc6542b9649eebb80c89ac862ce61a6f8ae430d28",
+      "content_text_sha256": "461fb30cfc8f47dfba564c67af703453a21a3f9aafab2e438976f4de87b128d7",
+      "source_class": "primary manufacturer documentation",
+      "raw_response_retained": false
+    },
+    "flushing": {
+      "url": "https://wiki.bambulab.com/en/software/bambu-studio/reduce-wasting-during-filament-change",
+      "retrieved_utc": "2026-10-18T12:31:44.218773+00:00",
+      "http_status": 200,
+      "title": "Reduce Waste during Filament Change | Bambu Lab Wiki",
+      "created_at": "2022-08-20T15:28:51.669Z",
+      "updated_at": "2026-02-11T09:03:52.650Z",
+      "response_bytes": 78682,
+      "response_sha256": "ca6e7d0b7062a2c994e0b92f3432014aae4374804da07ed9f38f4079f9e02370",
+      "content_text_sha256": "5c69bccd25ee0d31494f6464e5897155dd6f41948d416c2843dd1106830ce36f",
+      "source_class": "primary manufacturer documentation",
+      "raw_response_retained": false
+    },
+    "tpu_for_ams_product": {
+      "url": "https://us.store.bambulab.com/products/tpu-for-ams",
+      "retrieved_utc": "2026-10-18T12:31:44.542306+00:00",
+      "http_status": 200,
+      "title": "TPU for AMS | Bambu Lab US Store",
+      "created_at": null,
+      "updated_at": null,
+      "response_bytes": 1114461,
+      "response_sha256": "0ed1b202011c2097cea9f21a06390898432230fc6720465968efdfd239cea4d9",
+      "content_text_sha256": "ddf1c1d313d2a0d26ab112876d47e213b85addc1b1d307072f7e3e994a96e1c2",
+      "source_class": "primary manufacturer documentation",
+      "raw_response_retained": false
+    },
+    "h2d_interlocking": {
+      "url": "https://wiki.bambulab.com/en/h2/manual/soft-and-hard-filament-multi-material-printing-guide",
+      "retrieved_utc": "2026-10-18T12:31:44.338428+00:00",
+      "http_status": 200,
+      "title": "H2D Soft and Hard Filament Multi-Material Printing Guide | Bambu Lab Wiki",
+      "created_at": "2025-03-26T12:06:57.302Z",
+      "updated_at": "2025-05-19T14:02:45.218Z",
+      "response_bytes": 64889,
+      "response_sha256": "12f09afbba741d0060db453bd620b31e71b3520d9fdeef3ee1c64ae9af02f336",
+      "content_text_sha256": "f4aef376d1ed2eef08cc3c9aec2a72686bfe922f87a7e87c88b9d5c7441f6bea",
+      "source_class": "primary manufacturer documentation",
+      "raw_response_retained": false
+    }
+  },
+  "installed_exact_profiles": [
+    {
+      "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu TPU for AMS @BBL X2D 0.4 nozzle.json",
+      "file_sha256": "7fc96a8f1929ab2ab8a901ba81d27e5d297552f4a1161a5bbec293d6b7a3029d",
+      "resolved_settings": {
+        "nozzle_temperature": [
+          "230",
+          "230",
+          "230",
+          "230",
+          "230",
+          "230"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "230",
+          "230",
+          "230",
+          "230",
+          "230",
+          "230"
+        ],
+        "textured_plate_temp": [
+          "35"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "35"
+        ],
+        "hot_plate_temp": [
+          "35"
+        ],
+        "hot_plate_temp_initial_layer": [
+          "35"
+        ],
+        "eng_plate_temp": [
+          "35"
+        ],
+        "eng_plate_temp_initial_layer": [
+          "35"
+        ],
+        "chamber_temperatures": [
+          "0"
+        ],
+        "filament_extruder_compatibility": [
+          "16"
+        ]
+      },
+      "inheritance_chain": [
+        {
+          "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu TPU for AMS @BBL X2D 0.4 nozzle.json",
+          "file_sha256": "7fc96a8f1929ab2ab8a901ba81d27e5d297552f4a1161a5bbec293d6b7a3029d"
+        },
+        {
+          "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu TPU for AMS @base.json",
+          "file_sha256": "315b98995b2bb1494b82d4947d36ebb8e1c0ca8c556d89380738f2608a798c23"
+        },
+        {
+          "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_tpu.json",
+          "file_sha256": "33245bd000a502245473d05201d8e8b9aba79e1ba2874a74444d16b5071fb9af"
+        },
+        {
+          "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json",
+          "file_sha256": "55573eb37c4031a58e939c4a2c281d62e234192509cac525d4f8d911e8a85c09"
+        }
+      ],
+      "compatibility_numeric_field_decoding_claimed": false
+    },
+    {
+      "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @BBL X2D 0.4 nozzle.json",
+      "file_sha256": "1d578cbeaa4de4139cd50f753d4534c80cde4f84d97a00baea5528b7535a6660",
+      "resolved_settings": {
+        "nozzle_temperature": [
+          "245",
+          "245",
+          "245",
+          "245",
+          "245",
+          "245"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "230",
+          "230",
+          "230",
+          "230",
+          "230",
+          "230"
+        ],
+        "textured_plate_temp": [
+          "70"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "70"
+        ],
+        "hot_plate_temp": [
+          "70"
+        ],
+        "hot_plate_temp_initial_layer": [
+          "70"
+        ],
+        "eng_plate_temp": [
+          "70"
+        ],
+        "eng_plate_temp_initial_layer": [
+          "70"
+        ],
+        "chamber_temperatures": [
+          "0"
+        ],
+        "filament_extruder_compatibility": [
+          "24"
+        ]
+      },
+      "inheritance_chain": [
+        {
+          "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @BBL X2D 0.4 nozzle.json",
+          "file_sha256": "1d578cbeaa4de4139cd50f753d4534c80cde4f84d97a00baea5528b7535a6660"
+        },
+        {
+          "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\Bambu PETG HF @base.json",
+          "file_sha256": "0134a6fec448bdfb8add8a9e8733924527c632ae6f91529af60f7adad988ffca"
+        },
+        {
+          "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_pet.json",
+          "file_sha256": "33ce64c25a626455eecf244ddd2e75022c08f95a074ba0d1690ab63802fab9d7"
+        },
+        {
+          "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\filament\\fdm_filament_common.json",
+          "file_sha256": "55573eb37c4031a58e939c4a2c281d62e234192509cac525d4f8d911e8a85c09"
+        }
+      ],
+      "compatibility_numeric_field_decoding_claimed": false
+    },
+    {
+      "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json",
+      "file_sha256": "2668cc9b0792836ac79b36a27d8492bd1f4907d026c72cb55efd769d39686f14",
+      "resolved_settings": {
+        "extruder_printable_area": [
+          "0x0,256x0,256x256,0x256",
+          "20.5x0,256x0,256x256,20.5x256"
+        ],
+        "extruder_printable_height": [
+          "261",
+          "256"
+        ]
+      },
+      "inheritance_chain": [
+        {
+          "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\Bambu Lab X2D 0.4 nozzle.json",
+          "file_sha256": "2668cc9b0792836ac79b36a27d8492bd1f4907d026c72cb55efd769d39686f14"
+        },
+        {
+          "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_bbl_3dp_002_common.json",
+          "file_sha256": "8775ce18655536667a6c588676afef924f5d9574fafe36f0c63e0918363918f6"
+        },
+        {
+          "absolute_file": "C:\\Program Files\\Bambu Studio\\resources\\profiles\\BBL\\machine\\fdm_machine_common.json",
+          "file_sha256": "aef949f605e74bd7370dab061d9cb9f6b7fde5ae92e7fe3b34d98c0a7746c514"
+        }
+      ],
+      "compatibility_numeric_field_decoding_claimed": false
+    }
+  ],
+  "verified_manufacturer_findings": [
+    {
+      "id": "F01",
+      "source_ids": [
+        "x2d_tpu"
+      ],
+      "finding": "The September X2D TPU guide routes TPU through the main nozzle only; auxiliary TPU printing is unsupported. Its nozzle table includes TPU for AMS with standard 0.4/0.6/0.8 and high-flow nozzles, but excludes 0.2. TPU for AMS may feed through AMS."
+    },
+    {
+      "id": "F02",
+      "source_ids": [
+        "x2d_compatibility",
+        "x2d_tpu"
+      ],
+      "finding": "The older June general table marks auxiliary TPU for AMS highly not recommended; the newer dedicated guide is stricter. Follow main-only routing. The June table also marks TPU for AMS through Filament Track Switch highly not recommended. AMS compatibility alone does not establish track-switch compatibility."
+    },
+    {
+      "id": "F03",
+      "source_ids": [
+        "x2d_compatibility"
+      ],
+      "finding": "Auxiliary PETG HF and PETG Basic are both not recommended at every listed nozzle size: usable with relatively high failure rate. PETG Translucent is available on auxiliary 0.4, but this does not qualify a grade substitution for the wheel. No purchase or material substitution is selected."
+    },
+    {
+      "id": "F04",
+      "source_ids": [
+        "x2d_architecture"
+      ],
+      "finding": "Manufacturer build area is 256 x256 x260 mm for main and 235.5 x256 x256 mm for auxiliary or both. Installed exact 0.4 profile confirms auxiliary X20.5..256 versus main X0..256. Its main height261 differs from the public260; no extra height entitlement is assumed."
+    },
+    {
+      "id": "F05",
+      "source_ids": [
+        "x2d_tpu"
+      ],
+      "finding": "For TPU the X2D guide recommends no glue on textured PEI because adhesion may become excessive, and glue on other compatible plates. Cool Plate is unsupported. The later 225 C /30-35 C parameter paragraph is specifically TPU85A/90A; it is not used as the TPU-for-AMS profile."
+    },
+    {
+      "id": "F06",
+      "source_ids": [
+        "tpu_for_ams_product"
+      ],
+      "finding": "The product lists Shore68D, AMS compatibility and nozzle0.2 incompatibility. This is a comparatively hard TPU formulation; these specifications do not establish damping or grip on the intended floor."
+    },
+    {
+      "id": "F07",
+      "source_ids": [
+        "flushing"
+      ],
+      "finding": "Bambu distinguishes nozzle flushing from prime-tower priming. Flush volume depends on color and material. Lowering it requires prints checking physical qualities as well as color. Dissimilar-material flush into support can affect strength. A successful slice and a clean-looking transition do not measure mechanical properties."
+    },
+    {
+      "id": "F08",
+      "source_ids": [
+        "h2d_interlocking"
+      ],
+      "finding": "The H2D guide demonstrates Studio beam interlocking and a PETG-CF /TPU95A HF example. It gives H2D-specific thermal preparation and exceptions. It does not qualify X2D PETG HF /TPU for AMS bonding or authorize transferring H2D left/right routing to X2D."
+    }
+  ],
+  "profile_temperature_review": {
+    "evidence_kind": "Resolved installed manufacturer profiles, including inherited values, not measured printer temperatures",
+    "petg_hf": {
+      "initial_nozzle_C": 230,
+      "later_nozzle_C": 245,
+      "textured_pei_bed_C": 70,
+      "smooth_pei_bed_C": 70,
+      "chamber_setpoint_C": 0
+    },
+    "tpu_for_ams": {
+      "initial_nozzle_C": 230,
+      "later_nozzle_C": 230,
+      "textured_pei_bed_C": 35,
+      "smooth_pei_bed_C": 35,
+      "chamber_setpoint_C": 0
+    },
+    "inference": "The printer has one bed, so the two standalone bed defaults cannot both apply simultaneously. Different nozzle temperatures are not proof that co-printing is impossible; the slicer can change temperature by material. No common bed recipe or reliable PETG/TPU-for-AMS bond is qualified here.",
+    "above_bed_caveat": "If the PETG flange is printed beneath TPU, the TPU may begin above the physical bed, but that introduces a real first-TPU-layer support/overhang/gap question. The TPU guide does not provide a PETG-overprinting exemption or a bond-strength claim."
+  },
+  "existing_geometry": {
+    "evidence_kind": "Nominal NIW3-R1 report/requirements; actual slicing and received fits remain separate gates",
+    "tread_OD_mm": 246,
+    "tread_ID_mm": 242,
+    "petg_land_OD_mm": 241.6,
+    "petg_flange_OD_mm": 244,
+    "tread_width_mm": 35.3,
+    "radial_tread_thickness_mm": 2,
+    "diametral_land_clearance_mm": 0.4,
+    "radial_land_clearance_mm": 0.2,
+    "key_count": 6,
+    "key_width_mm": 6,
+    "slot_width_mm": 6.4,
+    "nominal_key_side_clearance_mm": 0.2,
+    "nominal_axial_clearance_each_flange_mm": 0.15,
+    "retention": "Inward sleeve keys slide axially into open-ended PETG slots; integral inboard flange and separately fastened outboard ring retain the replaceable sleeve.",
+    "inference": "This is intentionally a separable keyed sleeve with clearance, not a contacting overmold or permanent undercut. Co-printing the two source parts in their assembled positions preserves that design intent. Fusion, strings or bridging across clearance would be manufacturing defects, not demonstrated adhesive strength."
+  },
+  "architecture_choices": [
+    {
+      "choice": "Separate PETG core and TPU sleeve, assemble with the existing keys/ring",
+      "recommendation": "Preferred first article",
+      "reason": "Preserves wear replacement and permits each material its own plate temperature and build pose. Avoids repeated cross-material changes within the part. Initial purge, supports/brim and failed prints still consume material; do not call total waste zero."
+    },
+    {
+      "choice": "Main-nozzle co-print of existing gapped parts",
+      "recommendation": "Bounded slicer experiment only",
+      "reason": "Uses verified TPU route and AMS material switching, but must prove prime-tower/bed fit, first TPU toolpath, gap preservation, receiving fit and physical properties. An assembled-position co-print is not automatically a bonded wheel."
+    },
+    {
+      "choice": "TPU main plus PETG auxiliary",
+      "recommendation": "Conditional redesign experiment, not current flat-wheel production recommendation",
+      "reason": "TPU main route is correct, but auxiliary PETG HF/Basic is discouraged and flat244/246 mm components exceed235.5 mm auxiliary reach. Track-switch TPU routing also has an explicit warning. Tilting may change projected fit, support waste and layer strength; no all-pose impossibility is claimed."
+    },
+    {
+      "choice": "Permanent soft/hard wheel",
+      "recommendation": "Separate interface design and coupon gate required",
+      "reason": "Create explicit contacting mechanical interlocks or another qualified torque/retention interface. Do not rely on a generic PETG/TPU adhesion assumption. Permanent retention changes tread replacement and can require replacing the core when worn."
+    }
+  ],
+  "adversarial_checks": [
+    "Do not flush PETG/TPU transition material into functional spokes, bearing seats, torque keys or the tread merely to improve reported waste. Such mixed regions require their own mechanical evidence.",
+    "Disabling or shrinking the prime tower to make a246 mm wheel fit changes nozzle-repriming behavior and is not a validated production solution.",
+    "Do not import H2D TPU-right-nozzle instructions: on X2D the documented TPU route is main/left.",
+    "Do not compare the final seven-part kit total with only a core+tread co-print without reporting excluded ring, stator and caps consistently.",
+    "Report purge/flush, tower, support/brim, model material and time separately. If slicer output combines categories, label that limitation rather than inventing a split.",
+    "Organic appearance alone does not demonstrate strength. Any later web refinement must preserve adequate load paths, smooth transitions, bearing retention and printable orientation, then be tested under specified loads."
+  ],
+  "next_receiving_gate": {
+    "recommended_scope": "Small actual PETG/TPU rim-key coupons first; if permanent retention is chosen, design an additional small intended-contact interlock coupon.",
+    "observations": [
+      "Layer/strand quality with dry material",
+      "Actual key fit and no unintended fusion across gaps",
+      "Reversal backlash/click and sleeve retention",
+      "For a bonded concept, peel/torque failure location and recorded load",
+      "One full sleeve fit and unpowered rolling before quietness/traction claims"
+    ],
+    "physical_qualification": "HOLD"
+  },
+  "waste_measurement": "Actual co-print quantities are owned by tpu_print_review in the Oct18 slicing study. This research record contains no fabricated tool-change count, purge mass, co-print duration or savings claim.",
+  "resource_and_preservation": "Only this bounded JSON is newly authored by this agent. Raw downloaded pages are not retained. Canonical CAD, NIW3-R1 geometry, all Oct17 proofs and active runtimes are preserved."
+}
