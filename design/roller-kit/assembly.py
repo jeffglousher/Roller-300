@@ -1,0 +1,88 @@
+"""K3. Preserve the ten assembly configurations with the selected kit mount and four ring fasteners."""
+from verify_kit import *
+
+def positions(k):
+    x,y,*_=stations[k]
+    return [(xi-x,yi-y,0)for xi,yi in locations(k)]
+
+def assemble(folder):
+    assert __debug__
+    folder.mkdir()
+    path=folder/'Roller-300-K3.limo'
+    dest=folder/'views.json'
+    r=receipt(__file__)|dict(files=installed('relief','rim-b'),left={},right={},singles={})
+    try:
+        with NativeCadClient(timeout_seconds=270) as c:
+            c.call('cad_new_project',{})
+            a=Maker(c)
+            l,h,s=r['left'],r['right'],r['singles']
+            def add(k):
+                v=r['files'][k]
+                read(v)
+                return a.import_ref('K3 '+k,ROOT/v['path'])
+            def pair(k,b):
+                l[k]=b
+                h[k]=rotate(c,a,b) if k!='servo' else add('opposite')
+            for k in r['files']:
+                if k in ('opposite','tread'):continue
+                b=add(k)
+                if k in ('frame','frame-coupon','wheel-center'):s[k]=b
+                elif k=='trim':
+                    for i in range(4):pair(k+'.'+str(i),a.pattern(b,i*math.pi/2) if i else b)
+                elif k in ('strap','saddle'):
+                    for i,xyz in enumerate(positions(k)):pair(k+'.'+str(i),shifted(c,a,b,xyz) if i else b)
+                else:pair(k,b)
+            def role(k):return k.split('.')[0]
+            def coat(k,b):
+                key=role(k)
+                if key in ('cushion_contact','liner_contact','tread_contact'):
+                    COLORS['tread']={'cushion_contact':(217,74,112),'liner_contact':(147,110,228),'tread_contact':(42,55,70)}[key]
+                    key='tread'
+                key={'frame':'spine','frame-coupon':'spine','wheel-center':'wheel','servo-keeper':'bridge',
+                    'keeper-in':'cap','keeper-out':'cap'}.get(key,key)
+                decorate(c,key,b)
+            for group in [l,h,s]:
+                for k,b in group.items():coat(k,b)
+            full=[s['frame'],*l.values(),*h.values()]
+            drive={k:v for k,v in l.items()if role(k) not in ('trim','wheel','tread_contact','rim-ring')}
+            crop=[s['frame-coupon'],*drive.values(),s['wheel-center']]
+            bare=[s['frame-coupon'],*[b for k,b in drive.items() if role(k) not in ('strap','saddle','keeper-in','keeper-out','servo-keeper')],s['wheel-center']]
+            assert len(a.ids)==len(full)+2 and a.ids==set(full+crop)
+            home='01 Integrated Roller'
+            view(c,home,full,[405,250,326],[0,0,116])
+            view(c,'02 Production frame',[s['frame']],[300,168,300],[0,0,88])
+            view(c,'03 Center plane cut',crop,[222,180,211],[0,64,99])
+            view(c,'04 Seats and coupling',bare,[245,135,256],[0,75,107])
+            view(c,'05 Keepers lifted',crop,[266,194,210],[0,66,121],
+                 {b:[0,0,75 if role(k)in ('strap','saddle') else 40]for k,b in drive.items()if role(k) in ('strap','saddle','keeper-in','keeper-out','servo-keeper')})
+            order=dict(servo=-54,donor=-44,cushion_contact=-23,receiver=0,liner_contact=26,
+                       bearing1=39,inner=46,outer=46,bearing2=55)
+            offsets={b:[0,order[k],0]for k,b in drive.items() if k in order}
+            offsets[s['wheel-center']]=[0,115,0]
+            view(c,'06 Coupling and bearing order',offsets.keys(),[337,242,258],[0,96,123],offsets)
+            view(c,'07 External pull after nut removal',[b for b in crop if b!=drive['axle']],[254,225,216],[0,84,110],{s['wheel-center']:[0,72,0]})
+            view(c,'08 Side nut access',crop,[220,110,140],[0,68,124])
+            view(c,'09 Both drives without rims',[s['frame'],*drive.values(),*[h[k] for k in drive]],[327,215,287],[0,0,112])
+            view(c,'10 Actual crop',[s['frame-coupon']],[207,171,247],[0,64,93])
+            view(c,'11 Wheel hardware',[l[k]for k in l if role(k)in ('wheel','trim','rim-ring','tread_contact')],
+                [214,511,285],[0,128,123],{b:[0,43 if role(k)=='trim' else 22,0] for k,b in l.items() if role(k)in ('trim','rim-ring')})
+            c.call('recall_named_view',dict(name=home))
+            doc=json.loads(a.save(path))
+            r.update(model=ref(path),features=len(doc['document']['history']['features']),views=[v['name']for v in doc['views']])
+            save(dest,r)
+            c.call('cad_new_project',{})
+            replay(c,path)
+            p={v['id']:v for v in a.bodies()}
+            assert set(p)==a.ids and all(v['triangle_count']for v in p.values())
+            r['poses']={str(k):v for k,v in p.items()}
+        finish(r)
+        for v in r['files'].values():read(v)
+        r['status']='replayed'
+        print('features',r['features'],'bodies',len(p),'views',len(r['views']),flush=True)
+    except BaseException as e:
+        r.update(status='incomplete',error=repr(e)[:420])
+        raise
+    finally:save(dest,r)
+    show(path,folder,[(0,'roller'),(2,'coupon'),(7,'slots')])
+
+if __name__=='__main__':assemble(K/sys.argv[1])
