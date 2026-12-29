@@ -1,0 +1,1099 @@
+{
+ "release": false,
+ "powered": false,
+ "model": {
+  "path": "design/roller-k10/review/Roller-300-K10.limo",
+  "sha256": "184c5d2df3f42bbe04a43bdc9bc870c3f5c9a4b323d65fac44cb8e850c7dce93",
+  "bytes": 2758705
+ },
+ "prior": {
+  "path": "design/roller-k7/register.json",
+  "sha256": "579107afa4613eb31aa02d041fe886e60d49e2ba933e5be01bbe465c7d4f0906",
+  "bytes": 24381
+ },
+ "archive": "Roller-K10-individual.zip",
+ "thread": {
+  "standard": "custom_trapezoidal",
+  "series": "rounded",
+  "designation": "Roller 24 x 3.2 round",
+  "nominal_diameter": 24.0,
+  "pitch": 3.2,
+  "hand": "right",
+  "representation": "modeled",
+  "depth": null,
+  "threads_per_inch": null,
+  "rounded_profile": {
+   "radial_depth": 1.15,
+   "corner_radius": 0.32,
+   "radial_clearance": 0.3,
+   "axial_clearance": 0.3
+  },
+  "class": "custom"
+ },
+ "hardware": {
+  "bearing": {
+   "trial": 2,
+   "vehicle": 4,
+   "description": "6007-2RS 35 x 62 x 14, match clearance and measure actual races"
+  },
+  "servo": {
+   "trial": 1,
+   "vehicle": 2,
+   "description": "INJS035-360 with matching measured center screw (screw absent in CAD)"
+  },
+  "screw": {
+   "description": "M4 x 20 socket cap",
+   "label_count": 20,
+   "trial": 6,
+   "vehicle": 20,
+   "remaining_if_full_kit": 0
+  },
+  "nut": {
+   "description": "M4 plain hex, nominal AF7 x 3.2",
+   "label_count": 90,
+   "trial": 6,
+   "vehicle": 20,
+   "remaining_if_full_kit": 70
+  },
+  "washer": {
+   "description": "M4 flat, nominal OD9 x 0.8, mounts only",
+   "label_count": 90,
+   "trial": 6,
+   "vehicle": 12,
+   "remaining_if_full_kit": 78
+  }
+ },
+ "printed": {
+  "nut": {
+   "archive_member": "01-coupon-parts/nut.3mf",
+   "role": "nut",
+   "trial": 1,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/roller-k10/hub/nut.step",
+    "sha256": "d17ba68aad7698e5550f8f64edae687a801655dfbe2bd237ccd9f72ef669381f",
+    "bytes": 547668
+   },
+   "step": {
+    "path": "design/roller-k10/hub/nut.step",
+    "sha256": "d17ba68aad7698e5550f8f64edae687a801655dfbe2bd237ccd9f72ef669381f",
+    "bytes": 547668
+   },
+   "stl": {
+    "path": "design/roller-k10/hub/nut.stl",
+    "sha256": "8fd8f0f8468b803f2a15628e8ae5858fd6300de3ba20c56e1e63378c19c4c814",
+    "bytes": 4185584
+   },
+   "project": {
+    "path": "design/roller-k10/print/nut.3mf",
+    "sha256": "282d450f659facd3e8ee2f333af69de8e1309687f81384bbde7044543335048f",
+    "bytes": 1474936
+   },
+   "slice": {
+    "path": "design/roller-k10/print/plates.json",
+    "sha256": "86508f849a96c03873aa6895a075659a9d81fac0fb17f6ab6417db1f3b57c050",
+    "bytes": 135435
+   },
+   "pose": "outboard down",
+   "grams": "8.76",
+   "seconds": 1516,
+   "revision": "K10",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "key": {
+   "archive_member": "01-coupon-parts/key.3mf",
+   "role": "key",
+   "trial": 1,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/roller-k10/lock/key.step",
+    "sha256": "59b58fd3cf62762d91405d40d1542f35e6dad53468797555f1f4348182714948",
+    "bytes": 136013
+   },
+   "step": {
+    "path": "design/roller-k10/lock/key.step",
+    "sha256": "59b58fd3cf62762d91405d40d1542f35e6dad53468797555f1f4348182714948",
+    "bytes": 136013
+   },
+   "stl": {
+    "path": "design/roller-k10/lock/key.stl",
+    "sha256": "f2cb805d5718ea0dd456c5780e2121e2b377e4aad9eca9a3474570b99e6f6ef8",
+    "bytes": 7284
+   },
+   "project": {
+    "path": "design/roller-k10/print/key.3mf",
+    "sha256": "d588b26376c674450dae3ba0fd4dd0b0ab6c00209101728e3197ba83f7163e08",
+    "bytes": 14865
+   },
+   "slice": {
+    "path": "design/roller-k10/print/plates.json",
+    "sha256": "86508f849a96c03873aa6895a075659a9d81fac0fb17f6ab6417db1f3b57c050",
+    "bytes": 135435
+   },
+   "pose": "outboard down",
+   "grams": "1.26",
+   "seconds": 548,
+   "revision": "K10",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "donor-servo-adapter": {
+   "archive_member": "04-drive/donor-servo-adapter.3mf",
+   "role": "donor",
+   "trial": 1,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/modular-drive/installed/donor.step",
+    "sha256": "ba52257257f195395507917280a45eaff2f39db506ceedd8b182ed93e3699c91",
+    "bytes": 59715
+   },
+   "step": {
+    "path": "work/DS12-6007-inline-2026-12-05/bench-r4/donor-servo-adapter.step",
+    "sha256": "caecf3ea6632775d02db8aca71cfef4b96badb2c318a0dc94610002466e09cb7",
+    "bytes": 57070
+   },
+   "stl": {
+    "path": "work/DS12-6007-inline-2026-12-05/bench-r4/donor-servo-adapter.stl",
+    "sha256": "a82f505fbd092750b509796f41f1472ce33db5b48a16efd25231d386f5d03a25",
+    "bytes": 135884
+   },
+   "grams": "6.15",
+   "seconds": 1811,
+   "pose": "outboard down",
+   "slice": {
+    "path": "design/roller-coupon/drive/plates.json",
+    "sha256": "40cfcf18264b7511964d4683d114f05270ce937f9baf5073dd767e4191ed202d",
+    "bytes": 74548
+   },
+   "revision": "K3",
+   "source_member": "04-drive/donor-servo-adapter.3mf",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "cushion": {
+   "archive_member": "04-drive/cushion.3mf",
+   "role": "cushion_contact",
+   "trial": 1,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/modular-preload/elastomer/cushion_contact.step",
+    "sha256": "9dfdb221b10496a9d31f313045ad8f54f6fb29a1d81a308cad630217fb1cac0a",
+    "bytes": 134133
+   },
+   "step": {
+    "path": "design/modular-preload/elastomer/cushion.step",
+    "sha256": "19a6a7694cc92e4cbdf2edd4a5e65f93fa3070f1a763bb9fdfcb116a81c5908d",
+    "bytes": 134308
+   },
+   "stl": {
+    "path": "design/modular-preload/elastomer/cushion.stl",
+    "sha256": "113c914afad4b6a4435116de6ccb0eab1463be8da6fc614816eccc790bdbf22a",
+    "bytes": 38484
+   },
+   "grams": "1.43",
+   "seconds": 758,
+   "pose": "inboard down",
+   "slice": {
+    "path": "design/roller-coupon/drive/plates.json",
+    "sha256": "40cfcf18264b7511964d4683d114f05270ce937f9baf5073dd767e4191ed202d",
+    "bytes": 74548
+   },
+   "revision": "K3",
+   "source_member": "04-drive/cushion.3mf",
+   "material": "TPU",
+   "filament": "Bambu TPU for AMS",
+   "filament_id": "GFU02"
+  },
+  "receiver": {
+   "archive_member": "04-drive/receiver.3mf",
+   "role": "receiver",
+   "trial": 1,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/roller-k10/hub/receiver.step",
+    "sha256": "90767f1ac33d6495077322c81a4fac284e3e1db24fad71aefdf5a68dd5634885",
+    "bytes": 723420
+   },
+   "step": {
+    "path": "design/roller-k10/hub/receiver.step",
+    "sha256": "90767f1ac33d6495077322c81a4fac284e3e1db24fad71aefdf5a68dd5634885",
+    "bytes": 723420
+   },
+   "stl": {
+    "path": "design/roller-k10/hub/receiver.stl",
+    "sha256": "934b641141f0faf69b21727f0622f5ca20b84de4ba0cc6c1474a6381daf017bb",
+    "bytes": 4552984
+   },
+   "project": {
+    "path": "design/roller-k10/print/receiver.3mf",
+    "sha256": "932710e38a59e296bdf56304c66342964ad43f62d08e2b92be107ac2dabe589d",
+    "bytes": 1585944
+   },
+   "slice": {
+    "path": "design/roller-k10/print/plates.json",
+    "sha256": "86508f849a96c03873aa6895a075659a9d81fac0fb17f6ab6417db1f3b57c050",
+    "bytes": 135435
+   },
+   "pose": "inboard down",
+   "grams": "36.57",
+   "seconds": 6127,
+   "revision": "K10",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "liner": {
+   "archive_member": "01-coupon-parts/liner.3mf",
+   "role": "liner_contact",
+   "trial": 1,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/roller-k7/hub/liner_contact.step",
+    "sha256": "a188cef0d2539438c5bf3ee8928cd946cdf4f55b2560751b926c6ec403da1387",
+    "bytes": 134153
+   },
+   "step": {
+    "path": "design/roller-k7/hub/liner.step",
+    "sha256": "1d55db9ef7b79595ed4832f38782383b5590d91ee9a62131e7959a571cfec5bd",
+    "bytes": 134584
+   },
+   "stl": {
+    "path": "design/roller-k7/hub/liner.stl",
+    "sha256": "09375f1d465e11ec66712eb3601004e490e4f1e0c7f1eccf5d42cbd479e070ff",
+    "bytes": 38484
+   },
+   "grams": "1.61",
+   "seconds": 674,
+   "pose": "inboard down",
+   "slice": {
+    "path": "design/roller-k10/print/plates.json",
+    "sha256": "86508f849a96c03873aa6895a075659a9d81fac0fb17f6ab6417db1f3b57c050",
+    "bytes": 135435
+   },
+   "revision": "K10",
+   "material": "TPU",
+   "filament": "Bambu TPU for AMS",
+   "filament_id": "GFU02",
+   "project": {
+    "path": "design/roller-k10/print/liner.3mf",
+    "sha256": "ecabf03a844f998426eb643c1a253b0cf96a4d75d66a68dda7ba6f67b45a0bc5",
+    "bytes": 21309
+   }
+  },
+  "short-inner": {
+   "archive_member": "01-coupon-parts/short-inner.3mf",
+   "role": "inner",
+   "trial": 1,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/modular-drive/installed/inner.step",
+    "sha256": "4d69a4334ea5d02b56d92e89072bf979422239f7346ac4a96dfacf033c99c56e",
+    "bytes": 9506
+   },
+   "step": {
+    "path": "work/mechanical-review-2026-12-27/cup/short-inner.step",
+    "sha256": "82bd3797c1978d5bdde91ce7b6bfde5dbec6dbe6bdea2657d0ccfd7d921adf50",
+    "bytes": 9506
+   },
+   "stl": {
+    "path": "work/mechanical-review-2026-12-27/cup/short-inner.stl",
+    "sha256": "3b7e7c0e9f6b6b57789dee0741a725c6c23c4080e1ae11e65339faf212e718cb",
+    "bytes": 33684
+   },
+   "grams": "2.94",
+   "seconds": 723,
+   "pose": "inboard down",
+   "slice": {
+    "path": "design/roller-k10/print/plates.json",
+    "sha256": "86508f849a96c03873aa6895a075659a9d81fac0fb17f6ab6417db1f3b57c050",
+    "bytes": 135435
+   },
+   "revision": "K10",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02",
+   "project": {
+    "path": "design/roller-k10/print/short-inner.3mf",
+    "sha256": "dc543fd6f53f2a2f8b9f737b6057b481d34b88dd68ea5655ac47a93a6c1125dc",
+    "bytes": 20138
+   }
+  },
+  "servo-keeper": {
+   "archive_member": "05-keepers/servo-keeper.3mf",
+   "role": "servo-keeper",
+   "trial": 1,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/roller-kit/mounts/servo-keeper.step",
+    "sha256": "a55ba4af9da3bb374e3b3fd04a1c9bd56663df3cecd1dbec0df37948fe8b04eb",
+    "bytes": 25213
+   },
+   "step": {
+    "path": "design/roller-kit/mounts/servo-keeper.step",
+    "sha256": "a55ba4af9da3bb374e3b3fd04a1c9bd56663df3cecd1dbec0df37948fe8b04eb",
+    "bytes": 25213
+   },
+   "stl": {
+    "path": "design/roller-kit/mounts/servo-keeper.stl",
+    "sha256": "f6e6084c795202b71e34453481f5070ab0e2272e9dc2883bcde94c4852ff0557",
+    "bytes": 34684
+   },
+   "grams": "4.44",
+   "seconds": 983,
+   "pose": "assembly Z down",
+   "slice": {
+    "path": "design/roller-kit/plates/plates.json",
+    "sha256": "a94d9fc87fc220d27bee4651990572d5ad8b4452f218d284fe6dd1706569170c",
+    "bytes": 70594
+   },
+   "revision": "K3",
+   "source_member": "05-keepers/servo-keeper.3mf",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "keeper-in": {
+   "archive_member": "05-keepers/keeper-in.3mf",
+   "role": "keeper-in",
+   "trial": 1,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/roller-kit/mounts/keeper-in.step",
+    "sha256": "357e23ba0690ad8175be752df31d19493b584f4ba32101b0c626bfa4fb17d7f6",
+    "bytes": 88999
+   },
+   "step": {
+    "path": "design/roller-kit/mounts/keeper-in.step",
+    "sha256": "357e23ba0690ad8175be752df31d19493b584f4ba32101b0c626bfa4fb17d7f6",
+    "bytes": 88999
+   },
+   "stl": {
+    "path": "design/roller-kit/mounts/keeper-in.stl",
+    "sha256": "ac13e7ef0afe86d39974e8c7ed1a24a34a025d130708cc8c3ada7d97fcd90852",
+    "bytes": 55284
+   },
+   "grams": "12.14",
+   "seconds": 1801,
+   "pose": "inboard down",
+   "slice": {
+    "path": "design/roller-kit/plates/plates.json",
+    "sha256": "a94d9fc87fc220d27bee4651990572d5ad8b4452f218d284fe6dd1706569170c",
+    "bytes": 70594
+   },
+   "revision": "K3",
+   "source_member": "05-keepers/keeper-in.3mf",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "keeper-out": {
+   "archive_member": "05-keepers/keeper-out.3mf",
+   "role": "keeper-out",
+   "trial": 1,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/roller-kit/mounts/keeper-out.step",
+    "sha256": "5f120279c4e41112f103fc985d9229ba0976c99fe23b6e0b46196fd9e20e702a",
+    "bytes": 89054
+   },
+   "step": {
+    "path": "design/roller-kit/mounts/keeper-out.step",
+    "sha256": "5f120279c4e41112f103fc985d9229ba0976c99fe23b6e0b46196fd9e20e702a",
+    "bytes": 89054
+   },
+   "stl": {
+    "path": "design/roller-kit/mounts/keeper-out.stl",
+    "sha256": "494b99a26624b640c455e9508a8f33bb2beb0d888c628a81179996684bfd220a",
+    "bytes": 55284
+   },
+   "grams": "11.98",
+   "seconds": 1796,
+   "pose": "outboard down",
+   "slice": {
+    "path": "design/roller-kit/plates/plates.json",
+    "sha256": "a94d9fc87fc220d27bee4651990572d5ad8b4452f218d284fe6dd1706569170c",
+    "bytes": 70594
+   },
+   "revision": "K3",
+   "source_member": "05-keepers/keeper-out.3mf",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "wheel-center": {
+   "archive_member": "01-coupon-parts/wheel-center.3mf",
+   "role": "wheel-center",
+   "trial": 1,
+   "vehicle": 0,
+   "installed": {
+    "path": "design/roller-k7/hub/wheel-center.step",
+    "sha256": "d4ac3eb7cc15b4374b0edf4a40a4db011dbff5afefd66eca8e5c840e0fec6803",
+    "bytes": 67938
+   },
+   "step": {
+    "path": "design/roller-k7/hub/wheel-center.step",
+    "sha256": "d4ac3eb7cc15b4374b0edf4a40a4db011dbff5afefd66eca8e5c840e0fec6803",
+    "bytes": 67938
+   },
+   "stl": {
+    "path": "design/roller-k7/hub/wheel-center.stl",
+    "sha256": "29b771cd6be72820b2f5cbc50ac6228361dcf11541d028c019757d1ee8ea8e90",
+    "bytes": 71484
+   },
+   "project": {
+    "path": "design/roller-k10/print/wheel-center.3mf",
+    "sha256": "909b17b1a736cef9cc82e81f1b926cda21f9dd2070cefd943a32617119a45fd0",
+    "bytes": 29444
+   },
+   "slice": {
+    "path": "design/roller-k10/print/plates.json",
+    "sha256": "86508f849a96c03873aa6895a075659a9d81fac0fb17f6ab6417db1f3b57c050",
+    "bytes": 135435
+   },
+   "pose": "outboard down",
+   "grams": "11.27",
+   "seconds": 1673,
+   "revision": "K10",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "frame-coupon": {
+   "archive_member": "06-trial-only/frame-coupon.3mf",
+   "role": "frame-coupon",
+   "trial": 1,
+   "vehicle": 0,
+   "installed": {
+    "path": "design/roller-kit/relief/frame-coupon.step",
+    "sha256": "630e7f380eed9b390ce6d370e8efe0b16194089e95d8e237c09c22f7d45a25d5",
+    "bytes": 319619
+   },
+   "step": {
+    "path": "design/roller-kit/relief/frame-coupon.step",
+    "sha256": "630e7f380eed9b390ce6d370e8efe0b16194089e95d8e237c09c22f7d45a25d5",
+    "bytes": 319619
+   },
+   "stl": {
+    "path": "design/roller-kit/relief/frame-coupon.stl",
+    "sha256": "12255f3c791a07fc811e27398c1ea65e083fc7eab9f500614705ef1821e0c762",
+    "bytes": 245684
+   },
+   "grams": "131.23",
+   "seconds": 13975,
+   "pose": "assembly Z down",
+   "slice": {
+    "path": "design/roller-kit/revised/plates.json",
+    "sha256": "cee623258bac6238d0f336ebdc4f411ca0c387d92a9aafea88faba78c7e0076b",
+    "bytes": 48802
+   },
+   "revision": "K3",
+   "source_member": "06-trial-only/frame-coupon.3mf",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "frame": {
+   "archive_member": "07-full-only/frame.3mf",
+   "role": "frame",
+   "trial": 0,
+   "vehicle": 1,
+   "installed": {
+    "path": "design/roller-kit/relief/frame.step",
+    "sha256": "7e98010e3c6e90c7040c769e435496a0232743afa49c5adca2a336587178a888",
+    "bytes": 599545
+   },
+   "step": {
+    "path": "design/roller-kit/relief/frame.step",
+    "sha256": "7e98010e3c6e90c7040c769e435496a0232743afa49c5adca2a336587178a888",
+    "bytes": 599545
+   },
+   "stl": {
+    "path": "design/roller-kit/relief/frame.stl",
+    "sha256": "5965fa35b534d627c057c01b40cf5e7f612b7359fc4e462023b2567d178371d5",
+    "bytes": 489084
+   },
+   "grams": "257.43",
+   "seconds": 27016,
+   "pose": "Z down 45 deg",
+   "slice": {
+    "path": "design/roller-kit/revised/plates.json",
+    "sha256": "cee623258bac6238d0f336ebdc4f411ca0c387d92a9aafea88faba78c7e0076b",
+    "bytes": 48802
+   },
+   "revision": "K3",
+   "source_member": "07-full-only/frame.3mf",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "wheel": {
+   "archive_member": "07-full-only/wheel.3mf",
+   "role": "wheel",
+   "trial": 0,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/roller-k7/hub/wheel.step",
+    "sha256": "1bd14940d07c220cb26dfc0ac82993389ab8e301231d575ae159ce451cf5fd2a",
+    "bytes": 7758942
+   },
+   "step": {
+    "path": "design/roller-k7/hub/wheel.step",
+    "sha256": "1bd14940d07c220cb26dfc0ac82993389ab8e301231d575ae159ce451cf5fd2a",
+    "bytes": 7758942
+   },
+   "stl": {
+    "path": "design/roller-k7/hub/wheel.stl",
+    "sha256": "bef8a2f70c49da18ea512204a9029dff3da313b2689ac3b5e6e0efb92810734a",
+    "bytes": 695484
+   },
+   "project": {
+    "path": "design/roller-k7/print/wheel.3mf",
+    "sha256": "174cb1b122053f821974b1b32888d6f9ca98a98b956c106bcce156def9d358df",
+    "bytes": 203989
+   },
+   "slice": {
+    "path": "design/roller-k7/print/plates.json",
+    "sha256": "ca67f99d82220171fba2dcac35e9cdbe45a5f330e9d408d2568ed78a81cf8aa8",
+    "bytes": 85120
+   },
+   "pose": "outboard down",
+   "grams": "193.91",
+   "seconds": 17332,
+   "revision": "K7",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "rim-ring": {
+   "archive_member": "07-full-only/rim-ring.3mf",
+   "role": "rim-ring",
+   "trial": 0,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/roller-kit/rim-b/rim-ring.step",
+    "sha256": "cf90abcc0ad7bfaeb34d14e9dec20c1534e7b2f279f816c6f6cf203cc98883dc",
+    "bytes": 49712
+   },
+   "step": {
+    "path": "design/roller-kit/rim-b/rim-ring.step",
+    "sha256": "cf90abcc0ad7bfaeb34d14e9dec20c1534e7b2f279f816c6f6cf203cc98883dc",
+    "bytes": 49712
+   },
+   "stl": {
+    "path": "design/roller-kit/rim-b/rim-ring.stl",
+    "sha256": "dc116a50e1958a2842416af38c83412bd4f67afa3898cc099d548f73fce5ced6",
+    "bytes": 212684
+   },
+   "grams": "56.47",
+   "seconds": 5674,
+   "pose": "inboard down",
+   "slice": {
+    "path": "design/roller-kit/rolling-b/plates.json",
+    "sha256": "93a16ee29030da62ad6fa7db9055113e7121b6fe83e72ea35b2c9a51f26c4c5b",
+    "bytes": 35165
+   },
+   "revision": "K3",
+   "source_member": "07-full-only/rim-ring.3mf",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "tread": {
+   "archive_member": "07-full-only/tread.3mf",
+   "role": "tread_contact",
+   "trial": 0,
+   "vehicle": 2,
+   "installed": {
+    "path": "design/roller-kit/rim-b/tread_contact.step",
+    "sha256": "045fc626a114afc5b19383e76c09e7554c985b5b1d523f623ea60f96519f74a6",
+    "bytes": 101308
+   },
+   "step": {
+    "path": "design/roller-kit/rim-b/tread.step",
+    "sha256": "379dd9f1e9a35c7a282a353f7afa79131f233d14278a1ef4f0b3f9f354c32bfe",
+    "bytes": 101367
+   },
+   "stl": {
+    "path": "design/roller-kit/rim-b/tread.stl",
+    "sha256": "8597918156992076184e5f920f87169b9fbffaf5b51cf0924614a4e1bc3b2945",
+    "bytes": 82484
+   },
+   "grams": "56.6",
+   "seconds": 4059,
+   "pose": "inboard down",
+   "slice": {
+    "path": "design/roller-kit/rolling-b/plates.json",
+    "sha256": "93a16ee29030da62ad6fa7db9055113e7121b6fe83e72ea35b2c9a51f26c4c5b",
+    "bytes": 35165
+   },
+   "revision": "K3",
+   "source_member": "07-full-only/tread.3mf",
+   "material": "TPU",
+   "filament": "Bambu TPU for AMS",
+   "filament_id": "GFU02"
+  }
+ },
+ "gauges": {
+  "nut-slot": {
+   "archive_member": "03-mount-check/nut-slot.3mf",
+   "step": {
+    "path": "design/roller-kit/station/nut-slot.step",
+    "sha256": "6f4c37adb95655196fcce92e2d0b448236a7d5695f629e98be3dd72921aab4a6",
+    "bytes": 43772
+   },
+   "stl": {
+    "path": "design/roller-kit/station/nut-slot.stl",
+    "sha256": "65145bfa434f48f6a40d387f1f2809217fecd63efa8381c430395f7a2db310a3",
+    "bytes": 35484
+   },
+   "grams": "2.55",
+   "seconds": 1237,
+   "pose": "assembly Z down",
+   "slice": {
+    "path": "design/roller-kit/check-fit/plates.json",
+    "sha256": "175485f5d72565a8fdea15749b9244e27e6f90d084404ea1fc9ee7bfa33906f4",
+    "bytes": 16334
+   },
+   "revision": "K3",
+   "source_member": "03-mount-check/nut-slot.3mf",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "strap-end": {
+   "archive_member": "03-mount-check/strap-end.3mf",
+   "step": {
+    "path": "design/roller-kit/station/strap-end.step",
+    "sha256": "200d667dcf3bf971a50dc0cc353578a15da1c8317db46e461982b3ae091bcd04",
+    "bytes": 20716
+   },
+   "stl": {
+    "path": "design/roller-kit/station/strap-end.stl",
+    "sha256": "1a36f03d8c454b370b41aff42cde9771421a63b01ad844b4a8106b03740af548",
+    "bytes": 17684
+   },
+   "grams": "1.55",
+   "seconds": 853,
+   "pose": "assembly Z down",
+   "slice": {
+    "path": "design/roller-kit/check-fit/plates.json",
+    "sha256": "175485f5d72565a8fdea15749b9244e27e6f90d084404ea1fc9ee7bfa33906f4",
+    "bytes": 16334
+   },
+   "revision": "K3",
+   "source_member": "03-mount-check/strap-end.3mf",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "stub": {
+   "archive_member": "02-alternatives/stub.3mf",
+   "step": {
+    "path": "design/roller-k10/hub/stub.step",
+    "sha256": "8ee71a245c00f4b4daaebfa0baf822032ee85b432f65b609a3b6f9505c8ef4b2",
+    "bytes": 503468
+   },
+   "stl": {
+    "path": "design/roller-k10/hub/stub.stl",
+    "sha256": "79cee49b688d5f03b110ff81fa3b0308ef7f5290f958581f8b84bf4a3722b198",
+    "bytes": 4463584
+   },
+   "project": {
+    "path": "design/roller-k10/print/stub.3mf",
+    "sha256": "95ceeb7c31b8970403b92ab712c163ef2feace922cdb23a35d5c170b7e5108d7",
+    "bytes": 1567799
+   },
+   "slice": {
+    "path": "design/roller-k10/print/plates.json",
+    "sha256": "86508f849a96c03873aa6895a075659a9d81fac0fb17f6ab6417db1f3b57c050",
+    "bytes": 135435
+   },
+   "pose": "inboard down",
+   "grams": "9.69",
+   "seconds": 2161,
+   "revision": "K10",
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02"
+  },
+  "coupon": {
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02",
+   "step": {
+    "path": "design/roller-k10/hub/coupon.step",
+    "sha256": "466221e38118d598104332ae5522be40c455b7b3595975d177c7b4def1b7cf78",
+    "bytes": 511813
+   },
+   "stl": {
+    "path": "design/roller-k10/hub/coupon.stl",
+    "sha256": "92c6315156e12b4b845228c0d7f88769523a583f726d003b6653a68942b7ecff",
+    "bytes": 4488784
+   },
+   "project": {
+    "path": "design/roller-k10/print/coupon.3mf",
+    "sha256": "cfd7ac9b5b556a816e7956fc8aafa2e5ee34a5aa8e432bd0406c291344da0dbe",
+    "bytes": 1570918
+   },
+   "slice": {
+    "path": "design/roller-k10/print/plates.json",
+    "sha256": "86508f849a96c03873aa6895a075659a9d81fac0fb17f6ab6417db1f3b57c050",
+    "bytes": 135435
+   },
+   "pose": "inboard down",
+   "grams": "22.13",
+   "seconds": 4151,
+   "revision": "K10",
+   "archive_member": "01-coupon-parts/coupon.3mf"
+  },
+  "tool": {
+   "material": "PETG",
+   "filament": "Bambu PETG HF",
+   "filament_id": "GFG02",
+   "step": {
+    "path": "design/roller-k10/lock/tool.step",
+    "sha256": "e06b320c635693eca1af995a534f2a7fa4772c92d47d0a99da9fb41d306082ff",
+    "bytes": 43561
+   },
+   "stl": {
+    "path": "design/roller-k10/lock/tool.stl",
+    "sha256": "415f8a4981d2062b5dd5937e90af88464fc15b1eb67c7f3038064ea4d63cb053",
+    "bytes": 2284
+   },
+   "project": {
+    "path": "design/roller-k10/print/tool.3mf",
+    "sha256": "40edde0b5059f772080e870e9a721f0f6b8b9feca9539787cd847b23b69e986c",
+    "bytes": 13926
+   },
+   "slice": {
+    "path": "design/roller-k10/print/plates.json",
+    "sha256": "86508f849a96c03873aa6895a075659a9d81fac0fb17f6ab6417db1f3b57c050",
+    "bytes": 135435
+   },
+   "pose": "outboard down",
+   "grams": "1.71",
+   "seconds": 641,
+   "revision": "K10",
+   "archive_member": "01-coupon-parts/tool.3mf"
+  }
+ },
+ "totals": {
+  "trial": {
+   "grams": "229.78",
+   "PETG": "226.74",
+   "TPU": "3.04",
+   "seconds": 32385,
+   "pieces": 12
+  },
+  "vehicle": {
+   "grams": "1045.95",
+   "PETG": "926.67",
+   "TPU": "119.28",
+   "seconds": 114620,
+   "pieces": 27
+  },
+  "coupons": {
+   "grams": "49.68",
+   "seconds": 7928,
+   "pieces": 7
+  }
+ },
+ "excluded": [
+  "as-measured servo packers and clamp stops",
+  "setup gauges",
+  "external anchor, protective guard and bench instruments",
+  "wiring, electronics and covers",
+  "scrap and extra receiving prints"
+ ],
+ "trial_key": "Install a fresh K10 key. The press fork is a reusable tool.",
+ "prior_archive": {
+  "path": "design/roller-k7/Roller-K7-projects.zip",
+  "sha256": "d10bd6ea630851a9ac2ec8a7d6c2f6565dc464a9ee7d2f2799dee0d317a7a191",
+  "bytes": 5327023
+ },
+ "coupon_pack": "Roller-K10-coupons.zip",
+ "fit": {
+  "journal": 34.9,
+  "lead": 0.8,
+  "port": [
+   8.4,
+   3.8
+  ],
+  "blade": 3.2,
+  "push": 2.4,
+  "stroke": 52.0,
+  "thread": {
+   "standard": "custom_trapezoidal",
+   "series": "rounded",
+   "designation": "Roller 24 x 3.2 round",
+   "nominal_diameter": 24.0,
+   "pitch": 3.2,
+   "hand": "right",
+   "representation": "modeled",
+   "depth": null,
+   "threads_per_inch": null,
+   "rounded_profile": {
+    "radial_depth": 1.15,
+    "corner_radius": 0.32,
+    "radial_clearance": 0.3,
+    "axial_clearance": 0.3
+   },
+   "class": "custom"
+  },
+  "clock": -14.0,
+  "outline": [
+   [
+    26.6,
+    4.8
+   ],
+   [
+    25.4,
+    6.0
+   ],
+   [
+    20.2,
+    6.0
+   ],
+   [
+    20.2,
+    3.9
+   ],
+   [
+    -20.4,
+    3.9
+   ],
+   [
+    -20.4,
+    4.68
+   ],
+   [
+    -21.05,
+    5.15
+   ],
+   [
+    -26.0,
+    5.15
+   ],
+   [
+    -29.0,
+    4.0
+   ],
+   [
+    -29.0,
+    2.0
+   ],
+   [
+    -26.0,
+    2.0
+   ],
+   [
+    -20.4,
+    1.45
+   ],
+   [
+    8.6,
+    1.45
+   ],
+   [
+    8.975288,
+    1.400592
+   ],
+   [
+    9.325,
+    1.255737
+   ],
+   [
+    9.625305,
+    1.025305
+   ],
+   [
+    9.855737,
+    0.725
+   ],
+   [
+    10.000592,
+    0.375288
+   ],
+   [
+    10.05,
+    0.0
+   ],
+   [
+    10.000592,
+    -0.375288
+   ],
+   [
+    9.855737,
+    -0.725
+   ],
+   [
+    9.625305,
+    -1.025305
+   ],
+   [
+    9.325,
+    -1.255737
+   ],
+   [
+    8.975288,
+    -1.400592
+   ],
+   [
+    8.6,
+    -1.45
+   ],
+   [
+    -20.4,
+    -1.45
+   ],
+   [
+    -26.0,
+    -2.0
+   ],
+   [
+    -29.0,
+    -2.0
+   ],
+   [
+    -29.0,
+    -4.0
+   ],
+   [
+    -26.0,
+    -5.15
+   ],
+   [
+    -21.05,
+    -5.15
+   ],
+   [
+    -20.4,
+    -4.68
+   ],
+   [
+    -20.4,
+    -3.9
+   ],
+   [
+    20.2,
+    -3.9
+   ],
+   [
+    20.2,
+    -6.0
+   ],
+   [
+    25.4,
+    -6.0
+   ],
+   [
+    26.6,
+    -4.8
+   ]
+  ],
+  "fork": [
+   [
+    -50.0,
+    6.0
+   ],
+   [
+    -47.0,
+    9.0
+   ],
+   [
+    -22.9,
+    9.0
+   ],
+   [
+    -22.9,
+    5.6
+   ],
+   [
+    -26.0,
+    3.7
+   ],
+   [
+    -29.0,
+    3.7
+   ],
+   [
+    -29.0,
+    -3.7
+   ],
+   [
+    -26.0,
+    -3.7
+   ],
+   [
+    -22.9,
+    -5.6
+   ],
+   [
+    -22.9,
+    -9.0
+   ],
+   [
+    -47.0,
+    -9.0
+   ],
+   [
+    -50.0,
+    -6.0
+   ]
+  ]
+ },
+ "coupon_model": {
+  "path": "design/roller-k10/bench/K10-coupons.limo",
+  "sha256": "2df669a1539f86b700a1ca2f5dbf7fff2026d8a66c7afcdc2c2ad2558e2dae79",
+  "bytes": 437923
+ },
+ "coupons": {
+  "01-release": {
+   "member": "01-PETG-release.3mf",
+   "project": {
+    "path": "design/roller-k10/print/01-release.3mf",
+    "sha256": "44e31d4516ecf8789c2349d7fd5ae17a171d3c1a960058206ccd9e782266aaa3",
+    "bytes": 1476770
+   },
+   "grams": "11.73",
+   "seconds": 1833,
+   "pieces": [
+    "key",
+    "tool",
+    "nut"
+   ]
+  },
+  "02-stack": {
+   "member": "02-PETG-stack.3mf",
+   "project": {
+    "path": "design/roller-k10/print/02-stack.3mf",
+    "sha256": "fb698e2ae974a1d02e2c220c03e75d1e88db053331259825dbf2e2cdc8f737c7",
+    "bytes": 1593739
+   },
+   "grams": "36.34",
+   "seconds": 5421,
+   "pieces": [
+    "coupon",
+    "wheel-center",
+    "short-inner"
+   ]
+  },
+  "liner": {
+   "member": "03-TPU-for-AMS-liner.3mf",
+   "project": {
+    "path": "design/roller-k10/print/liner.3mf",
+    "sha256": "ecabf03a844f998426eb643c1a253b0cf96a4d75d66a68dda7ba6f67b45a0bc5",
+    "bytes": 21309
+   },
+   "grams": "1.61",
+   "seconds": 674,
+   "pieces": [
+    "liner"
+   ]
+  }
+ }
+}

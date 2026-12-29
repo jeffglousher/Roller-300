@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller K10 · Coupon bench</title><style>
+:root{color-scheme:light dark;--foreground:CanvasText;--background:Canvas;--border:GrayText;--radius:10px}body{max-width:760px;margin:18px auto!important;padding:0 12px}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 var(--font-sans,system-ui);color:var(--foreground,inherit)}h2,p,figure{margin:0}h2{font-size:17px;letter-spacing:-.4px}p,small{color:var(--muted-foreground,inherit)}.bar,.tabs{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}.bar{margin:7px 0 11px}.tabs{justify-content:flex-start;margin:10px 0}.grid{display:grid;gap:9px;grid-template-columns:1fr 1fr}.grid figure{min-width:0}.crop{aspect-ratio:1.45;position:relative;overflow:hidden;border-radius:var(--radius,10px);background:var(--secondary,transparent)}.crop img{width:184%;max-width:none;position:absolute;left:50%;top:50%;transform:translate(-58%,-54.5%)}.hero{aspect-ratio:2.05}.hero img{width:181%;transform:translate(-59%,-51%)}figcaption{font-size:13px;margin:6px 0 9px}button{border:1px solid var(--border,currentColor);color:inherit;background:transparent;border-radius:20px;padding:6px 11px;font:inherit;cursor:pointer}button[aria-pressed=true]{background:var(--foreground,#222);color:var(--background,#fff);border-color:transparent}.small{font-size:12px}.meter{display:flex;gap:3px;height:7px;margin:9px 0 5px;overflow:hidden;border-radius:7px}.meter i{background:var(--chart-2,#16948f);flex:11.73}.meter i+i{background:var(--chart-1,#d79840);flex:36.34}.meter i+i+i{background:var(--chart-4,#8668cc);flex:1.61}.key{display:flex;gap:4px 16px;flex-wrap:wrap;font-size:12px}.key b:before{content:"";width:8px;height:8px;display:inline-block;margin-right:5px;border-radius:99px;background:var(--chart-2,#16948f)}.key b+b:before{background:var(--chart-1,#d79840)}.key b+b+b:before{background:var(--chart-4,#8668cc)}.detail{margin-top:16px;border-top:1px solid var(--border,currentColor);padding-top:10px}#caption{font-size:14px}.choice{font-size:13px}@media(max-width:470px){body{font-size:13px}figcaption{font-size:12px}.hero{aspect-ratio:2.05}.tabs{gap:4px}button{padding:5px 8px;font-size:12px}.key{gap:3px 10px}.small{font-size:11px}}
+</style></head><body>
+<div class="bar"><h2>Seven parts · Three plates</h2><b>49.68 g &nbsp; / &nbsp; 2 h 12 min</b></div>
+<div class="grid">
+<figure><div class="crop"><img src="bench/first.png" alt="Flat red split pin, teal release fork and blue threaded nut"></div><figcaption><b>01 &nbsp; Try the release</b><br>Nut, split pin and push fork<br><small>11.73 g PETG HF · 31 min</small></figcaption></figure>
+<figure><div class="crop"><img src="bench/second.png" alt="Upright smooth shaft, spacer and wheel center"></div><figcaption><b>02 &nbsp; Fit the bearings</b><br>Hub cut, spacer and wheel center<br><small>36.34 g PETG HF · 1 h 30 min</small></figcaption></figure>
+</div>
+<div class="bar choice"><b>03 &nbsp; Add the purple drive liner</b><span>1.61 g TPU for AMS · 11 min</span></div>
+<div class="meter"><i></i><i></i><i></i></div><div class="key"><b>Release</b><b>Bearing stack</b><b>Drive liner</b></div>
+<div class="detail"><div class="bar"><h2>Bench assembly</h2><small>Native CAD · Select a view</small></div>
+<div class="tabs" id="tabs"></div>
+<figure><div class="crop hero" id="hero"></div><figcaption id="caption"></figcaption></figure>
+<p class="small">Colors identify parts. Both PETG plates use one filament. The gray bearings are purchased separately.</p></div>
+<template><img src="bench/order.png"></template><template><img src="bench/built.png"></template><template><img src="bench/offer.png"></template><template><img src="bench/push.png"></template><template><img src="bench/pull.png"></template><template><img src="bench/liner.png"></template><template><img src="section/section.png"></template><template><img src="review/drive.png"></template><script>
+const views=[
+["Order","bench/order.png","From left to right, slide the first bearing, orange inner spacer and second bearing onto the hub. Seat the lined wheel center, hand-tighten the nut and insert the pin.",195],
+["Assembled","bench/built.png","The nut seats against a real cut of the wheel center. The two bearings are 21 mm apart, center to center. The gap between their outer rings stays open.",119],
+["Align","bench/offer.png","Try this on the nut alone first. Brace the broad red head. Guide the green fork squarely over both tips from the right.",193],
+["Push","bench/push.png","Once both tips close, let the head move. Push toward the head about 2 mm, up to 2.4 mm. This view illustrates the assumed flex.",199],
+["Pull","bench/pull.png","Lift the fork away and pull the head straight out to the left. Stop if it snags. The nut must remain still until the pin is clear.",199],
+["Liner","bench/liner.png","Print the free TPU liner separately and fit it into the rounded-square wheel socket. Check for rolling or bulging.",120],
+["Section","section/section.png","Both caps and the saddle retain the gray outer rings at the ends. Only the orange inner spacer carries the clamp load between the bearings.",131],
+["Frame","review/drive.png","Later fit trial on the integrated chassis cut. The motor remains disconnected. No full wheel or frame is needed for the first three plates.",124]
+];
+const imgs=Array.from(document.querySelectorAll('template')).map(e=>e.content.firstElementChild);
+const hero=document.getElementById('hero'),tabs=document.getElementById('tabs');
+function show(i){const v=views[i];const img=imgs[i].cloneNode(true);img.style.width=v[3]+'%';img.alt=v[0];hero.replaceChildren(img);document.getElementById('caption').textContent=v[2];[...tabs.children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}
+window.addEventListener('DOMContentLoaded',()=>{views.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v[0];b.onclick=()=>show(i);tabs.appendChild(b)});show(0)});
+</script></body></html>
