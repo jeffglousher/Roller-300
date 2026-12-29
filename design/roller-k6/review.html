@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Roller K6 · Split nose</title><style>
+*{box-sizing:border-box}body{margin:2em auto;max-width:820px;padding:0 14px;font:14px/1.5 var(--font-sans,system-ui);color:var(--foreground,inherit)}
+nav{display:flex;gap:5px;flex-wrap:wrap;padding-bottom:10px}
+button{background:transparent;border:1px solid var(--border,#aaa);font:inherit;font-weight:550;color:inherit;cursor:pointer;border-radius:20px;padding:4px 12px}
+[aria-pressed=true]{background:var(--foreground,#21252a);color:var(--background,#fff)}
+main{overflow:hidden;position:relative;border-radius:var(--radius,10px);aspect-ratio:1.89}
+img{position:absolute;max-width:none}p{margin:10px 0 14px;min-height:3em}
+b{font-weight:620}.row{display:grid;align-items:center;grid-template-columns:93px 1fr 52px;gap:10px;margin-top:5px;font-variant-numeric:tabular-nums}
+.row b{text-align:right}i{display:block;height:11px;border-radius:3px;width:var(--w)}
+small{font-size:12px;opacity:.82}footer{margin-top:10px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+</style></head><body><nav><button aria-pressed="true" data-id="0">Pin</button><button aria-pressed="false" data-id="1">Insert</button><button aria-pressed="false" data-id="2">Installed</button><button aria-pressed="false" data-id="3">Inside</button><button aria-pressed="false" data-id="4">Release</button></nav><main><img src="./review/pin.png"  alt="One flat PETG part. The tapered tips squeeze together and the two shoulders snap out on the far side." style="width:185.28610354223434%;left:-59.67302452316076%;top:-69.99182561307902%"><img src="./review/insert.png" hidden alt="Seat the nut by hand. Align the holes and slide the pin sideways through the nut and stud." style="width:197.10144927536234%;left:-74.05797101449275%;top:-76.54782608695652%"><img src="./review/installed.png" hidden alt="The same K5 nut and stud stay in place. Look for two fully open catches on the far side." style="width:166.66666666666669%;left:-47.67156862745098%;top:-58.62867647058823%"><img src="./review/shoulder.png" hidden alt="With the stud hidden, you can see the split, the broad head on the left and both catches on the right." style="width:165.24908869987848%;left:-47.08383961117862%;top:-55.40826245443499%"><img src="./review/pinch.png" hidden alt="Pinch both flats with narrow smooth jaws. Push the pin toward its head to start withdrawal, then pull it straight out." style="width:175.48387096774195%;left:-49.2258064516129%;top:-63.156129032258065%"></main>
+<p id="caption" aria-live="polite">One flat PETG part. The tapered tips squeeze together and the two shoulders snap out on the far side.</p>
+<b>Estimated PETG per retainer</b>
+<div class="row">K5 curved<i style="--w:100%;background:#7c94af"></i><b>1.14 g</b></div>
+<div class="row">K6 split pin<i style="--w:55.26%;background:#dc6750"></i><b>0.63 g</b></div>
+<footer><small>0.71 g for K6 with the same 3 mm brim as K5</small><small>Selected plate · No brim or supports</small></footer>
+<script>
+const imgs=Array.from(document.images),buttons=Array.from(document.querySelectorAll('button'))
+buttons.forEach((b,i)=>b.onclick=()=>{imgs.forEach((m,j)=>{m.hidden=i!==j;buttons[j].setAttribute('aria-pressed',i===j)});document.getElementById('caption').textContent=imgs[i].alt})
+</script></body></html>
