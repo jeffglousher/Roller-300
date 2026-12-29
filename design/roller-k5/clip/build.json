@@ -1,0 +1,261 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "25eb0d8e1b9294a2b4908eb8a8f1077dc213d9c5a89300c0849fb56e6acc7379",
+   "bytes": 5284
+  },
+  {
+   "path": "design/roller-k5/clip5.py",
+   "sha256": "2e811b45778878d6d18ef7977a4e76df89b63fa67e026742eec4369cbc366ffd",
+   "bytes": 1706
+  },
+  {
+   "path": "design/roller-k5/base5.py",
+   "sha256": "304a2f2c2b1a93a7100db8f4880300d74e19acfd7c44d3ee822300830cfe4bae",
+   "bytes": 869
+  }
+ ],
+ "release": false,
+ "parts": {
+  "key": {
+   "body": 1,
+   "step": {
+    "path": "design/roller-k5/clip/key.step",
+    "sha256": "d16b99f07341dd5b779e5f444be1dbf79438dc09b32e258ec9035d10849e26a4",
+    "bytes": 138468
+   },
+   "stl": {
+    "path": "design/roller-k5/clip/key.stl",
+    "sha256": "0db75a9f3159a0cb41f8c9c4381e920325fa4775b7cae0594c8495def6514a37",
+    "bytes": 7284
+   },
+   "mesh": {
+    "triangle_count": 144,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -17.0,
+     142.39999389648438,
+     119.19999694824219
+    ],
+    "bbox_max_mm": [
+     21.0,
+     145.60000610351562,
+     141.1999969482422
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 938.2724198337714,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  }
+ },
+ "params": {
+  "inherited": {
+   "standard": "custom_trapezoidal",
+   "series": "rounded",
+   "designation": "Roller 12 x 2.4 round",
+   "nominal_diameter": 12.0,
+   "pitch": 2.4,
+   "hand": "right",
+   "representation": "modeled",
+   "depth": null,
+   "threads_per_inch": null,
+   "rounded_profile": {
+    "radial_depth": 0.85,
+    "corner_radius": 0.24,
+    "radial_clearance": 0.25,
+    "axial_clearance": 0.25
+   },
+   "class": "custom"
+  },
+  "OD": 30.0,
+  "end": 147.9,
+  "y": 144.0,
+  "channel": 5.6,
+  "blade": 3.2,
+  "phase": -23,
+  "crop": 44
+ },
+ "outline_xz": [
+  [
+   -17,
+   -1.4
+  ],
+  [
+   -16,
+   -2.4
+  ],
+  [
+   15.4,
+   -2.4
+  ],
+  [
+   16.8,
+   -3.8
+  ],
+  [
+   20,
+   -3.8
+  ],
+  [
+   21,
+   -2.8
+  ],
+  [
+   21,
+   3.6
+  ],
+  [
+   17.1,
+   6.23
+  ],
+  [
+   16.4948,
+   7.69165
+  ],
+  [
+   14.90857,
+   10.43909
+  ],
+  [
+   12.86934,
+   12.86934
+  ],
+  [
+   10.43909,
+   14.90857
+  ],
+  [
+   7.69165,
+   16.4948
+  ],
+  [
+   4.71051,
+   17.57985
+  ],
+  [
+   1.58623,
+   18.13074
+  ],
+  [
+   -1.58623,
+   18.13074
+  ],
+  [
+   -4.71051,
+   17.57985
+  ],
+  [
+   -7.69165,
+   16.4948
+  ],
+  [
+   -9.8,
+   18.2
+  ],
+  [
+   -11.4,
+   15.8
+  ],
+  [
+   -7.6,
+   13.7
+  ],
+  [
+   -6.2,
+   14.2
+  ],
+  [
+   -3.98581,
+   14.87526
+  ],
+  [
+   -1.3422,
+   15.3414
+  ],
+  [
+   1.3422,
+   15.3414
+  ],
+  [
+   3.98581,
+   14.87526
+  ],
+  [
+   6.50832,
+   13.95714
+  ],
+  [
+   8.83308,
+   12.61494
+  ],
+  [
+   10.88944,
+   10.88944
+  ],
+  [
+   12.61494,
+   8.83308
+  ],
+  [
+   13.95714,
+   6.50832
+  ],
+  [
+   14.87526,
+   3.98581
+  ],
+  [
+   15.13,
+   3.4
+  ],
+  [
+   15.16,
+   2.95
+  ],
+  [
+   15.1,
+   2.4
+  ],
+  [
+   -16,
+   2.4
+  ],
+  [
+   -17,
+   1.4
+  ]
+ ],
+ "model": {
+  "path": "design/roller-k5/clip/clip.limo",
+  "sha256": "b1c942d1155955022b6798ea9702a5e1a6c1ee86631226bd936ff47bd60ba368",
+  "bytes": 4066
+ },
+ "features": 3,
+ "views": [
+  "clip"
+ ]
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Roller K5 · Side entry lock</title><style>
+*{box-sizing:border-box}body{margin:2em auto;max-width:820px;padding:0 14px;font:14px/1.5 var(--font-sans,system-ui);color:var(--foreground,inherit)}
+nav{display:flex;gap:5px;flex-wrap:wrap;padding-bottom:10px}
+button{background:transparent;border:1px solid var(--border,#aaa);font:inherit;font-weight:550;color:inherit;cursor:pointer;border-radius:20px;padding:4px 12px}
+[aria-pressed=true]{background:var(--foreground,#21252a);color:var(--background,#fff)}
+main{overflow:hidden;position:relative;border-radius:var(--radius,10px);aspect-ratio:1.88}
+img{position:absolute;max-width:none}p{margin:10px 0 16px;min-height:3em}
+b{font-weight:620}.row{display:grid;align-items:center;grid-template-columns:40px 1fr 73px;gap:10px;margin-top:5px;font-variant-numeric:tabular-nums}
+.row b{text-align:right}i{display:block;height:12px;border-radius:3px;background:linear-gradient(to right,#5279ae 0 var(--cut), #e86c5e var(--cut) 100%);width:var(--w)}
+small{font-size:12px;opacity:.82}footer{margin-top:10px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+</style></head><body><nav><button aria-pressed="true" data-id="0">Insert</button><button aria-pressed="false" data-id="1">Locked</button><button aria-pressed="false" data-id="2">Stud only</button><button aria-pressed="false" data-id="3">Nut only</button><button aria-pressed="false" data-id="4">Remove</button></nav><main><img src="./review/order.png"  alt="Seat the blue nut by hand. Slide the red blade sideways through the aligned holes." style="width:197.10144927536234%;left:-76.08695652173913%;top:-73.97101449275362%"><img src="./review/key.png" hidden alt="The clip sits just outside the nut. The teal piece is the Ø44 mm trial cut from the wheel." style="width:178.94736842105263%;left:-56.578947368421055%;top:-65.76842105263158%"><img src="./review/nose.png" hidden alt="With the nut hidden, the blade passes through the smooth end of the stud, clear of the working threads." style="width:170%;left:-50%;top:-54.575%"><img src="./review/hooks.png" hidden alt="With the stud hidden, you can see the solid blade and the curved arm that holds it in place." style="width:155.2511415525114%;left:-41.32420091324201%;top:-48.93607305936074%"><img src="./review/release.png" hidden alt="Lift the curved lip and slide the clip out. Only then unscrew the nut." style="width:171.28463476070527%;left:-55.79345088161209%;top:-55.36523929471032%"></main>
+<p id="caption" aria-live="polite">Seat the blue nut by hand. Slide the red blade sideways through the aligned holes.</p>
+<b>Estimated PETG per wheel</b>
+<div class="row">K4<i style="--w:100%;--cut:94.62%"></i><b>22.86 g</b></div>
+<div class="row">K5<i style="--w:30.8%;--cut:83.81%"></i><b>7.04 g</b></div>
+<footer><small><span style="color:#5279ae">■</span> Nut &nbsp; <span style="color:#e86c5e">■</span> Clip &nbsp; · &nbsp; X2D 0.4 mm</small><small>Fit study · No power</small></footer>
+<script>
+const imgs=Array.from(document.images),buttons=Array.from(document.querySelectorAll('button'))
+buttons.forEach((b,i)=>b.onclick=()=>{imgs.forEach((m,j)=>{m.hidden=i!==j;buttons[j].setAttribute('aria-pressed',i===j)});document.getElementById('caption').textContent=imgs[i].alt})
+</script></body></html>
