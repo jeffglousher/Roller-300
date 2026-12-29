@@ -1,6 +1,8 @@
 # Roller-300 · K10 direct drive
 
-**Start here for the mechanical prototype on this branch.** Open the [complete chassis and wheels](design/roller-k10/review/Roller-300-K10.limo) in Limo-CAD and select **01 Integrated Roller**. The root README and PLAN are preserved S31 belt-drive records.
+**For the installed servo trial use [K11](design/roller-k11/README.md).** It adds fixed service pads and the actual half-frame to the [next print](design/roller-k11/PRINT.md). Keep K10 for the disconnected bench check.
+
+Open the [complete chassis and wheels](design/roller-k10/review/Roller-300-K10.limo) in Limo-CAD and select **01 Integrated Roller**. The root README and PLAN are preserved S31 belt-drive records.
 
 [Browse eight native views](design/roller-k10-review/review.html) · [Read the fit review](design/roller-k10-review/README.md) · [Inspect the servo cutaway](design/roller-k10-review/detail/K10-adapter.limo) · [Check the parts](design/roller-k10/register.json)
 
