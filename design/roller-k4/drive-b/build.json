@@ -1,0 +1,154 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "25eb0d8e1b9294a2b4908eb8a8f1077dc213d9c5a89300c0849fb56e6acc7379",
+   "bytes": 5284
+  },
+  {
+   "path": "design/roller-k4/drive.py",
+   "sha256": "2fd20f497d94210b7773d328259db78f8107d500de7c039bda9600dc41f52738",
+   "bytes": 2808
+  },
+  {
+   "path": "design/roller-k4/base4.py",
+   "sha256": "92be5859310cd414f03e6d55957343841ebed66c48e6b9c074bdb35857f44e90",
+   "bytes": 3087
+  },
+  {
+   "path": "design/modular-preload/socket_e.py",
+   "sha256": "8414482f1ea11b29cbe35b37d65cf6e20c7cf87b53f963639176bcdfc33872b6",
+   "bytes": 2121
+  },
+  {
+   "path": "design/modular-preload/square.py",
+   "sha256": "78c73d3b81fcfadbc9c9a6fa1876352350a1a326d5260a7c3c59ccf71f1a9d4b",
+   "bytes": 1455
+  }
+ ],
+ "release": false,
+ "parts": {
+  "liner": {
+   "body": 1,
+   "step": {
+    "path": "design/roller-k4/drive-b/liner.step",
+    "sha256": "e867e8ca496c595d715900d8bcf5677197c5773d5835f3c2ec313373d80ae091",
+    "bytes": 133952
+   },
+   "stl": {
+    "path": "design/roller-k4/drive-b/liner.stl",
+    "sha256": "7a64f206b6e4c4854232eccb39ba041fa232beb9e600c070b2b5a112af97f9a1",
+    "bytes": 38484
+   },
+   "mesh": {
+    "triangle_count": 768,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -16.275440216064453,
+     78.5,
+     106.72456359863281
+    ],
+    "bbox_max_mm": [
+     16.275440216064453,
+     86.0999984741211,
+     139.2754364013672
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 1621.9357918078351,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  },
+  "liner_contact": {
+   "body": 17,
+   "step": {
+    "path": "design/roller-k4/drive-b/liner_contact.step",
+    "sha256": "a189fb20f2b6fa7cb6f70d3a41d25a136a1b54290887c5b0e3dc5d5254c9feb9",
+    "bytes": 134266
+   }
+  },
+  "receiver": {
+   "body": 33,
+   "step": {
+    "path": "design/roller-k4/drive-b/receiver.step",
+    "sha256": "fb5b599b30be1225a0cc3391b3f2bb31aad385aa2425ebd3ffe45245732fc4ba",
+    "bytes": 1012930
+   },
+   "stl": {
+    "path": "design/roller-k4/drive-b/receiver.stl",
+    "sha256": "efa84855c1bd60912ec4149b9d862b798ac834f04804d219c3a676e48dec0916",
+    "bytes": 8480184
+   },
+   "mesh": {
+    "triangle_count": 169602,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -20.5,
+     56.29999923706055,
+     102.5
+    ],
+    "bbox_max_mm": [
+     20.5,
+     144.6999969482422,
+     143.5
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 37880.864948984556,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  }
+ },
+ "params": {
+  "standard": "custom_trapezoidal",
+  "series": "rounded",
+  "designation": "Roller 12 x 2.4 round",
+  "nominal_diameter": 12.0,
+  "pitch": 2.4,
+  "hand": "right",
+  "representation": "modeled",
+  "depth": null,
+  "threads_per_inch": null,
+  "rounded_profile": {
+   "radial_depth": 0.85,
+   "corner_radius": 0.24,
+   "radial_clearance": 0.25,
+   "axial_clearance": 0.25
+  },
+  "class": "custom"
+ },
+ "model": {
+  "path": "design/roller-k4/drive-b/drive-b.limo",
+  "sha256": "54fe6fa8c0319295d8fb0309584faafc1c24607f95c20f09241e99eda1e64b4c",
+  "bytes": 21687
+ },
+ "features": 277,
+ "views": [
+  "drive-b"
+ ]
+}

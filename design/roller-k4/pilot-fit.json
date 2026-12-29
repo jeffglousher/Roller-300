@@ -1,0 +1,294 @@
+{
+ "source": {
+  "m4": {
+   "path": "design/modular-preload/M4/Roller-300-M4.limo",
+   "sha256": "ca6edef07f212a5cb0e4ba37d643736e4f9c1b084e4788d4f94351aa963794e9",
+   "bytes": 4660046
+  },
+  "m4_views": {
+   "path": "design/modular-preload/M4/views.json",
+   "sha256": "2408b9fcc0fc068cd2d1caccec462fa999a63a05d97af290ed04465f334e4f41",
+   "bytes": 10515
+  },
+  "m4_desktop": {
+   "path": "design/modular-preload/M4/desktop.json",
+   "sha256": "a7a50f3b3dbf6e6628adea46ac2fb933c5d42459a7696e975f0de1a66dcf1868",
+   "bytes": 26781
+  },
+  "m4_parts": {
+   "path": "design/modular-preload/register.json",
+   "sha256": "ba713ee86b137f006fd8c5a8daa1f3d30f58e896cba2a8cbb4803f2c383ba173",
+   "bytes": 17584
+  },
+  "p1": {
+   "path": "design/modular-bench/register.json",
+   "sha256": "5c8ecf349dd188ff89116f3e544e2337b2dc8ec78886eff62bba2951be73e834",
+   "bytes": 12850
+  },
+  "p1_fit": {
+   "path": "design/modular-bench/fit.json",
+   "sha256": "c1df5394a09ef8a0c0656c7fbf7557eac4eef1c67dd281ca28c9187881f9808a",
+   "bytes": 57530
+  },
+  "p1_views": {
+   "path": "design/modular-bench/P1/views.json",
+   "sha256": "99215a436304beb8129bf7df3109b7f015d7ac98848d9e66c41eae4f7e0962cf",
+   "bytes": 16503
+  },
+  "p1_stub": {
+   "path": "design/modular-bench/stub/build.json",
+   "sha256": "4b3266aa39e9cb5f7c4f5890acfaba5475e86e02f062144ab526def0eb8fc3d1",
+   "bytes": 3880
+  },
+  "m4_spine": {
+   "path": "design/modular-fit/test-c/spine.step",
+   "sha256": "b94480eb06c19cf1ab28d981c30f4182a51aab7435ca91fa406acdafee85d3b2",
+   "bytes": 112955
+  },
+  "m4_wheel": {
+   "path": "design/modular-preload/wheel-d/wheel.step",
+   "sha256": "1d3e4ad58dd1779acd7e78b7c13bbf41a1c97cbc86bd27a9de567971b22686c3",
+   "bytes": 7855960
+  }
+ },
+ "script": {
+  "path": "design/roller-k4/pilot_fit.py",
+  "sha256": "d6a33143e17234238e0d925ce7ba7bd320383ed770fd7f755d64997456a42e75",
+  "bytes": 1206
+ },
+ "base": {
+  "path": "design/roller-coupon/coupon.py",
+  "sha256": "afc57b91f191277af064b6d1932aca2738c64997aa0019d4329b70d49622b6d5",
+  "bytes": 2128
+ },
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "status": "screen passed",
+ "release": false,
+ "groups": [
+  {
+   "name": "Manufactured guide envelope",
+   "native_boolean_ledger": [
+    {
+     "id": 0,
+     "label": "positive pilot",
+     "source_body_id": 1,
+     "scratch_body_id": 2,
+     "tool_body_id": 1,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 9,
+      "edges": 16
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "29a23926579a1dbcbb5ef8bfc9698413f805cc1081089f55d68364b6b1709bef",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 2,
+      "triangle_count": 736,
+      "vertex_count": 2208,
+      "bbox_min": [
+       -17.399999618530273,
+       89.0,
+       105.5999984741211
+      ],
+      "bbox_max": [
+       17.399999618530273,
+       142.0,
+       140.39999389648438
+      ]
+     }
+    },
+    {
+     "id": 1,
+     "label": "positive guide sweep",
+     "source_body_id": 3,
+     "scratch_body_id": 4,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 4,
+      "edges": 6
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "a6470254ab932f49304af905c69cde71cf910fcfdb24d49cd6dd7f50175186de",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 4,
+      "triangle_count": 288,
+      "vertex_count": 864,
+      "bbox_min": [
+       -17.399999618530273,
+       89.0,
+       105.5999984741211
+      ],
+      "bbox_max": [
+       17.399999618530273,
+       225.0,
+       140.39999389648438
+      ]
+     }
+    },
+    {
+     "id": 2,
+     "label": "pilot contained",
+     "source_body_id": 1,
+     "scratch_body_id": 5,
+     "tool_body_id": 3,
+     "operation": "cut",
+     "native_topology_counts": {
+      "faces": 0,
+      "edges": 0
+     },
+     "empty_native_topology": true,
+     "raw_native_topology": {
+      "body_id": 5,
+      "faces": [],
+      "edges": []
+     },
+     "full_topology_sha256": "79064ec2c7a04ed251b136df61a3f3f9d5cbf827ecf159b036e1ea65d353fa5d",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 5,
+      "triangle_count": 0,
+      "vertex_count": 0,
+      "bbox_min": null,
+      "bbox_max": null
+     }
+    },
+    {
+     "id": 3,
+     "label": "reject eccentric",
+     "source_body_id": 6,
+     "scratch_body_id": 7,
+     "tool_body_id": 3,
+     "operation": "cut",
+     "native_topology_counts": {
+      "faces": 8,
+      "edges": 12
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "3f83d81655bae98e1d88cb97f0e53755aff987af027f339b775055dfe0842e49",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 7,
+      "triangle_count": 308,
+      "vertex_count": 924,
+      "bbox_min": [
+       -6.582972049713135,
+       89.3504409790039,
+       105.60044860839844
+      ],
+      "bbox_max": [
+       17.590024948120117,
+       141.64955139160156,
+       140.39955139160156
+      ]
+     }
+    },
+    {
+     "id": 4,
+     "label": "reject early",
+     "source_body_id": 8,
+     "scratch_body_id": 9,
+     "tool_body_id": 3,
+     "operation": "cut",
+     "native_topology_counts": {
+      "faces": 4,
+      "edges": 6
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "777877418d51a7fc55b38ff882d455281f0e78f0f9d45938c9815d0f6c5069d3",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 9,
+      "triangle_count": 288,
+      "vertex_count": 864,
+      "bbox_min": [
+       -17.299999237060547,
+       88.5,
+       105.69999694824219
+      ],
+      "bbox_max": [
+       17.299999237060547,
+       89.0,
+       140.3000030517578
+      ]
+     }
+    }
+   ],
+   "expect_empty": {
+    "positive pilot": false,
+    "positive guide sweep": false,
+    "pilot contained": true,
+    "reject eccentric": false,
+    "reject early": false
+   },
+   "controls": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "imports": [
+    {
+     "role": "pilot",
+     "body_id": 1,
+     "payload_sha256": "76fa1fe6920b5c7678d55acbbc31d58e920348175360fb8a5fe6471652b3b7cb",
+     "file": {
+      "path": "design/roller-k4/pilot/pilot.step",
+      "sha256": "76fa1fe6920b5c7678d55acbbc31d58e920348175360fb8a5fe6471652b3b7cb",
+      "bytes": 21387
+     }
+    }
+   ],
+   "poses": {
+    "pilot": {
+     "bbox_max": [
+      17.399999618530273,
+      142.0,
+      140.39999389648438
+     ],
+     "bbox_min": [
+      -17.399999618530273,
+      89.0,
+      105.5999984741211
+     ],
+     "id": 1,
+     "name": "Body1",
+     "triangle_count": 736,
+     "vertex_count": 2208
+    }
+   }
+  }
+ ],
+ "files": {
+  "pilot": {
+   "path": "design/roller-k4/pilot/pilot.step",
+   "sha256": "76fa1fe6920b5c7678d55acbbc31d58e920348175360fb8a5fe6471652b3b7cb",
+   "bytes": 21387
+  }
+ },
+ "inputs": [
+  {
+   "path": "design/roller-k4/fit4.json",
+   "sha256": "dc6cdac1ca1d185650acd92ab97cff11633e182b7fd11f1b40e6cc9e36736ab6",
+   "bytes": 121770
+  },
+  {
+   "path": "design/modular-preload/final_check.py",
+   "sha256": "2ee76377a9f4fd8bd8f01641460087c10e754f9b159ba2b6730dfc275d758278",
+   "bytes": 8428
+  }
+ ],
+ "preserved": true,
+ "unexpected": []
+}
