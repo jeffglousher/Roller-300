@@ -36,4 +36,6 @@ The bridge bears at local X34.75, Y1 and Y15.25. The controller mounts still use
 
 ## System checks after design release
 
+Follow the [power limits and sequence](power.md) and [acceptance register for both controllers](power-tests.csv). Complete unpowered isolation checks first. Confirm both power inputs at the actual connectors. Perform electronics-only checks with the servo feeds physically disconnected. Vehicle tests require separate authorization and a qualified independent drive cutoff.
+
 Keep drive power disconnected for initial checks. For each hub record power sequencing, latch-off and recovery, no USB backfeed, camera capture with the exact Pi and operating system, simultaneous Wi-Fi and CSI, ToF current and HDC readings, telemetry in both directions and independent front and floor dimming. Verify dark startup, 0/50/100% outputs, stale commands and full-duty heat. Check for image bands and internal flare. Verify removable covers and leads with the wheels loaded. Record any unavailable software separately. No claim of operational Robot Studio control until the real link passes its own stop and fault tests.

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller 300 · R09 brain power</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 var(--font-sans,system-ui,sans-serif);color:var(--foreground,CanvasText)}
+main{margin:auto;max-width:850px;--edge:var(--border,#8886);--sub:var(--muted-foreground,#74777b);--pi:var(--chart-2,#008d7c);--fc:var(--chart-4,#9d6911)}
+header,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}
+h2,h3,p{margin:0}
+h2{font-size:16px;letter-spacing:-.3px}
+h3{font-size:14px}
+small{font-size:12px;line-height:1.4;color:var(--sub)}
+nav{justify-content:flex-start;margin:12px 0 15px}
+button{font:inherit;font-size:12px;font-weight:550;padding:6px 11px;line-height:1.25;border:1px solid var(--edge);border-radius:6px;cursor:pointer;color:inherit;background:none}
+button:hover{background:var(--secondary,#8882)}
+button[aria-pressed=true]{color:var(--background,Canvas);background:var(--foreground,CanvasText);border-color:transparent}
+button:focus-visible{outline:2px solid var(--ring,#1676cd);outline-offset:2px}
+.inputs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:19px}
+.branch{border-top:3px solid var(--c);padding-top:9px;--c:var(--pi)}
+.fc{--c:var(--fc)}
+.tag{font:600 11px/1.35 var(--font-mono,monospace);letter-spacing:.045em;color:var(--sub)}
+.supply{display:flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;flex:none;border:2px solid var(--c);background:var(--c);border-radius:50%}
+.on{text-transform:uppercase;margin-left:auto;font:600 11px var(--font-mono,monospace)}
+.branch h3{margin-top:4px;font-size:16px}
+.branch p{font-size:13px;margin-top:2px}
+.tree{margin:12px 0 0 5px;padding:0 0 0 19px;border-left:1.5px solid var(--c)}
+.leaf{position:relative;font-size:13px;margin:0 0 12px}
+.leaf::before{content:"";display:block;position:absolute;width:14px;height:0;border-top:1.5px solid var(--c);top:10px;left:-19px}
+.leaf strong{display:block;font-size:13px}
+.leaf small{display:block;margin-top:2px}
+.leaf:last-child{margin-bottom:0}
+.link{display:flex;align-items:center;gap:9px;margin:15px 0 8px;font-size:12px;text-align:center}
+.link::before,.link::after{content:"";flex:1;min-width:12px;border-top:1px dashed var(--sub)}
+#message{margin:11px 0 17px;font-size:13px;min-height:38px}
+.off .dot{background:none}
+.off .tree,.off h3,.off p,.off .leaf,.offlink{opacity:.58}
+.off .leaf{opacity:1}
+.budget{border-top:1px solid var(--edge);padding-top:14px}
+.budget span{font-variant-numeric:tabular-nums}
+.bar{height:18px;margin:10px 0 11px;display:flex;gap:2px;overflow:hidden;border-radius:4px}
+.bar div{background:var(--color);flex:var(--weight)}
+.legend{display:grid;grid-template-columns:1fr 1fr;column-gap:18px;row-gap:5px}
+.legend div{display:flex;align-items:center;gap:6px;font-size:12.5px}
+.swatch{background:var(--color);width:10px;height:10px;border-radius:2px;flex:none}
+.legend b{font:500 12px var(--font-mono,monospace);margin-left:auto;white-space:nowrap}
+.note{margin-top:10px;display:block}
+@media(max-width:540px){
+.inputs{grid-template-columns:1fr;gap:16px}
+.tree{display:grid;gap:8px}
+.leaf{margin:0}
+.legend{grid-template-columns:1fr}
+button{padding:6px 8px}
+#message{min-height:0}
+}
+</style>
+</head>
+<body>
+<main>
+<header><h2>R09 · Two inputs to the removable brain</h2><small>Design review · simulated states</small></header>
+<nav aria-label="Power scenarios">
+<button aria-pressed="true" data-state="run">Both feeds</button>
+<button data-state="pi">Pi feed lost</button>
+<button data-state="fc">Controller feed lost</button>
+<button data-state="usb">USB fault</button>
+<button data-state="drive">Drive cut</button>
+</nav>
+<div class="inputs">
+<section class="branch" id="pi">
+<div class="supply"><span class="dot"></span><span class="tag">01 &nbsp; PI PWR</span><span class="on">On</span></div>
+<h3>5 V · 2.5 A for the whole Pi branch</h3>
+<p>Pi Zero 2 W · target 5.10 V at PWR IN</p>
+<div class="tree">
+<div class="leaf"><strong>J1 · 40-pin socket</strong>5 V to lights and depth regulator. Pi 3.3 V to local sensors and I²C logic.</div>
+<div class="leaf" id="cam"><strong>USB host → J8 → U8 → U7 → J7</strong>Switched output to the thermal camera.<small id="usbstate">Standard USB 2.0 · up to 500 mA configured</small></div>
+<div class="leaf"><strong>Pi CSI → floor camera</strong>Power and data in one ribbon.</div>
+</div>
+</section>
+<section class="branch fc" id="fc">
+<div class="supply"><span class="dot"></span><span class="tag">02 &nbsp; FC POWER</span><span class="on">On</span></div>
+<h3>5.0–5.5 V at the controller</h3>
+<p>Pixracer or Pro · target 5.3 V at source</p>
+<div class="tree">
+<div class="leaf"><strong>Six-pin JST-GH</strong>1 and 2 supply · 5 and 6 return.<small>3 and 4 reserved for analog sensing.</small></div>
+<div class="leaf"><strong>Controller and peripherals</strong>2.5 A source target. Qualify the cable separately at the actual load.</div>
+<div class="leaf"><strong>OUT1 left · OUT2 right</strong>PWM and reference ground only.<small>Servo power stays on the vehicle.</small></div>
+</div>
+</section>
+</div>
+<div class="link" id="link">J4 ↔ TELEM2 or Pro U3/T2 &nbsp;·&nbsp; Serial data and ground &nbsp;·&nbsp; Pin 1 open at J4</div>
+<p id="message" role="status" aria-live="polite"></p>
+<section class="budget">
+<header><h2>Pi branch · Full-load planning budget</h2><span id="total"></span></header>
+<div class="bar" role="img" aria-label="Provisional allowances within one 2.5 amp Pi supply"></div>
+<div class="legend"></div>
+<small class="note">These figures are estimates at PI PWR. The 50 mA includes 40 mA for carrier logic and conversion plus 10 mA for USB switching. The reserve covers uncertainty. Simultaneous loads and startup peaks still need measurement.</small>
+</section>
+</main>
+<script>
+const get=id=>document.getElementById(id);
+const states={
+run:'Both computers have power. The Pi supplies its own USB devices. J4 provides no supply to the Pi.',
+pi:'Only the Pixracer remains supplied. It must expire stale commands and disarm. Verify that serial signals cannot backfeed the Pi.',
+fc:'The Pi can remain powered, but it has no drive controller. Require independent drive isolation and deliberate rearming after recovery.',
+usb:'After a fault, disable U8 and hold the camera off. The Pi and controller should stay up. Inhibit motion if the missing view is required.',
+drive:'Both servo feeds are physically cut outside the brain. The Pi, cameras and Pixracer should retain power. A reset must leave drive inhibited.'
+};
+function show(state){
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.state===state)));
+ for(const id of ['pi','fc']){
+  get(id).classList.toggle('off',state===id);
+  get(id).querySelector('.on').textContent=state===id?'Off':'On';
+ }
+ get('cam').classList.toggle('offlink',state==='usb');
+ get('usbstate').textContent=state==='usb'?'Fault held · camera off':state==='pi'?'Host unpowered':'Standard USB 2.0 · up to 500 mA configured';
+ get('link').classList.toggle('offlink',state==='pi'||state==='fc');
+ get('message').textContent=states[state];
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>show(b.dataset.state));
+show('run');
+const loads=[['Pi, radio, SD and CSI',1200,'var(--pi)'],['Thermal camera',500,'var(--chart-1,#497fda)'],['Depth head',200,'var(--chart-3,#dc963a)'],['Both light banks',150,'var(--chart-4,#a76bd4)'],['Logic and overhead',50,'var(--chart-5,#db7469)']];
+const sum=loads.reduce((s,row)=>s+row[1],0);
+get('total').textContent=(sum/1000).toFixed(2)+' A of 2.50 A';
+loads.push(['Unallocated',2500-sum,'var(--muted-foreground,#86898c)']);
+for(const [name,mA,color] of loads){
+ const segment=document.createElement('div'), key=document.createElement('div');
+ for(const e of [segment,key])e.style.setProperty('--color',color);
+ segment.style.setProperty('--weight',mA);
+ segment.title=name+' · '+mA+' mA';
+ key.innerHTML='<i class="swatch"></i><span>'+name+'</span><b>'+mA+' mA</b>';
+ document.querySelector('.bar').append(segment);
+ document.querySelector('.legend').append(key);
+}
+</script>
+</body>
+</html>

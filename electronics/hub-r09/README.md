@@ -4,6 +4,12 @@
 
 [Home assembly](assembly.md) · [PCB assembly](factory.md) · [Design review](review.html) · [PCB](Hub.kicad_pcb) · [Schematic](Hub.kicad_sch) · [PDF](Hub.pdf) · [Native fit study](installed/Dock.limo) · [Inventory for two](components.csv) · [Connections](interfaces.csv) · [Pins](pins.csv)
 
+## What powers the brain
+
+Plug **PI PWR** into the Pi and **FC POWER** into the controller. Both are required for normal operation. The Pi supplies the carrier over J1 and sends USB host power through J8 to the switched J7 thermal dock. J4 transfers data with the controller and has no power connection. The two wheel feeds stay on the vehicle. Qualify full continuous drive loads while checking both brain inputs.
+
+[Input and load review](power.html) · [Power architecture](power.md) · [Calculated budget](power-budget.json) · [Acceptance by build](power-tests.csv) · [Battery context](power-trace.html)
+
 ## What the carrier connects
 
 [Explore the five fitted ports in KiCad and Limo CAD](views/index.html) · [Controller and cable views 18–21](views/ports/Ports.limo) · [Six-pin lead reach check](cables.md#six-pin-lead-reach)
@@ -14,7 +20,7 @@ The [design methodology](../design-methodology.md) uses Pixhawk DS-009 on contro
 
 | On the assembled PCB | Routed connection | What you plug in |
 |---|---|---|
-| J1 · 40-pin socket | Pi power, ground, I²C, UART, control GPIO and both PWM outputs. Only the assigned pins are used. | Header-equipped Pi directly into J1 |
+| J1 · 40-pin socket | 5 V and 3.3 V from Pi to carrier, ground, I²C, UART, control GPIO and both light PWM outputs. Only the assigned pins are used. | Header-equipped Pi directly into J1 |
 | J4 · Pixhawk telemetry | Controller TX to Pi RX through R6, Pi TX to controller RX through R5, shared ground. Pins 1, 4 and 5 stay open. | Straight GH6 to TELEM2 or Pro U3/T2 |
 | J2 · Qwiic | U1 switches 3.3 V. U3 selects the depth bus and allows reset. R4 and U5 measure the branch upstream of U1. | SH4 to the forward depth board |
 | U4 and U5 | Enclosure temperature and humidity, plus depth-branch current and bus voltage, on the Pi I²C bus | None |

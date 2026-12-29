@@ -21,6 +21,8 @@ Keep the depth lead short and fixed. Power down before disconnecting. Leave room
 
 ## Power and fault boundaries
 
+Keep [two protected power inputs](hub-r09/power.md) on the removable brain. Model all carrier and USB loads inside the Pi input budget. Qualify both logic inputs while the actuators run continuously at high load, then verify starts, reversals and power interruption separately. Additional actuators require a supported signal interface, stop behavior and a qualified external power path. Reserve no motor power pins or converter on the brain.
+
 | Feed | Supplies | Keep separate |
 |---|---|---|
 | Protected PI PWR | Pi PWR IN, carrier logic and lights via J1, camera via the Pi USB host | No parallel feed through J4. Keep J8 VBUS separate from J1 on the carrier. |

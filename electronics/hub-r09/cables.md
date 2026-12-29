@@ -2,6 +2,10 @@
 
 **Adopted for both hubs.** Use the [Pixhawk DS-009 connector standard](https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-009%20Pixhawk%20Connector%20Standard.pdf) for the controller interfaces it defines and [3.3 V Qwiic](../design-methodology.md) for short local I²C leads. R09 remains a Pi carrier and makes no claim of Pixhawk autopilot certification. Keep all five fitted connectors. No new PCB, adapter, soldering, crimping or wire rearrangement at home.
 
+## Two external power inputs
+
+Use the [brain power requirements](power.md) for either build. Keep **PI PWR** at the Pi and **FC POWER** at the Pixracer. The Pi's USB data port powers J8 through the short internal lead. J7 supplies the camera. Neither is an external brain power input. Use independent PWM and signal ground pairs to the vehicle. Keep the continuous high-current actuator feeds on the vehicle side of the bypass harnesses.
+
 ## Four internal leads per hub
 
 | Label | Endpoints | Preterminated lead to check first |

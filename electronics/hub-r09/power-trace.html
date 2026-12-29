@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller 300 R09 · Battery and wheel connections</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 var(--font-sans,system-ui,sans-serif);color:var(--foreground,CanvasText)}
+main{max-width:850px;margin:auto;--line:var(--border,#85858566);--soft:var(--muted-foreground,#82868c);--power:var(--chart-2,#23836e);--pwm:var(--chart-3,#5976c9);--motor:var(--chart-4,#c08413)}
+header,nav,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+header{justify-content:space-between;margin:0 0 10px}
+h2{font-size:16px;letter-spacing:-.3px;line-height:1.25;margin:0}
+small{font-size:12px;color:var(--soft)}
+button{border-radius:6px;color:inherit;background:transparent;border:1px solid var(--line);cursor:pointer;font:inherit;font-size:12px;line-height:1.2;font-weight:500;padding:7px 10px}
+button:hover{background:var(--secondary,#85858522)}
+button[aria-pressed=true]{background:var(--foreground,CanvasText);color:var(--background,Canvas);border-color:transparent}
+button:focus-visible{outline:2px solid var(--ring,#4180c0);outline-offset:2px}
+.legend{gap:14px;margin:10px 0 6px;font-size:12px}
+.legend span{display:flex;align-items:center;gap:6px}
+i{display:inline-block;width:20px;border-top:3px solid var(--power)}
+i.drive{border-color:var(--motor)}
+i.signal{border-top:2px dashed var(--pwm)}
+svg{display:block;width:100%;height:auto;font-size:14px}
+svg path{fill:none;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+svg text{text-anchor:middle;fill:currentColor}
+svg .sub{font-size:12.5px;fill:var(--soft)}
+svg .wire{font:600 12px var(--font-mono,monospace)}
+svg .heavy{font-weight:640;font-size:15.5px}
+svg rect{fill:var(--card,#8881);stroke:var(--line);stroke-width:1.25}
+.power path,.power rect{stroke:var(--power)}
+.drive path,.drive rect{stroke:var(--motor)}
+.signal path{stroke:var(--pwm);stroke-dasharray:6 6}
+.signal .wire{fill:var(--pwm)}
+.drive .wire{fill:var(--motor)}
+.node rect{fill:color-mix(in srgb,var(--power) 6%,transparent)}
+.node.drive rect{fill:color-mix(in srgb,var(--motor) 7%,transparent)}
+.state{margin-top:5px;padding-block:10px;border-block:1px solid var(--line);font-size:13px}
+p{margin:8px 0 0}
+.last{font-size:12px;color:var(--soft)}
+main[data-state=cut] .act,main[data-state=off] .act,main[data-state=off] .logic{opacity:.55}
+main[data-state=off] .logic path,main[data-state=cut] .act path,main[data-state=off] .act path{stroke:var(--soft)}
+.compact{display:none}
+@media(max-width:535px){
+svg{display:none}.compact{display:block}.legend{display:none}
+.compact .source{font-size:13px;margin:14px 0 10px;font-weight:600}
+.compact article{border-left:3px solid var(--power);margin:10px 0;padding-left:12px}
+.compact article.act{border-color:var(--motor)}
+.compact p{font-size:13px;margin-top:2px}
+button{padding:7px 8px}
+}
+</style>
+</head>
+<body>
+<main data-state="run">
+<header><h2>Roller 300 · Battery to wheels</h2><small>R09 design study · no hardware connected</small></header>
+<nav aria-label="Illustrate the supply states">
+<button data-mode="run" aria-pressed="true">All rails powered</button>
+<button data-mode="cut" aria-pressed="false">Drive cut</button>
+<button data-mode="off" aria-pressed="false">Main disconnected</button>
+</nav>
+<div class="legend"><span><i></i>Battery &amp; logic power</span><span><i class="drive"></i>Drive branch</span><span><i class="signal"></i>Control &amp; telemetry</span></div>
+<svg viewBox="0 0 710 505" role="img" aria-label="One protected battery splits into independent Pi, Pixracer and drive supplies. Each wheel servo takes its PWM signal from the Pixracer and motor power from the servo regulator.">
+<defs>
+<marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><polygon fill="var(--power)" points="0,0 10,5 0,10"/></marker>
+<marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><polygon fill="var(--motor)" points="0,0 10,5 0,10"/></marker>
+<marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><polygon fill="var(--pwm)" points="0,0 10,5 0,10"/></marker>
+</defs>
+<g class="power">
+<rect x="10" y="10" width="145" height="45" rx="7"/><text class="heavy" x="82" y="38">3S battery</text>
+<path d="M155 32H190" marker-end="url(#p)"/>
+<rect x="194" y="10" width="147" height="45" rx="7"/><text x="267" y="38">F0 · Pack fuse</text>
+<path d="M341 32H376" marker-end="url(#p)"/>
+<rect x="380" y="10" width="320" height="45" rx="7"/><text id="master" x="540" y="38">J0 · Main disconnect closed</text>
+</g>
+<g class="power logic">
+<path d="M540 55V82H108V96 M540 82H602V96 M355 82V96"/>
+<path d="M108 96V115" marker-end="url(#p)"/><path d="M355 96V115" marker-end="url(#p)"/><path d="M602 96V115" marker-end="url(#p)"/>
+<circle cx="355" cy="82" r="4" fill="var(--power)"/><circle cx="540" cy="82" r="4" fill="var(--power)"/>
+<text class="sub" x="204" y="74">E04 · Three protected branches</text>
+<rect x="10" y="118" width="196" height="60" rx="8"/><text class="heavy" x="108" y="142">Pi regulator</text><text x="108" y="162" class="sub">5 V · 2.5 A allowance</text>
+<rect x="257" y="118" width="196" height="60" rx="8"/><text class="heavy" x="355" y="142">Controller supply</text><text x="355" y="162" class="sub">5.0–5.5 V at POWER</text>
+<rect x="504" y="118" width="196" height="60" rx="8"/><text class="heavy" x="602" y="142">Drive cutoff</text><text id="cutoff" class="sub" x="602" y="162">FM protection · KM closed</text>
+<path d="M108 179V218" marker-end="url(#p)"/><text class="wire" x="151" y="203">PWR IN</text>
+<path d="M355 179V218" marker-end="url(#p)"/><text class="wire" x="412" y="203">GH6 POWER</text>
+</g>
+<g class="power logic node">
+<rect x="10" y="222" width="196" height="61" rx="8"/><text class="heavy" x="108" y="247">Pi Zero 2 W</text><text x="108" y="267" class="sub">Wi-Fi · CSI floor camera</text>
+<rect x="257" y="222" width="196" height="61" rx="8"/><text class="heavy" x="355" y="247">Pixracer / Pro</text><text x="355" y="267" class="sub">Two wheel commands</text>
+<path d="M108 284V337" marker-end="url(#p)"/><text class="wire" x="154" y="314">J1 + J8</text>
+<rect x="10" y="341" width="196" height="77" rx="8"/><text class="heavy" x="108" y="365">R09 carrier</text><text x="108" y="386" class="sub">Sensors · lights</text><text x="108" y="404" class="sub">J7 thermal dock</text>
+</g>
+<g class="signal logic">
+<path d="M209 360H232V253H254" marker-start="url(#s)" marker-end="url(#s)"/>
+<text class="wire" x="220" y="303" transform="rotate(-90 220 303)">J4 ↔ T2</text>
+</g>
+<g class="drive node act">
+<path d="M602 179V218" marker-end="url(#d)"/><text class="wire" x="646" y="203">3S in</text>
+<rect x="504" y="222" width="196" height="61" rx="8"/><text class="heavy" x="602" y="247">Servo BEC</text><text class="sub" x="602" y="267">5.5 V target · shared</text>
+<path d="M602 284V438H560" marker-end="url(#d)"/><path d="M602 351H560" marker-end="url(#d)"/>
+<circle cx="602" cy="351" r="4.2" fill="var(--motor)"/>
+<text class="wire" x="649" y="347">+ / −</text><text class="wire" x="649" y="434">+ / −</text>
+<rect x="381" y="319" width="175" height="64" rx="8"/><text class="heavy" x="468.5" y="345">Left servo</text><text class="sub" x="468.5" y="365">JR bypass · left</text>
+<rect x="381" y="406" width="175" height="64" rx="8"/><text class="heavy" x="468.5" y="432">Right servo</text><text class="sub" x="468.5" y="452">JR bypass · right</text>
+<text class="sub" x="468.5" y="494">4.8–6.0 V required at both servo plugs</text>
+</g>
+<g class="signal logic">
+<path d="M341 284V351H377" marker-end="url(#s)"/><path d="M272 284V438H377" marker-end="url(#s)"/>
+<text class="wire" x="310" y="328">OUT1</text><text class="wire" x="309" y="425">OUT2</text>
+<text class="sub" x="125" y="459">OUT1 / OUT2 carry PWM</text><text class="sub" x="125" y="477">and reference ground only.</text>
+</g>
+</svg>
+<div class="compact">
+<div class="source">3S battery → F0 pack fuse → J0 master</div>
+<article class="logic"><b>Pi &amp; sensing</b><p>5 V regulator → Pi PWR IN → R09 through J1 and USB at J8. The floor camera connects to Pi CSI.</p></article>
+<article class="logic"><b>Control</b><p>5.0–5.5 V at GH6 POWER → Pixracer. J4 ↔ T2 carries telemetry and commands. OUT1 controls left, OUT2 right.</p></article>
+<article class="act"><b>Drive</b><p>FM protection → KM latching cutoff → one servo BEC → two JR bypass leads. Target 5.5 V. Both servos require 4.8–6.0 V.</p></article>
+</div>
+<div class="state" role="status" aria-live="polite"><strong id="stateLabel">All branches supplied.</strong> <span id="stateDetail">The same regulator feeds both wheels. Each wheel has its own speed and direction command.</span></div>
+<p><strong>At each JR plug</strong> the servo gets positive and return from the BEC. Its signal and ground reference come from one Pixracer output. Leave the controller’s servo positive pins disconnected.</p>
+<p class="last">BEC means battery eliminator circuit, a voltage regulator. The optional battery monitor is omitted. Confirm both servo loads together, the regulator rating and cutoff behavior before release.</p>
+</main>
+<script>
+const modes={
+run:['closed','closed','All branches supplied.','The same regulator feeds both wheels. Each wheel has its own speed and direction command.'],
+cut:['closed','open','Drive supply disconnected.','The Pi and Pixracer stay powered. The signal wiring remains connected. Verify that neither servo can draw power through it. Reset and rearm deliberately.'],
+off:['open','open','Battery disconnected from all three branches.','This assumes no service USB or other external feed. The pack side of J0 remains live.']
+};
+const id=k=>document.getElementById(k);
+function display(mode){
+ const [master,cut,label,detail]=modes[mode];
+ document.querySelector('main').dataset.state=mode;
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+ id('master').textContent='J0 · Main disconnect '+master;
+ id('cutoff').textContent='FM protection · KM '+cut;
+ id('stateLabel').textContent=label;
+ id('stateDetail').textContent=detail;
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>display(b.dataset.mode));
+</script>
+</body>
+</html>

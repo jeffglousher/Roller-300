@@ -6,6 +6,8 @@
 
 ## First build
 
+[Power architecture](hub-r09/power.md) · [Interactive power paths](hub-r09/power.html) · [Test register](hub-r09/power-tests.csv). The removable brain requires PI PWR and FC POWER. The Pi powers its USB host, CSI and the carrier. The vehicle supplies the actuators separately.
+
 | Function | Selected hardware and responsibility |
 |---|---|
 | Drive | One Pixracer on isolators per unit. It owns custom control, mixing, arming, command expiry and neutral. Retain separate protected actuator power and physical drive cutoff. |
