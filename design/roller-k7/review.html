@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Roller K7 · Integral drive hub</title><style>
+*{box-sizing:border-box}body{margin:2em auto;max-width:820px;padding:0 14px;font:14px/1.5 var(--font-sans,system-ui);color:var(--foreground,inherit)}
+nav{display:flex;gap:5px;flex-wrap:wrap;padding-bottom:10px}
+button{background:transparent;border:1px solid var(--border,#aaa);font:inherit;font-weight:550;color:inherit;cursor:pointer;border-radius:20px;padding:4px 12px}
+[aria-pressed=true]{background:var(--foreground,#21252a);color:var(--background,#fff)}
+main{overflow:hidden;position:relative;border-radius:var(--radius,10px);aspect-ratio:1.89}
+img{position:absolute;max-width:none}p{margin:10px 0 14px;min-height:3em}
+b{font-weight:620}.row{display:grid;align-items:center;grid-template-columns:100px 1fr 73px;gap:10px;margin-top:5px;font-variant-numeric:tabular-nums}
+.row b{text-align:right}i{display:block;height:11px;border-radius:3px;width:var(--w)}
+small{font-size:12px;opacity:.82}footer{margin-top:10px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+</style></head><body><nav><button aria-pressed="true" data-id="0">Thread</button><button aria-pressed="false" data-id="1">Exploded</button><button aria-pressed="false" data-id="2">Wheel socket</button><button aria-pressed="false" data-id="3">Installed</button><button aria-pressed="false" data-id="4">Servo to wheel</button><button aria-pressed="false" data-id="5">K6 before</button></nav><main><img src="./review/thread.png"  alt="The gold hub carries both bearings. A short Ø24 mm thread and blue sleeve nut replace the long center tie." style="width:172.3700887198986%;left:-52.534854245880865%;top:-61.14828897338403%"><img src="./review/drive.png" hidden alt="The purple TPU liner fits between the rounded drive square and the teal wheel center. The split pin goes in last." style="width:199.70631424375918%;left:-71.87958883994126%;top:-77.1101321585903%"><img src="./review/socket.png" hidden alt="Viewed from the bearing side. The wheel slips over the drive square and presses on the outermost bearing’s inner race." style="width:161.3285883748517%;left:-44.66192170818505%;top:-49.544483985765126%"><img src="./review/seated.png" hidden alt="Both 6007 bearings sit directly on the Ø35 mm journal. The wheel can slide off without removing either bearing." style="width:163.85542168674698%;left:-46.385542168674704%;top:-57.47951807228915%"><img src="./review/order.png" hidden alt="The servo adapter and pink input cushion stay in place. Fit both bearings and the spacers before the purple liner and wheel." style="width:172.15189873417722%;left:-52.53164556962025%;top:-61.48607594936709%"><img src="../roller-k5/review/release.png" hidden alt="The old gold stem ran through the center of the wheel journal to reach a Ø12 mm thread. K7 removes it." style="width:188.88888888888889%;left:-68.19444444444444%;top:-67.3375%"></main>
+<p id="caption" aria-live="polite">The gold hub carries both bearings. A short Ø24 mm thread and blue sleeve nut replace the long center tie.</p>
+<b>Nominal diameter at the thread root</b>
+<div class="row">K6 center tie<i style="--w:47.46%;background:#7c94af"></i><b>10.3 mm</b></div>
+<div class="row">K7 hub<i style="--w:100%;background:#cc9845"></i><b>21.7 mm</b></div>
+<footer><small>Both parts use PETG HF</small><small>Nominal geometry · Strength untested</small></footer>
+<script>
+const imgs=Array.from(document.images),buttons=Array.from(document.querySelectorAll('button'))
+buttons.forEach((b,i)=>b.onclick=()=>{imgs.forEach((m,j)=>{m.hidden=i!==j;buttons[j].setAttribute('aria-pressed',i===j)});document.getElementById('caption').textContent=imgs[i].alt})
+</script></body></html>
