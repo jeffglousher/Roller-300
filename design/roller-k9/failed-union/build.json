@@ -1,0 +1,118 @@
+{
+ "status": "failed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "25eb0d8e1b9294a2b4908eb8a8f1077dc213d9c5a89300c0849fb56e6acc7379",
+   "bytes": 5284
+  },
+  {
+   "path": "design/roller-k9/shaft9.py",
+   "sha256": "e251bca3feac4b522d83cb600c476781833aa1a0376eea5654a1160b1d5a79b5",
+   "bytes": 1509
+  },
+  {
+   "path": "design/roller-k7/drive/receiver.step",
+   "sha256": "ca1b4eff1c1a096e0f3daff6800148aa18165e6caa3f02cb1b40314851e4ff2a",
+   "bytes": 718178
+  },
+  {
+   "path": "design/roller-k9/base9.py",
+   "sha256": "2d742280d52a134447b4d6b5d30fe0ef94a3556e8197ca79ad6959d708adf88d",
+   "bytes": 944
+  },
+  {
+   "path": "design/roller-k7/base7.py",
+   "sha256": "ee2d39f9375569932d5239f0769cbe1b427af42608cf98cba12c34315bf47ca2",
+   "bytes": 2665
+  },
+  {
+   "path": "design/roller-k7/review/views.json",
+   "sha256": "b36739561595e615e05fddab6e175a6fd3c27f15f2891f25bc06b8132cd73562",
+   "bytes": 24378
+  }
+ ],
+ "release": false,
+ "parts": {},
+ "params": {
+  "radius": 17.5,
+  "flat": 17.22,
+  "count": 12,
+  "profile": [
+   [
+    17.05,
+    89
+   ],
+   [
+    17.5,
+    89.6
+   ],
+   [
+    17.5,
+    102.4
+   ],
+   [
+    17.05,
+    103
+   ],
+   [
+    17.5,
+    103.6
+   ],
+   [
+    17.5,
+    109.4
+   ],
+   [
+    17.05,
+    110
+   ],
+   [
+    17.5,
+    110.6
+   ],
+   [
+    17.5,
+    123
+   ],
+   [
+    16.5,
+    124
+   ]
+  ],
+  "width": 2.893610052209084,
+  "stations": [
+   [
+    89,
+    103
+   ],
+   [
+    110,
+    124
+   ]
+  ],
+  "sample": [
+   86,
+   124
+  ]
+ },
+ "error": "RuntimeError(\"Native replay errors: {'bodies': [{'bbox_max': [17.219999313354492, 124.0, 140.22000122070312], 'bbox_min': [-17.219999313354492, 89.0, 105.77999877929688], 'id': 1, 'name': 'Body1', 'triangle_count': 1188, 'vertex_count': 3564}, {'bbox_max': [17.5, 109.9000015258789, 140.5], 'bbox_min': [-17.5, 103.0999984741211, 105.5], 'id': 8, 'name': 'Body8', 'triangle_count': 284, 'vertex_count': 852}], 'body_count': 2, 'error_count': 1}\")"
+}
