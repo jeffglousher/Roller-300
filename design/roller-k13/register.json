@@ -1,0 +1,465 @@
+{
+ "scope": "K13 one unpowered drive, two 6907-2RS. No complete rim on trial.",
+ "model": {
+  "path": "design/roller-k13/review/Roller-300-K13.limo",
+  "sha256": "5d47f1b4df0fc64079cd34c777d7555eaa74014cb0e57c5e897beabe8fde55b6",
+  "bytes": 2796810
+ },
+ "source": {
+  "path": "design/roller-k12/register.json",
+  "sha256": "6977398047870716551ce15a99ffdfe18fe7ed8fae9362dbdf5d42bd24998666",
+  "bytes": 12661
+ },
+ "plates": {
+  "path": "design/roller-k13/plates/verified.json",
+  "sha256": "e4bc91535bde1ff07a6c997f60a27f9b0f837220b0b3a354a77a7997153d6095",
+  "bytes": 28923
+ },
+ "hardware": {
+  "bearing": {
+   "quantity": 2,
+   "description": "6907-2RS 35 x 55 x 10 mm. Check actual seals and abutments."
+  },
+  "servo": {
+   "quantity": 1,
+   "description": "INJS035-360 with matching measured center screw (screw absent in CAD)"
+  },
+  "screw": {
+   "quantity": 6,
+   "description": "M4 x 20 socket cap"
+  },
+  "nut": {
+   "quantity": 6,
+   "description": "M4 plain hex, nominal AF7 x 3.2"
+  },
+  "washer": {
+   "quantity": 6,
+   "description": "M4 flat, nominal OD9 x 0.8, mounts only"
+  }
+ },
+ "installed": {
+  "nut": {
+   "quantity": 1,
+   "role": "nut",
+   "installed": {
+    "path": "design/roller-k10/hub/nut.step",
+    "sha256": "d17ba68aad7698e5550f8f64edae687a801655dfbe2bd237ccd9f72ef669381f",
+    "bytes": 547668
+   },
+   "free_step": {
+    "path": "design/roller-k10/hub/nut.step",
+    "sha256": "d17ba68aad7698e5550f8f64edae687a801655dfbe2bd237ccd9f72ef669381f",
+    "bytes": 547668
+   },
+   "stl": {
+    "path": "design/roller-k10/hub/nut.stl",
+    "sha256": "8fd8f0f8468b803f2a15628e8ae5858fd6300de3ba20c56e1e63378c19c4c814",
+    "bytes": 4185584
+   },
+   "pose": "outboard down",
+   "supply": "K10 AMS after inspection",
+   "material": "PETG Basic"
+  },
+  "key": {
+   "quantity": 1,
+   "role": "key",
+   "installed": {
+    "path": "design/roller-k10/lock/key.step",
+    "sha256": "59b58fd3cf62762d91405d40d1542f35e6dad53468797555f1f4348182714948",
+    "bytes": 136013
+   },
+   "free_step": {
+    "path": "design/roller-k10/lock/key.step",
+    "sha256": "59b58fd3cf62762d91405d40d1542f35e6dad53468797555f1f4348182714948",
+    "bytes": 136013
+   },
+   "stl": {
+    "path": "design/roller-k10/lock/key.stl",
+    "sha256": "f2cb805d5718ea0dd456c5780e2121e2b377e4aad9eca9a3474570b99e6f6ef8",
+    "bytes": 7284
+   },
+   "pose": "outboard down",
+   "supply": "01-Servo-and-fit",
+   "material": "PETG Basic"
+  },
+  "donor-servo-adapter": {
+   "quantity": 1,
+   "role": "donor",
+   "installed": {
+    "path": "design/modular-drive/installed/donor.step",
+    "sha256": "ba52257257f195395507917280a45eaff2f39db506ceedd8b182ed93e3699c91",
+    "bytes": 59715
+   },
+   "free_step": {
+    "path": "work/DS12-6007-inline-2026-12-05/bench-r4/donor-servo-adapter.step",
+    "sha256": "caecf3ea6632775d02db8aca71cfef4b96badb2c318a0dc94610002466e09cb7",
+    "bytes": 57070
+   },
+   "stl": {
+    "path": "work/DS12-6007-inline-2026-12-05/bench-r4/donor-servo-adapter.stl",
+    "sha256": "a82f505fbd092750b509796f41f1472ce33db5b48a16efd25231d386f5d03a25",
+    "bytes": 135884
+   },
+   "pose": "outboard down",
+   "supply": "01-Servo-and-fit",
+   "material": "PETG Basic"
+  },
+  "cushion": {
+   "quantity": 1,
+   "role": "cushion_contact",
+   "installed": {
+    "path": "design/roller-k11/final/cushion_contact.step",
+    "sha256": "5af0ea401bd528cc39fa0ebf51f79d8569a33c2c141fd4dc62e2fba6d5797b37",
+    "bytes": 128530
+   },
+   "free_step": {
+    "path": "design/modular-preload/elastomer/cushion.step",
+    "sha256": "19a6a7694cc92e4cbdf2edd4a5e65f93fa3070f1a763bb9fdfcb116a81c5908d",
+    "bytes": 134308
+   },
+   "stl": {
+    "path": "design/modular-preload/elastomer/cushion.stl",
+    "sha256": "113c914afad4b6a4435116de6ccb0eab1463be8da6fc614816eccc790bdbf22a",
+    "bytes": 38484
+   },
+   "pose": "inboard down",
+   "supply": "02-TPU-gyroid",
+   "material": "TPU for AMS"
+  },
+  "receiver": {
+   "quantity": 1,
+   "role": "receiver",
+   "installed": {
+    "path": "design/roller-k13/shaft/receiver.step",
+    "sha256": "d4efcd5777dd5610d8aa10b0d50c3073385e34789248c8c8d7093d19aab259e4",
+    "bytes": 733705
+   },
+   "free_step": {
+    "path": "design/roller-k13/shaft/receiver.step",
+    "sha256": "d4efcd5777dd5610d8aa10b0d50c3073385e34789248c8c8d7093d19aab259e4",
+    "bytes": 733705
+   },
+   "stl": {
+    "path": "design/roller-k13/shaft/receiver.stl",
+    "sha256": "de8a788fc8693c1a8e5772258f32e5c8382fe97dbe9e8bf1bf1b81fac0231a7e",
+    "bytes": 4586584
+   },
+   "pose": "inboard down",
+   "supply": "04-6907-caps-hub",
+   "material": "PETG Basic"
+  },
+  "liner": {
+   "quantity": 1,
+   "role": "liner_contact",
+   "installed": {
+    "path": "design/roller-k7/hub/liner_contact.step",
+    "sha256": "a188cef0d2539438c5bf3ee8928cd946cdf4f55b2560751b926c6ec403da1387",
+    "bytes": 134153
+   },
+   "free_step": {
+    "path": "design/roller-k7/hub/liner.step",
+    "sha256": "1d55db9ef7b79595ed4832f38782383b5590d91ee9a62131e7959a571cfec5bd",
+    "bytes": 134584
+   },
+   "stl": {
+    "path": "design/roller-k7/hub/liner.stl",
+    "sha256": "09375f1d465e11ec66712eb3601004e490e4f1e0c7f1eccf5d42cbd479e070ff",
+    "bytes": 38484
+   },
+   "pose": "inboard down",
+   "supply": "02-TPU-gyroid",
+   "material": "TPU for AMS"
+  },
+  "inner": {
+   "quantity": 1,
+   "role": "inner",
+   "installed": {
+    "path": "design/roller-k13/shaft/inner.step",
+    "sha256": "a28e22f5b40e0ba3e5c6af2805e65a1da6c78d7aee808ebc024a6f1db87c28fb",
+    "bytes": 9503
+   },
+   "free_step": {
+    "path": "design/roller-k13/shaft/inner.step",
+    "sha256": "a28e22f5b40e0ba3e5c6af2805e65a1da6c78d7aee808ebc024a6f1db87c28fb",
+    "bytes": 9503
+   },
+   "stl": {
+    "path": "design/roller-k13/shaft/inner.stl",
+    "sha256": "5adcadc8197278d937c97799b3db910a498129b02d391349a7a24f48de73168a",
+    "bytes": 33684
+   },
+   "pose": "inboard down",
+   "supply": "03-6907-spacer-center",
+   "material": "PETG Basic"
+  },
+  "servo-keeper": {
+   "quantity": 1,
+   "role": "servo-keeper",
+   "installed": {
+    "path": "design/roller-kit/mounts/servo-keeper.step",
+    "sha256": "a55ba4af9da3bb374e3b3fd04a1c9bd56663df3cecd1dbec0df37948fe8b04eb",
+    "bytes": 25213
+   },
+   "free_step": {
+    "path": "design/roller-kit/mounts/servo-keeper.step",
+    "sha256": "a55ba4af9da3bb374e3b3fd04a1c9bd56663df3cecd1dbec0df37948fe8b04eb",
+    "bytes": 25213
+   },
+   "stl": {
+    "path": "design/roller-kit/mounts/servo-keeper.stl",
+    "sha256": "f6e6084c795202b71e34453481f5070ab0e2272e9dc2883bcde94c4852ff0557",
+    "bytes": 34684
+   },
+   "pose": "assembly Z down",
+   "supply": "01-Servo-and-fit",
+   "material": "PETG Basic"
+  },
+  "keeper-in": {
+   "quantity": 1,
+   "role": "keeper-in",
+   "installed": {
+    "path": "design/roller-k13/mount/keeper-in.step",
+    "sha256": "ed335adb93f524407af43a0f11d86191ff8eb7ebdc3324cddbabc40c9e2f0282",
+    "bytes": 84920
+   },
+   "free_step": {
+    "path": "design/roller-k13/mount/keeper-in.step",
+    "sha256": "ed335adb93f524407af43a0f11d86191ff8eb7ebdc3324cddbabc40c9e2f0282",
+    "bytes": 84920
+   },
+   "stl": {
+    "path": "design/roller-k13/mount/keeper-in.stl",
+    "sha256": "14309f97360c06073bd2ce0677759bc33bb75c8e2ec226181e130764d854873d",
+    "bytes": 54284
+   },
+   "pose": "inboard down",
+   "supply": "04-6907-caps-hub",
+   "material": "PETG Basic"
+  },
+  "keeper-out": {
+   "quantity": 1,
+   "role": "keeper-out",
+   "installed": {
+    "path": "design/roller-k12/mount/keeper-out.step",
+    "sha256": "cd861662b6a850ce68dfb5ca29bddbebbc845500a11644f4ac63a268ff6e133a",
+    "bytes": 84320
+   },
+   "free_step": {
+    "path": "design/roller-k12/mount/keeper-out.step",
+    "sha256": "cd861662b6a850ce68dfb5ca29bddbebbc845500a11644f4ac63a268ff6e133a",
+    "bytes": 84320
+   },
+   "stl": {
+    "path": "design/roller-k12/mount/keeper-out.stl",
+    "sha256": "2f604a15b77a9deeb501b28b6cb834d7b411c54c5e29d264f09cd58eaa3c35be",
+    "bytes": 54284
+   },
+   "pose": "outboard down",
+   "supply": "04-6907-caps-hub",
+   "material": "PETG Basic"
+  },
+  "wheel-center": {
+   "quantity": 1,
+   "role": "wheel-center",
+   "installed": {
+    "path": "design/roller-k12/shaft/wheel-center.step",
+    "sha256": "c84c526d53a4b5224dacfa3bdfed9056ac6dc4c1daac04ceb0dd481217593b19",
+    "bytes": 72698
+   },
+   "free_step": {
+    "path": "design/roller-k12/shaft/wheel-center.step",
+    "sha256": "c84c526d53a4b5224dacfa3bdfed9056ac6dc4c1daac04ceb0dd481217593b19",
+    "bytes": 72698
+   },
+   "stl": {
+    "path": "design/roller-k12/shaft/wheel-center.stl",
+    "sha256": "f8ecd67caf3a6074357518556e78a75673ea865f78876a7c231bafd293514a9a",
+    "bytes": 88284
+   },
+   "pose": "outboard down",
+   "supply": "03-6907-spacer-center",
+   "material": "PETG Basic"
+  },
+  "frame-coupon": {
+   "quantity": 1,
+   "role": "frame-coupon",
+   "installed": {
+    "path": "design/roller-k13/mount/frame-coupon.step",
+    "sha256": "07d5d536f56a591a3fadf899af79d97baed9cd9de63cd56ed356d17307e7e21e",
+    "bytes": 340720
+   },
+   "free_step": {
+    "path": "design/roller-k13/mount/frame-coupon.step",
+    "sha256": "07d5d536f56a591a3fadf899af79d97baed9cd9de63cd56ed356d17307e7e21e",
+    "bytes": 340720
+   },
+   "stl": {
+    "path": "design/roller-k13/mount/frame-coupon.stl",
+    "sha256": "fb28bd3e96f63b530ce9a50637c3187dd3cf20c9ffdf4eabef4dace935988613",
+    "bytes": 232684
+   },
+   "pose": "assembly Z down",
+   "supply": "05-6907-half-frame",
+   "material": "PETG Basic"
+  }
+ },
+ "bench_tool": {
+  "tool": {
+   "quantity": 1,
+   "pose": "outboard down",
+   "stl": {
+    "path": "design/roller-k10/lock/tool.stl",
+    "sha256": "415f8a4981d2062b5dd5937e90af88464fc15b1eb67c7f3038064ea4d63cb053",
+    "bytes": 2284
+   },
+   "free_step": {
+    "path": "design/roller-k10/lock/tool.step",
+    "sha256": "e06b320c635693eca1af995a534f2a7fa4772c92d47d0a99da9fb41d306082ff",
+    "bytes": 43561
+   },
+   "supply": "K10 AMS after inspection",
+   "material": "PETG Basic"
+  }
+ },
+ "gauges": {
+  "strap-end": {
+   "quantity": 1,
+   "pose": "assembly Z down",
+   "stl": {
+    "path": "design/roller-kit/station/strap-end.stl",
+    "sha256": "1a36f03d8c454b370b41aff42cde9771421a63b01ad844b4a8106b03740af548",
+    "bytes": 17684
+   },
+   "free_step": {
+    "path": "design/roller-kit/station/strap-end.step",
+    "sha256": "200d667dcf3bf971a50dc0cc353578a15da1c8317db46e461982b3ae091bcd04",
+    "bytes": 20716
+   },
+   "supply": "01-Servo-and-fit",
+   "material": "PETG Basic"
+  },
+  "nut-slot": {
+   "quantity": 1,
+   "pose": "assembly Z down",
+   "stl": {
+    "path": "design/roller-kit/station/nut-slot.stl",
+    "sha256": "65145bfa434f48f6a40d387f1f2809217fecd63efa8381c430395f7a2db310a3",
+    "bytes": 35484
+   },
+   "free_step": {
+    "path": "design/roller-kit/station/nut-slot.step",
+    "sha256": "6f4c37adb95655196fcce92e2d0b448236a7d5695f629e98be3dd72921aab4a6",
+    "bytes": 43772
+   },
+   "supply": "01-Servo-and-fit",
+   "material": "PETG Basic"
+  }
+ },
+ "vehicle_only": {
+  "frame": {
+   "path": "design/roller-k13/mount/frame.step",
+   "sha256": "ada84688533f58e1c0934551a93b566fe79b783def3836042c58c216b873dabc",
+   "bytes": 645384
+  },
+  "wheel": {
+   "path": "design/roller-k12/shaft/wheel.step",
+   "sha256": "82db04654df5626e833c56b59f8ab9e17f83f4b03c77aab5903a19f14cb40844",
+   "bytes": 7763589
+  }
+ },
+ "stack_mm": {
+  "shoulder": 83,
+  "A": [
+   83,
+   93
+  ],
+  "inner": [
+   93,
+   114
+  ],
+  "B": [
+   114,
+   124
+  ],
+  "stop": 124.3,
+  "center_distance": 31,
+  "stack_length": 41,
+  "pocket_length": 41.3,
+  "axial_allowance": 0.3,
+  "journal": 34.9,
+  "seat": 55.2,
+  "cap_opening": 50.4,
+  "land": 39.6
+ },
+ "checks": [
+  {
+   "path": "design/roller-k13/bearing.json",
+   "sha256": "aa4948262e83cf1668164cacc3134f5b1981e4c954b187d8d12f721a7f3b3312",
+   "bytes": 73613
+  },
+  {
+   "path": "design/roller-k13/paths.json",
+   "sha256": "9abefec1117374542a3e2a88afc714574b78c408549960b8fd31183bf1e6e7e3",
+   "bytes": 83460
+  },
+  {
+   "path": "design/roller-k13/installed.json",
+   "sha256": "3ee1dc4f1d92096c290fc7a0c1a1899e22345e9188d3e20f04e0427f623b96a8",
+   "bytes": 177283
+  },
+  {
+   "path": "design/roller-k13/access.json",
+   "sha256": "5193c80bf7fc996caf530957fef7206fe2f0e1dc82053955889880a00e4c975f",
+   "bytes": 110361
+  },
+  {
+   "path": "design/roller-k13/access13.py",
+   "sha256": "0beaf5926aecfe7065ad921ee9a8c95779e03804ee156847a00fe212226a1765",
+   "bytes": 4204
+  },
+  {
+   "path": "design/roller-k13/gauges.json",
+   "sha256": "12aa2c1a40adfbb122fddbe6a4b1a4bbf1e7c32e8ffde80d9b9174edae9afa6a",
+   "bytes": 35971
+  },
+  {
+   "path": "design/roller-k13/gauges13.py",
+   "sha256": "bb363b6d4115a13bcbc0a29aec6526fa2da42a2042df794b42343ae7ec92c9aa",
+   "bytes": 1773
+  },
+  {
+   "path": "design/roller-k13/tpu-paths.json",
+   "sha256": "c7d90532c7cb635c8fcea95cb8d918628babf1d43fed3c87a574c6c729e8a1af",
+   "bytes": 2114
+  },
+  {
+   "path": "design/roller-k13/tpu-study.json",
+   "sha256": "2414ea399996f180a87a3f361429580154c56bc0f9c1b69af494c030edf52431",
+   "bytes": 10367
+  }
+ ],
+ "bearing_proxies": {
+  "bearing1": {
+   "path": "design/roller-k13/shaft/bearing1.step",
+   "sha256": "71b6d45d6e6dae906df2970b3da596742f86e2d6cbcf8ac43f4ff0aeb295e61a",
+   "bytes": 9328
+  },
+  "bearing2": {
+   "path": "design/roller-k12/shaft/bearing2.step",
+   "sha256": "a41aa1a8103eac107b435a51a7a060a2db66bf68c3dc999ec8b3f9d3db4c8857",
+   "bytes": 9342
+  }
+ },
+ "inherited": [
+  {
+   "path": "design/roller-k11/mating.json",
+   "sha256": "0389de657288a7d7c43ba27b08139a64528cfd920b7a757d29f5c940a1d22fcd",
+   "bytes": 39195
+  },
+  {
+   "path": "design/roller-k10/lock-proof.json",
+   "sha256": "f47d4a2c0de164c1a302fb5ccdd1aaf20229a2a367eb061e8cafb1cbfb2fd2f8",
+   "bytes": 84000
+  }
+ ]
+}
