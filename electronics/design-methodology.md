@@ -2,7 +2,9 @@
 
 Adopted for R09 and subsequent Roller hubs, 28 December 2026. Prioritize reliability, then performance, then ease of assembly. Reduce cost by removing jumpers, adapter boards and assembly operations while keeping protection and service access.
 
-## Two standards for expansion
+## Use Pixhawk for vehicle connections
+
+Use the Pixhawk connector and pin assignment for each supported vehicle function. Start with an existing Pixracer port before adding a connector to the carrier. Keep the single Qwiic exception inside the housing for the depth module. It stays plugged in when changing vehicles. Fit no general-purpose Qwiic expansion port. Keep proprietary pin assignments off Pixhawk connectors.
 
 | Where the lead goes | Default | Design rule |
 |---|---|---|
@@ -15,7 +17,7 @@ Keep the native interfaces required by the equipment. The Pi plugs into a header
 
 The selected [Adafruit 6574](https://learn.adafruit.com/adafruit-vl53l7cx-time-of-flight-distance-8x8-pixel-camera/pinouts) already mates to J2 using a [standard four-wire cable](https://www.adafruit.com/product/4210). SparkFun, compatible [Adafruit STEMMA QT and Arduino Modulino](https://learn.adafruit.com/introducing-adafruit-stemma-qt/sparkfun-qwiic) devices share that mechanical interface and pin order. Treat a verified 3.3 V QT device as a Qwiic peripheral. Stock one cable type. Reject 5 V pull-ups and verify the power domain, address and bus load of each new module. A larger 2 mm sensor family or a Pixhawk I²C adapter would add a different harness without improving this connection.
 
-Use Qwiic for short, fixed runs. Power down before disconnecting. Leave room to grip both sides of the housing, pull on the plug and secure slack away from moving parts. The user should be able to lift out a complete hub with the sensor still connected. For exposed or frequently serviced links, use an appropriate locking vehicle interface. For CAN, verify protocol, twisted pair, termination and bus power.
+Keep the depth lead short and fixed. Power down before disconnecting. Leave room to grip both sides of the housing, pull on the plug and secure slack away from moving parts. For exposed or frequently serviced links, use the appropriate locking vehicle interface. For CAN, verify protocol, twisted pair, termination and bus power.
 
 ## Power and fault boundaries
 

@@ -49,6 +49,22 @@ The [original pinout](https://docs.px4.io/main/en/flight_controller/pixracer) an
 - [JST rates GH at 1 A with AWG 26](https://www.jst-mfg.com/product/index.php?lang=2&series=105). Even ideal sharing of 2.5 A would put 1.25 A through each positive and each return. **No 2.5 A harness rating is assumed.** Verify wire, crimp, current sharing, protection and temperature rise against actual controller and peripheral loads. Keep Pi and servo loads off this lead. Full DS-009 power compliance remains unproven.
 - Identify the owned regulator first. If a prewired analog monitor is needed later, [Holybro PM02 V3](https://holybro.com/products/pm02-v3-12s-power-module) is a candidate for 3S with preinstalled XT60 and a GH lead. Check pack fit, polarity, scaling and the lead first. Its 5.2 V, 3 A maximum listing does not establish continuous harness capacity. Exclude the [digital PM02D](https://holybro.com/products/pm02d-power-module) for these analog inputs. No module selection or purchase is implied.
 
+### Six-pin lead reach
+
+[Annotated controller view](views/index.html) · [Native views 18–21](views/ports/Ports.limo) · [Reproduce the screen](views/check_ports.py)
+
+**Keep both ends of T2 captive.** The trial 150 mm lead has 47.8 mm beyond the 102.2 mm model path before bends and strain relief. Keep the loop between the two upper restraints. If slack can slide through either restraint, the model gives no assurance against a swap.
+
+| Last restraint | Straight to intended wire exit | Straight to nearest wrong exit | Extra length to reach the wrong point |
+|---|---:|---:|---:|
+| Upper, carrier end | J4 · 20.76 mm | POWER · 30.31 mm | 9.55 mm |
+| Upper, controller end | T2 · 12.37 mm | POWER · 51.65 mm | 39.27 mm |
+| Lower, supply feed | POWER · 14.53 mm | J4 · 34.15 mm | 19.62 mm |
+
+These are straight-line estimates for the seated **Pro** gauges. The calculation uses the trial T2 wire exits and restraint centres, the centre of the rear face of the POWER plug gauge and a nominal supply centreline 1.5 mm above its tongue. Calculate differences before rounding. The smallest difference of 9.55 mm gives a reason to restrain the wire. A physical test must determine whether a plug can actually mate. Wire stiffness, boots, tie slip, latch travel, plug rotation and controller removal can change the result.
+
+Before power, try each disconnected end against every unintended six-way socket with the actual leads, the cover off and the controller seated and lifted. Repeat on the original controller. Include other accessible six-way sockets such as GPS. Reject any unintended engagement or strain on a right connection. If the restraints cannot prevent a swap, add a captive keyed guard over POWER and repeat before release. Keep the guard removable for service with power disconnected.
+
 ## Vehicle connections and future expansion
 
 | Label | Rule |

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller 300 R09 · Connector inspection</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--foreground,CanvasText);font:14px/1.42 var(--font-sans,system-ui,sans-serif)}
+main{max-width:950px;margin:auto}
+header,nav,.row{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+header{justify-content:space-between;margin-bottom:9px}
+h2,h3,p,figure{margin:0}
+h2{font-size:17px;letter-spacing:-.4px}
+h3{font-size:14px}
+.mini,small,figcaption{font-size:12px;line-height:1.5;color:var(--muted-foreground,#85878b)}
+header small,.code,.hold{font:600 11px/1.35 var(--font-mono,monospace);letter-spacing:.04em}
+.hold{color:var(--warning-foreground,var(--foreground));background:var(--warning-surface,var(--secondary));border:1px solid var(--border,#8885);border-radius:4px;padding:4px 7px}
+button{color:inherit;font:inherit;cursor:pointer;background:transparent;border:1px solid var(--border,#8885);border-radius:6px;line-height:1.2;padding:7px 10px}
+nav button{font-size:12px;font-weight:550}
+button:hover{background:var(--secondary,#8882)}
+button[aria-pressed=true]{color:var(--background,Canvas);background:var(--foreground,CanvasText);border-color:transparent}
+button:focus-visible,input:focus-visible{outline:2px solid var(--ring,#3388cc);outline-offset:2px}
+[hidden]{display:none!important}
+section+section{margin-top:18px;border-top:1px solid var(--border,#8885);padding-top:14px}
+.board{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(238px,1fr);gap:15px;align-items:start;margin-top:10px}
+.bench,.scene{position:relative;overflow:hidden;border-radius:var(--radius,8px);isolation:isolate}
+.bench{aspect-ratio:1/1.105}
+.bench>img{position:absolute;width:109.5%;height:auto;left:-4.75%;top:-6%;display:block}
+.bench>img.angle{inset:0;width:100%;height:100%;object-fit:contain}
+.bench:has(.angle:not([hidden])){background:var(--secondary,#8882)}
+#pins{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#pins g{cursor:pointer;opacity:.95}
+#pins g.active rect{stroke:#fff;stroke-width:6;fill:#174f67}
+#pins text{pointer-events:none;font:700 35px monospace;fill:white}
+#pins path{fill:none;stroke-width:4}
+#pins rect{stroke-width:2.3;fill:#14212b}
+#pins .light{pointer-events:none}
+.portlist{display:grid;gap:4px}
+.portlist button{display:flex;align-items:center;gap:9px;text-align:left;padding:7px 9px;font-size:13px}
+.code{color:var(--muted-foreground,#808080);min-width:24px}
+[aria-pressed=true] .code{color:inherit}
+#facts{border-left:2px solid var(--chart-2,#4498a9);padding:0 0 0 11px;margin-top:10px;font-size:13px;line-height:1.42}
+#facts p{margin-top:4px}
+.note{margin:7px 0 0}
+#dimming{display:grid;gap:8px;margin-top:11px}
+#dimming label{font-size:13px;display:grid;grid-template-columns:1fr auto;gap:3px}
+input[type=range]{width:100%;margin:2px 0;grid-column:1/-1;accent-color:var(--chart-2,#339589)}
+output{font:600 12px var(--font-mono,monospace)}
+.scene{aspect-ratio:780/460;margin-top:9px}
+.scene img{position:absolute;display:block;width:174.359%;max-width:none;height:auto;left:calc(-100% * var(--x) / 780);top:calc(-100% * var(--y) / 460)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.scene text{font:600 19px var(--font-sans,system-ui,sans-serif);paint-order:stroke;stroke:#25292e;stroke-width:6;stroke-linejoin:round;fill:#f5f6f6}
+.scene path{fill:none;stroke-width:2.4;stroke-linejoin:round}
+#cadCaption{margin-top:7px;font-size:13px;line-height:1.5;min-height:39px}
+legend{padding:0}
+.gates{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.gates p{font-size:13px;margin-top:4px}
+@media(max-width:570px){
+.board{grid-template-columns:1fr;gap:9px}
+.bench{width:min(100%,360px);margin:auto}
+.portlist{display:flex;flex-wrap:wrap}
+.portlist button{font-size:12px;padding:7px;gap:5px}
+.code{min-width:0}
+nav{gap:5px}
+nav button{padding:7px 8px}
+h2{font-size:16px}
+.gates{grid-template-columns:1fr;gap:10px}
+.scene text{font-size:22px}
+}
+</style>
+</head>
+<body>
+<main>
+<section>
+<header><h2>KiCad · R09 carrier</h2><small>86 × 95 mm · 4 layers</small></header>
+<nav id="side" aria-label="Board views">
+<button data-view="top" aria-pressed="true">Port map</button>
+<button data-view="angle">3D view</button>
+<button data-view="bottom">Underside</button>
+<button data-view="zones">LED zones</button>
+</nav>
+<div class="board">
+<figure>
+<div class="bench">
+<img id="top" src="../top.png" alt="KiCad top, Pi socket at rear, thermal dock at front">
+<img id="bottom" hidden src="../bottom.png" alt="Underside with four floor LED windows">
+<img id="angle" hidden class="angle" src="oblique.png" alt="KiCad oblique view of the populated side">
+<svg id="pins" viewBox="0 0 1000 1105" aria-hidden="true"></svg>
+</div>
+<figcaption class="note" id="orientation">Front edge ↓ &nbsp;·&nbsp; J8 shows pads only in KiCad. Its socket is on the factory BOM.</figcaption>
+</figure>
+<div>
+<div class="portlist" id="ports" aria-label="Select a connector">
+<button data-port="J4" aria-pressed="true"><span class="code">J4</span>Pixracer telemetry</button>
+<button data-port="J2"><span class="code">J2</span>Front depth</button>
+<button data-port="J1"><span class="code">J1</span>Pi socket</button>
+<button data-port="J7"><span class="code">J7</span>Thermal dock</button>
+<button data-port="J8"><span class="code">J8</span>Pi host link</button>
+<button data-port="spare"><span class="code">—</span>Empty footprints</button>
+</div>
+<div id="facts" aria-live="polite">
+<h3 id="route">J4 → TELEM2 or Pro U3/T2</h3>
+<p id="detail">Straight six-pin JST-GH. Pin 2 carries controller TX to Pi RX, pin 3 carries Pi TX to controller RX, and pin 6 is ground.</p>
+<p class="mini" id="care">Pins 1, 4 and 5 stay open at J4. The Pro’s four-pin FrSky port is a different interface.</p>
+</div>
+<div id="dimming" hidden>
+<label>Front · D1 + D2 <output id="fwdOut">80%</output><input type="range" id="fwd" min="0" max="100" value="80"></label>
+<label>Floor · D3–D6 <output id="downOut">35%</output><input type="range" id="down" min="0" max="100" value="35"></label>
+<small>Illustration only. No hardware connection.</small>
+</div>
+</div>
+</div>
+</section>
+<section>
+<header><h2>Limo CAD · Installed connections</h2><small>147 bodies · selected parts visible</small></header>
+<nav id="limo" aria-label="Inspection views">
+<button data-scene="controller" aria-pressed="true">Pixracer Pro</button>
+<button data-scene="original">Original</button>
+<button data-scene="anchors">Restraints</button>
+<button data-scene="plugs">Pi leads</button>
+<button data-scene="depth">Depth</button>
+<button data-scene="stack">Open</button>
+<button data-scene="closed">Cover</button>
+<button data-scene="floor">Floor</button>
+<button data-scene="lights">Lights</button>
+</nav>
+<div class="scene">
+<img id="controller" src="ports/controller.png" alt="Top view of Pro and separate telemetry and power envelopes" style="--x:411;--y:238">
+<img id="original" hidden src="original.png" alt="Original Pixracer envelope, seen looking toward the front of the open case" style="--x:409;--y:205">
+<img id="anchors" hidden src="ports/anchors.png" alt="Rear panel with three cable restraints" style="--x:409;--y:151">
+<img id="plugs" hidden src="ports/plugs.png" alt="Inverted Pi, two sideways plugs and upright carrier plugs" style="--x:409;--y:207">
+<img id="depth" hidden src="../harness/depth.png" alt="Front depth board with plug projecting to the right" style="--x:410;--y:233">
+<img id="stack" hidden src="ports/stack.png" alt="Open assembly with front thermal and range heads and Pi behind" style="--x:409;--y:238">
+<img id="closed" hidden src="closed.png" alt="Front cover, thermal and range openings and front light bars" style="--x:411;--y:235">
+<img id="floor" hidden src="floor.png" alt="Floor camera surrounded by four light exits" style="--x:411;--y:208">
+<img id="lights" hidden src="lights.png" alt="Two front diffusers and four downward light guides" style="--x:411;--y:218">
+<svg id="tags" viewBox="0 0 780 460" aria-hidden="true"></svg>
+</div>
+<p id="cadCaption" aria-live="polite"></p>
+<p class="mini">Native fit model with connector envelopes. Labels are overlaid. Flexible leads and real latch travel still need a physical check.</p>
+</section>
+<section>
+<header><h2>Build readiness</h2><span class="hold">FABRICATION ON HOLD</span></header>
+<div class="gates">
+<div><h3>Electrical layout checked</h3><p>52 fitted parts on top. All 259 pin entries match. KiCad found zero ERC or DRC violations and zero unconnected pads.</p></div>
+<div><h3>Assembly needs a trial</h3><p>267 nearby pairs checked around revised parts. Verify the 0.41 mm depth board-to-screw gap, both controller mounts, plug reach and power under load.</p></div>
+</div>
+</section>
+</main>
+<script>
+const byId=id=>document.getElementById(id);
+const press=(bar,key,v)=>byId(bar).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[key]===v)));
+const sky='#7bdeff', gold='#ffcf72', mint='#83efcc', pale='#f1f4f7';
+const notes={
+  J4:[byId('route').textContent,byId('detail').textContent,byId('care').textContent],
+  J2:['J2 → depth head CONN4','One internal four-pin JST-SH lead. Pins 1–4 carry ground, switched 3.3 V, SDA and SCL.','Leave this cable with the hub. Pixhawk I²C uses a different plug, pin order and supply.'],
+  J1:['Pi → J1 directly','The inverted Pi plugs into the 40-pin socket. It supplies the carrier and connects UART, I²C, both PWM channels and control lines.','Connect Pi power, USB data and the floor camera ribbon before fitting the bridge.'],
+  J7:['J7 → TOPDON','The camera plugs into the front socket. The cradle carries its weight. The switched camera supply comes through J8.','Confirm plug depth, retention and image capture with the real camera.'],
+  J8:['Pi data port → J8','Use a directional OTG jumper, host end at the Pi. Feed the Pi through its dedicated power jack.','The J8 body is missing in the KiCad render. The black upright envelope in the Pi leads view shows its location.'],
+  spare:['J3, J5 and J6 stay empty','J3 reserves a second range branch. J5 and J6 reserve left and right wheel inputs. None can accept a plug as assembled.','For a new vehicle peripheral, check the existing Pixracer CAN port and driver support first.'],
+  zones:['Two independent PWM channels','GPIO12 drives Q1 for both front lights. GPIO13 drives Q2 for all four floor lights. Each group dims together and defaults off.','The LED windows face through the PCB toward four light guides.']
+};
+const targets={
+  J1:[500,113,500,260], J4:[898,276,753,315], J2:[899,536,758,526],
+  J7:[500,945,500,840], J8:[146,454,280,441],
+  J3:[498,202,500,329], J5:[90,141,179,256], J6:[910,141,821,256]
+};
+let port='J4';
+function markers(key){
+  const spare=key==='spare';
+  byId('pins').innerHTML=Object.keys(targets).filter(k=>['J3','J5','J6'].includes(k)===spare).map(k=>{
+    const [x,y,u,v]=targets[k], color=spare?gold:(k===key?sky:pale);
+    return '<g data-port="'+k+'" class="'+(k===key?'active':'')+'"><path d="M'+x+' '+y+' L'+u+' '+v+'" stroke="'+color+'"/><circle cx="'+x+'" cy="'+y+'" r="11" fill="'+color+'" stroke="#102531" stroke-width="4"/><rect x="'+(u-54)+'" y="'+(v-31)+'" width="108" height="62" rx="13" stroke="'+color+'"/><text x="'+u+'" y="'+(v+12)+'" text-anchor="middle">'+k+'</text></g>'
+  }).join('');
+}
+function dim(){
+  const a=+byId('fwd').value,b=+byId('down').value;
+  byId('fwdOut').textContent=a+'%';
+  byId('downOut').textContent=b+'%';
+  byId('pins').innerHTML=[[190,1039],[810,1039],[264,727],[736,727],[264,941],[736,941]].map(([x,y],i)=>{
+    const color=i<2?gold:sky, power=(i<2?a:b)/100;
+    return '<g class="light"><circle cx="'+x+'" cy="'+y+'" r="48" fill="'+color+'" fill-opacity="'+(power*.85)+'" stroke="'+color+'" stroke-width="4"/><text x="'+x+'" y="'+(y-61)+'" text-anchor="middle">D'+(i+1)+'</text></g>'
+  }).join('');
+}
+function selectBoard(view,choice=port){
+  port=choice;
+  const zones=view==='zones';
+  press('side','view',view);
+  press('ports','port',zones?'':port);
+  for(const id of ['top','angle','bottom'])byId(id).hidden=id!==(zones?'top':view);
+  byId('pins').style.display=(zones||view==='top')?'block':'none';
+  byId('ports').hidden=zones;
+  byId('dimming').hidden=!zones;
+  const row=notes[zones?'zones':port];
+  ['route','detail','care'].forEach((id,i)=>byId(id).textContent=row[i]);
+  byId('orientation').textContent=({top:'Front edge ↓  ·  J8 is on the BOM. KiCad shows only its pads.',angle:'Pi socket at rear. The two white connectors on the right are J4 and J2. J8 shows pads only.',bottom:'Four yellow windows pass light downward. All six LEDs mount from the top.',zones:'Gold marks the front pair. Blue marks the floor group. All six LEDs emit white light.'})[view];
+  zones?dim():markers(port);
+}
+const scenes={
+ controller:['J4 and T2 share one straight GH6 telemetry lead. POWER plugs into the underside of the Pro on its own supply. OUT1 and OUT2 carry PWM and returns to separately powered servos.',[
+ ['Pi Zero 2 W',314,82,25,69,mint],['FC POWER',421,142,25,142,gold],['T2 · USART3',266,267,25,275,sky],['J4 · T2 lead',563,128,754,111,sky],['OUT1 / 2',526,249,754,252,gold],['J7 · dock',374,400,754,399,pale]]],
+ original:['The original Pixracer uses TELEM2. The model substitutes a controller envelope on the same nominal mount. Actual header, POWER and switch access need a separate test on this unit.',[
+ ['Controller',378,185,755,126,pale],['Pi',503,325,755,312,mint],['J4',373,376,38,377,sky]]],
+ anchors:['Keep extra T2 cable between the upper shelves. Secure the separate power lead to the lower tongue. Confirm neither lead can reach a wrong socket even with the cover removed.',[
+ ['J4 tie',402,135,750,91,sky],['Power tie',301,205,22,141,gold],['T2 tie',364,360,22,390,sky]]],
+ plugs:['Connect power, data and the CSI ribbon to the Pi first. The bridge leaves 1 mm above the two Pi plug bodies. Plug in J8, J4 and J2 before the bridge.',[
+ ['Pi',262,184,22,120,mint],['J8',253,320,22,330,pale],['Pi power',325,329,26,413,gold],['J4 · T2',421,60,750,50,sky],['J2 · depth',505,130,750,132,mint],['Pi data',365,282,750,268,pale],['J7',515,377,750,383,pale]]],
+ depth:['The amber plug is the module end of the internal J2 lead. It leaves from CONN4 on the right. The plug has 0.5 mm nominal space to the stop.',[
+ ['Unused',221,210,21,174,pale],['Depth',341,251,27,360,mint],['CONN4',550,266,750,227,gold]]],
+ stack:['Cover off. The thermal camera sits between its guides. The depth head fits below it, with its cable passing under the servo leads. The camera cradle carries the mechanical load.',[
+ ['Thermal',281,264,22,187,pale],['Depth',268,380,22,385,mint],['Servos',472,217,754,115,gold],['J4',561,255,754,237,sky],['J2',501,296,754,335,mint]]],
+ closed:['The thermal lens sits above the two front diffusers. The depth window is below them. The Pi and controller remain removable behind the face.',[
+ ['Thermal',546,215,750,178,pale],['Front pair',410,351,30,367,gold],['Depth',493,380,750,394,mint]]],
+ floor:['The floor camera looks through the central opening. Four light exits surround it. The camera ribbon runs directly to the Pi CSI connector.',[
+ ['Floor camera',325,326,750,392,pale],['Light exit',281,376,29,415,sky],['Servo exit',501,130,750,96,gold]]],
+ lights:['The two front diffusers share one dimmer. The four light guides carry a second dimmable group down from the carrier to the floor.',[
+ ['Front pair',415,60,26,69,gold],['Floor × 4',510,273,750,365,sky]]]
+};
+function scene(id){
+  press('limo','scene',id);
+  document.querySelectorAll('.scene img').forEach(el=>el.hidden=el.id!==id);
+  const [caption,labels=[]]=scenes[id];
+  byId('cadCaption').textContent=caption;
+  byId('tags').innerHTML=labels.map(([t,x,y,u,v,c])=>{
+    const left=u<390, anchor=left?'start':'end', z=u+(left?1:-1)*(t.length*11.1+9);
+    return '<path d="M'+x+' '+y+' L'+(x+(z-x)*.45)+' '+v+' H'+z+'" stroke="'+c+'"/><circle cx="'+x+'" cy="'+y+'" r="6" fill="'+c+'" stroke="#20252a" stroke-width="2"/><text style="fill:'+c+'" x="'+u+'" y="'+(v+7)+'" text-anchor="'+anchor+'">'+t+'</text>'
+  }).join('');
+}
+byId('side').querySelectorAll('button').forEach(b=>b.onclick=()=>selectBoard(b.dataset.view));
+byId('ports').querySelectorAll('button').forEach(b=>b.onclick=()=>selectBoard('top',b.dataset.port));
+byId('limo').querySelectorAll('button').forEach(b=>b.onclick=()=>scene(b.dataset.scene));
+byId('pins').onclick=e=>{const t=e.target.closest('[data-port]');if(t)selectBoard('top',notes[t.dataset.port]?t.dataset.port:'spare')};
+byId('fwd').oninput=byId('down').oninput=dim;
+selectBoard('top');
+scene('controller');
+</script>
+</body>
+</html>

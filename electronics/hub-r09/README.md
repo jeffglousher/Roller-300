@@ -6,6 +6,10 @@
 
 ## What the carrier connects
 
+[Explore the five fitted ports in KiCad and Limo CAD](views/index.html) · [Controller and cable views 18–21](views/ports/Ports.limo) · [Six-pin lead reach check](cables.md#six-pin-lead-reach)
+
+The port review uses the [current harness model](harness/Harness.limo) and a copy with four extra named views. Both retain the same 868 modelling features. See the [open front](views/open.png) and [bridge over both Pi plugs](views/wiring.png) for the original view selections. Run `py -B views/check_ports.py` from this directory to check the source files, images and six-pin reach estimates. Keep the review with R09 until the next verified port layout replaces it.
+
 The [design methodology](../design-methodology.md) uses Pixhawk DS-009 on controller interfaces and 3.3 V Qwiic for local I²C modules. The five fitted connectors already match. The carrier has no servo power rail.
 
 | On the assembled PCB | Routed connection | What you plug in |
