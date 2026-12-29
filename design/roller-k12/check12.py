@@ -1,0 +1,203 @@
+"""K12 retained proofs and trial packaging. No printer connection or CAD edits."""
+import csv, copy, math, re, zipfile
+from k12 import *
+from assembly12 import updated, CHANGED
+from collections import Counter
+from check11 import topology, references, native, reject, candidates
+from paths_retry import surrounding
+from slice12 import JOBS
+
+# Fixed group signature, step count and intended positive controls.
+# The 0.61 mm pad contacts (38 and 39 in unit) are findings sought separately.
+SPEC={
+'bearing':[
+ (33,'e09426b1da909dc76c9323cf98dfda2651110c409f14c7600325f0f9435e9c7f',[*range(6),8,9,15,19,21,22,23,27,29,30,31,32]),
+ (35,'8a232ab6d8404ce2d933753b9b59c7f43b4a1490ac8765184acccc769f7b1ff7',[*range(8),*range(10,33,2),33])],
+'paths':[
+ (41,'8d367607e89aa3bf0edc18c269d8931e4a1ab3073365e4ee2b2f96eb1b95db39',[*range(10),18,25,40]),
+ (35,'048e8dd0c55ad9fa2b42e96acc73b5c0d67c962a38a09dd822cb51f27fdcc270',[*range(7),8,11,12,15,16,19,20,23,24,27,29,31,33])],
+'access':[
+ (60,'3d7068088c58cb29ebd0786809f218c4ed9d7f2c80890a3523fc8d575e464958',[*range(13),53,56,59]),
+ (48,'071da240882b6982295326b6d9897c25f33d1809ab2eed76c3bd050fd8beb3be',[*range(14),31,39,47])]}
+def data(k):return load(D/(k+'.json'))
+
+def groups(name,r):
+    assert r['status']=='completed' and not r['unexpected'] and 'error' not in r
+    assert r['runtime']==BASE11['runtime'] and r['base']==ref(D/'k12.py')
+    assert r['files']==selected()|{'old-'+k:k11.selected()[k]for k in ('frame','receiver','wheel-center')}
+    assert r['script']==ref(D/('proof12.py' if name=='paths' else 'retention12.py'))
+    assert r['methods']==dict(paths=['unit','fit'],bearing=['external','internal'],access=['access','rim'])[name]
+    if name=='access':
+        # access12.py reuses retention12.run, which records its own module as script.
+        assert ref(D/'access12.py')['sha256']=='104d13d96015aff5bdbdd72234d5aedf48f7b647f2365190e50d2c8b9805394b'
+    if name=='paths':assert r['surroundings']=={k:sha(v)for k,v in surrounding()}
+    for j,(g,(n,digest,controls)) in enumerate(zip(r['groups'],SPEC[name],strict=True)):
+        rows=g['native_boolean_ledger']
+        assert len(rows)==len(g['expect_empty'])==n and controls==g['controls']
+        assert sha(json.dumps([(v['label'],v['operation'])for v in rows]).encode())==digest
+        for imp in g['imports']:
+            key=imp['role']
+            if key in r['files']:assert imp['file']==r['files'][key]
+            else:assert imp['file']['sha256']==r['surroundings'][key]
+            assert imp['payload_sha256']==imp['file']['sha256']
+        for i,row in enumerate(rows):
+            empty=i not in controls and not (name=='paths' and j==0 and i in (38,39))
+            assert row['id']==i and g['expect_empty'][row['label']] is empty
+            assert row['source_body_id']!=row['scratch_body_id']!=row['tool_body_id']
+            topology(row,row['scratch_body_id'],empty,row['result_metrics'])
+
+def assembly(src):
+    assert src['runtime']==BASE11['runtime'] and src['files']==selected() and src['prior']==BASE11['model']
+    assert src['features']==55 and src['views']==BASE11['views'] and len(src['views'])==29
+    for k in ('left','right','singles'):assert src[k]==BASE11[k]
+    doc=native(src['model'])
+    baseline=updated()
+    for k in ('document','views','body_features'):assert doc[k]==baseline[k]
+    for i,v in src['poses'].items():
+        if int(i) not in CHANGED:assert v==BASE11['poses'][i]
+    for side,sign in [('left',1),('right',-1)]:
+        for k,lo,hi in [('bearing1',93,103),('inner',103,114),('bearing2',114,124),
+                        ('keeper-in',89.8,105.5),('keeper-out',111.8,127.5),('receiver',57.50,147.9)]:
+            row=src['poses'][str(src[side][k])]
+            extents=sorted(row[v][1]*sign for v in ('bbox_min','bbox_max'))
+            assert math.dist(extents,[lo,hi])<1e-4
+        for i,(x,y) in enumerate(BOLTS):
+            m=src['poses'][str(src[side]['saddle.'+str(i)])]
+            assert math.dist([(a+b)*sign/2 for a,b in zip(m['bbox_min'][:2],m['bbox_max'][:2])],[x,y])<1e-4
+    for k,n in [('review',29),('detail',8),('overview',15)]:
+        v=data(k+'/views')
+        log=data(k+('/reopen' if k=='review' else '/detail'))
+        assert log['model']==v['model'] and log['runtime']==src['runtime']==v['runtime']
+        doc=native(v['model'])
+        assert v['views']==[a['name'] for a in doc['views']] and len(v['views'])==n
+        assert len(doc['document']['history']['features'])==v['features']
+        assert all(c['view']in v['views'] for c in log['captures'])
+        if k=='review':
+            assert log['views_match'] and log['unchanged'] and log['reopen']['error_count']==0
+            assert log['reopen']['feature_count']==55 and log['reopen']['named_views']==29
+        if k=='detail':
+            assert v['prior']==src['model'] and all(src['files'][p]==s for p,s in v['files'].items())
+        if k=='overview':
+            parent=data('detail/views')['model']
+            assert v['prior']==parent and doc['views'][:8]==native(parent)['views']
+            assert doc['body_features']==native(parent)['body_features']
+    for name in BUILD:
+        r=data(name+'/build')
+        assert r['runtime']==src['runtime'] and r['status']=='replayed'
+        for path,digest in r['sources'].items():assert sha((ROOT/path).read_bytes())==digest
+        for part in r['parts'].values():
+            if 'stl' in part:
+                m=part['mesh']
+                assert m['connected_components']==1 and m['boundary_edge_count']==m['nonmanifold_edge_count']==0
+
+def plate_set():
+    patch=data('plates/verified')
+    original=load(K11/'plates/verified.json')
+    assert patch['previous']==ref(K11/'plates/verified.json')
+    assert patch['exe']==original['exe'] and patch['engine']==original['engine']
+    return {k:original['plates'][k]for k in ('01-Servo-and-fit','02-Input-TPU')}|patch['plates']
+
+def register():
+    old=load(K11/'register.json')
+    assigned={k:job for job,rows in JOBS.items()for k,_,_ in rows}
+    hardware=old['hardware']
+    hardware['bearing']=dict(quantity=2,description='6907-2RS 35 x 55 x 10 mm. Check actual seals and abutments.')
+    items={}
+    new=parts()
+    for k,row in old['installed'].items():
+        key=row['role']
+        if key in assigned:
+            p=new[key]
+            row.update(installed=p['step'],free_step=p['step'],stl=p['stl'],pose=p['pose'],supply=assigned[key])
+        assert row['installed']==selected()[key]
+        items['inner' if k=='short-inner' else k]=row
+    assert len(items)==12 and {k for k,v in items.items()if v['supply'].startswith('K10')}=={'liner','nut'}
+    return dict(scope='K12 one unpowered drive, two 6907-2RS. No complete rim on trial.',
+               model=data('review/views')['model'],source=ref(K11/'register.json'),plates=ref(D/'plates/verified.json'),
+               hardware=hardware,installed=items,bench_tool=old['bench_tool'],gauges=old['gauges'],
+               vehicle_only={k:new[k]['step'] for k in ('frame','wheel')},
+               stack_mm=dict(shoulder=93,A=[93,103],inner=[103,114],B=[114,124],stop=124.3,
+                   center_distance=21,journal=34.9,seat=55.2,cap_opening=50.4,land=39.6),
+               checks=[ref(D/f)for f in ('bearing.json','paths.json','installed.json','access.json','access12.py')])
+
+def audit_plates(release,reg):
+    printed=reg['installed']|reg['gauges']
+    included=set()
+    assert len(release)==5
+    for name,p in release.items():
+        assert p['settings']['enable_support']=='0' and p['settings']['print_sequence']=='by object'
+        assert all(f['support_g']==f['prime_tower_g']==0 for f in p['filaments'])
+        for row in p['paths']['order']:
+            k=row['name']
+            assert k not in included and row['max_source_error_mm']<.0001
+            included.add(k)
+            assert printed[k]['stl']==row['stl'] and printed[k]['supply']==name and printed[k]['pose']==row['pose']
+    assert included==set(printed)-{'nut','liner'}
+    assert sum(v['seconds'] for v in release.values())==32190
+    assert round(sum(v['grams']for v in release.values()),3)==213.695
+
+def verify_installed(r,src):
+    assert r['model']==src['model'] and r['runtime']==src['runtime']
+    assert r['source']==ref(D/'review/views.json') and r['source_metrics_preserved'] is True
+    assert (r['features'],r['views'])==(55,29)
+    labels={str(i):f'{side}/{k}' for side in ('left','right') for k,i in src[side].items()}
+    assert r['included']==labels|{'31':'frame'}
+    ids=sorted(map(int,r['included']))
+    bounds={int(i):v for i,v in src['poses'].items()}
+    assert set(bounds)==set(range(1,56)) and len(ids)==53
+    assert r['self_controls']==len(bounds)==55
+    assert set(bounds)-set(ids)=={38,39}
+    assert len(r['trial'])==21 and r['trial']==sorted(native(src['model'])['views'][2]['visible_body_ids'])
+    width=max(bounds[i]['bbox_max'][1]for i in ids)-min(bounds[i]['bbox_min'][1]for i in ids)
+    assert r['width_mm']==round(width,4)==296.6 and r['padding_mm']==.501
+    pairs=candidates(ids,bounds,.501)
+    crop=candidates(r['trial'],bounds,.501)
+    assert r['all_pairs']==math.comb(len(ids),2) and r['excluded_by_bounds']==r['all_pairs']-len(pairs)
+    assert len(pairs)==r['candidates']==162 and len(crop)==r['trial_candidates']==51
+    assert len(crop-pairs)==r['trial_extra']==23
+    jobs=[(i,i) for i in sorted(bounds)]+sorted(pairs|crop)
+    assert len(r['operations'])==len(jobs)
+    assert r['nonempty']==[[1,3],[2,4]]
+    for j,(row,(a,b)) in enumerate(zip(r['operations'],jobs,strict=True)):
+        assert (row['body_a'],row['body_b'],row['scratch'],row['block'])==(a,b,56+j%55,j//55*55)
+        topology(row,row['scratch'],a!=b and [a,b] not in r['nonempty'],row['metrics'])
+        if a==b:
+            assert all(math.dist(row['metrics'][k],bounds[a][k])<.01 for k in ('bbox_min','bbox_max'))
+    warnings=r['summary_warnings']
+    assert all(w['code']=='holes_overlap' and w['confirmed'] is False for w in warnings)
+    assert Counter(w['body_id'] for w in warnings)=={3:1,4:1,17:5,18:5,31:12,38:6}
+
+def main():
+    if not __debug__:raise RuntimeError('Assertions required')
+    src=data('review/views')
+    assembly(src)
+    installed=data('installed')
+    def verify(r):
+        verify_installed(r,src)
+    verify(installed)
+    refs=set()
+    for k in SPEC:groups(k,data(k))
+    failed=data('retention')
+    assert failed['status']=='incomplete' and 'unique' in failed['error']
+    reg=register()
+    plates=plate_set()
+    audit_plates(plates,reg)
+    if sys.argv[1:]==['--register']:
+        assert not (D/'register.json').exists()
+        save(D/'register.json',reg)
+    assert data('register')==reg
+    for report in [plates]+[data(n) for n in [*SPEC,'installed','review/views','review/reopen','detail/views',
+              'detail/detail','overview/views','overview/detail','shaft/build','mount/build','register','plates/verified']]:
+        for row in references(report):
+            read({k:row[k] for k in ('path','bytes','sha256')})
+            refs.add(row['path'])
+    for edit in (lambda r:r['operations'].pop(),lambda r:r.update(self_controls=53),
+                 lambda r:r['nonempty'].clear(),lambda r:r.update(source_metrics_preserved=False)):
+        reject(verify,installed,edit)
+    for edit in (lambda r:r.update(status='incomplete'),lambda r:r['groups'][0]['controls'].pop(),
+           lambda r:r['groups'][0]['expect_empty'].update({'no lower ledge frame':False}),
+           lambda r:r['groups'][1]['native_boolean_ledger'][16].update(empty_native_topology=True)):
+        reject(lambda r:groups('bearing',r),data('bearing'),edit)
+    reject(lambda p:audit_plates(p,reg),plates,lambda p:p['05-6907-half-frame']['settings'].update(enable_support='1'))
+    print(len(refs),'references, 55 self controls, 185 candidate pairs, 2 spline flags, 252 geometry checks, 9 rejection tests.')
+if __name__=='__main__':main()

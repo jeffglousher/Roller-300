@@ -1,0 +1,207 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "25eb0d8e1b9294a2b4908eb8a8f1077dc213d9c5a89300c0849fb56e6acc7379",
+   "bytes": 5284
+  },
+  {
+   "path": "design/roller-k12/k12.py",
+   "sha256": "dd1e52caccc8d45fcb8ae8fa04235b8c4c69c69a396407d8a085b8a9a47aafda",
+   "bytes": 4379
+  },
+  {
+   "path": "design/roller-k11/final/receiver.step",
+   "sha256": "1050bb87ef8bf958fe965126dd2f678e38a7a31da782dff3eab3a0a8984a4429",
+   "bytes": 724331
+  },
+  {
+   "path": "design/roller-k7/hub/wheel.step",
+   "sha256": "1bd14940d07c220cb26dfc0ac82993389ab8e301231d575ae159ce451cf5fd2a",
+   "bytes": 7758942
+  }
+ ],
+ "release": false,
+ "parts": {
+  "receiver": {
+   "body": 1,
+   "step": {
+    "path": "design/roller-k12/shaft/receiver.step",
+    "sha256": "9f7c56042ad88c6d6d72219ef0f528f3f45aa095e2463f0855a12d3b5f56acf9",
+    "bytes": 728492
+   },
+   "stl": {
+    "path": "design/roller-k12/shaft/receiver.stl",
+    "sha256": "9da3a170b7f6d6d87ff357e2efa2bdd5a604518d31cfe0596b9713ed5fc22cfd",
+    "bytes": 4569784
+   },
+   "mesh": {
+    "triangle_count": 91394,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -20.5,
+     57.5,
+     102.5
+    ],
+    "bbox_max_mm": [
+     20.5,
+     147.89999389648438,
+     143.5
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 81367.49284266493,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  },
+  "bearing1": {
+   "body": 4,
+   "step": {
+    "path": "design/roller-k12/shaft/bearing1.step",
+    "sha256": "4c46a6977b034b5119172dbedab205d6235816847ad19c7b107801689a0dbdb7",
+    "bytes": 9337
+   }
+  },
+  "bearing2": {
+   "body": 5,
+   "step": {
+    "path": "design/roller-k12/shaft/bearing2.step",
+    "sha256": "a41aa1a8103eac107b435a51a7a060a2db66bf68c3dc999ec8b3f9d3db4c8857",
+    "bytes": 9342
+   }
+  },
+  "inner": {
+   "body": 6,
+   "step": {
+    "path": "design/roller-k12/shaft/inner.step",
+    "sha256": "8aa1a4e70c9ceb7fac766a77fcaee936eacb5339301c406da45e5e13e7a1270d",
+    "bytes": 9508
+   },
+   "stl": {
+    "path": "design/roller-k12/shaft/inner.stl",
+    "sha256": "683afa8917a827a2654660769efcff973b398d0e0897dce6cf4a21ddf5b1710f",
+    "bytes": 33684
+   },
+   "mesh": {
+    "triangle_count": 672,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -19.799999237060547,
+     103.0,
+     103.19999694824219
+    ],
+    "bbox_max_mm": [
+     19.799999237060547,
+     114.0,
+     142.8000030517578
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 2779.891386788036,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "inboard down"
+  },
+  "wheel": {
+   "body": 7,
+   "step": {
+    "path": "design/roller-k12/shaft/wheel.step",
+    "sha256": "82db04654df5626e833c56b59f8ab9e17f83f4b03c77aab5903a19f14cb40844",
+    "bytes": 7763589
+   },
+   "stl": {
+    "path": "design/roller-k12/shaft/wheel.stl",
+    "sha256": "942d1f84776cd04df2ffe3bcd53445e8283d3767fd6f418318a82d36aadd755c",
+    "bytes": 712284
+   },
+   "mesh": {
+    "triangle_count": 14244,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -122.18507385253906,
+     108.4000015258789,
+     0.8037315011024475
+    ],
+    "bbox_max_mm": [
+     122.19999694824219,
+     140.3000030517578,
+     245.19627380371094
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 233682.54032088257,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  },
+  "wheel-center": {
+   "body": 9,
+   "step": {
+    "path": "design/roller-k12/shaft/wheel-center.step",
+    "sha256": "c84c526d53a4b5224dacfa3bdfed9056ac6dc4c1daac04ceb0dd481217593b19",
+    "bytes": 72698
+   },
+   "stl": {
+    "path": "design/roller-k12/shaft/wheel-center.stl",
+    "sha256": "f8ecd67caf3a6074357518556e78a75673ea865f78876a7c231bafd293514a9a",
+    "bytes": 88284
+   },
+   "mesh": {
+    "triangle_count": 1764,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -24.985103607177734,
+     124.0,
+     98.00372314453125
+    ],
+    "bbox_max_mm": [
+     25.0,
+     140.3000030517578,
+     147.99627685546875
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 14220.661221257722,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "outboard down"
+  }
+ },
+ "model": {
+  "path": "design/roller-k12/shaft/shaft.limo",
+  "sha256": "89615e10e0e170694b8cce62517b876ca5d45986c3e26577cb46ef9e055b0725",
+  "bytes": 2074011
+ },
+ "features": 28,
+ "views": [
+  "shaft"
+ ]
+}
