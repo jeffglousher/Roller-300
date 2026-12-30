@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Roller K19 · Full roof</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:980px;font:14px/1.4 var(--font-sans,system-ui);color:var(--foreground,inherit)}
+nav{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 9px}button{font:inherit;cursor:pointer;background:none;border:1px solid var(--border,#8796ad);padding:5px 9px;color:inherit;border-radius:var(--radius,7px)}
+button[aria-pressed=true]{background:var(--primary,#135e58);color:var(--primary-foreground,#fff);border-color:transparent}
+figure{margin:0}[hidden]{display:none}.img{overflow:hidden;position:relative;aspect-ratio:1.6;border-radius:var(--radius,8px);background:#272930}
+img{width:var(--w);left:var(--x);top:var(--y);position:absolute}figcaption{margin:7px 0 12px;min-height:2.8em}
+section{padding-top:11px;border-top:1px solid var(--border,#8885)}.line{display:grid;grid-template-columns:36px 1fr 75px 80px;align-items:center;gap:8px;margin:8px 0;font-variant-numeric:tabular-nums}.line span:not(:first-child){text-align:right}.bar{height:11px;display:flex;overflow:hidden;border-radius:3px;background:var(--secondary,#9198a433)}.bar i{background:var(--chart-2,#4389b5)}.bar i+i{background:var(--chart-3,#27b398)}small{color:var(--muted-foreground,inherit);font-size:13px}strong{font-weight:600}
+@media(max-width:515px){button{font-size:12px;padding:5px}.line{grid-template-columns:28px 1fr 68px 63px;font-size:12px}figcaption{font-size:13px}}
+</style><main><nav aria-label="Assembly and lid"></nav>
+<figure data-title="K19 · Installed" ><div class="img" style="--w:175.48387096774192%;--x:-53.35483870967742%;--y:-43.935483870967744%"><img src="final/drive.png" alt="K19 · Installed"></div><figcaption>One continuous face at Z154 covers both bearings. The six recessed screw seats remain at their original heights.</figcaption></figure>
+<figure data-title="K18 · Before" hidden><div class="img" style="--w:175.48387096774192%;--x:-53.35483870967742%;--y:-43.935483870967744%"><img src="../roller-k18/final/drive.png" alt="K18 · Before"></div><figcaption>The previous lid stopped at Z148. The crowns of the two 6907 bearings projected through the openings by 2.5 mm.</figcaption></figure>
+<figure data-title="Bearing section" hidden><div class="img" style="--w:396.50145772594755%;--x:-205.6851311953353%;--y:-86.20991253644314%"><img src="detail/section.png" alt="Bearing section"></div><figcaption>The green roof is 3.4 mm thick over the two gray bearings. Their centers remain 31 mm apart. The gold hub and orange spacer are unchanged.</figcaption></figure>
+<figure data-title="Inverted print" hidden><div class="img" style="--w:352.3316062176166%;--x:-186.78756476683938%;--y:-160.5699481865285%"><img src="detail/inverted.png" alt="Inverted print"></div><figcaption>With the continuous face down, the bearing seats and both stepped guide pockets print facing up. The servo end starts on the first layer.</figcaption></figure>
+<figure data-title="Guides" hidden><div class="img" style="--w:183.78378378378378%;--x:-60.13513513513513%;--y:-41.45945945945945%"><img src="detail/lift.png" alt="Guides"></div><figcaption>The K18 guides still locate the lid before clamping. Slide 4 mm inward on the steps and lower 11.6 mm, or align it for a straight drop.</figcaption></figure>
+<figure data-title="Both sides" hidden><div class="img" style="--w:197.1014492753623%;--x:-66.3768115942029%;--y:-60.376811594202906%"><img src="final/both.png" alt="Both sides"></div><figcaption>Both tops reach Z154. Keep the space above the six screw positions per side accessible for assembly and service.</figcaption></figure>
+<section><strong>One lid and half-frame · X2D PETG</strong>
+<div class="line"><span>K18</span><div class="bar"><i style="width:90.4%"></i></div><span>180.79 g</span><span>6h 00m</span></div>
+<div class="line"><span>K19</span><div class="bar"><i style="width:90.4%"></i><i style="width:6.76%"></i></div><span>194.32 g</span><span>6h 30m</span></div>
+<small>The closed roof adds 13.52 g, about 30 minutes and $0.19 to the same plate.</small></section>
+<script>
+const items=[...document.querySelectorAll('figure')],nav=document.querySelector('nav');
+function show(i){items.forEach((it,j)=>{it.hidden=j!==i;nav.children[j].setAttribute('aria-pressed',String(i===j))})}
+items.forEach((it,i)=>{let b=document.createElement('button');b.textContent=it.dataset.title;b.onclick=()=>show(i);nav.appendChild(b)});show(0);
+</script></main></html>
