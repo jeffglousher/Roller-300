@@ -1,0 +1,66 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "25eb0d8e1b9294a2b4908eb8a8f1077dc213d9c5a89300c0849fb56e6acc7379",
+   "bytes": 5284
+  },
+  {
+   "path": "design/roller-k22/carrier22.py",
+   "sha256": "887fbf15012cb6643d2386cbd74627fcf99d27cb04a952d93d6152e15e68b774",
+   "bytes": 3091
+  },
+  {
+   "path": "design/roller-k22/carrier/build.json",
+   "sha256": "0ca4922152d29eec13d998adb950fe81e1ba34041d794d62f3a265166101bed7",
+   "bytes": 3919
+  }
+ ],
+ "release": false,
+ "parts": {
+  "band-96": {
+   "body": 1,
+   "step": {
+    "path": "design/roller-k22/bands/band-96.step",
+    "sha256": "b9b3f87eb7713b385cac23d95c191cda9f7ff5ad05513b5cc3601e165c5eba4f",
+    "bytes": 30627
+   }
+  },
+  "band-54": {
+   "body": 3,
+   "step": {
+    "path": "design/roller-k22/bands/band-54.step",
+    "sha256": "55e006c36561ae04bf9e249841a81eab414d02672a290fe9a05a1ef3d64d75fd",
+    "bytes": 30627
+   }
+  }
+ },
+ "model": {
+  "path": "design/roller-k22/bands/bands.limo",
+  "sha256": "4e62e10bb1914f10bd338b5ca815dae5d4a027c219586e5e64c6576e789e3972",
+  "bytes": 3543
+ },
+ "features": 14,
+ "views": [
+  "bands"
+ ]
+}

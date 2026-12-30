@@ -1,0 +1,316 @@
+{
+ "job": {
+  "files": [
+   {
+    "path": "design/roller-k22/bench/K22-bench.3mf",
+    "sha256": "1d783a70f9b957c8a00043268ea5f9c39b9db6e39db5c8df620f0a50347d9da3",
+    "bytes": 66434
+   },
+   {
+    "path": "design/roller-k22/bench/K22-bench.gcode.3mf",
+    "sha256": "b0642f0d1f0fb9fdd93dec5dd2504ee4b82288fb0fe8a30653a639a68c2029c5",
+    "bytes": 4839467
+   },
+   {
+    "path": "design/roller-k22/bench/K22-bench.json",
+    "sha256": "6480aa8ce5fa586aed80a5472da4a15c104c2fcf356dccd16750f06268e31941",
+    "bytes": 2949
+   },
+   {
+    "path": "design/roller-k22/bench/K22-bench.png",
+    "sha256": "0cc2f27cce2b5e15a2be05052cef2dd038de3cca62eee29499262a53b172fc8a",
+    "bytes": 5487
+   }
+  ],
+  "gcode_sha256": "bde1c6c74be558e5d1575dbf526b411e7a61068a259308eab47cd826d16e85ea",
+  "settings": {
+   "print_sequence": "by object",
+   "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+   "curr_bed_type": "Textured PEI Plate",
+   "layer_height": "0.2",
+   "wall_loops": "4",
+   "enable_support": "0",
+   "enable_prime_tower": "0",
+   "sparse_infill_density": "15%",
+   "sparse_infill_pattern": "gyroid",
+   "bottom_shell_layers": "3",
+   "top_shell_layers": "5",
+   "brim_type": "outer_only",
+   "brim_width": "3",
+   "filament_settings_id": [
+    "Bambu PETG Basic @BBL X2D 0.4 nozzle"
+   ],
+   "filament_ids": [
+    "GFG00"
+   ],
+   "filament_colour": [
+    "#000000"
+   ],
+   "filament_map": [
+    "1"
+   ],
+   "filament_nozzle_map": [
+    "1"
+   ],
+   "physical_extruder_map": [
+    "1",
+    "0"
+   ]
+  },
+  "bed_bbox_mm": [
+   9.657580000000001,
+   50.15757000000001,
+   242.84242000000003,
+   205.84241000000003
+  ],
+  "paths": {
+   "order": [
+    {
+     "name": "gate",
+     "slot": 1,
+     "center_mm": [
+      28,
+      128
+     ],
+     "layers": 40,
+     "last_z_mm": 8.0,
+     "features": {
+      "Brim": 367,
+      "Outer wall": 4444,
+      "Inner wall": 13073,
+      "Gap infill": 1165,
+      "Bottom surface": 421,
+      "Internal solid infill": 2734,
+      "Sparse infill": 12069,
+      "Floating vertical shell": 139,
+      "Bridge": 443,
+      "Top surface": 271
+     },
+     "inspection_layers": {
+      "Floating vertical shell": [
+       35,
+       36
+      ],
+      "Bridge": [
+       36
+      ]
+     },
+     "stl": {
+      "path": "design/roller-k21/guard/gate.stl",
+      "sha256": "421a37e3425d023153ce85333f0632efd13ac1ce637538872bdb39225b9e2ecc",
+      "bytes": 36684
+     },
+     "pose": "assembly Z down",
+     "max_source_error_mm": 0.0
+    },
+    {
+     "name": "carrier",
+     "slot": 1,
+     "center_mm": [
+      177,
+      128
+     ],
+     "layers": 260,
+     "last_z_mm": 52.0,
+     "features": {
+      "Brim": 620,
+      "Outer wall": 82960,
+      "Inner wall": 245198,
+      "Gap infill": 28950,
+      "Bottom surface": 2621,
+      "Internal solid infill": 50060,
+      "Sparse infill": 167591,
+      "Floating vertical shell": 2910,
+      "Bridge": 4446,
+      "Top surface": 3613,
+      "Overhang wall": 140
+     },
+     "inspection_layers": {
+      "Floating vertical shell": [
+       15,
+       16,
+       21,
+       22,
+       25,
+       31,
+       65,
+       66,
+       207,
+       208,
+       209,
+       255
+      ],
+      "Bridge": [
+       16,
+       26,
+       32,
+       66,
+       206,
+       207,
+       256
+      ],
+      "Overhang wall": [
+       206,
+       207,
+       208
+      ]
+     },
+     "stl": {
+      "path": "design/roller-k22/carrier/carrier.stl",
+      "sha256": "4662411c828bb7a36d6e238d5537b6c92c3ebbd703fc9aebd7e95aeac27215b9",
+      "bytes": 261084
+     },
+     "pose": "quarter turn",
+     "max_source_error_mm": 0.0
+    }
+   ],
+   "bed_commands_C": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    0
+   ],
+   "ams_logical_selection_zero_based": [
+    0,
+    0
+   ],
+   "flush_lengths_mm": []
+  },
+  "geometry": {
+   "normal_parts": [
+    {
+     "part_index": 0,
+     "triangles": 732,
+     "maximum_vertex_coordinate_difference_mm": 4.951171916900421e-08,
+     "placed_xyz_bounds_mm": [
+      [
+       12.5,
+       43.5
+      ],
+      [
+       87.0,
+       169.0
+      ],
+      [
+       0.0,
+       8.0
+      ]
+     ]
+    },
+    {
+     "part_index": 1,
+     "triangles": 5220,
+     "maximum_vertex_coordinate_difference_mm": 3.862939450982594e-06,
+     "placed_xyz_bounds_mm": [
+      [
+       114.0,
+       240.0
+      ],
+      [
+       53.0,
+       203.0
+      ],
+      [
+       0.0,
+       52.0
+      ]
+     ]
+    }
+   ],
+   "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+   "support_blockers_excluded_from_normal_part_comparison": true,
+   "passed": true
+  },
+  "seconds": 12938,
+  "filaments": [
+   {
+    "filament_id": "GFG00",
+    "id": 1,
+    "main_used_g": 110.39669799804688,
+    "total_used_g": 110.39669799804688,
+    "material": "PETG",
+    "density_g_cm3": 1.25,
+    "deposited_features_g": {
+     "Custom": 0.0,
+     "Brim": 0.540121,
+     "Outer wall": 17.74184,
+     "Inner wall": 51.353182,
+     "Gap infill": 4.519561,
+     "Bottom surface": 2.091912,
+     "Internal solid infill": 14.630345,
+     "Sparse infill": 12.238105,
+     "Floating vertical shell": 0.426687,
+     "Bridge": 3.664687,
+     "Top surface": 3.142095,
+     "Overhang wall": 0.039128
+    },
+    "gcode_deposited_main_g": 110.38766299999999,
+    "object_g": 109.84754199999999,
+    "support_g": 0,
+    "brim_g": 0.540121,
+    "prime_tower_g": 0,
+    "slicer_total_minus_main_and_deposited_tower_g": 0.0,
+    "slot": 1,
+    "profile_price_per_kg": 13.99
+   }
+  ],
+  "changes": 0,
+  "grams": 110.39669799804688,
+  "estimated_USD": 1.5444498049926758
+ },
+ "script": {
+  "path": "design/roller-k22/bench22.py",
+  "sha256": "182ed075e4c173f2063470e718b95a477c714c71fa17140ab5c88c299af52eee",
+  "bytes": 2325
+ },
+ "helper": {
+  "path": "design/roller-k20/plate20.py",
+  "sha256": "e3f263f0d64f388de2b5a3c3b73f2d9e8ddfde09dad07f59b5166b7036efa0bd",
+  "bytes": 3998
+ },
+ "parent": {
+  "path": "design/roller-k15/pack/verified.json",
+  "sha256": "81d4a4ef876b7da33b448e8097808a854f024210be9dbe8426075e829bc4e31c",
+  "bytes": 17784
+ },
+ "bridges": {
+  "gate": {
+   "36": {
+    "count": 443,
+    "longest_move_mm": 19.317
+   }
+  },
+  "carrier": {
+   "16": {
+    "count": 1932,
+    "longest_move_mm": 32.433
+   },
+   "26": {
+    "count": 1294,
+    "longest_move_mm": 46.908
+   },
+   "32": {
+    "count": 320,
+    "longest_move_mm": 26.656
+   },
+   "66": {
+    "count": 149,
+    "longest_move_mm": 8.138
+   },
+   "206": {
+    "count": 144,
+    "longest_move_mm": 10.734
+   },
+   "207": {
+    "count": 168,
+    "longest_move_mm": 9.338
+   },
+   "256": {
+    "count": 439,
+    "longest_move_mm": 24.075
+   }
+  }
+ }
+}

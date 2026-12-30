@@ -1,0 +1,47 @@
+# Roller K22 · One-piece battery carrier
+
+**For an unpowered fit with an inert 147 × 50 × 44 mm gauge.** [CAD views](review.html) · [Full mechanical assembly](review/Roller-300-K22.limo) · [Editable carrier](carrier/carrier.limo) · [STEP](carrier/carrier.step) · [STL](carrier/carrier.stl) · [Register and evidence](register.json)
+
+K21 let us strap the case to a removable shoe on the bench. Both strap stations are behind the frame, so we can open them in place. K22 replaces the runners, separate shoe and four shoe fasteners with a single PETG carrier. The carrier stays on the frame while the case slides out. You lose the ability to swap a pre-strapped pack, and damage to a guide means replacing the whole carrier. The fully removable [K21 gate](../roller-k21/guard/gate.step) remains separate to allow straight rear extraction of the dummy. It occupies the charging face. **Keep the dummy away from the dock.** The gate-free arrangement lacks a positive rear stop. Neither arrangement is released for a real battery or charging.
+
+## What to print
+
+| X2D editable job | Saved toolpath | PETG | Duration | Profile cost |
+|---|---|---:|---:|---:|
+| [Carrier only](plate/K22-carrier.3mf) | [Slice](plate/K22-carrier.gcode.3mf) | 103.35 g | 3:20:40 | $1.45 |
+| [Bench set, gate then carrier](bench/K22-bench.3mf) | [Slice](bench/K22-bench.gcode.3mf) | 110.40 g | 3:35:38 | $1.54 |
+
+Choose one job. The bench set is for a first dummy trial. Use the carrier alone if you have a K21 gate. Both are by object, one black PETG Basic slot, X2D 0.4 mm, textured PEI, 0.20 mm layers, four walls, 15% gyroid, three bottom and five top layers, 3 mm outer brim. No supports, tower or slicer warnings. The red and teal are review colors. Material includes the brim at $13.99/kg. The [K21 jobs](../roller-k21/register.json) took 116.72 g and 3:49:13 before the gate. K22 saves **13.36 g and 28:33** on the carrier or **13.19 g and 33:29** including the gate. Differences use unrounded slicer totals. Bench savings include combining three jobs into one.
+
+The carrier lies flat, 150 × 126 × 52 mm, with the two posts up. Inspect the 6 mm vented floor, 2.8 mm cheeks, 3 mm outer rail walls, 3 mm front lip and the thin strips outside the slots. Inspect for warping, stringing and bridge sag, especially the stepped washer seats around layers 206–207. The only downward mesh faces above the bed are inside the four Ø10.4 wells at world Z71, 71.2 and 71.4. The slicer also marks bridge moves over infill. Path length alone does not give free span. The saved slices are estimates. No physical result has been recorded.
+
+The [K20 first drive coupon](../roller-k20/fit/K20-fit.3mf), both drive units, the [K21 holder](../roller-k21/holder/K21-holder.3mf) and [full frame](../roller-k21/chassis/K21-chassis.3mf) are unchanged. The half frame only tests one drive. Full four-post installation needs the full frame. Keep TPU for AMS out of the carrier job.
+
+## Parts and service order
+
+X forward, Y left, Z up. Dimensions in mm. Count one socket screw, Ø9 × 0.8 flat washer and plain AF7 × 3.2 nut for each M4 set. Use actual measurements from the kit. No shoe screws, inserts or printed threads here.
+
+| Interface | Count | How it fits |
+|---|---:|---|
+| Carrier to frame | 4 × M4 × 20 | X ±11, Y ±49. Head and washer up from below, washer against Z71, nut at Z86. |
+| Gate to carrier for dummy | 2 × M4 × 20 | X −111, Y ±35.5. Gate seats at Z37.2. Head and washer above, nut below. |
+| Electronics arm provision | 4 × M4 × 16 | X ±11, Y ±34. Seat Z34. Install separately validated feet before attaching frame. |
+| Case straps | 2 | 10 × 0.8 reference webbing, loose ends through 13 × 3 slots centered on X −91 and −49 at Y ±30. Actual ends and closure dimensions open. |
+
+The bench set uses six M4 × 20 sets versus eight mixed sets on K21. The tray on its own uses four. The complete vehicle still needs a separate stock count. Adding the four post screws to the two holders and wheel rims gives 24 M4 × 20 before the gate, above the photographed kit count of 20.
+
+1. Start loose on the bench. Check the frame surface, all holes, driver, washers and slot edges. Reject stringing, bow, sharp edges or a washer that fails to sit flat. Feed a loose strap end through each slot from below and park both ends outboard. The strap under the base now reaches Z29.2, 4 mm lower than on K21. Check underside wear and the bend at the slot. Do not force an oversized seam or buckle.
+2. For integrated fit, keep the carrier empty. Fit any qualified arms first. Offer the carrier squarely from below and retain the four frame nuts from the sides until engaged. Drive up through the wells. Check for full engagement and clamping. The nominal post screw tip allowance to the blind end is only 0.4 mm. The separate electronics module assembly and flexible leads require their own trial.
+3. With the dock, lead and gate clear, support the dummy at Z36 and slide it forward from the rear between the cheeks until it reaches the front lip at X19. Close both straps above the case. Verify the tails cannot reach the wheels. Lower the red gate behind the dummy and fit its two screws. The gap behind the seated dummy is nominally 0.8 mm. Check contact and release by hand without relying on strap friction for retention.
+4. Support the dummy throughout removal. Keep the lead unplugged and parked. Remove two gate screws and catch their nuts, lift the gate, release both straps and park the ends outside the guides. Pull straight back 170 mm with the wheels in place. No chassis fastener comes out. Check for witness marks, drag, case movement, strap wear, frame twist and loose hardware in both directions.
+
+## What the checks establish
+
+- [Reopened model](finish/reopen.json) has 67 features, 42 named views, zero errors. Drive views 1–29 are unchanged. Start with 36 for bare carrier, 39 for the bench set, 40 for strap routing, 41 for withdrawal and 42 for access. The first desktop session ended during capture refresh after [five images](review/reopen.json). A second private reopen captured the remaining three and verified the model stayed unchanged. The assembly contains mechanical references. Electronics arms are imported separately for verification.
+- [Installed check](scan.json) screened dock and bench states independently at 0.501 mm padding. Nineteen positive controls and 37 distinct intersections found no new overlap. The 51 unchanged drive features and poses reuse the [K21 scan](../roller-k21/scan.json), including two smooth servo pilot proxy conflicts. Test actual spline engagement and factory screw seating separately. Empty intersections alone give no clearance distance. The width stays 296.60 nominal, 299.40 with the [K21 tolerance allocation](../roller-k21/README.md). Check the actual wheels through both endplay limits and full rotation. Reject an exceeded allocation, over 149.90 per side or over 299.80 overall.
+- [Extraction](translation.json) uses a filled rectangular sweep X −298…19, Y ±25, Z36…80 containing the entire axial translation. Both sides clear at 0.69 offset and obstruct at 0.71. The frame clears 1.99 lift and obstructs 2.01. Gate arrest brackets 0.79 to 0.81. The gate and dock each obstruct withdrawal as expected. The forward plug release gauge at X19…75, Y ±21, Z41…75 has 2 mm nominal allowance above the lip. No simultaneous tilt, hand, loose strap or cable motion is proved.
+- [Strap trial](straps.json) covers four 11 × 1.6 rigid feed gauges and two 20 × 22 overhead access columns. These verify space for a flat end and access from above. Check closure thickness, grip, tension and the ability to park the ends physically. [S02 mounts](mount.json) and [S03 mounts](s03-mount.json) cover the ten stations, Ø9 driver envelopes, feet and displaced controls. The S03 run reuses the S02 routine label. Its imported STEP hashes identify the actual S03 arms. Unchanged frame [nut paths](../roller-k21/hardware.json) remain above the carrier.
+- The four service reports total 209 operations including controls. The [register](register.json) checks retained source metrics, 18 sketch circles, 20 exported hole rings, one closed connected mesh, unchanged drive poses, both plate receipts and conservative bounds against the two external electronics snapshots. With S03, no additional electronics bounds enter the strap, gate or extraction corridors. The separate 26 S03 overlay checks found no new volume overlap. Park the PD cable first. S03 reports only **0.32 mm nominal** from the RUN lead to the plug release envelope. Allow for real routing and dimensional variation. The [S03 mass study](../../electronics/stack-03/metrics.json) estimates the K22 rear face 2.84 mm low with assumed inputs. Weigh and measure assembled pitch before setting dock height. Electronics work is independent and may change.
+- Remaining gates include received case and harness dimensions, post flex and creep, strap abrasion, shock retention, actual balance, a removable restraint clear of charging contacts, contact travel and bumper loading. No powered, charging, strength, fatigue, noise or child-use qualification. No print or purchase was submitted.
+
+Run `py -B check22.py` here for the saved evidence. Add `--external` to require the original S02 and S03 files from the parallel electronics checkout. Run `py -B plate22.py plate` and `py -B bench22.py bench` to audit the stored toolpaths against the meshes. Recording scripts require fresh destinations. Mechanical retains this study under 32 MiB until superseded and unreferenced.
