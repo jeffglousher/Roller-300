@@ -1,0 +1,824 @@
+{
+ "runtime": {
+  "exe": "caf2e7511c339481de3af64eded5a55ceae80ea391a8db9610b179708d92a76d",
+  "engine": "265b4dc058be421b434d0673965c45f6bde2f98805ae31c4ccd0d33b7a478b3d"
+ },
+ "scripts": [
+  {
+   "path": "design/roller-k25/packed25.py",
+   "sha256": "010062d88ec622022cf0aef168d637e10e3e43e426c2215d0241336bb87549ef",
+   "bytes": 6475
+  },
+  {
+   "path": "design/roller-k25/geometry25.py",
+   "sha256": "d0d2a5862d7f52e7d61c7c00f87d65c53492f304616d3de9e007c00669066e20",
+   "bytes": 2939
+  },
+  {
+   "path": "design/roller-k25/check25.py",
+   "sha256": "b3adfa1b7eddcdfc10044a22f1f6d94f27b2f8f222c79601d67746de7af43a72",
+   "bytes": 7498
+  },
+  {
+   "path": "design/roller-k25/paths25.py",
+   "sha256": "987ab40fca620db1772f2b94190851226db43bd0647026812d3818b1eda59da9",
+   "bytes": 6658
+  }
+ ],
+ "k24": {
+  "path": "design/roller-k24/register.json",
+  "sha256": "c73d2fe222db86b7bf4e2a1a23bbc7e71408551063d0640c8ea462ac8c49f685",
+  "bytes": 19042
+ },
+ "files": [
+  {
+   "path": "design/roller-k25/twin/K25-Twin-PETG.3mf",
+   "sha256": "fba340b156aa352631dc5f869c7fea565f3299efdf3f1e4f434faac5623647a2",
+   "bytes": 6401775
+  },
+  {
+   "path": "design/roller-k25/twin/K25-Twin-PETG.gcode.3mf",
+   "sha256": "f94cd15da08b990751b22e3a8a6098891a21021860537e579da3f281e7f79316",
+   "bytes": 15899567
+  },
+  {
+   "path": "design/roller-k25/twin/slice.json",
+   "sha256": "23907e68058bfcb5e0658bea004075db7ff13e5b506c21cb1d483fc292aa9879",
+   "bytes": 7170
+  },
+  {
+   "path": "design/roller-k25/twin/paths.json",
+   "sha256": "49e90cd9f24dfbb52d0d29d910155d69ebb670b622f3e2b5a4a2bf16bd37feb4",
+   "bytes": 41552
+  },
+  {
+   "path": "design/roller-k25/twin/top.png",
+   "sha256": "ea09d9f7f90247925b8453687681f26d5a9352200f3c978429b81c2b0cd2c5d8",
+   "bytes": 17764
+  },
+  {
+   "path": "design/roller-k25/twin/plate.png",
+   "sha256": "9f2e36a560eb3eec19a9efdb7f8508358f9554ba9ede95833d18456c828560c4",
+   "bytes": 10438
+  }
+ ],
+ "geometry": {
+  "parts": [
+   {
+    "name": "frame",
+    "part": "frame",
+    "source": {
+     "path": "design/roller-k21/core/frame.stl",
+     "sha256": "67fd99b2ee3f92123d031cd036177a5e88b2db6068044c2e49636d33437dbe97",
+     "bytes": 592284
+    },
+    "pose": "assembly Z down",
+    "anchor_xy_deg": [
+     128.0,
+     128.0,
+     45
+    ],
+    "source_error_mm": 4.263256414560601e-13,
+    "triangles": 11844,
+    "part_index": 0,
+    "maximum_vertex_coordinate_difference_mm": 3.924218958673009e-07,
+    "placed_xyz_bounds_mm": [
+     [
+      8.498954010999995,
+      247.501045989
+     ],
+     [
+      8.498954010999995,
+      247.501045989
+     ],
+     [
+      0.0,
+      51.199997
+     ]
+    ]
+   },
+   {
+    "name": "lid-L",
+    "part": "lid",
+    "source": {
+     "path": "design/roller-k20/joint/lid.stl",
+     "sha256": "4cb0d70280fe27357a3cdaff5f8dc82b10991a91afca5d42dfd8277696fc4385",
+     "bytes": 250584
+    },
+    "pose": "assembly Z up",
+    "anchor_xy_deg": [
+     71.39,
+     66.01,
+     135
+    ],
+    "source_error_mm": 2.5579538487363607e-13,
+    "triangles": 5010,
+    "part_index": 1,
+    "maximum_vertex_coordinate_difference_mm": 1.4282591962455626e-06,
+    "placed_xyz_bounds_mm": [
+     [
+      16.412447777249994,
+      139.09547428075
+     ],
+     [
+      11.032447777249999,
+      133.71547428075002
+     ],
+     [
+      0.0,
+      31.0
+     ]
+    ]
+   },
+   {
+    "name": "wheel-center-L",
+    "part": "wheel-center",
+    "source": {
+     "path": "design/roller-k12/shaft/wheel-center.stl",
+     "sha256": "f8ecd67caf3a6074357518556e78a75673ea865f78876a7c231bafd293514a9a",
+     "bytes": 88284
+    },
+    "pose": "outboard down",
+    "anchor_xy_deg": [
+     28.7,
+     130.48,
+     0
+    ],
+    "source_error_mm": 3.552713678800501e-15,
+    "triangles": 1764,
+    "part_index": 2,
+    "maximum_vertex_coordinate_difference_mm": 7.629999998925996e-06,
+    "placed_xyz_bounds_mm": [
+     [
+      3.707448199999998,
+      53.692551800000004
+     ],
+     [
+      105.48372309999999,
+      155.4762769
+     ],
+     [
+      -7.629999998925996e-06,
+      16.299995430000003
+     ]
+    ]
+   },
+   {
+    "name": "receiver-L",
+    "part": "receiver",
+    "source": {
+     "path": "design/roller-k14/hub/receiver.stl",
+     "sha256": "dc5e4b097532eb94a80bb424477dc730863164704baf30125a67a9d54413e6a2",
+     "bytes": 4595784
+    },
+    "pose": "inboard down",
+    "anchor_xy_deg": [
+     26.95,
+     80.92,
+     0
+    ],
+    "source_error_mm": 1.4210854715202004e-14,
+    "triangles": 91914,
+    "part_index": 3,
+    "maximum_vertex_coordinate_difference_mm": 9.824218238918547e-08,
+    "placed_xyz_bounds_mm": [
+     [
+      6.449999999999999,
+      47.45
+     ],
+     [
+      60.42,
+      101.42
+     ],
+     [
+      0.0,
+      90.3999938
+     ]
+    ]
+   },
+   {
+    "name": "nut-L",
+    "part": "nut",
+    "source": {
+     "path": "design/roller-k10/hub/nut.stl",
+     "sha256": "8fd8f0f8468b803f2a15628e8ae5858fd6300de3ba20c56e1e63378c19c4c814",
+     "bytes": 4185584
+    },
+    "pose": "outboard down",
+    "anchor_xy_deg": [
+     132.51,
+     37.31,
+     0
+    ],
+    "source_error_mm": 0,
+    "triangles": 83710,
+    "part_index": 4,
+    "maximum_vertex_coordinate_difference_mm": 5.000000058430487e-08,
+    "placed_xyz_bounds_mm": [
+     [
+      112.50999999999999,
+      152.51
+     ],
+     [
+      17.310000000000002,
+      57.31
+     ],
+     [
+      0.0,
+      17.0499878
+     ]
+    ]
+   },
+   {
+    "name": "inner-L",
+    "part": "inner",
+    "source": {
+     "path": "design/roller-k13/shaft/inner.stl",
+     "sha256": "5adcadc8197278d937c97799b3db910a498129b02d391349a7a24f48de73168a",
+     "bytes": 33684
+    },
+    "pose": "inboard down",
+    "anchor_xy_deg": [
+     91.87,
+     25.68,
+     0
+    ],
+    "source_error_mm": 7.105427357601002e-15,
+    "triangles": 672,
+    "part_index": 5,
+    "maximum_vertex_coordinate_difference_mm": 4.960936905717972e-08,
+    "placed_xyz_bounds_mm": [
+     [
+      72.0700008,
+      111.6699992
+     ],
+     [
+      5.879996899999998,
+      45.480003100000005
+     ],
+     [
+      0.0,
+      21.0
+     ]
+    ]
+   },
+   {
+    "name": "donor-servo-adapter-L",
+    "part": "donor-servo-adapter",
+    "source": {
+     "path": "work/DS12-6007-inline-2026-12-05/bench-r4/donor-servo-adapter.stl",
+     "sha256": "a82f505fbd092750b509796f41f1472ce33db5b48a16efd25231d386f5d03a25",
+     "bytes": 135884
+    },
+    "pose": "outboard down",
+    "anchor_xy_deg": [
+     91.87,
+     25.68,
+     0
+    ],
+    "source_error_mm": 7.105427357601002e-15,
+    "triangles": 2716,
+    "part_index": 6,
+    "maximum_vertex_coordinate_difference_mm": 9.648437426790224e-08,
+    "placed_xyz_bounds_mm": [
+     [
+      77.87,
+      105.87
+     ],
+     [
+      11.68,
+      39.68
+     ],
+     [
+      0.0,
+      22.8999938
+     ]
+    ]
+   },
+   {
+    "name": "key-L",
+    "part": "key",
+    "source": {
+     "path": "design/roller-k10/lock/key.stl",
+     "sha256": "f2cb805d5718ea0dd456c5780e2121e2b377e4aad9eca9a3474570b99e6f6ef8",
+     "bytes": 7284
+    },
+    "pose": "outboard down",
+    "anchor_xy_deg": [
+     146.62,
+     9.83,
+     180
+    ],
+    "source_error_mm": 1.9539925233402755e-14,
+    "triangles": 144,
+    "part_index": 7,
+    "maximum_vertex_coordinate_difference_mm": 9.907348612614442e-07,
+    "placed_xyz_bounds_mm": [
+     [
+      118.8200008,
+      174.4199992
+     ],
+     [
+      3.83,
+      15.83
+     ],
+     [
+      0.0,
+      3.2000122
+     ]
+    ]
+   },
+   {
+    "name": "lid-R",
+    "part": "lid",
+    "source": {
+     "path": "design/roller-k20/joint/lid.stl",
+     "sha256": "4cb0d70280fe27357a3cdaff5f8dc82b10991a91afca5d42dfd8277696fc4385",
+     "bytes": 250584
+    },
+    "pose": "assembly Z up",
+    "anchor_xy_deg": [
+     184.61,
+     189.99,
+     315
+    ],
+    "source_error_mm": 2.5579538487363607e-13,
+    "triangles": 5010,
+    "part_index": 8,
+    "maximum_vertex_coordinate_difference_mm": 1.4282591962455626e-06,
+    "placed_xyz_bounds_mm": [
+     [
+      116.90452571925002,
+      239.58755222275002
+     ],
+     [
+      122.28452571925001,
+      244.96755222275002
+     ],
+     [
+      0.0,
+      31.0
+     ]
+    ]
+   },
+   {
+    "name": "wheel-center-R",
+    "part": "wheel-center",
+    "source": {
+     "path": "design/roller-k12/shaft/wheel-center.stl",
+     "sha256": "f8ecd67caf3a6074357518556e78a75673ea865f78876a7c231bafd293514a9a",
+     "bytes": 88284
+    },
+    "pose": "outboard down",
+    "anchor_xy_deg": [
+     227.3,
+     125.52000000000001,
+     180
+    ],
+    "source_error_mm": 0,
+    "triangles": 1764,
+    "part_index": 9,
+    "maximum_vertex_coordinate_difference_mm": 7.629999998925996e-06,
+    "placed_xyz_bounds_mm": [
+     [
+      202.3074482,
+      252.2925518
+     ],
+     [
+      100.5237231,
+      150.5162769
+     ],
+     [
+      -7.629999998925996e-06,
+      16.299995430000003
+     ]
+    ]
+   },
+   {
+    "name": "receiver-R",
+    "part": "receiver",
+    "source": {
+     "path": "design/roller-k14/hub/receiver.stl",
+     "sha256": "dc5e4b097532eb94a80bb424477dc730863164704baf30125a67a9d54413e6a2",
+     "bytes": 4595784
+    },
+    "pose": "inboard down",
+    "anchor_xy_deg": [
+     229.05,
+     175.07999999999998,
+     180
+    ],
+    "source_error_mm": 0,
+    "triangles": 91914,
+    "part_index": 10,
+    "maximum_vertex_coordinate_difference_mm": 9.824218238918547e-08,
+    "placed_xyz_bounds_mm": [
+     [
+      208.55,
+      249.55
+     ],
+     [
+      154.58,
+      195.58
+     ],
+     [
+      0.0,
+      90.3999938
+     ]
+    ]
+   },
+   {
+    "name": "nut-R",
+    "part": "nut",
+    "source": {
+     "path": "design/roller-k10/hub/nut.stl",
+     "sha256": "8fd8f0f8468b803f2a15628e8ae5858fd6300de3ba20c56e1e63378c19c4c814",
+     "bytes": 4185584
+    },
+    "pose": "outboard down",
+    "anchor_xy_deg": [
+     123.49000000000001,
+     218.69,
+     180
+    ],
+    "source_error_mm": 1.4210854715202004e-14,
+    "triangles": 83710,
+    "part_index": 11,
+    "maximum_vertex_coordinate_difference_mm": 5.000001124244591e-08,
+    "placed_xyz_bounds_mm": [
+     [
+      103.49,
+      143.49
+     ],
+     [
+      198.69,
+      238.69
+     ],
+     [
+      0.0,
+      17.0499878
+     ]
+    ]
+   },
+   {
+    "name": "inner-R",
+    "part": "inner",
+    "source": {
+     "path": "design/roller-k13/shaft/inner.stl",
+     "sha256": "5adcadc8197278d937c97799b3db910a498129b02d391349a7a24f48de73168a",
+     "bytes": 33684
+    },
+    "pose": "inboard down",
+    "anchor_xy_deg": [
+     164.13,
+     230.32,
+     180
+    ],
+    "source_error_mm": 0,
+    "triangles": 672,
+    "part_index": 12,
+    "maximum_vertex_coordinate_difference_mm": 4.9609383268034435e-08,
+    "placed_xyz_bounds_mm": [
+     [
+      144.3300008,
+      183.9299992
+     ],
+     [
+      210.5199969,
+      250.1200031
+     ],
+     [
+      0.0,
+      21.0
+     ]
+    ]
+   },
+   {
+    "name": "donor-servo-adapter-R",
+    "part": "donor-servo-adapter",
+    "source": {
+     "path": "work/DS12-6007-inline-2026-12-05/bench-r4/donor-servo-adapter.stl",
+     "sha256": "a82f505fbd092750b509796f41f1472ce33db5b48a16efd25231d386f5d03a25",
+     "bytes": 135884
+    },
+    "pose": "outboard down",
+    "anchor_xy_deg": [
+     164.13,
+     230.32,
+     180
+    ],
+    "source_error_mm": 0,
+    "triangles": 2716,
+    "part_index": 13,
+    "maximum_vertex_coordinate_difference_mm": 9.648437426790224e-08,
+    "placed_xyz_bounds_mm": [
+     [
+      150.13,
+      178.13
+     ],
+     [
+      216.32,
+      244.32
+     ],
+     [
+      0.0,
+      22.8999938
+     ]
+    ]
+   },
+   {
+    "name": "key-R",
+    "part": "key",
+    "source": {
+     "path": "design/roller-k10/lock/key.stl",
+     "sha256": "f2cb805d5718ea0dd456c5780e2121e2b377e4aad9eca9a3474570b99e6f6ef8",
+     "bytes": 7284
+    },
+    "pose": "outboard down",
+    "anchor_xy_deg": [
+     109.38,
+     246.17,
+     0
+    ],
+    "source_error_mm": 0,
+    "triangles": 144,
+    "part_index": 14,
+    "maximum_vertex_coordinate_difference_mm": 9.907348612614442e-07,
+    "placed_xyz_bounds_mm": [
+     [
+      81.5800008,
+      137.1799992
+     ],
+     [
+      240.17,
+      252.17
+     ],
+     [
+      0.0,
+      3.2000122
+     ]
+    ]
+   },
+   {
+    "name": "tool",
+    "part": "tool",
+    "source": {
+     "path": "design/roller-k10/lock/tool.stl",
+     "sha256": "415f8a4981d2062b5dd5937e90af88464fc15b1eb67c7f3038064ea4d63cb053",
+     "bytes": 2284
+    },
+    "pose": "outboard down",
+    "anchor_xy_deg": [
+     17.5,
+     13.06,
+     180
+    ],
+    "source_error_mm": 3.552713678800501e-15,
+    "triangles": 44,
+    "part_index": 15,
+    "maximum_vertex_coordinate_difference_mm": 9.90734863037801e-07,
+    "placed_xyz_bounds_mm": [
+     [
+      3.9499989000000006,
+      31.049999200000002
+     ],
+     [
+      4.0600000000000005,
+      22.060000000000002
+     ],
+     [
+      0.0,
+      5.2000122
+     ]
+    ]
+   }
+  ],
+  "nested": {
+   "L": {
+    "min_bore_radius_mm": 17.637654366405744,
+    "max_adapter_radius_mm": 14.0000004109281,
+    "projected_gap_mm": 3.637653955477644
+   },
+   "R": {
+    "min_bore_radius_mm": 17.63765436640575,
+    "max_adapter_radius_mm": 14.000000410928093,
+    "projected_gap_mm": 3.637653955477658
+   }
+  }
+ },
+ "settings": {
+  "print_sequence": "by layer",
+  "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+  "curr_bed_type": "Textured PEI Plate",
+  "layer_height": "0.2",
+  "wall_loops": "1",
+  "enable_support": "0",
+  "enable_prime_tower": "0",
+  "sparse_infill_density": "5%",
+  "sparse_infill_pattern": "gyroid",
+  "bottom_shell_layers": "3",
+  "top_shell_layers": "5",
+  "brim_type": "no_brim",
+  "brim_width": "0",
+  "filament_settings_id": [
+   "Bambu PETG Basic @BBL X2D 0.4 nozzle"
+  ],
+  "enable_arc_fitting": "0"
+ },
+ "bed_C": [
+  70,
+  70,
+  70,
+  70,
+  70,
+  0
+ ],
+ "margin_mm": 3.707449999999966,
+ "thread_paths": {
+  "receiver-L": {
+   "layers": [
+    369,
+    410
+   ],
+   "turn_layers": 16,
+   "pitch_mm": 3.2,
+   "repeat_error_deg": 2.599
+  },
+  "nut-L": {
+   "layers": [
+    46,
+    81
+   ],
+   "turn_layers": 16,
+   "pitch_mm": 3.2,
+   "repeat_error_deg": 4.926
+  },
+  "receiver-R": {
+   "layers": [
+    369,
+    410
+   ],
+   "turn_layers": 16,
+   "pitch_mm": 3.2,
+   "repeat_error_deg": 3.419
+  },
+  "nut-R": {
+   "layers": [
+    46,
+    81
+   ],
+   "turn_layers": 16,
+   "pitch_mm": 3.2,
+   "repeat_error_deg": 5.86
+  }
+ },
+ "bridge_interval_mm": {
+  "frame": 26.941,
+  "lid-L": 27.016,
+  "wheel-center-L": 21.237,
+  "receiver-L": 26.076,
+  "nut-L": 21.627,
+  "inner-L": 0,
+  "donor-servo-adapter-L": 18.897,
+  "key-L": 8.459,
+  "lid-R": 27.057,
+  "wheel-center-R": 21.174,
+  "receiver-R": 26.076,
+  "nut-R": 17.908,
+  "inner-R": 0,
+  "donor-servo-adapter-R": 18.912,
+  "key-R": 9.154,
+  "tool": 18.625
+ },
+ "filament": {
+  "filament_id": "GFG00",
+  "id": 1,
+  "main_used_g": 187.46604919433594,
+  "total_used_g": 187.46604919433594,
+  "material": "PETG",
+  "density_g_cm3": 1.25,
+  "deposited_features_g": {
+   "Custom": 0.0,
+   "Outer wall": 58.582948,
+   "Bottom surface": 7.334568,
+   "Gap infill": 0.650693,
+   "Brim": 0.450425,
+   "Internal solid infill": 33.805827,
+   "Sparse infill": 52.196129,
+   "Floating vertical shell": 11.116864,
+   "Bridge": 15.340743,
+   "Top surface": 7.77486,
+   "Overhang wall": 0.203945
+  },
+  "gcode_deposited_main_g": 187.457002,
+  "object_g": 187.006577,
+  "support_g": 0,
+  "brim_g": 0.450425,
+  "prime_tower_g": 0,
+  "slicer_total_minus_main_and_deposited_tower_g": 0.0
+ },
+ "PETG": {
+  "grams": 187.46604919433594,
+  "seconds": 25805,
+  "cost_USD": 2.62265002822876
+ },
+ "TPU": {
+  "report": {
+   "path": "design/roller-k24/flex/verified.json",
+   "sha256": "a430da2dd24e45aaf35f2b56251ce200882e4d103c2ee920d1eab6e48ab3bd2c",
+   "bytes": 8603
+  },
+  "project": {
+   "path": "design/roller-k24/flex/K24-flex.3mf",
+   "sha256": "8f4b2f6d2f3540b9f5eabdc2fe3939e940aecf708c4158d75fcab6d700c9cbaa",
+   "bytes": 92925
+  },
+  "slice": {
+   "path": "design/roller-k24/flex/K24-flex.gcode.3mf",
+   "sha256": "770c2ea93bde1a320a4895a63a0887720228125543179002022a0b11f3b952a0",
+   "bytes": 727152
+  },
+  "order": [
+   "cushion",
+   "liner",
+   "cushion",
+   "liner"
+  ],
+  "material": "TPU-AMS",
+  "grams": 6.22468376159668,
+  "seconds": 2002,
+  "cost_USD": 0.21780168481826784,
+  "plate": "06-TPU-both-drives.3mf",
+  "copies": 1
+ },
+ "total": {
+  "grams": 193.69073295593262,
+  "seconds": 27807,
+  "cost_USD": 2.840451713047028
+ },
+ "saved_vs_full_k24": {
+  "grams": 241.7957878112793,
+  "seconds": 38567,
+  "cost_USD": 3.382723071479797
+ },
+ "scope": "Offline one-wall fit screen only. No physical print or powered approval.",
+ "trials": {
+  "grid-6": {
+   "path": "design/roller-k25/grid-6.json",
+   "sha256": "e5385e3f6797e7930d10a59aeb44e88e5a330ff958fc9ff992bf758590bcc03e",
+   "bytes": 1003
+  },
+  "gyroid-8": {
+   "path": "design/roller-k25/gyroid-8.json",
+   "sha256": "b0e0b52af6162d8c31ec84d82b09ef19872a2fd745d0b74374c3082fc516ce33",
+   "bytes": 1011
+  },
+  "lightning-12": {
+   "path": "design/roller-k25/lightning-12.json",
+   "sha256": "d0a3dc1086d39bd3a330941e3752f843fa01aa8d78f61a2eb9a1e9fb20dde7ff",
+   "bytes": 657
+  },
+  "rectilinear-5": {
+   "path": "design/roller-k25/rectilinear-5.json",
+   "sha256": "6c0e55d2aba3e1eb45ecefba978a67128d75682776c2e281c83eeb4ab1dc78d2",
+   "bytes": 507
+  },
+  "support cubic-5": {
+   "path": "design/roller-k25/support cubic-5.json",
+   "sha256": "440aaabb4d5acadeaba6034b0ea6b15c8f9f75fde10e676f2ecc2da92ce5b834",
+   "bytes": 509
+  },
+  "supportcubic-5": {
+   "path": "design/roller-k25/supportcubic-5.json",
+   "sha256": "fc2d189160107f7cf0c61abb403a3fe13aea35ccb5927c00e3a069628d03cbd9",
+   "bytes": 1019
+  },
+  "zig-zag-5": {
+   "path": "design/roller-k25/zig-zag-5.json",
+   "sha256": "c4c52bb2fcddb1a214d808747564b4f0dad354a1f2aba273d8a451513926af05",
+   "bytes": 1009
+  }
+ },
+ "controls": [
+  {
+   "path": "design/roller-k25/bed.json",
+   "sha256": "751a978a11dd1095355b490feca80b1f7f4059a18261ebcd0a80d44705b77e5d",
+   "bytes": 1184
+  },
+  {
+   "path": "design/roller-k25/twin/sequential.json",
+   "sha256": "f26e74bbff3056bc6a59cf5cbbd1c575809a1e4203aebdd36a686f164e5299d4",
+   "bytes": 1205
+  },
+  {
+   "path": "design/roller-k25/rejected/sequential.json",
+   "sha256": "9c6e06ac66b89fa74159bcdddbfa4a836e72ab43da454b6d4de9efe7f8f1048e",
+   "bytes": 1206
+  },
+  {
+   "path": "design/roller-k25/rejected/plate/slice.json",
+   "sha256": "188e1d6e6aff65e1c35e4d18eb299f771ce82b619b989e697f25f5c36b9d289a",
+   "bytes": 936
+  }
+ ]
+}
