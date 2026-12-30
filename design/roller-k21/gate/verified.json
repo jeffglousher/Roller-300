@@ -1,0 +1,206 @@
+{
+ "job": {
+  "files": [
+   {
+    "path": "design/roller-k21/gate/K21-gate.3mf",
+    "sha256": "6b30bfe4c7913b7d3452e223fd2a17c7008d09537f7bafa0f65fb6eb1417e549",
+    "bytes": 20302
+   },
+   {
+    "path": "design/roller-k21/gate/K21-gate.gcode.3mf",
+    "sha256": "abc13342deaeff7909ff8134cc1af35c38c900bb6a7571411809f47195fe2de1",
+    "bytes": 294710
+   },
+   {
+    "path": "design/roller-k21/gate/K21-gate.json",
+    "sha256": "f41cce40c4bd2c8c243fce201a15ce48c3746d8d82794acb7957bb3f280dd476",
+    "bytes": 2663
+   },
+   {
+    "path": "design/roller-k21/gate/K21-gate.png",
+    "sha256": "b6c6a624d73d053434c31fc8ad0c064493e0dbc30977bd2c50c5524a49ad5daf",
+    "bytes": 3222
+   }
+  ],
+  "gcode_sha256": "d3d1b28b726ec8002341c1b9a69d0b823afc58ddbfd78083d8dca41bbaa8e94c",
+  "settings": {
+   "print_sequence": "by object",
+   "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+   "curr_bed_type": "Textured PEI Plate",
+   "layer_height": "0.2",
+   "wall_loops": "4",
+   "enable_support": "0",
+   "enable_prime_tower": "0",
+   "sparse_infill_density": "15%",
+   "sparse_infill_pattern": "gyroid",
+   "bottom_shell_layers": "3",
+   "top_shell_layers": "5",
+   "brim_type": "outer_only",
+   "brim_width": "3",
+   "filament_settings_id": [
+    "Bambu PETG Basic @BBL X2D 0.4 nozzle"
+   ],
+   "filament_ids": [
+    "GFG00"
+   ],
+   "filament_colour": [
+    "#000000"
+   ],
+   "filament_map": [
+    "1"
+   ],
+   "filament_nozzle_map": [
+    "1"
+   ],
+   "physical_extruder_map": [
+    "1",
+    "0"
+   ]
+  },
+  "bed_bbox_mm": [
+   109.65757,
+   84.15757,
+   146.34241,
+   171.84241
+  ],
+  "paths": {
+   "order": [
+    {
+     "name": "gate",
+     "slot": 1,
+     "center_mm": [
+      128,
+      128
+     ],
+     "layers": 40,
+     "last_z_mm": 8.0,
+     "features": {
+      "Brim": 368,
+      "Outer wall": 4444,
+      "Inner wall": 13073,
+      "Gap infill": 1165,
+      "Bottom surface": 421,
+      "Internal solid infill": 2734,
+      "Sparse infill": 12069,
+      "Floating vertical shell": 139,
+      "Bridge": 443,
+      "Top surface": 271
+     },
+     "inspection_layers": {
+      "Floating vertical shell": [
+       35,
+       36
+      ],
+      "Bridge": [
+       36
+      ]
+     },
+     "stl": {
+      "path": "design/roller-k21/guard/gate.stl",
+      "sha256": "421a37e3425d023153ce85333f0632efd13ac1ce637538872bdb39225b9e2ecc",
+      "bytes": 36684
+     },
+     "pose": "assembly Z down",
+     "max_source_error_mm": 0.0
+    }
+   ],
+   "bed_commands_C": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    0
+   ],
+   "ams_logical_selection_zero_based": [
+    0,
+    0
+   ],
+   "flush_lengths_mm": []
+  },
+  "geometry": {
+   "normal_parts": [
+    {
+     "part_index": 0,
+     "triangles": 732,
+     "maximum_vertex_coordinate_difference_mm": 4.951172627443157e-08,
+     "placed_xyz_bounds_mm": [
+      [
+       112.5,
+       143.5
+      ],
+      [
+       87.0,
+       169.0
+      ],
+      [
+       0.0,
+       8.0
+      ]
+     ]
+    }
+   ],
+   "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+   "support_blockers_excluded_from_normal_part_comparison": true,
+   "passed": true
+  },
+  "seconds": 1194,
+  "filaments": [
+   {
+    "filament_id": "GFG00",
+    "id": 1,
+    "main_used_g": 6.865708827972412,
+    "total_used_g": 6.865708827972412,
+    "material": "PETG",
+    "density_g_cm3": 1.25,
+    "deposited_features_g": {
+     "Custom": 0.0,
+     "Brim": 0.170017,
+     "Outer wall": 1.069211,
+     "Inner wall": 3.427868,
+     "Gap infill": 0.012071,
+     "Bottom surface": 0.111679,
+     "Internal solid infill": 0.691003,
+     "Sparse infill": 0.940494,
+     "Floating vertical shell": 0.025507,
+     "Bridge": 0.188006,
+     "Top surface": 0.220834
+    },
+    "gcode_deposited_main_g": 6.85669,
+    "object_g": 6.686673000000001,
+    "support_g": 0,
+    "brim_g": 0.170017,
+    "prime_tower_g": 0,
+    "slicer_total_minus_main_and_deposited_tower_g": 0.0,
+    "slot": 1,
+    "profile_price_per_kg": 13.99
+   }
+  ],
+  "changes": 0,
+  "grams": 6.865708827972412,
+  "estimated_USD": 0.09605126650333405
+ },
+ "script": {
+  "path": "design/roller-k21/plate21.py",
+  "sha256": "5f688af938697f2159dfd86c25adfee958d8a5aafd155fb8030a06b9a152b705",
+  "bytes": 2549
+ },
+ "helper": {
+  "path": "design/roller-k20/plate20.py",
+  "sha256": "e3f263f0d64f388de2b5a3c3b73f2d9e8ddfde09dad07f59b5166b7036efa0bd",
+  "bytes": 3998
+ },
+ "parent": {
+  "path": "design/roller-k15/pack/verified.json",
+  "sha256": "81d4a4ef876b7da33b448e8097808a854f024210be9dbe8426075e829bc4e31c",
+  "bytes": 17784
+ },
+ "bridges": {
+  "gate": {
+   "36": {
+    "count": 443,
+    "longest_move_mm": 19.317
+   }
+  }
+ }
+}

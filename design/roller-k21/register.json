@@ -1,0 +1,784 @@
+{
+ "release": false,
+ "scope": "K21 disconnected fit study. Arm hardware and dock separate. No real pack qualification.",
+ "assembly": {
+  "path": "design/roller-k21/review/Roller-300-K21.limo",
+  "sha256": "e31816ae5b5e156c28a8047528b5e36f44c3e716bc01c617d82b20c6f573dd77",
+  "bytes": 3216701
+ },
+ "bench": {
+  "path": "design/roller-k21/bench/K21-bench.limo",
+  "sha256": "f162e7f3b3c294f0b2046c4cdcfed4d9b49958ca60510942e6807a525d16ba3b",
+  "bytes": 217177
+ },
+ "inherited": {
+  "path": "design/roller-k20/register.json",
+  "sha256": "f7eca86e231355d04f01bb4e9e7a7a1276b9f1584a95bb9e0f303a1ef2b49105",
+  "bytes": 22597
+ },
+ "unchanged_inputs": {
+  "path": "design/roller-k20/fit/verified.json",
+  "sha256": "0ac0108e24930cbde76d959542b4bfac1c8c27e5963f7e4df15dbe7d225196a8",
+  "bytes": 9790
+ },
+ "drivetrain": {
+  "input_peg": 14,
+  "input_socket": 21,
+  "input_free_land": 3.65,
+  "liner_free_land": 2.65,
+  "shoulder": 83,
+  "A": [
+   83,
+   93
+  ],
+  "inner": [
+   93,
+   114
+  ],
+  "B": [
+   114,
+   124
+  ],
+  "stop": 124.3,
+  "center_distance": 31,
+  "stack_length": 41,
+  "pocket_length": 41.3,
+  "axial_allowance": 0.3,
+  "journal": 34.9,
+  "seat": 55.2,
+  "cap_opening": 50.4,
+  "land": 39.6,
+  "cover_end": 127.5,
+  "lip_A": 2.4,
+  "lip_B": 3.2,
+  "bearing_end_start": 80.6,
+  "cover_start": 12,
+  "cover_top": 154,
+  "servo_contact": 133.5,
+  "minimum_crown_thickness": 3.4
+ },
+ "parts": {
+  "frame": {
+   "body": 1,
+   "step": {
+    "path": "design/roller-k21/core/frame.step",
+    "sha256": "9c61f17898ab3e2852294198f55b4b583504f5a42ce3d73eb49fff7cde7907c5",
+    "bytes": 799194
+   },
+   "stl": {
+    "path": "design/roller-k21/core/frame.stl",
+    "sha256": "67fd99b2ee3f92123d031cd036177a5e88b2db6068044c2e49636d33437dbe97",
+    "bytes": 592284
+   },
+   "mesh": {
+    "triangle_count": 11844,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -41.5,
+     -127.5,
+     82.0
+    ],
+    "bbox_max_mm": [
+     41.5,
+     127.5,
+     133.1999969482422
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 364947.1573655652,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "assembly Z down"
+  },
+  "frame-coupon": {
+   "body": 24,
+   "step": {
+    "path": "design/roller-k21/core/frame-coupon.step",
+    "sha256": "fb6a44bc4a9b117c5b8cfa66b6a19a323b2493f1a198674de5963c5d2e593c3c",
+    "bytes": 413717
+   },
+   "stl": {
+    "path": "design/roller-k21/core/frame-coupon.stl",
+    "sha256": "3fadc5e5f4a5194edb76fd60b0b9fc51e63554ea22663425b0d709c99dac84a1",
+    "bytes": 297284
+   },
+   "mesh": {
+    "triangle_count": 5944,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -41.5,
+     0.0,
+     82.0
+    ],
+    "bbox_max_mm": [
+     41.5,
+     127.5,
+     133.1999969482422
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 182473.57869104503,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "assembly Z down"
+  },
+  "cradle": {
+   "body": 1,
+   "step": {
+    "path": "design/roller-k21/lower/cradle.step",
+    "sha256": "8582c6bf9fe688ef0b07749f2afd127ab2245ad805ce5c53f7c8552e629592c5",
+    "bytes": 389361
+   },
+   "stl": {
+    "path": "design/roller-k21/lower/cradle.stl",
+    "sha256": "8575f38d46b92547bac9ea57419df37d94b0f7faaa061e104ab0c3f6948c3503",
+    "bytes": 287284
+   },
+   "mesh": {
+    "triangle_count": 5744,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -128.0,
+     -63.0,
+     30.0
+    ],
+    "bbox_max_mm": [
+     19.700000762939453,
+     63.0,
+     82.0
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 107860.9941242299,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "assembly Z down"
+  },
+  "shoe": {
+   "body": 42,
+   "step": {
+    "path": "design/roller-k21/lower/shoe.step",
+    "sha256": "7adda286b198e9dbf3574d07226af85db990aa38336b17a7a516396b5710cd77",
+    "bytes": 204731
+   },
+   "stl": {
+    "path": "design/roller-k21/lower/shoe.stl",
+    "sha256": "6a50a9e6d80a2d7f79386a91ab0b377803c3152c60ddeaff2e50b73aa84d5155",
+    "bytes": 79484
+   },
+   "mesh": {
+    "triangle_count": 1588,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -122.0,
+     -42.0,
+     34.0
+    ],
+    "bbox_max_mm": [
+     22.0,
+     42.0,
+     45.0
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 23571.41578471321,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "assembly Z down"
+  },
+  "pack": {
+   "body": 1,
+   "step": {
+    "path": "design/roller-k21/fixtures/pack.step",
+    "sha256": "03df4c7c49adc0898ccf40daa86d56e14bfae4a72cf2c69c9ee6d90966854c73",
+    "bytes": 15576
+   }
+  },
+  "boot": {
+   "body": 2,
+   "step": {
+    "path": "design/roller-k21/fixtures/boot.step",
+    "sha256": "de00ccfc680526cbc6b333e6252fb083aabf6bd3e385a7543538c613a1027e4f",
+    "bytes": 15506
+   }
+  },
+  "base": {
+   "body": 3,
+   "step": {
+    "path": "design/roller-k21/fixtures/base.step",
+    "sha256": "04440dea884f36b40bf001664c6b1e8ed2090d9e36ff2614354ec862f557ba1c",
+    "bytes": 15757
+   }
+  },
+  "stop-R": {
+   "body": 4,
+   "step": {
+    "path": "design/roller-k21/fixtures/stop-R.step",
+    "sha256": "62afca28c37be3cbadc68e7464c3b8de311bd069651f1985f66d60bcfca792cc",
+    "bytes": 15608
+   }
+  },
+  "stop-L": {
+   "body": 5,
+   "step": {
+    "path": "design/roller-k21/fixtures/stop-L.step",
+    "sha256": "11d7161a6e99514be01ec6b51784f3c5be86821d572db00fb749ce3d5519cb15",
+    "bytes": 15582
+   }
+  },
+  "back": {
+   "body": 6,
+   "step": {
+    "path": "design/roller-k21/fixtures/back.step",
+    "sha256": "947690609db8642616a77bda1243ad304647be0bf0a361cf4dac9db6a64299a7",
+    "bytes": 15578
+   }
+  },
+  "band-96": {
+   "body": 7,
+   "step": {
+    "path": "design/roller-k21/fixtures/band-96.step",
+    "sha256": "45796aa88535ec1390349163df83d1e7762ef88a181a121bb979adb33dc68c78",
+    "bytes": 30477
+   }
+  },
+  "band-54": {
+   "body": 9,
+   "step": {
+    "path": "design/roller-k21/fixtures/band-54.step",
+    "sha256": "b9c2a615f6b0caaf25f84a8e00f774d56604d99646b41cd2a2b0ba84fafc789e",
+    "bytes": 30477
+   }
+  },
+  "post0": {
+   "body": 11,
+   "step": {
+    "path": "design/roller-k21/fixtures/post0.step",
+    "sha256": "9686608a6de3eb58beea8d89a6e62ec9c88f9101ad264b40aa3a033c24b30bff",
+    "bytes": 40563
+   }
+  },
+  "post1": {
+   "body": 17,
+   "step": {
+    "path": "design/roller-k21/fixtures/post1.step",
+    "sha256": "a87af5d39439a9ea043eac476b3b57220abcab606bb877939baf9599bb7e0d73",
+    "bytes": 40529
+   }
+  },
+  "post2": {
+   "body": 23,
+   "step": {
+    "path": "design/roller-k21/fixtures/post2.step",
+    "sha256": "bd062be7690f09be42ac135b5ff346ef509443b220a12ef43c62aebc969ad5ee",
+    "bytes": 40511
+   }
+  },
+  "post3": {
+   "body": 29,
+   "step": {
+    "path": "design/roller-k21/fixtures/post3.step",
+    "sha256": "d800227c1c1f289bb7b324f84a53f409802fc4946e6757101e20561a06e61eaf",
+    "bytes": 40475
+   }
+  },
+  "shoe-fix0": {
+   "body": 35,
+   "step": {
+    "path": "design/roller-k21/fixtures/shoe-fix0.step",
+    "sha256": "4d36c0016de0c45ca1c70583e5f26fea0dd8d5236662868b52284ff17b29b276",
+    "bytes": 40760
+   }
+  },
+  "shoe-fix1": {
+   "body": 41,
+   "step": {
+    "path": "design/roller-k21/fixtures/shoe-fix1.step",
+    "sha256": "e6b3eb78895d26684eb1418f294d5a3913a1186ee73541d592fa527304422c1f",
+    "bytes": 40711
+   }
+  },
+  "shoe-fix2": {
+   "body": 47,
+   "step": {
+    "path": "design/roller-k21/fixtures/shoe-fix2.step",
+    "sha256": "506b00be96b883ee5d986052b502a63ed179c3ebae88ec8dd736792b6714f0db",
+    "bytes": 40714
+   }
+  },
+  "shoe-fix3": {
+   "body": 53,
+   "step": {
+    "path": "design/roller-k21/fixtures/shoe-fix3.step",
+    "sha256": "15cfec9aa7663c6e96cc76d44dd95e611d05c25c4058c9f9f5d3441ec505aa5b",
+    "bytes": 40665
+   }
+  },
+  "gate": {
+   "body": 1,
+   "step": {
+    "path": "design/roller-k21/guard/gate.step",
+    "sha256": "bcd49243b2da49e1e232a89ad01d89d26d4d7b40d9e956b4c909cca21224190b",
+    "bytes": 61105
+   },
+   "stl": {
+    "path": "design/roller-k21/guard/gate.stl",
+    "sha256": "421a37e3425d023153ce85333f0632efd13ac1ce637538872bdb39225b9e2ecc",
+    "bytes": 36684
+   },
+   "mesh": {
+    "triangle_count": 732,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -135.0,
+     -41.0,
+     37.20000076293945
+    ],
+    "bbox_max_mm": [
+     -104.0,
+     41.0,
+     45.20000076293945
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 8438.566736051744,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "assembly Z down"
+  },
+  "gate-right": {
+   "body": 4,
+   "step": {
+    "path": "design/roller-k21/guard/gate-right.step",
+    "sha256": "ff1956e0f513c7de08ce99239c257a2f1f5ee1207c1a0449624efbb4e7b31fd9",
+    "bytes": 40758
+   }
+  },
+  "gate-left": {
+   "body": 10,
+   "step": {
+    "path": "design/roller-k21/guard/gate-left.step",
+    "sha256": "676028918ad5f919ec8b4e3390b081b649d923ac18afb591bddc0beee497cfe0",
+    "bytes": 40709
+   }
+  }
+ },
+ "jobs": {
+  "holder": {
+   "report": {
+    "path": "design/roller-k21/holder/verified.json",
+    "sha256": "dc1781a7aad45893ed99a2bbfea9fbeb0e0bd40b5be893417b1b7b622ecec15a",
+    "bytes": 11293
+   },
+   "grams": 137.5874786376953,
+   "seconds": 16745,
+   "cost_USD": 1.9248488261413574
+  },
+  "chassis": {
+   "report": {
+    "path": "design/roller-k21/chassis/verified.json",
+    "sha256": "2f105ee6b59a1ac38d185329f3c6f38711c123ca750600a6cc82ffd6976408c9",
+    "bytes": 7915
+   },
+   "grams": 171.89242553710938,
+   "seconds": 19597,
+   "cost_USD": 2.40477503326416
+  },
+  "cradle": {
+   "report": {
+    "path": "design/roller-k21/cradle/verified.json",
+    "sha256": "66075529fbe89c6a79a0a2bf36342ee2f4f5696155d4ec5c0f0c33afa5a7e34f",
+    "bytes": 5379
+   },
+   "grams": 92.2610092163086,
+   "seconds": 10703,
+   "cost_USD": 1.2907315189361572
+  },
+  "shoe": {
+   "report": {
+    "path": "design/roller-k21/shoe/verified.json",
+    "sha256": "40a597167a5bd2c2890940e0125dd041526ddb494c9a40b9bc678eb3936f8aed",
+    "bytes": 4897
+   },
+   "grams": 24.457538604736328,
+   "seconds": 3050,
+   "cost_USD": 0.3421609650802612
+  },
+  "gate": {
+   "report": {
+    "path": "design/roller-k21/gate/verified.json",
+    "sha256": "495992119e36914d7338b0ce6158d87719d935329aa0e9c1bd2acbc16c7bea86",
+    "bytes": 4803
+   },
+   "grams": 6.865708827972412,
+   "seconds": 1194,
+   "cost_USD": 0.09605126650333405
+  }
+ },
+ "hardware": {
+  "cradle": [
+   "4 M4x20",
+   "4 flat washers",
+   "4 AF7 nuts"
+  ],
+  "shoe": [
+   "4 M4x12",
+   "4 flat washers",
+   "4 AF7 nuts",
+   "2 webbing loops 10 x 0.8 envelope"
+  ],
+  "gate": "Replace both rear M4x12 with M4x20. Same nuts and washers. No dock.",
+  "arm_reservation": "4 M4x16 with washers and nuts in S02 only."
+ },
+ "pair_report": {
+  "path": "design/roller-k21/scan.json",
+  "sha256": "d263ad582cccb10d6cedf743de1bc0cfd8c05d3c1a2c5d69f4dd369d6720d038",
+  "bytes": 196919
+ },
+ "centers": {
+  "path": "design/roller-k21/centers.json",
+  "sha256": "faa5ffe9dff21e717a226164e00f57cf6ebb2c81f4cbef5260fa255ff230852c",
+  "bytes": 11575
+ },
+ "studies": {
+  "hardware": {
+   "report": {
+    "path": "design/roller-k21/hardware.json",
+    "sha256": "173a517f48d5ec436a5183e3a58c1ff52e83d581d35d1b7947096b2baeb74e71",
+    "bytes": 70191
+   },
+   "operations": 66,
+   "controls": 30
+  },
+  "frame": {
+   "report": {
+    "path": "design/roller-k21/frame.json",
+    "sha256": "a5ba234237afecac1754dd2c1de6c1384543093fe72a6d41904932194d7b8f55",
+    "bytes": 25607
+   },
+   "operations": 17,
+   "controls": 9
+  },
+  "slide": {
+   "report": {
+    "path": "design/roller-k21/slide.json",
+    "sha256": "7d2f06f57619b4cad34403562049e8ed6315aeed385cc6b29f6b5befa92fa989",
+    "bytes": 52211
+   },
+   "operations": 45,
+   "controls": 19
+  },
+  "sample": {
+   "report": {
+    "path": "design/roller-k21/sample.json",
+    "sha256": "27f6d36bc9bd3491bb8043c5116491b321a6feb346224b3cd806b4b353cd639c",
+    "bytes": 37935
+   },
+   "operations": 29,
+   "controls": 15
+  },
+  "drop": {
+   "report": {
+    "path": "design/roller-k21/drop.json",
+    "sha256": "4dbcebb03cff499c51896e36810c493769cbfd63faaac2dafd947d2d129ebfcd",
+    "bytes": 34348
+   },
+   "operations": 24,
+   "controls": 13
+  },
+  "gate-check": {
+   "report": {
+    "path": "design/roller-k21/gate-check.json",
+    "sha256": "f85efd7fc118d99136372a447c944d6fc9d37080e849233654e613d2a0c2748c",
+    "bytes": 42735
+   },
+   "operations": 34,
+   "controls": 13
+  }
+ },
+ "electrical_snapshot": {
+  "references": {
+   "joint": {
+    "path": "electronics/stack-01/joint.json",
+    "sha256": "f01dbd32a04a0753ab6f03788e56c9a669d0b5ae7e5249c1ec94855d1a38284d",
+    "bytes": 80273
+   },
+   "joint-static": {
+    "path": "electronics/stack-01/joint-static.json",
+    "sha256": "ba34382ecc50d63c5b6c9ed41c6de46aadde088b11b18a16ac96dc6e6146a8f3",
+    "bytes": 4671
+   },
+   "delta": {
+    "path": "electronics/stack-01/delta.json",
+    "sha256": "423867cea367500643b0808cc027f5861800216559023e407117025b6175193c",
+    "bytes": 17295
+   },
+   "joint-captures": {
+    "path": "electronics/stack-01/joint-captures.json",
+    "sha256": "f361f0c974df4661210cea2b4515ba6c7cda5a2f7c16dbde9066bda1b3e51109",
+    "bytes": 1430
+   }
+  },
+  "inputs": {
+   "frame": {
+    "path": "design/roller-k21/core/frame.step",
+    "sha256": "9c61f17898ab3e2852294198f55b4b583504f5a42ce3d73eb49fff7cde7907c5",
+    "bytes": 799194
+   },
+   "cradle": {
+    "path": "design/roller-k21/lower/cradle.step",
+    "sha256": "8582c6bf9fe688ef0b07749f2afd127ab2245ad805ce5c53f7c8552e629592c5",
+    "bytes": 389361
+   },
+   "shoe": {
+    "path": "design/roller-k21/lower/shoe.step",
+    "sha256": "7adda286b198e9dbf3574d07226af85db990aa38336b17a7a516396b5710cd77",
+    "bytes": 204731
+   },
+   "band-96": {
+    "path": "design/roller-k21/fixtures/band-96.step",
+    "sha256": "45796aa88535ec1390349163df83d1e7762ef88a181a121bb979adb33dc68c78",
+    "bytes": 30477
+   },
+   "band-54": {
+    "path": "design/roller-k21/fixtures/band-54.step",
+    "sha256": "b9c2a615f6b0caaf25f84a8e00f774d56604d99646b41cd2a2b0ba84fafc789e",
+    "bytes": 30477
+   },
+   "post0": {
+    "path": "design/roller-k21/fixtures/post0.step",
+    "sha256": "9686608a6de3eb58beea8d89a6e62ec9c88f9101ad264b40aa3a033c24b30bff",
+    "bytes": 40563
+   },
+   "post1": {
+    "path": "design/roller-k21/fixtures/post1.step",
+    "sha256": "a87af5d39439a9ea043eac476b3b57220abcab606bb877939baf9599bb7e0d73",
+    "bytes": 40529
+   },
+   "post2": {
+    "path": "design/roller-k21/fixtures/post2.step",
+    "sha256": "bd062be7690f09be42ac135b5ff346ef509443b220a12ef43c62aebc969ad5ee",
+    "bytes": 40511
+   },
+   "post3": {
+    "path": "design/roller-k21/fixtures/post3.step",
+    "sha256": "d800227c1c1f289bb7b324f84a53f409802fc4946e6757101e20561a06e61eaf",
+    "bytes": 40475
+   },
+   "shoe-fix0": {
+    "path": "design/roller-k21/fixtures/shoe-fix0.step",
+    "sha256": "4d36c0016de0c45ca1c70583e5f26fea0dd8d5236662868b52284ff17b29b276",
+    "bytes": 40760
+   },
+   "shoe-fix1": {
+    "path": "design/roller-k21/fixtures/shoe-fix1.step",
+    "sha256": "e6b3eb78895d26684eb1418f294d5a3913a1186ee73541d592fa527304422c1f",
+    "bytes": 40711
+   },
+   "shoe-fix2": {
+    "path": "design/roller-k21/fixtures/shoe-fix2.step",
+    "sha256": "506b00be96b883ee5d986052b502a63ed179c3ebae88ec8dd736792b6714f0db",
+    "bytes": 40714
+   },
+   "shoe-fix3": {
+    "path": "design/roller-k21/fixtures/shoe-fix3.step",
+    "sha256": "15cfec9aa7663c6e96cc76d44dd95e611d05c25c4058c9f9f5d3441ec505aa5b",
+    "bytes": 40665
+   }
+  },
+  "model": {
+   "path": "electronics/stack-01/S02.limo",
+   "sha256": "c06833e30b71e0d4d61b359df7d5f26f08fdf1246b0989e7da34a93a55d8ec52",
+   "bytes": 4853547
+  },
+  "exact": 226,
+  "overlap": [],
+  "pitch": [
+   {
+    "nose_down_deg": -12,
+    "ground_lower_bound_mm": 4.106,
+    "body": "K21 shoe bolt 0",
+    "rear_centre_delta_z_mm": -25.192,
+    "rear_centre_x_mm": -111.689,
+    "face_skew_over_44_mm": 9.148,
+    "stop_to_face_skew_over_50_mm": 10.396
+   },
+   {
+    "nose_down_deg": -10,
+    "ground_lower_bound_mm": 7.417,
+    "body": "K21 shoe bolt 0",
+    "rear_centre_delta_z_mm": -21.239,
+    "rear_centre_x_mm": -114.768,
+    "face_skew_over_44_mm": 7.641,
+    "stop_to_face_skew_over_50_mm": 8.682
+   },
+   {
+    "nose_down_deg": -5,
+    "ground_lower_bound_mm": 16.303,
+    "body": "K21 shoe bolt 0",
+    "rear_centre_delta_z_mm": -10.909,
+    "rear_centre_x_mm": -121.848,
+    "face_skew_over_44_mm": 3.835,
+    "stop_to_face_skew_over_50_mm": 4.358
+   },
+   {
+    "nose_down_deg": -3,
+    "ground_lower_bound_mm": 20.088,
+    "body": "K21 shoe bolt 0",
+    "rear_centre_delta_z_mm": -6.61,
+    "rear_centre_x_mm": -124.423,
+    "face_skew_over_44_mm": 2.303,
+    "stop_to_face_skew_over_50_mm": 2.617
+   },
+   {
+    "nose_down_deg": 0,
+    "ground_lower_bound_mm": 25.2,
+    "body": "Head Arm (-11, -34)",
+    "rear_centre_delta_z_mm": 0.0,
+    "rear_centre_x_mm": -128.0,
+    "face_skew_over_44_mm": 0.0,
+    "stop_to_face_skew_over_50_mm": 0.0
+   },
+   {
+    "nose_down_deg": 3,
+    "ground_lower_bound_mm": 24.575,
+    "body": "Head Arm (11, -34)",
+    "rear_centre_delta_z_mm": 6.788,
+    "rear_centre_x_mm": -131.226,
+    "face_skew_over_44_mm": 2.303,
+    "stop_to_face_skew_over_50_mm": 2.617
+   },
+   {
+    "nose_down_deg": 5,
+    "ground_lower_bound_mm": 23.793,
+    "body": "Arm 1",
+    "rear_centre_delta_z_mm": 11.403,
+    "rear_centre_x_mm": -133.178,
+    "face_skew_over_44_mm": 3.835,
+    "stop_to_face_skew_over_50_mm": 4.358
+   },
+   {
+    "nose_down_deg": 10,
+    "ground_lower_bound_mm": 14.341,
+    "body": "Arm 1",
+    "rear_centre_delta_z_mm": 23.214,
+    "rear_centre_x_mm": -137.343,
+    "face_skew_over_44_mm": 7.641,
+    "stop_to_face_skew_over_50_mm": 8.682
+   },
+   {
+    "nose_down_deg": 12,
+    "ground_lower_bound_mm": 10.788,
+    "body": "Arm 1",
+    "rear_centre_delta_z_mm": 28.033,
+    "rear_centre_x_mm": -138.717,
+    "face_skew_over_44_mm": 9.148,
+    "stop_to_face_skew_over_50_mm": 10.396
+   }
+  ],
+  "mass_cases": [
+   {
+    "estimated_fraction_of_unsliced_solid": 0,
+    "plastic_g": 0.0,
+    "forward_gmm": 104.88,
+    "downward_gmm": 25670.52,
+    "nose_down_deg": 0.234,
+    "rear_centre_dz_mm": 0.524,
+    "shift_R09_forward_for_trim_mm": -0.388
+   },
+   {
+    "estimated_fraction_of_unsliced_solid": 0.45,
+    "plastic_g": 317.81,
+    "forward_gmm": -2677.37,
+    "downward_gmm": 40125.45,
+    "nose_down_deg": -3.817,
+    "rear_centre_dz_mm": -8.378,
+    "shift_R09_forward_for_trim_mm": 9.906
+   },
+   {
+    "estimated_fraction_of_unsliced_solid": 0.7,
+    "plastic_g": 334.04,
+    "forward_gmm": -1859.78,
+    "downward_gmm": 40720.11,
+    "nose_down_deg": -2.615,
+    "rear_centre_dz_mm": -5.772,
+    "shift_R09_forward_for_trim_mm": 6.881
+   },
+   {
+    "estimated_fraction_of_unsliced_solid": 1.0,
+    "plastic_g": 353.51,
+    "forward_gmm": -878.67,
+    "downward_gmm": 41433.71,
+    "nose_down_deg": -1.215,
+    "rear_centre_dz_mm": -2.699,
+    "shift_R09_forward_for_trim_mm": 3.251
+   }
+  ],
+  "photos": {
+   "loaded": {
+    "path": "electronics/stack-01/loaded.png",
+    "sha256": "6bba65a0755c2544c28ac979af8cdabdf8546c99ac9ac02a7622776920c05ec0",
+    "bytes": 859133
+   },
+   "section": {
+    "path": "electronics/stack-01/section.png",
+    "sha256": "d5af759a5759f111d1c877dacc51eb467be5868fa3e8f8550ee05e1720cfc440",
+    "bytes": 419865
+   },
+   "brain": {
+    "path": "electronics/stack-01/brain.png",
+    "sha256": "6e5223548f3306713d27894626191c8569f77997df411c615eed759d46d4e4e8",
+    "bytes": 936383
+   },
+   "withdraw": {
+    "path": "electronics/stack-01/withdraw.png",
+    "sha256": "ea3576ac5b96b67329217750835fc8b2b9e232a3b6c76f04bd4f643ddd311121",
+    "bytes": 828041
+   },
+   "hardware": {
+    "path": "electronics/stack-01/hardware.png",
+    "sha256": "e9247a19e96fa39083ceae18a83eb0101a87fb49e99c9cc715b9f3fda1df907e",
+    "bytes": 804493
+   },
+   "cradle": {
+    "path": "electronics/stack-01/cradle.png",
+    "sha256": "9ab702f45fb1e6b896506d929c163a65f1e6cb49ded7cb779a1309b478b5dbf3",
+    "bytes": 836920
+   },
+   "arms": {
+    "path": "electronics/stack-01/arms.png",
+    "sha256": "0b1da79dba4116251807cdd1cc2c9e7561428fa8a26d30abac523f17fdef5118",
+    "bytes": 895987
+   }
+  }
+ },
+ "battery": {
+  "grams": 116.71854782104492,
+  "seconds": 13753,
+  "cost_USD": 1.6328924840164185
+ },
+ "bench_lower": {
+  "grams": 123.58425664901733,
+  "seconds": 14947,
+  "cost_USD": 1.7289437505197525
+ },
+ "bench_frame_and_lower": {
+  "grams": 295.4766821861267,
+  "seconds": 34544,
+  "cost_USD": 4.133718783783912
+ },
+ "holder_savings": {
+  "grams": 53.19744873046875,
+  "seconds": 6037
+ }
+}

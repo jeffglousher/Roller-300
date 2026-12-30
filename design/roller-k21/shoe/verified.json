@@ -1,0 +1,211 @@
+{
+ "job": {
+  "files": [
+   {
+    "path": "design/roller-k21/shoe/K21-shoe.3mf",
+    "sha256": "bbe41c858f82aa8e9f4d5ad630779b9809b644e38af244d72f5e375081e0234c",
+    "bytes": 27677
+   },
+   {
+    "path": "design/roller-k21/shoe/K21-shoe.gcode.3mf",
+    "sha256": "4209fa6c1637526e77599592dc087b74c662fb3b90200ecd0a8eb999bd5eb004",
+    "bytes": 416861
+   },
+   {
+    "path": "design/roller-k21/shoe/K21-shoe.json",
+    "sha256": "cb9a2837d81afa027981c1a1e6b2d8ec28810f23417a779dd42965a1944d1174",
+    "bytes": 2661
+   },
+   {
+    "path": "design/roller-k21/shoe/K21-shoe.png",
+    "sha256": "671942c6f661ce74975de1409b4b819e725a9996ddedbea2faee9f24c167927d",
+    "bytes": 4438
+   }
+  ],
+  "gcode_sha256": "ab740264e2541679b82e47f2287345f52c373fbd4e7231bf5452630802de607d",
+  "settings": {
+   "print_sequence": "by object",
+   "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+   "curr_bed_type": "Textured PEI Plate",
+   "layer_height": "0.2",
+   "wall_loops": "4",
+   "enable_support": "0",
+   "enable_prime_tower": "0",
+   "sparse_infill_density": "15%",
+   "sparse_infill_pattern": "gyroid",
+   "bottom_shell_layers": "3",
+   "top_shell_layers": "5",
+   "brim_type": "outer_only",
+   "brim_width": "3",
+   "filament_settings_id": [
+    "Bambu PETG Basic @BBL X2D 0.4 nozzle"
+   ],
+   "filament_ids": [
+    "GFG00"
+   ],
+   "filament_colour": [
+    "#000000"
+   ],
+   "filament_map": [
+    "1"
+   ],
+   "filament_nozzle_map": [
+    "1"
+   ],
+   "physical_extruder_map": [
+    "1",
+    "0"
+   ]
+  },
+  "bed_bbox_mm": [
+   53.15757000000001,
+   83.15757,
+   202.84241000000003,
+   172.84241
+  ],
+  "paths": {
+   "order": [
+    {
+     "name": "shoe",
+     "slot": 1,
+     "center_mm": [
+      128,
+      128
+     ],
+     "layers": 55,
+     "last_z_mm": 11.0,
+     "features": {
+      "Brim": 340,
+      "Outer wall": 4041,
+      "Inner wall": 11359,
+      "Gap infill": 120,
+      "Bottom surface": 1859,
+      "Internal solid infill": 12554,
+      "Sparse infill": 14508,
+      "Floating vertical shell": 439,
+      "Bridge": 2471,
+      "Top surface": 1776
+     },
+     "inspection_layers": {
+      "Floating vertical shell": [
+       5,
+       11
+      ],
+      "Bridge": [
+       6,
+       12
+      ]
+     },
+     "stl": {
+      "path": "design/roller-k21/lower/shoe.stl",
+      "sha256": "6a50a9e6d80a2d7f79386a91ab0b377803c3152c60ddeaff2e50b73aa84d5155",
+      "bytes": 79484
+     },
+     "pose": "assembly Z down",
+     "max_source_error_mm": 0.0
+    }
+   ],
+   "bed_commands_C": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    0
+   ],
+   "ams_logical_selection_zero_based": [
+    0,
+    0
+   ],
+   "flush_lengths_mm": []
+  },
+  "geometry": {
+   "normal_parts": [
+    {
+     "part_index": 0,
+     "triangles": 1588,
+     "maximum_vertex_coordinate_difference_mm": 4.951172627443157e-08,
+     "placed_xyz_bounds_mm": [
+      [
+       56.0,
+       200.0
+      ],
+      [
+       86.0,
+       170.0
+      ],
+      [
+       0.0,
+       11.0
+      ]
+     ]
+    }
+   ],
+   "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+   "support_blockers_excluded_from_normal_part_comparison": true,
+   "passed": true
+  },
+  "seconds": 3050,
+  "filaments": [
+   {
+    "filament_id": "GFG00",
+    "id": 1,
+    "main_used_g": 24.457538604736328,
+    "total_used_g": 24.457538604736328,
+    "material": "PETG",
+    "density_g_cm3": 1.25,
+    "deposited_features_g": {
+     "Custom": 0.0,
+     "Brim": 0.292847,
+     "Outer wall": 2.914019,
+     "Inner wall": 7.357689,
+     "Gap infill": 0.16104,
+     "Bottom surface": 1.333537,
+     "Internal solid infill": 7.306466,
+     "Sparse infill": 0.975874,
+     "Floating vertical shell": 0.129743,
+     "Bridge": 2.14081,
+     "Top surface": 1.836492
+    },
+    "gcode_deposited_main_g": 24.448517,
+    "object_g": 24.15567,
+    "support_g": 0,
+    "brim_g": 0.292847,
+    "prime_tower_g": 0,
+    "slicer_total_minus_main_and_deposited_tower_g": 0.0,
+    "slot": 1,
+    "profile_price_per_kg": 13.99
+   }
+  ],
+  "changes": 0,
+  "grams": 24.457538604736328,
+  "estimated_USD": 0.3421609650802612
+ },
+ "script": {
+  "path": "design/roller-k21/plate21.py",
+  "sha256": "5f688af938697f2159dfd86c25adfee958d8a5aafd155fb8030a06b9a152b705",
+  "bytes": 2549
+ },
+ "helper": {
+  "path": "design/roller-k20/plate20.py",
+  "sha256": "e3f263f0d64f388de2b5a3c3b73f2d9e8ddfde09dad07f59b5166b7036efa0bd",
+  "bytes": 3998
+ },
+ "parent": {
+  "path": "design/roller-k15/pack/verified.json",
+  "sha256": "81d4a4ef876b7da33b448e8097808a854f024210be9dbe8426075e829bc4e31c",
+  "bytes": 17784
+ },
+ "bridges": {
+  "shoe": {
+   "6": {
+    "count": 1534,
+    "longest_move_mm": 41.272
+   },
+   "12": {
+    "count": 937,
+    "longest_move_mm": 17.062
+   }
+  }
+ }
+}

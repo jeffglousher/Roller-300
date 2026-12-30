@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Roller K21 · Battery fit</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:900px;font:14px/1.4 var(--font-sans,system-ui);color:var(--foreground,inherit)}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}button{font:inherit;font-size:13px;border:1px solid var(--border,#8895a2);background:none;color:inherit;border-radius:var(--radius,7px);cursor:pointer;padding:5px 9px}
+button[aria-pressed=true]{background:var(--primary,#205e6e);color:var(--primary-foreground,#fff);border-color:transparent}figure{margin:0}figure[hidden]{display:none}
+.scene{position:relative;overflow:hidden;aspect-ratio:1.92;border-radius:var(--radius,8px);background:#292b32}.scene img{position:absolute;width:var(--w);left:var(--x);top:var(--y)}
+figcaption{padding:9px 0 4px;min-height:66px}strong{font-weight:650}.line{margin-top:9px;display:grid;grid-template-columns:100px 1fr 73px;align-items:center;gap:9px;font-size:13px}.line b{text-align:right;font-variant-numeric:tabular-nums}i{height:11px;display:block;background:var(--chart-2,#348b91);border-radius:3px}
+.line:first-of-type i{background:var(--chart-4,#8c92a1)}section{margin:7px 0 0;border-top:1px solid var(--border,#9996);padding-top:12px}small{display:block;font-size:12px;color:var(--muted-foreground,inherit);margin-top:8px} @media(max-width:500px){figcaption{min-height:99px}.scene{aspect-ratio:1.62}.scene img{margin-top:14%}}
+</style><nav aria-label="CAD views"></nav>
+<figure data-title="Bench gate" ><div class="scene" style="--w:159%;--x:-44%;--y:-57%"><img alt="Bench gate · native CAD" src="bench/gate.png"></div><figcaption><strong>The red gate stops the dummy sliding out.</strong> Two longer screws hold it to the blue shoe. Remove it for the separate dock study.</figcaption></figure>
+<figure data-title="In place" hidden><div class="scene" style="--w:180%;--x:-52%;--y:-66%"><img alt="In place · native CAD" src="review/installed.png"></div><figcaption><strong>The amber pack sits below both drives.</strong> The teal cradle bolts to a flat frame. The nominal gap above the pack is 2 mm. Wheels hidden.</figcaption></figure>
+<figure data-title="Pull out" hidden><div class="scene" style="--w:210%;--x:-69%;--y:-88%"><img alt="Pull out · native CAD" src="review/extract.png"></div><figcaption><strong>Withdraw the strapped shoe 170 mm.</strong> Undock, disconnect and park the lead, remove the gate and all four shoe screws, then support the pack as it slides back.</figcaption></figure>
+<figure data-title="Wheels" hidden><div class="scene" style="--w:160%;--x:-43%;--y:-57%"><img alt="Wheels · native CAD" src="review/wheel.png"></div><figcaption><strong>The charging end projects 5 mm behind the tires at level.</strong> The wheels stay on for battery service. The geometry shown here omits the bench gate.</figcaption></figure>
+<figure data-title="Underside" hidden><div class="scene" style="--w:159%;--x:-41%;--y:-54%"><img alt="Underside · native CAD" src="review/below.png"></div><figcaption><strong>Four bolts secure the cradle.</strong> The four inner floor holes are reserved for the electronics supports. The outside rails carry the sliding shoe.</figcaption></figure>
+<figure data-title="Electronics" hidden><div class="scene" style="--w:211%;--x:-74%;--y:-89%"><img alt="Electronics · native CAD" src="../../electronics/stack-01/section.png"></div><figcaption><strong>S02 shows the separate electronics study.</strong> At level the wall stops and the rear pack face meet their targets together. The contact height still needs a loaded balance test.</figcaption></figure>
+<section><strong>One-drive holder with lid</strong> · PETG estimate
+<div class="line"><span>K20</span><i style="width:100%"></i><b>190.78 g</b></div>
+<div class="line"><span>K21</span><i style="width:72.12%"></i><b>137.59 g</b></div>
+<small>X2D · 0.4 mm nozzle · 15% gyroid · 53.20 g and 1 h 41 min saved. Battery hardware and printed carrier excluded.</small></section>
+<script>
+const views=[...document.querySelectorAll('figure')],nav=document.querySelector('nav')
+views.forEach((f,i)=>{let b=document.createElement('button');b.textContent=f.dataset.title;b.setAttribute('aria-pressed',!i);nav.append(b);b.onclick=()=>views.forEach((v,j)=>{v.hidden=i!==j;nav.children[j].setAttribute('aria-pressed',i===j)})})
+</script></html>

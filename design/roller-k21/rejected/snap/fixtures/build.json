@@ -1,0 +1,315 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "25eb0d8e1b9294a2b4908eb8a8f1077dc213d9c5a89300c0849fb56e6acc7379",
+   "bytes": 5284
+  },
+  {
+   "path": "design/roller-k21/fixtures21.py",
+   "sha256": "efe75eadd570612c159d4b5baec9ee44375c2742fc8d4abc4bad20a1e31a1f79",
+   "bytes": 1926
+  },
+  {
+   "path": "design/roller-k21/lower21.py",
+   "sha256": "e63649a7f7ea3a0035fb6d971a3212a741a1781aa309164be58268a1e73f92d4",
+   "bytes": 2180
+  },
+  {
+   "path": "design/roller-k21/core21.py",
+   "sha256": "80e73a117e6ec6a52c5597c22b9559a0110dcefca70a8f8cbcade1724dd3f000",
+   "bytes": 1375
+  }
+ ],
+ "release": false,
+ "parts": {
+  "pack": {
+   "body": 1,
+   "step": {
+    "path": "design/roller-k21/fixtures/pack.step",
+    "sha256": "74acef0493e132482aceff00d42abb4e3b104f34828337a1616486e960aa2436",
+    "bytes": 15576
+   }
+  },
+  "boot": {
+   "body": 2,
+   "step": {
+    "path": "design/roller-k21/fixtures/boot.step",
+    "sha256": "45b2632615c2f93f776d4b842ed15fe01a64eb084840344b639cf157597079c5",
+    "bytes": 15506
+   }
+  },
+  "base": {
+   "body": 3,
+   "step": {
+    "path": "design/roller-k21/fixtures/base.step",
+    "sha256": "0ee77c755af52807deb10bc062273bf61d0dc7c8aec8920939905a3121434bb4",
+    "bytes": 15757
+   }
+  },
+  "stop-R": {
+   "body": 4,
+   "step": {
+    "path": "design/roller-k21/fixtures/stop-R.step",
+    "sha256": "5919825a1b04fdf67395c3b4ad640ab0e19fa6c68bc21219594532a2ef90db31",
+    "bytes": 15608
+   }
+  },
+  "stop-L": {
+   "body": 5,
+   "step": {
+    "path": "design/roller-k21/fixtures/stop-L.step",
+    "sha256": "997f3d9eb2d33355830fb7ce507e2c98787014d704f617dcb116f4f091932fc9",
+    "bytes": 15582
+   }
+  },
+  "back": {
+   "body": 6,
+   "step": {
+    "path": "design/roller-k21/fixtures/back.step",
+    "sha256": "b077f58d135bc7bb8270210e52434a09172a3b5d056abdcd0b0ce6ce730b8542",
+    "bytes": 15578
+   }
+  },
+  "band-96": {
+   "body": 7,
+   "step": {
+    "path": "design/roller-k21/fixtures/band-96.step",
+    "sha256": "7e4a637c2b67caae0932264df398af8ace07cce949a191fb78b2ec59fbca91eb",
+    "bytes": 30477
+   }
+  },
+  "band-54": {
+   "body": 9,
+   "step": {
+    "path": "design/roller-k21/fixtures/band-54.step",
+    "sha256": "9a468fc7db9b0683483b29b307f15350db01809a23b1da681bf85349b0dd8b69",
+    "bytes": 30477
+   }
+  },
+  "post0": {
+   "body": 11,
+   "step": {
+    "path": "design/roller-k21/fixtures/post0.step",
+    "sha256": "524c1a84dec70635f65c1e6e6b63fd4776ccf3d7cad97c05600d093657496d29",
+    "bytes": 40686
+   }
+  },
+  "post1": {
+   "body": 17,
+   "step": {
+    "path": "design/roller-k21/fixtures/post1.step",
+    "sha256": "417575f7ac9b564408e7c7bffc881e0c8b9b3021b4f11e342af30323636e5c0d",
+    "bytes": 40609
+   }
+  },
+  "post2": {
+   "body": 23,
+   "step": {
+    "path": "design/roller-k21/fixtures/post2.step",
+    "sha256": "3c832cfbc71b5cf6edcb6287b2eda5e55e2d378e32232ea9445dc11de7de3993",
+    "bytes": 40639
+   }
+  },
+  "post3": {
+   "body": 29,
+   "step": {
+    "path": "design/roller-k21/fixtures/post3.step",
+    "sha256": "026033933e036546a5d47743973505a8be1d68b4ea2f1f992733d59ab1778061",
+    "bytes": 40549
+   }
+  },
+  "shoe-fix0": {
+   "body": 35,
+   "step": {
+    "path": "design/roller-k21/fixtures/shoe-fix0.step",
+    "sha256": "c1716de15784759fde1bda7f4dac1d309832ecc904a0ae0ee3588fc4ded7581c",
+    "bytes": 40760
+   }
+  },
+  "shoe-fix1": {
+   "body": 41,
+   "step": {
+    "path": "design/roller-k21/fixtures/shoe-fix1.step",
+    "sha256": "623359faaaaf2e21706591cf6c4434c4c4c2ab93f044e2a754003ab3bab3a203",
+    "bytes": 40711
+   }
+  },
+  "shoe-fix2": {
+   "body": 47,
+   "step": {
+    "path": "design/roller-k21/fixtures/shoe-fix2.step",
+    "sha256": "d5835c38865167d2662db3ba0127306f13636658f79b63da2f7f64f2a6170a37",
+    "bytes": 40714
+   }
+  },
+  "shoe-fix3": {
+   "body": 53,
+   "step": {
+    "path": "design/roller-k21/fixtures/shoe-fix3.step",
+    "sha256": "9a38f4e9eb82baf971e95797eff65a0988443c67b0ee54eb40a409d656cb1ab6",
+    "bytes": 40665
+   }
+  }
+ },
+ "electrical_snapshot": {
+  "path": "electronics/stack-01/assembly.json",
+  "sha256": "b0334a34709e683b443d186a59ecc3711b17dc93e8a839c2b7b0d987cfcab0f0",
+  "bytes": 74795
+ },
+ "electrical_model": {
+  "path": "electronics/stack-01/S01.limo",
+  "sha256": "72891c92221d2a45a22a29e96a693c65f8f94f8249042e06e428f91a1b254f68",
+  "bytes": 4598874
+ },
+ "envelopes": {
+  "A110B": [
+   [
+    -128.0,
+    -25.0,
+    36.0
+   ],
+   [
+    19.0,
+    25.0,
+    80.0
+   ]
+  ],
+  "C1 boot": [
+   [
+    19.0,
+    -8.0,
+    52.0
+   ],
+   [
+    49.0,
+    8.0,
+    62.0
+   ]
+  ],
+  "Dock stop -1": [
+   [
+    -151.0,
+    -63.0,
+    30.0
+   ],
+   [
+    -128.0,
+    -53.0,
+    44.0
+   ]
+  ],
+  "Dock stop 1": [
+   [
+    -151.0,
+    53.0,
+    30.0
+   ],
+   [
+    -128.0,
+    63.0,
+    44.0
+   ]
+  ],
+  "A1903": [
+   [
+    -151.0,
+    -51.5,
+    6.5
+   ],
+   [
+    -128.0,
+    51.5,
+    109.5
+   ]
+  ],
+  "Dock backing": [
+   [
+    -157.0,
+    -76.0,
+    4.0
+   ],
+   [
+    -151.0,
+    76.0,
+    116.0
+   ]
+  ],
+  "Plug release": [
+   [
+    19.0,
+    -21.0,
+    41.0
+   ],
+   [
+    75.0,
+    21.0,
+    75.0
+   ]
+  ],
+  "G PCB": [
+   [
+    65.0,
+    59.798580169677734,
+    58.0
+   ],
+   [
+    121.0,
+    76.3949966430664,
+    144.0
+   ]
+  ],
+  "J2 C exposed": [
+   [
+    73.0,
+    61.400001525878906,
+    144.5
+   ],
+   [
+    85.0,
+    69.4000015258789,
+    166.5
+   ]
+  ],
+  "hub Cover": [
+   [
+    37.3120002746582,
+    -47.0,
+    120.19999694824219
+   ],
+   [
+    134.11199951171875,
+    47.0,
+    197.1999969482422
+   ]
+  ]
+ },
+ "model": {
+  "path": "design/roller-k21/fixtures/fixtures.limo",
+  "sha256": "fed05663b492b2a592ab581263ac9d0db34c5a5c3f61a216145b65fa15b4607b",
+  "bytes": 24628
+ },
+ "features": 240,
+ "views": [
+  "fixtures"
+ ]
+}
