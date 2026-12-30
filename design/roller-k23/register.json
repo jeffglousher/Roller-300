@@ -1,0 +1,533 @@
+{
+ "script": {
+  "path": "design/roller-k23/check23.py",
+  "sha256": "d4ee6b2844b6e2218a1f63fca97284b465d97a4efac6ba5f6ecccce57765143c",
+  "bytes": 10656
+ },
+ "review": {
+  "assembly": {
+   "path": "design/roller-k23/review/Roller-300-K23.limo",
+   "sha256": "85c0bc57bbe53572055ed1ed0634e0b26e7263479828f13dfb4cb9627b80ad36",
+   "bytes": 2961450
+  },
+  "one_side": 79,
+  "two_sides": 158,
+  "old_proxy_conflicts": [
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "inherited": [
+   {
+    "path": "design/roller-k21/frame.json",
+    "sha256": "a5ba234237afecac1754dd2c1de6c1384543093fe72a6d41904932194d7b8f55",
+    "bytes": 25607
+   },
+   {
+    "path": "design/roller-k21/drop.json",
+    "sha256": "4dbcebb03cff499c51896e36810c493769cbfd63faaac2dafd947d2d129ebfcd",
+    "bytes": 34348
+   },
+   {
+    "path": "design/roller-k21/sample.json",
+    "sha256": "27f6d36bc9bd3491bb8043c5116491b321a6feb346224b3cd806b4b353cd639c",
+    "bytes": 37935
+   },
+   {
+    "path": "design/roller-k20/release.json",
+    "sha256": "067567a464c177ff8f5f25302cca75067a85850f72273c65955874b9fc16f505",
+    "bytes": 55440
+   },
+   {
+    "path": "design/roller-k14/dock.json",
+    "sha256": "de8694a20ab476458ce9547fe8cad263dc0fff328e88f22c755eeda28d629917",
+    "bytes": 34109
+   },
+   {
+    "path": "design/roller-k21/scan.json",
+    "sha256": "d263ad582cccb10d6cedf743de1bc0cfd8c05d3c1a2c5d69f4dd369d6720d038",
+    "bytes": 196919
+   }
+  ],
+  "runtime": {
+   "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+   "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+   "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+   "payloads_verified": 64
+  }
+ },
+ "jobs": {
+  "fit": {
+   "report": {
+    "path": "design/roller-k20/fit/verified.json",
+    "sha256": "0ac0108e24930cbde76d959542b4bfac1c8c27e5963f7e4df15dbe7d225196a8",
+    "bytes": 9790
+   },
+   "project": {
+    "path": "design/roller-k20/fit/K20-fit.3mf",
+    "sha256": "c1529afa854128503aa13738af97d873ec53733dbe3e1d90fa39892306de2d4d",
+    "bytes": 57929
+   },
+   "slice": {
+    "path": "design/roller-k20/fit/K20-fit.gcode.3mf",
+    "sha256": "c3016010451f6d574a2a6e67848c05d0d30e8d4dc5fae79647af0ca85ecdd547",
+    "bytes": 1405698
+   },
+   "order": [
+    "journal",
+    "test-base",
+    "donor-servo-adapter",
+    "test-lid"
+   ],
+   "material": "PETG",
+   "grams": 23.234214782714844,
+   "seconds": 6147,
+   "cost_USD": 0.3250466648101807
+  },
+  "lock": {
+   "report": {
+    "path": "design/roller-k20/lock/verified.json",
+    "sha256": "d7f890815932e688f5d02e7e822bac88f0a0b8ad1e895fcfd196b78f91abd14c",
+    "bytes": 13609
+   },
+   "project": {
+    "path": "design/roller-k20/lock/K20-lock.3mf",
+    "sha256": "28abb94a5811d82a861a161551b5b7f455a18080b4832a5316f216f365f7c20e",
+    "bytes": 3055324
+   },
+   "slice": {
+    "path": "design/roller-k20/lock/K20-lock.gcode.3mf",
+    "sha256": "d6ba5e37b049eda50bad2bec2052e68220663dbf27dba8865cc0b6f8110412e1",
+    "bytes": 5665068
+   },
+   "order": [
+    "key",
+    "tool",
+    "nut",
+    "receiver"
+   ],
+   "material": "PETG",
+   "grams": 46.07688522338867,
+   "seconds": 8692,
+   "cost_USD": 0.6446156242752076
+  },
+  "inserts": {
+   "report": {
+    "path": "design/roller-k14/plates/verified.json",
+    "sha256": "9d405a95d4c9078f132a5ca53b88350b91e7b507d9cc0ba77a2abbf5c0bde2ce",
+    "bytes": 29039
+   },
+   "project": {
+    "path": "design/roller-k14/plates/02-TPU-gyroid.3mf",
+    "sha256": "d0b8b30a5c637a1dfc3f9e40de4314ad9f3c573ca17c572be1056859f9f61f0e",
+    "bytes": 53177
+   },
+   "slice": {
+    "path": "design/roller-k14/plates/02-TPU-gyroid.gcode.3mf",
+    "sha256": "639d1e5bc081d9fad4f2f489d14d7d5f593def1c3bca87e8b1e418e1d5c7704a",
+    "bytes": 384110
+   },
+   "order": [
+    "cushion",
+    "liner"
+   ],
+   "material": "TPU-AMS",
+   "grams": 3.11234188079834,
+   "seconds": 1161,
+   "cost_USD": 0.10890084240913392
+  },
+  "center": {
+   "report": {
+    "path": "design/roller-k14/plates/verified.json",
+    "sha256": "9d405a95d4c9078f132a5ca53b88350b91e7b507d9cc0ba77a2abbf5c0bde2ce",
+    "bytes": 29039
+   },
+   "project": {
+    "path": "design/roller-k14/plates/03-6907-spacer-center.3mf",
+    "sha256": "002e99fe6fca28339e25ec683dad17775956ac2a3c2bd5bfd887138ea232dd8d",
+    "bytes": 39551
+   },
+   "slice": {
+    "path": "design/roller-k14/plates/03-6907-spacer-center.gcode.3mf",
+    "sha256": "a03a704ddf3dec4c2b541eb78ae34a12b0c5419e1c4fc7435883641765a1c628",
+    "bytes": 1115198
+   },
+   "order": [
+    "inner",
+    "wheel-center"
+   ],
+   "material": "PETG",
+   "grams": 17.153106689453125,
+   "seconds": 3131,
+   "cost_USD": 0.23997196258544923
+  },
+  "holder": {
+   "report": {
+    "path": "design/roller-k21/holder/verified.json",
+    "sha256": "dc1781a7aad45893ed99a2bbfea9fbeb0e0bd40b5be893417b1b7b622ecec15a",
+    "bytes": 11293
+   },
+   "project": {
+    "path": "design/roller-k21/holder/K21-holder.3mf",
+    "sha256": "e42139d4b2453d540848da7acc4d7518c3245ecd37aa5231b3bd39dfaf82af28",
+    "bytes": 115191
+   },
+   "slice": {
+    "path": "design/roller-k21/holder/K21-holder.gcode.3mf",
+    "sha256": "3ddefb2b75a3965ba19bd1683296000f897ad217d8c99e337654edaae7218a30",
+    "bytes": 6393628
+   },
+   "order": [
+    "lid",
+    "frame-coupon"
+   ],
+   "material": "PETG",
+   "grams": 137.5874786376953,
+   "seconds": 16745,
+   "cost_USD": 1.9248488261413574
+  },
+  "wheel": {
+   "report": {
+    "path": "design/roller-k23/wheel/verified.json",
+    "sha256": "a388a6b128c232efb7e6e8176fa332c4150a6bf05bb84021d6c499b04f87b6c4",
+    "bytes": 5817
+   },
+   "project": {
+    "path": "design/roller-k23/wheel/K23-wheel.3mf",
+    "sha256": "6c9d1f3212552ba986f913c2161a4e4294ee265d9c3c2ed76d403d0c5e1cf0b4",
+    "bytes": 207534
+   },
+   "slice": {
+    "path": "design/roller-k23/wheel/K23-wheel.gcode.3mf",
+    "sha256": "7e34210e8313628a8bdba9d8c0dda01930129cc73a7578e7d181151744e5e77e",
+    "bytes": 9825762
+   },
+   "order": [
+    "wheel"
+   ],
+   "material": "PETG",
+   "grams": 189.24729919433594,
+   "seconds": 18878,
+   "cost_USD": 2.64756971572876
+  },
+  "rim-ring": {
+   "report": {
+    "path": "design/roller-k23/rim-ring/verified.json",
+    "sha256": "e753dae3759b1732f37432835a4306690d937b586986869b8167d1473426eced",
+    "bytes": 5281
+   },
+   "project": {
+    "path": "design/roller-k23/rim-ring/K23-rim-ring.3mf",
+    "sha256": "d9ad528b24bea02800660719b9d4960b8b6b242d0d03717924410823f10ab72a",
+    "bytes": 66842
+   },
+   "slice": {
+    "path": "design/roller-k23/rim-ring/K23-rim-ring.gcode.3mf",
+    "sha256": "9ccd67e4cb663d20bbf7e5b4e5f6a3384d928eac4856623a86b3968f7a656286",
+    "bytes": 2357674
+   },
+   "order": [
+    "rim-ring"
+   ],
+   "material": "PETG",
+   "grams": 55.1484489440918,
+   "seconds": 6025,
+   "cost_USD": 0.7715268007278443
+  },
+  "tire": {
+   "report": {
+    "path": "design/roller-k23/tire/verified.json",
+    "sha256": "73e8227356634f1077b134a7ef54de6f53b2fdb96cd86ef2c1e1ef22bfebe31d",
+    "bytes": 8061
+   },
+   "project": {
+    "path": "design/roller-k23/tire/K23-tread.3mf",
+    "sha256": "9c551ecba05c0d052848bf31b5ca6b027e8d9edb39bf4d12102907050aca32d5",
+    "bytes": 30709
+   },
+   "slice": {
+    "path": "design/roller-k23/tire/K23-tread.gcode.3mf",
+    "sha256": "e695d79b6a6d5e8fd421617e20931387eb0b177d8d81eb39e2fbfb67ec79bb44",
+    "bytes": 1671816
+   },
+   "order": [
+    "tread"
+   ],
+   "material": "TPU-AMS",
+   "grams": 56.251216888427734,
+   "seconds": 3996,
+   "cost_USD": 1.9682300789260865
+  },
+  "pin": {
+   "report": {
+    "path": "design/roller-k20/pin/verified.json",
+    "sha256": "dbda3a96740ee75a7fa82239928962f91499396fbe80ab20d03ff6de2b7ae3dd",
+    "bytes": 6287
+   },
+   "project": {
+    "path": "design/roller-k20/pin/K20-pin.3mf",
+    "sha256": "09beb9aeae4b5f0fa15f16bbca08e8bef527174ecd3c4835af9e51a0459acf46",
+    "bytes": 14899
+   },
+   "slice": {
+    "path": "design/roller-k20/pin/K20-pin.gcode.3mf",
+    "sha256": "a1ebe8ed976e161f0dbd6e7fa35a6167eba9b81bcd01eb600e59d90064be0388",
+    "bytes": 65426
+   },
+   "order": [
+    "key"
+   ],
+   "material": "PETG",
+   "grams": 1.227097511291504,
+   "seconds": 573,
+   "cost_USD": 0.017167094182968138
+  },
+  "repeat": {
+   "report": {
+    "path": "design/roller-k23/repeat/verified.json",
+    "sha256": "66b45fa42fde139b49635de58549cfb12bcf4d62436862f320ec3da64d786de3",
+    "bytes": 14305
+   },
+   "project": {
+    "path": "design/roller-k23/repeat/K23-repeat.3mf",
+    "sha256": "557ae0cf6bc4a9fb686e0ecde1c2f936d963bce26943ffabc70aa738bcb2a0e1",
+    "bytes": 3080828
+   },
+   "slice": {
+    "path": "design/roller-k23/repeat/K23-repeat.gcode.3mf",
+    "sha256": "ce380aebdfed5032a1fc5ae07b5615e89c129241fbc5a4a3d0dd7cca544d3c81",
+    "bytes": 6164544
+   },
+   "order": [
+    "key",
+    "donor-servo-adapter",
+    "nut",
+    "receiver"
+   ],
+   "material": "PETG",
+   "grams": 50.412879943847656,
+   "seconds": 10014,
+   "cost_USD": 0.7052761904144287
+  },
+  "spacer": {
+   "report": {
+    "path": "design/roller-k23/spacer/verified.json",
+    "sha256": "c2e947193cc7bb95181374c72199991685ad99931fa21342214b050f83ab8871",
+    "bytes": 4487
+   },
+   "project": {
+    "path": "design/roller-k23/spacer/K23-spacer.3mf",
+    "sha256": "39230205881e750439bfdff578897289be85237fb08071a879abe86cae29bbcd",
+    "bytes": 20187
+   },
+   "slice": {
+    "path": "design/roller-k23/spacer/K23-spacer.gcode.3mf",
+    "sha256": "ead8df0aacb4d489677c21a3106e1769c39d12e9275fc722fe8d685fc12f70ff",
+    "bytes": 190744
+   },
+   "order": [
+    "inner"
+   ],
+   "material": "PETG",
+   "grams": 6.2519354820251465,
+   "seconds": 1649,
+   "cost_USD": 0.08746457739353179
+  },
+  "lid": {
+   "report": {
+    "path": "design/roller-k23/lid/verified.json",
+    "sha256": "2276cb114b22a3ab07ba66b43bae83715021285c066a27080092b6f71492baac",
+    "bytes": 7190
+   },
+   "project": {
+    "path": "design/roller-k23/lid/K23-lid.3mf",
+    "sha256": "b662fa2e191944e50adc6446e70eea775459fc084ed3a59ecb8cf4d1451d95f0",
+    "bytes": 61048
+   },
+   "slice": {
+    "path": "design/roller-k23/lid/K23-lid.gcode.3mf",
+    "sha256": "41a993e1ad67d969fb87e0e16f5e217578c678447785a96686870aedf857596f",
+    "bytes": 3241999
+   },
+   "order": [
+    "lid"
+   ],
+   "material": "PETG",
+   "grams": 50.4425163269043,
+   "seconds": 6897,
+   "cost_USD": 0.7056908034133911
+  },
+  "chassis": {
+   "report": {
+    "path": "design/roller-k21/chassis/verified.json",
+    "sha256": "2f105ee6b59a1ac38d185329f3c6f38711c123ca750600a6cc82ffd6976408c9",
+    "bytes": 7915
+   },
+   "project": {
+    "path": "design/roller-k21/chassis/K21-chassis.3mf",
+    "sha256": "2550790d1602afaf5538423c927a87943ebd280d1057e362651624e7bffdd98e",
+    "bytes": 117867
+   },
+   "slice": {
+    "path": "design/roller-k21/chassis/K21-chassis.gcode.3mf",
+    "sha256": "4d4ccf81c73fbfcc56719a1e7fc67f2af6d9515a6920fef4e2cac5a195b0cfc1",
+    "bytes": 7136523
+   },
+   "order": [
+    "frame"
+   ],
+   "material": "PETG",
+   "grams": 171.89242553710938,
+   "seconds": 19597,
+   "cost_USD": 2.40477503326416
+  }
+ },
+ "order": {
+  "A": [
+   "fit",
+   "lock",
+   "inserts",
+   "center",
+   "holder",
+   "wheel",
+   "rim-ring",
+   "tire",
+   "pin"
+  ],
+  "B": [
+   "repeat",
+   "inserts",
+   "spacer",
+   "lid",
+   "wheel",
+   "rim-ring",
+   "tire",
+   "chassis",
+   "pin",
+   "pin"
+  ]
+ },
+ "totals": {
+  "A": {
+   "grams": 529.0380897521973,
+   "seconds": 65348,
+   "cost_USD": 8.647877609786988,
+   "PETG": 469.6745309829712,
+   "TPU-AMS": 59.363558769226074
+  },
+  "B": {
+   "grams": 585.2132592201233,
+   "seconds": 69363,
+   "cost_USD": 9.433768230643272,
+   "PETG": 525.8497004508972,
+   "TPU-AMS": 59.363558769226074
+  },
+  "both": {
+   "grams": 1114.2513489723206,
+   "seconds": 134711,
+   "cost_USD": 18.081645840430262,
+   "PETG": 995.5242314338684,
+   "TPU-AMS": 118.72711753845215
+  },
+  "after_fit": {
+   "grams": 505.8038749694824,
+   "seconds": 59201,
+   "cost_USD": 8.322830944976808,
+   "PETG": 446.44031620025635,
+   "TPU-AMS": 59.363558769226074
+  },
+  "wheel_set": {
+   "grams": 300.64696502685547,
+   "seconds": 28899,
+   "cost_USD": 5.3873265953826905,
+   "PETG": 244.39574813842773,
+   "TPU-AMS": 56.251216888427734
+  }
+ },
+ "operations": {
+  "roll": {
+   "report": {
+    "path": "design/roller-k23/roll.json",
+    "sha256": "d7a35321df71c98a424bde2a8d7efc2a8e213f17a144f41a40a1b08919fdab2e",
+    "bytes": 50092
+   },
+   "operations": 43,
+   "controls": 18
+  },
+  "rim": {
+   "report": {
+    "path": "design/roller-k23/rim.json",
+    "sha256": "9aed8fccce171e0aa349b8cca8dcaf28ae38f1156131c7fea8071b31d3c09bf2",
+    "bytes": 52745
+   },
+   "operations": 53,
+   "controls": 11
+  },
+  "bench": {
+   "report": {
+    "path": "design/roller-k23/bench.json",
+    "sha256": "9a8341c571dc095c97d815be2d8a7a0a726516f539800272546480e22169cf69",
+    "bytes": 49915
+   },
+   "operations": 53,
+   "controls": 25
+  }
+ },
+ "moment": {
+  "path": "design/roller-k23/moment.json",
+  "sha256": "aaab11cdf86a3bf729d1b572750b804b94f22cca2f065d09e8e42b43eb705bdf",
+  "bytes": 2710
+ },
+ "sensitivity": {
+  "assumed_kg": 0.99067512,
+  "radius_m": 0.123,
+  "pair_inertia_kg_m2": 0.006993424,
+  "linear_ramp_seconds_to_5rpm_pair_Nm": {
+   "0.25": 0.04603762736582231,
+   "1": 0.011509406841455577,
+   "2": 0.0057547034207277884
+  },
+  "servo_Z110_gravity_at_15deg_Nm": 0.008261466530446975,
+  "limitations": "Ideal illustration only. Excludes hardware, hubs, traction losses, chassis motion and control response. No predicted pitch, braking or stopping distance."
+ },
+ "hardware": {
+  "one": {
+   "servo_with_own_screw": 1,
+   "bearing_6907_2RS": 2,
+   "M4x20": 10,
+   "M4_plain_nut": 10,
+   "M4_flat": 6
+  },
+  "both": {
+   "servo_with_own_screw": 2,
+   "bearing_6907_2RS": 4,
+   "M4x20": 20,
+   "M4_plain_nut": 20,
+   "M4_flat": 12
+  },
+  "fixture": "2 or 4 extra M4x12 sets including nut and washer. Remove before any floor test."
+ },
+ "review_sources": [
+  {
+   "path": "design/roller-k23/review/views.json",
+   "sha256": "884bd0878a4223000bde349be04bcb636527abf45fb5c4bbc29cb5db8320b788",
+   "bytes": 16783
+  },
+  {
+   "path": "design/roller-k23/review/reopen.json",
+   "sha256": "900ae9ce13c6a8bb41df87e8529ca2e74f0ac6e684039433875f77ffbbe9ac06",
+   "bytes": 1828
+  }
+ ],
+ "state": "Offline checks only. Hardware, signal, power feed, fixture and motion unqualified.",
+ "projects": {
+  "path": "design/roller-k23/Roller-K23-X2D-projects.zip",
+  "sha256": "90bdcb5075f548d6ee899fd940ec0147a772ad033413f4f2603a3a2d3213b4ed",
+  "bytes": 7270458
+ }
+}

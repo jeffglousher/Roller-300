@@ -1,0 +1,188 @@
+{
+ "job": {
+  "files": [
+   {
+    "path": "design/roller-k23/spacer/K23-spacer.3mf",
+    "sha256": "39230205881e750439bfdff578897289be85237fb08071a879abe86cae29bbcd",
+    "bytes": 20187
+   },
+   {
+    "path": "design/roller-k23/spacer/K23-spacer.gcode.3mf",
+    "sha256": "ead8df0aacb4d489677c21a3106e1769c39d12e9275fc722fe8d685fc12f70ff",
+    "bytes": 190744
+   },
+   {
+    "path": "design/roller-k23/spacer/K23-spacer.json",
+    "sha256": "27bc54873ff68fd8da7092c81ea91d5a28ad3328cee2dadda624d560da4eab59",
+    "bytes": 2553
+   },
+   {
+    "path": "design/roller-k23/spacer/K23-spacer.png",
+    "sha256": "5399a37a80c1dc930c82c3ed54cd1ed58b9b44944705bf35d07d789733071f9a",
+    "bytes": 4378
+   }
+  ],
+  "gcode_sha256": "8b0473c86fdffbdd2aaf4b1d5d36d823bbbca12676e0a57278962a281ae74332",
+  "settings": {
+   "print_sequence": "by object",
+   "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+   "curr_bed_type": "Textured PEI Plate",
+   "layer_height": "0.2",
+   "wall_loops": "4",
+   "enable_support": "0",
+   "enable_prime_tower": "0",
+   "sparse_infill_density": "15%",
+   "sparse_infill_pattern": "gyroid",
+   "bottom_shell_layers": "3",
+   "top_shell_layers": "5",
+   "brim_type": "outer_only",
+   "brim_width": "3",
+   "filament_settings_id": [
+    "Bambu PETG Basic @BBL X2D 0.4 nozzle"
+   ],
+   "filament_ids": [
+    "GFG00"
+   ],
+   "filament_colour": [
+    "#000000"
+   ],
+   "filament_map": [
+    "1"
+   ],
+   "filament_nozzle_map": [
+    "1"
+   ],
+   "physical_extruder_map": [
+    "1",
+    "0"
+   ]
+  },
+  "bed_bbox_mm": [
+   105.35954000000001,
+   105.3598,
+   150.64044,
+   150.64044
+  ],
+  "paths": {
+   "order": [
+    {
+     "name": "inner",
+     "slot": 1,
+     "center_mm": [
+      128,
+      128
+     ],
+     "layers": 105,
+     "last_z_mm": 21.0,
+     "features": {
+      "Brim": 510,
+      "Outer wall": 19284,
+      "Inner wall": 18897,
+      "Gap infill": 8893,
+      "Top surface": 198
+     },
+     "inspection_layers": {},
+     "stl": {
+      "path": "design/roller-k13/shaft/inner.stl",
+      "sha256": "5adcadc8197278d937c97799b3db910a498129b02d391349a7a24f48de73168a",
+      "bytes": 33684
+     },
+     "pose": "inboard down",
+     "max_source_error_mm": 0.0
+    }
+   ],
+   "bed_commands_C": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    0
+   ],
+   "ams_logical_selection_zero_based": [
+    0,
+    0
+   ],
+   "flush_lengths_mm": []
+  },
+  "geometry": {
+   "normal_parts": [
+    {
+     "part_index": 0,
+     "triangles": 672,
+     "maximum_vertex_coordinate_difference_mm": 4.9609383268034435e-08,
+     "placed_xyz_bounds_mm": [
+      [
+       108.2000008,
+       147.7999992
+      ],
+      [
+       108.1999969,
+       147.8000031
+      ],
+      [
+       0.0,
+       21.0
+      ]
+     ]
+    }
+   ],
+   "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+   "support_blockers_excluded_from_normal_part_comparison": true,
+   "passed": true
+  },
+  "seconds": 1649,
+  "filaments": [
+   {
+    "filament_id": "GFG00",
+    "id": 1,
+    "main_used_g": 6.2519354820251465,
+    "total_used_g": 6.2519354820251465,
+    "material": "PETG",
+    "density_g_cm3": 1.25,
+    "deposited_features_g": {
+     "Custom": 0.0,
+     "Brim": 0.077966,
+     "Outer wall": 2.215484,
+     "Inner wall": 2.367025,
+     "Gap infill": 1.545987,
+     "Top surface": 0.036454
+    },
+    "gcode_deposited_main_g": 6.242916,
+    "object_g": 6.16495,
+    "support_g": 0,
+    "brim_g": 0.077966,
+    "prime_tower_g": 0,
+    "slicer_total_minus_main_and_deposited_tower_g": 0.0,
+    "slot": 1,
+    "profile_price_per_kg": 13.99
+   }
+  ],
+  "changes": 0,
+  "grams": 6.2519354820251465,
+  "estimated_USD": 0.08746457739353179
+ },
+ "script": {
+  "path": "design/roller-k23/plate23.py",
+  "sha256": "b77225fff5f2a67865416dedee2e17520898519eb6dc772052878d3c4d198bea",
+  "bytes": 3039
+ },
+ "helper": {
+  "path": "design/roller-k20/plate20.py",
+  "sha256": "e3f263f0d64f388de2b5a3c3b73f2d9e8ddfde09dad07f59b5166b7036efa0bd",
+  "bytes": 3998
+ },
+ "audit": {
+  "path": "design/roller-k11/audit11.py",
+  "sha256": "969de67d94e5ef5d46c0dbfdec41a764af9ca257b36d41295697a4e82863b0e7",
+  "bytes": 7526
+ },
+ "parent": {
+  "path": "design/roller-k15/pack/verified.json",
+  "sha256": "81d4a4ef876b7da33b448e8097808a854f024210be9dbe8426075e829bc4e31c",
+  "bytes": 17784
+ },
+ "bridges": {
+  "inner": {}
+ }
+}

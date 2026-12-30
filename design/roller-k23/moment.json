@@ -1,0 +1,98 @@
+{
+ "script": {
+  "path": "design/roller-k23/moment23.py",
+  "sha256": "dba4e156660195172912cace31be0a3f8b8ffa45eb0be4770054885c37e2f951",
+  "bytes": 3755
+ },
+ "parts": {
+  "frame": {
+   "source": {
+    "path": "design/roller-k21/chassis/verified.json",
+    "sha256": "2f105ee6b59a1ac38d185329f3c6f38711c123ca750600a6cc82ffd6976408c9",
+    "bytes": 7915
+   },
+   "mass_g": 171.39152,
+   "z_mm": 101.9142,
+   "I_kg_m2": null
+  },
+  "lid": {
+   "source": {
+    "path": "design/roller-k23/lid/verified.json",
+    "sha256": "2276cb114b22a3ab07ba66b43bae83715021285c066a27080092b6f71492baac",
+    "bytes": 7190
+   },
+   "mass_g": 50.1767,
+   "z_mm": 142.1225,
+   "I_kg_m2": null
+  },
+  "wheel": {
+   "source": {
+    "path": "design/roller-k23/wheel/verified.json",
+    "sha256": "a388a6b128c232efb7e6e8176fa332c4150a6bf05bb84021d6c499b04f87b6c4",
+    "bytes": 5817
+   },
+   "mass_g": 188.74414,
+   "z_mm": null,
+   "I_kg_m2": 0.001953552
+  },
+  "rim-ring": {
+   "source": {
+    "path": "design/roller-k23/rim-ring/verified.json",
+    "sha256": "e753dae3759b1732f37432835a4306690d937b586986869b8167d1473426eced",
+    "bytes": 5281
+   },
+   "mass_g": 54.6432,
+   "z_mm": null,
+   "I_kg_m2": 0.000708954
+  },
+  "tire": {
+   "source": {
+    "path": "design/roller-k23/tire/verified.json",
+    "sha256": "73e8227356634f1077b134a7ef54de6f53b2fdb96cd86ef2c1e1ef22bfebe31d",
+    "bytes": 8061
+   },
+   "mass_g": 56.07776,
+   "z_mm": null,
+   "I_kg_m2": 0.000834206
+  }
+ },
+ "axis_z_mm": 123,
+ "frame_lids_gmm": 1694.9194209160012,
+ "servo_cases": [
+  {
+   "servo_z_mm": 100,
+   "peak_gravity_Nm": 0.043687835539125905,
+   "gravity_at_15deg_Nm": 0.011307243876832535
+  },
+  {
+   "servo_z_mm": 110,
+   "peak_gravity_Nm": 0.03191985553912591,
+   "gravity_at_15deg_Nm": 0.008261466530446975
+  },
+  {
+   "servo_z_mm": 120,
+   "peak_gravity_Nm": 0.020151875539125907,
+   "gravity_at_15deg_Nm": 0.005215689184061413
+  },
+  {
+   "servo_z_mm": 123,
+   "peak_gravity_Nm": 0.016621481539125904,
+   "gravity_at_15deg_Nm": 0.004301955980145743
+  },
+  {
+   "servo_z_mm": 130,
+   "peak_gravity_Nm": 0.008383895539125902,
+   "gravity_at_15deg_Nm": 0.0021699118376758493
+  }
+ ],
+ "wheel_pair_I_kg_m2": 0.006993424,
+ "torque_Nm_for_pair_0_to_5rpm_in_1s": 0.0036617482436397575,
+ "speed_m_s": {
+  "3": 0.038641589639154456,
+  "5": 0.06440264939859076,
+  "10": 0.12880529879718153,
+  "49": 0.6311459641061894,
+  "61": 0.7857123226628072
+ },
+ "note": "Ideal deposition only. Body omits fasteners, bearings, wiring, fixture, controller and cable loads. Wheel inertia omits hardware and drive train. No assumed servo response, traction or brake."
+}
