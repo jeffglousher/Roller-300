@@ -1,10 +1,14 @@
 # K26 · Unpowered twin-drive roller
 
-**[Open the editable PETG project](plates/Roller-K26-Prepare.3mf)** in Bambu Studio with **File → Open Project**. Choose **Open as project** if prompted. Use **Prepare** to adjust settings or positions. After an edit, slice the plate again and inspect Preview. Opening the G-code package directly can give a Preview-only window. The regular 3MF projects retain the actual meshes and print settings.
+Press **Ctrl+O** in Bambu Studio and open the [two-plate PETG project](plates/Roller-K26-Prepare.3mf) or the [four-part TPU project](../roller-k24/flex/K24-flex.3mf). Choose **Open as project** if prompted. Use **Prepare** to adjust objects and settings, then slice the plate again and inspect **Preview**. If the job opens in Preview only, check the filename. Files ending in `.gcode.3mf` are the sliced jobs.
 
 ![K26 assembled drive frame on its two bare wheels](review/pair.png)
 
 [Native assembly](review/Roller-300-K26.limo) · [Wheel history](wheel/Bare-128.limo) · [STEP](wheel/bare-128.step) · [STL](wheel/bare-128.stl) · [Access view](review/outward.png) · [Level view](review/level.png)
+
+## Print record
+
+On 2026-12-30 the X2D reported **finished** for `Roller-TPU-4.gcode_Roller K24-flex` at 100%, layer 132 of 132, with the print error indicator off. The submitted [TPU job](Roller-TPU-4.gcode.3mf) matches the K24 toolpath byte for byte (G-code SHA-256 `1a00c9c5ea9b57d12f79501fc4af562fde1df7378f921ccf11caa34c29014c6b`). The 6.22 g figure is a slicer estimate. Inspect both liners and both cushions after cooling. No physical fit result is recorded. At that checkpoint both PETG plates were staged and unsent, pending bed cleanup and PETG slot verification.
 
 ## Print order
 
