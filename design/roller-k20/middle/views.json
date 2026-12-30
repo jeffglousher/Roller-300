@@ -1,0 +1,114 @@
+{
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "parent": {
+  "path": "design/roller-k20/final/Roller-300-K20.limo",
+  "sha256": "c6fffdcc329406b45acb64011364a52dfc7f6a2e1b31c1ef9b7309e62c6aa469",
+  "bytes": 2917684
+ },
+ "sources": {
+  "frame": {
+   "path": "design/roller-k20/joint/frame.step",
+   "sha256": "59ee0abfa303bcceb91d2abd9c025b990e5482bada073f8102b5b9529a730501",
+   "bytes": 676385
+  },
+  "servo": {
+   "path": "design/modular-drive/installed/servo.step",
+   "sha256": "7a90c8de74817618129c38785f74c5ea4c92246c807b45e67ec662462ef3fa98",
+   "bytes": 115502
+  },
+  "cap": {
+   "path": "design/roller-k20/joint/lid.step",
+   "sha256": "2626f287f9e11c20419627cc1546fba3ee73106477478e01e34cde971a05451a",
+   "bytes": 395911
+  }
+ },
+ "script": {
+  "path": "design/roller-k20/middle20.py",
+  "sha256": "c81d369be4807208e5438608c358d8aa529eaeee3ed1e3dbfcc233f0eaeb27e4",
+  "bytes": 4037
+ },
+ "audit_sha256": "74bb5881d781087fdb5a3c41e3ebf9f283892729aa8b289f1de8ef98de06db5c",
+ "gauges": {
+  "bank": {
+   "bounds": [
+    [
+     -128,
+     -25,
+     36
+    ],
+    [
+     19,
+     25,
+     80
+    ]
+   ],
+   "intersection": {
+    "bbox_max": [
+     19.0,
+     25.0,
+     80.0
+    ],
+    "bbox_min": [
+     -19.700000762939453,
+     -25.0,
+     54.0
+    ],
+    "id": 11,
+    "name": "Body11",
+    "triangle_count": 28,
+    "vertex_count": 84
+   },
+   "audited_overlap_mm3": 45990.0
+  },
+  "C1_reservation": {
+   "bounds": [
+    [
+     19,
+     -21,
+     41
+    ],
+    [
+     55,
+     21,
+     75
+    ]
+   ],
+   "intersection": {
+    "bbox_max": [
+     19.700000762939453,
+     21.0,
+     75.0
+    ],
+    "bbox_min": [
+     19.0,
+     -21.0,
+     54.0
+    ],
+    "id": 17,
+    "name": "Body17",
+    "triangle_count": 12,
+    "vertex_count": 36
+   },
+   "audited_overlap_mm3": 617.4
+  }
+ },
+ "scope": "Fixed poses, rigid boxes, diagnostic section only. No chassis modification or clearance release.",
+ "model": {
+  "path": "design/roller-k20/middle/K20-package-section.limo",
+  "sha256": "90c4bdb6c19b0e35298fb9c425202c31b3254f0a21aa4277f00278901f6ac318",
+  "bytes": 283885
+ },
+ "views": [
+  "01 Existing conflicts in section",
+  "02 Local conflict",
+  "03 Conflict volumes only",
+  "04 Frame only"
+ ],
+ "features": 52,
+ "original_metrics_preserved": true
+}

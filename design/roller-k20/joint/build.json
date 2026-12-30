@@ -1,0 +1,182 @@
+{
+ "status": "replayed",
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "sources": {
+  "work/DS12-6007-inline-2026-12-05/bench-r4/native-receipt.json": "32ee5480be3a3d55b2a0dc275ccc19e50c5cb1277d64adf29dbfebb72b9c7583",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/Roller-300-DS12-6007-inline.limo": "974fa4a23e0366d448e38e4c5dc15bce219b1ef3af0cd6da94e9a8742c15c610",
+  "design/drive-stack-redesign-2026-10-18/DS10-export-register.json": "5c3268352e4ad22edb22e12fb5849aa22c6468ec3f11e089bbaaf720efd4a32a",
+  "design/drive-stack-redesign-2026-10-18/native-DS10-authoring.json": "2ee3e055d5cf6109709a3efe217b7f9a2d96942f63abe92aa72ac740ea36e1d0",
+  "tools/verify_drive_stack_hardware.py": "245af96a76b3ab23dc3d6c451281a430b16b1fd17f08331a8b76a8460e34f455",
+  "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+  "design/drive-stack-redesign-2026-10-18/native/Roller-300-DS10-unpowered-fit-prototype.limo": "1a82cbb972b730393d4010527867216b4d319435084667a838ba9de9508b7e22",
+  "work/DS12-6007-inline-2026-12-05/PARTS.json": "a54e8a1cdf59dd35f584697fecadfb972fb77421358ac46bb8c07297fbad65f5",
+  "work/DS12-6007-inline-2026-12-05/bench-r4/offline-slicing.json": "0498aa210e8cb5f681c79369bdaf11fb0891bf776d3b1f3adf49047f8b98aaf0",
+  "design/drive-stack-redesign-2026-10-18/DS10-parts-assembly-register.json": "5442b4a98969d32be5a406591880e83fb176968e58a99d336528aec78554616e"
+ },
+ "inputs": [
+  {
+   "path": "design/modular-drive/common.py",
+   "sha256": "25eb0d8e1b9294a2b4908eb8a8f1077dc213d9c5a89300c0849fb56e6acc7379",
+   "bytes": 5284
+  },
+  {
+   "path": "design/roller-k20/joint20.py",
+   "sha256": "75eadfd3f3af9b32ed5d897de0da0ed26fc5d6ab9cb7345540f63057354a2b63",
+   "bytes": 2970
+  },
+  {
+   "path": "design/roller-k19/final/views.json",
+   "sha256": "24977ef983afbec46d3eeafa7d62482b6ba7906c3306b72c5728f8d38f92a76e",
+   "bytes": 20570
+  },
+  {
+   "path": "design/roller-k19/lid19.py",
+   "sha256": "8aff9b7172bf62791ce93ac4d5db5bb60ebb2e003cc4ec581072e85a3115abf3",
+   "bytes": 1881
+  },
+  {
+   "path": "design/roller-k17/lid17.py",
+   "sha256": "84ae7081b82790a2fb1a641dca9e330eb2256dc3252c209f86836e871c6e7270",
+   "bytes": 2598
+  },
+  {
+   "path": "design/roller-k17/web17.py",
+   "sha256": "a00da64530ce57482e1ec951120df3c147fc706b374a68020e7ea76aa7dd8537",
+   "bytes": 948
+  },
+  {
+   "path": "design/roller-k16/flat16.py",
+   "sha256": "55dd089a05b1ae5bf5e44b6ba998cd635ff7d0fd6ab27bdfc0499ce50963debe",
+   "bytes": 1663
+  },
+  {
+   "path": "design/roller-k17/final/views.json",
+   "sha256": "3dd9252ccfd915b0cd8572ec536b0672e131a839e5de4381b930594823ee2eb2",
+   "bytes": 20593
+  },
+  {
+   "path": "design/roller-k15/flush/frame.step",
+   "sha256": "3bf6da3f850b42b55704f6fd7e9c7dfa8e7618d237b15f5ed647378fc56ea235",
+   "bytes": 572560
+  }
+ ],
+ "release": false,
+ "parts": {
+  "lid": {
+   "body": 2,
+   "step": {
+    "path": "design/roller-k20/joint/lid.step",
+    "sha256": "2626f287f9e11c20419627cc1546fba3ee73106477478e01e34cde971a05451a",
+    "bytes": 395911
+   },
+   "stl": {
+    "path": "design/roller-k20/joint/lid.stl",
+    "sha256": "4cb0d70280fe27357a3cdaff5f8dc82b10991a91afca5d42dfd8277696fc4385",
+    "bytes": 250584
+   },
+   "mesh": {
+    "triangle_count": 5010,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -41.5,
+     12.0,
+     123.0
+    ],
+    "bbox_max_mm": [
+     41.5,
+     127.5,
+     154.0
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 86021.00380727215,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "assembly Z up"
+  },
+  "frame": {
+   "body": 1,
+   "step": {
+    "path": "design/roller-k20/joint/frame.step",
+    "sha256": "59ee0abfa303bcceb91d2abd9c025b990e5482bada073f8102b5b9529a730501",
+    "bytes": 676385
+   },
+   "stl": {
+    "path": "design/roller-k20/joint/frame.stl",
+    "sha256": "dfb797e6b81d78f74a5e34b1e732b713263afd0b1f286b6924af9b286c21e450",
+    "bytes": 453084
+   },
+   "mesh": {
+    "triangle_count": 9060,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -41.5,
+     -127.5,
+     54.0
+    ],
+    "bbox_max_mm": [
+     41.5,
+     127.5,
+     133.1999969482422
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 758323.5510630526,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "assembly Z down"
+  },
+  "frame-coupon": {
+   "body": 44,
+   "step": {
+    "path": "design/roller-k20/joint/frame-coupon.step",
+    "sha256": "1200521711ebd57ee2ccfe558d28b106fc89ea5feffe58377aa7c3ed053604f7",
+    "bytes": 356600
+   },
+   "stl": {
+    "path": "design/roller-k20/joint/frame-coupon.stl",
+    "sha256": "e41fa04f06e46d24973db28c78924a05f49629587b3f7bd7fe2927b2ba2ae1e0",
+    "bytes": 227684
+   },
+   "mesh": {
+    "triangle_count": 4552,
+    "encoding": "binary",
+    "bbox_min_mm": [
+     -41.5,
+     0.0,
+     54.0
+    ],
+    "bbox_max_mm": [
+     41.5,
+     127.5,
+     133.1999969482422
+    ],
+    "connected_components": 1,
+    "boundary_edge_count": 0,
+    "nonmanifold_edge_count": 0,
+    "absolute_signed_mesh_volume_mm3": 379161.7755397883,
+    "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+    "vertex_merge_decimal_places_mm": 5
+   },
+   "pose": "assembly Z down"
+  }
+ },
+ "model": {
+  "path": "design/roller-k20/joint/joint.limo",
+  "sha256": "f46a73889c048897bf9b6a7480930f3599cc230dd7bf34945daf538c81e918cb",
+  "bytes": 156027
+ },
+ "features": 171,
+ "views": [
+  "joint"
+ ]
+}
