@@ -1,0 +1,562 @@
+{
+ "files": {
+  "servo": {
+   "path": "design/modular-drive/installed/servo.step",
+   "sha256": "7a90c8de74817618129c38785f74c5ea4c92246c807b45e67ec662462ef3fa98",
+   "bytes": 115502
+  },
+  "opposite": {
+   "path": "design/modular-drive/installed/opposite.step",
+   "sha256": "336edf72ecc5d18852dfed481a239d0cf76d05e0557502a862a35a2039c287c2",
+   "bytes": 115649
+  },
+  "donor": {
+   "path": "design/modular-drive/installed/donor.step",
+   "sha256": "ba52257257f195395507917280a45eaff2f39db506ceedd8b182ed93e3699c91",
+   "bytes": 59715
+  },
+  "receiver": {
+   "path": "design/roller-k14/hub/receiver.step",
+   "sha256": "e9d13d4b4a34f7d75d934ed44b780a32d89216ddb6bc88b15de8fd10c9ab97f8",
+   "bytes": 843451
+  },
+  "cushion_contact": {
+   "path": "design/roller-k14/input/cushion_contact.step",
+   "sha256": "3f249bfdde8c45dbe05b9d2f8e96071bd57119582aa889f5da869c7dbf397a3c",
+   "bytes": 210564
+  },
+  "liner_contact": {
+   "path": "design/roller-k14/output/liner_contact.step",
+   "sha256": "6bd92f8da848eba0df0388c938d912ca96077fa6ee188ad52ba5b75c7cda5334",
+   "bytes": 209949
+  },
+  "inner": {
+   "path": "design/roller-k13/shaft/inner.step",
+   "sha256": "a28e22f5b40e0ba3e5c6af2805e65a1da6c78d7aee808ebc024a6f1db87c28fb",
+   "bytes": 9503
+  },
+  "bearing1": {
+   "path": "design/roller-k13/shaft/bearing1.step",
+   "sha256": "71b6d45d6e6dae906df2970b3da596742f86e2d6cbcf8ac43f4ff0aeb295e61a",
+   "bytes": 9328
+  },
+  "bearing2": {
+   "path": "design/roller-k12/shaft/bearing2.step",
+   "sha256": "a41aa1a8103eac107b435a51a7a060a2db66bf68c3dc999ec8b3f9d3db4c8857",
+   "bytes": 9342
+  },
+  "wheel": {
+   "path": "design/roller-k12/shaft/wheel.step",
+   "sha256": "82db04654df5626e833c56b59f8ab9e17f83f4b03c77aab5903a19f14cb40844",
+   "bytes": 7763589
+  },
+  "tread_contact": {
+   "path": "design/roller-kit/rim-b/tread_contact.step",
+   "sha256": "045fc626a114afc5b19383e76c09e7554c985b5b1d523f623ea60f96519f74a6",
+   "bytes": 101308
+  },
+  "rim-ring": {
+   "path": "design/roller-kit/rim-b/rim-ring.step",
+   "sha256": "cf90abcc0ad7bfaeb34d14e9dec20c1534e7b2f279f816c6f6cf203cc98883dc",
+   "bytes": 49712
+  },
+  "trim": {
+   "path": "design/roller-kit/rim-b/trim.step",
+   "sha256": "e28e48f254683dfd1c29763d10cb1753c55951f107c5f254fd453289d1d00554",
+   "bytes": 38458
+  },
+  "frame": {
+   "path": "design/roller-k15/flush/frame.step",
+   "sha256": "3bf6da3f850b42b55704f6fd7e9c7dfa8e7618d237b15f5ed647378fc56ea235",
+   "bytes": 572560
+  },
+  "frame-coupon": {
+   "path": "design/roller-k15/flush/frame-coupon.step",
+   "sha256": "30ca3c7a360f5df37611e0b2a55b3904ccd0630112ac60ba09b7742a0ee32b9c",
+   "bytes": 306689
+  },
+  "wheel-center": {
+   "path": "design/roller-k12/shaft/wheel-center.step",
+   "sha256": "c84c526d53a4b5224dacfa3bdfed9056ac6dc4c1daac04ceb0dd481217593b19",
+   "bytes": 72698
+  },
+  "strap": {
+   "path": "design/roller-kit/mounts/strap.step",
+   "sha256": "1b6975318743ccb3bbb1364fccc83b75621e2d2f006cd31c3d7371b5008d4a9a",
+   "bytes": 40648
+  },
+  "saddle": {
+   "path": "design/roller-k13/mount/saddle.step",
+   "sha256": "2456490b23bc26e581e87a02353eacbb49f43e670b3c1abc1c895282d5d9c325",
+   "bytes": 40922
+  },
+  "tread": {
+   "path": "design/roller-kit/rim-b/tread.step",
+   "sha256": "379dd9f1e9a35c7a282a353f7afa79131f233d14278a1ef4f0b3f9f354c32bfe",
+   "bytes": 101367
+  },
+  "key": {
+   "path": "design/roller-k10/lock/key.step",
+   "sha256": "59b58fd3cf62762d91405d40d1542f35e6dad53468797555f1f4348182714948",
+   "bytes": 136013
+  },
+  "nut": {
+   "path": "design/roller-k10/hub/nut.step",
+   "sha256": "d17ba68aad7698e5550f8f64edae687a801655dfbe2bd237ccd9f72ef669381f",
+   "bytes": 547668
+  },
+  "cap": {
+   "path": "design/roller-k16/lands/six.step",
+   "sha256": "48ffdb2656adac644a9e9d57eccb99c87d82d495e98f3b300bb8607a401630a4",
+   "bytes": 427499
+  }
+ },
+ "groups": [
+  {
+   "name": "Face width limits",
+   "native_boolean_ledger": [
+    {
+     "id": 0,
+     "label": "positive cap",
+     "source_body_id": 1,
+     "scratch_body_id": 2,
+     "tool_body_id": 1,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 117,
+      "edges": 338
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "ba2db8c89947bc428874511daf10c45e32b6d63055412ee80af475ba4158eac6",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 2,
+      "triangle_count": 1808,
+      "vertex_count": 5424,
+      "bbox_min": [
+       -41.5,
+       12.0,
+       123.0
+      ],
+      "bbox_max": [
+       41.5,
+       127.5,
+       148.0
+      ]
+     }
+    },
+    {
+     "id": 1,
+     "label": "positive tray",
+     "source_body_id": 3,
+     "scratch_body_id": 4,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 612,
+      "edges": 1846
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "f608a1451c5810c0d8d030fca4e1e43bcdde041d2db5d4b972d4afde6ebf89db",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 4,
+      "triangle_count": 6760,
+      "vertex_count": 20280,
+      "bbox_min": [
+       -52.0,
+       -80.0,
+       150.0
+      ],
+      "bbox_max": [
+       24.100000381469727,
+       80.0,
+       158.5
+      ]
+     }
+    },
+    {
+     "id": 2,
+     "label": "(10, 1)",
+     "source_body_id": 5,
+     "scratch_body_id": 6,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 114,
+      "edges": 344
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "d7a087fff98743b8570a45d25732b1730c8f23884bccd378f7c8ce280056eab2",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 6,
+      "triangle_count": 748,
+      "vertex_count": 2244,
+      "bbox_min": [
+       -17.0,
+       10.0,
+       150.0
+      ],
+      "bbox_max": [
+       23.75,
+       40.0,
+       155.60000610351562
+      ]
+     }
+    },
+    {
+     "id": 3,
+     "label": "(10, -1)",
+     "source_body_id": 7,
+     "scratch_body_id": 8,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 24,
+      "edges": 60
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "7767cfbe2fad53a8a6c386080aa609f83dc53f6028b0fefdb74ce45e0323be9c",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 8,
+      "triangle_count": 76,
+      "vertex_count": 228,
+      "bbox_min": [
+       -17.0,
+       -40.0,
+       150.0
+      ],
+      "bbox_max": [
+       22.5,
+       -10.0,
+       153.0
+      ]
+     }
+    },
+    {
+     "id": 4,
+     "label": "(40, 1)",
+     "source_body_id": 9,
+     "scratch_body_id": 10,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 97,
+      "edges": 293
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "dcc50e693e269a8df30de2e39ed8f6416398389a6828ef41c2ff6bda24a25c53",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 10,
+      "triangle_count": 680,
+      "vertex_count": 2040,
+      "bbox_min": [
+       -17.0,
+       40.0,
+       150.0
+      ],
+      "bbox_max": [
+       23.75,
+       55.0,
+       155.60000610351562
+      ]
+     }
+    },
+    {
+     "id": 5,
+     "label": "(40, -1)",
+     "source_body_id": 11,
+     "scratch_body_id": 12,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 77,
+      "edges": 229
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "4f399bd93bdc0859208888ffb81b399778864b717bdd3dc17c1e038c21c91b13",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 12,
+      "triangle_count": 600,
+      "vertex_count": 1800,
+      "bbox_min": [
+       -17.0,
+       -55.0,
+       150.0
+      ],
+      "bbox_max": [
+       24.100000381469727,
+       -40.0,
+       155.60000610351562
+      ]
+     }
+    },
+    {
+     "id": 6,
+     "label": "(55, 1)",
+     "source_body_id": 13,
+     "scratch_body_id": 14,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 49,
+      "edges": 144
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "f7cb6fab64f9009b953546c66d91e4d0e99a583016ba89b4a41f3c26f3d774b1",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 14,
+      "triangle_count": 200,
+      "vertex_count": 600,
+      "bbox_min": [
+       -52.0,
+       55.0,
+       150.0
+      ],
+      "bbox_max": [
+       23.75,
+       64.0,
+       155.60000610351562
+      ]
+     }
+    },
+    {
+     "id": 7,
+     "label": "(55, -1)",
+     "source_body_id": 15,
+     "scratch_body_id": 16,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 89,
+      "edges": 253
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "0b0bc745860da257dc763069323779a79da0442edc9caa68d9d1c0c42a1344c3",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 16,
+      "triangle_count": 328,
+      "vertex_count": 984,
+      "bbox_min": [
+       -52.0,
+       -64.0,
+       150.0
+      ],
+      "bbox_max": [
+       24.100000381469727,
+       -55.0,
+       155.60000610351562
+      ]
+     }
+    },
+    {
+     "id": 8,
+     "label": "(64, 1)",
+     "source_body_id": 17,
+     "scratch_body_id": 18,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 10,
+      "edges": 24
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "ba1fa24e58e9a8f1c38fabcda4c9b6a760f67467f7b8dee418ba9e5b38350f4b",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 18,
+      "triangle_count": 96,
+      "vertex_count": 288,
+      "bbox_min": [
+       -52.0,
+       64.0,
+       150.0
+      ],
+      "bbox_max": [
+       -26.0,
+       75.0,
+       153.0
+      ]
+     }
+    },
+    {
+     "id": 9,
+     "label": "(64, -1)",
+     "source_body_id": 19,
+     "scratch_body_id": 20,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 20,
+      "edges": 54
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "7982d2cc655e10e81acb1508f55ba037b28c5bee64a33c180cfaa76c7852c55d",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 20,
+      "triangle_count": 136,
+      "vertex_count": 408,
+      "bbox_min": [
+       -52.0,
+       -75.0,
+       150.0
+      ],
+      "bbox_max": [
+       -22.200000762939453,
+       -64.0,
+       153.0
+      ]
+     }
+    },
+    {
+     "id": 10,
+     "label": "(75, 1)",
+     "source_body_id": 21,
+     "scratch_body_id": 22,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 8,
+      "edges": 18
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "04aae83929d672b1b8eb325a995b94f6dd1606c9010f90cebc5029ea401194c7",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 22,
+      "triangle_count": 88,
+      "vertex_count": 264,
+      "bbox_min": [
+       -52.0,
+       75.0,
+       150.0
+      ],
+      "bbox_max": [
+       -26.0,
+       80.0,
+       153.0
+      ]
+     }
+    },
+    {
+     "id": 11,
+     "label": "(75, -1)",
+     "source_body_id": 23,
+     "scratch_body_id": 24,
+     "tool_body_id": 3,
+     "operation": "intersect",
+     "native_topology_counts": {
+      "faces": 8,
+      "edges": 18
+     },
+     "empty_native_topology": false,
+     "raw_native_topology": null,
+     "full_topology_sha256": "fdcc25facd5057c3ceeea5ef87ccf724f6ced51879d3b97736f146331d94fc2b",
+     "nonempty_topology_policy": "Counts and full canonical-JSON topology hash retained; no partial topology represented as complete",
+     "result_metrics": {
+      "id": 24,
+      "triangle_count": 88,
+      "vertex_count": 264,
+      "bbox_min": [
+       -52.0,
+       -80.0,
+       150.0
+      ],
+      "bbox_max": [
+       -26.0,
+       -75.0,
+       153.0
+      ]
+     }
+    }
+   ],
+   "expect_empty": {
+    "positive cap": false,
+    "positive tray": false,
+    "(10, 1)": true,
+    "(10, -1)": true,
+    "(40, 1)": true,
+    "(40, -1)": true,
+    "(55, 1)": true,
+    "(55, -1)": true,
+    "(64, 1)": true,
+    "(64, -1)": true,
+    "(75, 1)": true,
+    "(75, -1)": true
+   },
+   "controls": [
+    0,
+    1
+   ],
+   "imports": [
+    {
+     "role": "cap",
+     "body_id": 1,
+     "payload_sha256": "48ffdb2656adac644a9e9d57eccb99c87d82d495e98f3b300bb8607a401630a4",
+     "file": {
+      "path": "design/roller-k16/lands/six.step",
+      "sha256": "48ffdb2656adac644a9e9d57eccb99c87d82d495e98f3b300bb8607a401630a4",
+      "bytes": 427499
+     }
+    },
+    {
+     "role": "tray",
+     "body_id": 3,
+     "payload_sha256": "d95c275f2dab99adcf28ebc8ebd30576415be514a08b3b215dfbb48c4659ccd5",
+     "file": {
+      "path": "memory/tray.step",
+      "sha256": "d95c275f2dab99adcf28ebc8ebd30576415be514a08b3b215dfbb48c4659ccd5"
+     }
+    }
+   ],
+   "poses": {
+    "cap": {
+     "bbox_max": [
+      41.5,
+      127.5,
+      148.0
+     ],
+     "bbox_min": [
+      -41.5,
+      12.0,
+      123.0
+     ],
+     "id": 1,
+     "name": "Body1",
+     "triangle_count": 1808,
+     "vertex_count": 5424
+    }
+   },
+   "source_metrics_preserved": true
+  }
+ ],
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "source": {
+  "path": "design/roller-k17/strips17.py",
+  "sha256": "2ef51dc5af5b09fb9febbedf1621b67ade20a439042f9d0c9e61a76112704a14",
+  "bytes": 979
+ }
+}
