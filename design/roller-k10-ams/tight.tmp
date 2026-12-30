@@ -1,0 +1,48 @@
+from math import hypot,copysign
+from itertools import combinations
+import random,sys
+random.seed(72)
+pairs=list(combinations(range(9),2))
+# Conservative rounded square around TPU (6.5 half-side plus round nose).
+dx=[0,0,0,0,0,0,6.5,13.55,27.8]
+dy=[0,0,0,0,0,0,6.5,9,6]
+r=[31,31,25,20.5,20.5,20,8.6,0,0]
+def run(m,n,extra=3):
+ largest=0
+ for t in range(n):
+    p=[(x,y)for x in (18,128,238)for y in (18,128,238)]
+    random.shuffle(p)
+    if p[0][1]==128 and p[1][1]==128:continue
+    x,y=map(list,zip(*p))
+    def bound(i):
+        return m+(extra if i==3 else 0)
+    bx=[r[i]+dx[i]+bound(i)for i in range(9)]
+    by=[r[i]+dy[i]+bound(i)for i in range(9)]
+    for rep in range(130):
+        target=max(60.3,largest+.12)
+        score=100
+        for i,j in pairs:
+            xx=x[i]-x[j];yy=y[i]-y[j]
+            if j>=6:
+                a=max(0,abs(xx)-dx[i]-dx[j]);b=max(0,abs(yy)-dy[i]-dy[j])
+            else:a=xx;b=yy
+            d=hypot(a,b)
+            g=d-r[i]-r[j]
+            if g<score:score=g
+            if g<target and d:
+                scale=(target-g)*.54/d
+                xx=copysign(a*scale,xx);yy=copysign(b*scale,yy)
+                x[i]+=xx;x[j]-=xx;y[i]+=yy;y[j]-=yy
+        for i in range(9):
+            x[i]=min(256-bx[i],max(bx[i],x[i]))
+            y[i]=min(256-by[i],max(by[i],y[i]))
+        if rep==21 and score<max(54,largest-3.2):break
+        if rep==52 and score<largest-1.2:break
+    g=min(hypot(max(0,abs(x[i]-x[j])-dx[i]-dx[j]),max(0,abs(y[i]-y[j])-dy[i]-dy[j]))-r[i]-r[j]for i,j in pairs)
+    if g>largest:
+        largest=g
+        plan=[(round(a,2),round(b,2))for a,b in zip(x,y)]
+        if largest>60:print(m,round(largest,3),plan,flush=True)
+    if largest>60.7:break
+ print('best',m,round(largest,3),plan,flush=True)
+for m in (2.1,2.6,3.1):run(m,2400)

@@ -1,0 +1,40 @@
+from arrange import *
+layout=[('liner',17.7,17.7),('bearing1',122.61,41.3),('bearing2',222.4,222.23),('short-inner',232.9,23.1),('wheel-center',27.6,118.04),('key',225.6,109.9),('tool',117.98,244.4),('nut',22.6,233.4),('coupon',126.88,154.6)]
+def make(tmp,project):
+ compose('one',layout,tmp,tmp/'raw.3mf')
+ with ZipFile(tmp/'raw.3mf')as z:base={n:z.read(n)for n in z.namelist()}
+ c=json.loads(base[CONF])
+ c['bed_temperature_formula']='by_first_filament'
+ c['printing_by_object_gcode']='{if current_object_idx==1}\nM190 S70 ; wait for PETG bed after liner\n{endif}'
+ c['different_settings_to_system'][-1]='bed_temperature_formula;printing_by_object_gcode'
+ c['brim_type']='no_brim';c['brim_width']='0'
+ cfg=ET.fromstring(base[META])
+ for ob,(name,x,y)in zip(cfg.findall('object'),layout):
+  if name in ('coupon','bearing1'):
+   for k,v in [('brim_type','outer_only'),('brim_width','3')]:
+    ob.insert(1,ET.Element('metadata',key=k,value=v))
+ doc=ET.fromstring(base[XML])
+ item=doc.find('{*}build')[0]
+ m=list(map(float,item.get('transform').split()))
+ a=math.sqrt(.5)
+ for i in range(0,12,3):
+  u,v=m[i:i+2];x,y=(layout[0][1:] if i==9 else (0.,0.))
+  m[i],m[i+1]=x+a*((u-x)-(v-y)),y+a*((u-x)+(v-y))
+ item.set('transform',' '.join(map(str,m)))
+ base[XML]=ET.tostring(doc,encoding='utf-8',xml_declaration=True)
+ base[META]=ET.tostring(cfg,encoding='utf-8',xml_declaration=True)
+ base[CONF]=json.dumps(c).encode()
+ with ZipFile(project,'x',ZIP_DEFLATED)as z:
+  for k,v in base.items():z.writestr(k,v)
+with tempfile.TemporaryDirectory(dir=D)as t:
+ tmp=Path(t);project=tmp/'trial.3mf';out=tmp/'out.3mf'
+ make(tmp,project)
+ r=slice(project,tmp,out)
+ p=r['sliced_plates'][0]
+ print(p['total_predication'],p['filaments'],p['filament_change_times'],p.get('warning_message'))
+ with ZipFile(out)as z:
+  data=z.read('Metadata/plate_1.gcode')
+  print([s.strip()[:80]for s in data.decode().splitlines() if re.match(r'M1[49]0\b|M620 S\d+A|; seq index|M620\.10 A1 |M400 U1',s.strip())])
+  print(json.loads(z.read('Metadata/plate_1.json'))['bbox_all'])
+  print([i.attrib for i in ET.fromstring(z.read('Metadata/slice_info.config')).findall('.//warning')])
+  print([e.attrib for e in ET.fromstring(z.read('Metadata/slice_info.config')).findall('.//object')][:2])

@@ -1,0 +1,44 @@
+import random,itertools,math
+random.seed(2)
+from math import hypot, copysign
+pairs=list(itertools.combinations(range(9),2))
+def test(b=4,f=3,angle=0,dim=17.75,N=500):
+ r=[31,31,25,20.5,20.5,20,dim,0,0]
+ w,h=(27.8,6)if angle==0 else (6,27.8)
+ dx=[0]*7+[13.55,w]
+ dy=[0]*7+[9,h]
+ boundsx=[r[i]+dx[i]+(b if i<7 else f)for i in range(9)]
+ boundsy=[r[i]+dy[i]+(b if i<7 else f)for i in range(9)]
+ best=0
+ for j in range(N):
+    grid=[(x,y)for x in (10,128,246)for y in (10,128,246)]
+    random.shuffle(grid)
+    x,y=map(list,zip(*grid))
+    gap=0
+    for t in range(85):
+        target=(61 if t<50 else max(best+0.3,gap+.2))
+        for i,h in pairs:
+            xx=x[i]-x[h];yy=y[i]-y[h]
+            if h>=7:
+                a=max(0,abs(xx)-dx[i]-dx[h])
+                d=max(0,abs(yy)-dy[i]-dy[h])
+            else:a,d=xx,yy
+            length=hypot(a,d)
+            g=length-r[i]-r[h]
+            if g<target and length>0:
+                rate=(target-g)*.53/length
+                tx=copysign(a*rate,xx)
+                ty=copysign(d*rate,yy)
+                x[i]+=tx;x[h]-=tx;y[i]+=ty;y[h]-=ty
+        for i in range(9):
+            x[i]=min(256-boundsx[i],max(boundsx[i],x[i]))
+            y[i]=min(256-boundsy[i],max(boundsy[i],y[i]))
+        if t>=48:
+            gap=min(hypot(max(0,abs(x[i]-x[h])-dx[i]-dx[h]),max(0,abs(y[i]-y[h])-dy[i]-dy[h]))-r[i]-r[h] for i,h in pairs)
+            if gap>best:
+                best=gap
+                plan=[(round(xx,2),round(yy,2))for xx,yy in zip(x,y)]
+        if t==49 and gap<best-2:break
+    if best>60.8:break
+ print(b,f,angle,dim,round(best,3),plan,flush=True)
+for i in [(6,4,0,17.75,380),(3,3,0,15.1,700),(1.5,2,0,15.1,1050),(1.5,2,90,15.1,800),(4,3,0,15.1,500)]:test(*i)
