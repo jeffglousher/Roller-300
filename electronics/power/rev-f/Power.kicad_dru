@@ -1,0 +1,7 @@
+(version 1)
+(rule "Rev C drill separation"
+  (constraint hole_clearance (min 0.25mm)))
+(rule "GCT USB4105 molded locating pegs"
+  (condition "(A.Type == 'Pad' && A.memberOfFootprint('J2')) || (B.Type == 'Pad' && B.memberOfFootprint('J2'))")
+  (constraint hole_clearance (min 0.19mm)))
+

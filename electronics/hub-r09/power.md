@@ -6,13 +6,31 @@
 
 **Design review only.** The power paths are checked against the KiCad files. The regulated sources, harness ratings, actual current, thermal behavior and power sequencing have no physical acceptance results. Source sizing and test targets below are design choices. No fabrication or powered operation is released.
 
+## Vehicle power board
+
+The [E04 revision C layout](../power/board/README.md) implements the three rails and battery monitor. [KiCad schematic](../power/board/Power.pdf) · [PCB](../power/board/Power.kicad_pcb) · [Assembly cost](../power/board/cost.csv). F0, the master, pack limits and the fail-off drive interlock remain external. E04 J4 carries positive out and back through the interlock. R09 J4 is telemetry on a different board. [E04 installation and protection](../power/board/installation.md) documents four one-shot fuses, hot-load limits and the external fail-off requirements.
+
+Use **one factory-assembled board per vehicle**. The battery connects once through a pack fuse and accessible main disconnect. Fit the converters, PI PWR, FC POWER, two signal inputs and both JR servo outputs on this board. Keep R09 unchanged. Include the [analog battery monitor](../power/README.md) ahead of all converters. The existing POWER cable carries the measurements to the Pixracer. Rev C has no electronic trips. The [rated-load and reset review](../power/board/ratings.md) proposes two electronic wheel breakers with common shutdown and manual reset on the vehicle side. Keep the logic supplies independent of a drive trip.
+
+| Function | Minimum implementation |
+|---|---|
+| Battery | One polarized 3S input. Protect against reverse polarity, excessive input voltage and pack undervoltage. Match the connector, limits and fuse to the identified pack and wiring. |
+| Brain | One dual-output regulator with a separate output filter and protection for each feed. Keep the Pi and Pixracer voltage targets below. Shared silicon means a thermal fault can stop both computers. |
+| Wheels | One drive regulator behind one physical, latching drive cutoff. Rev C targets 5.37 V before branch fuses. Route left and right commands separately to the two JR plugs. The board supplies both servo positives and both load returns. |
+
+Route all converter inputs through [the sensing circuit](../power/Monitor.pdf). Provide FC_PG from the controller regulator alone. It must pull low while the rail is invalid. Check sequencing and require the [meter tests](power-tests.csv) on each build.
+
+The [TI TPS54394](https://www.ti.com/product/TPS54394) feeds both logic outputs in revision C. Check simultaneous load, temperature, tolerance, ripple and cable loss before release. Its [automatic overload recovery](https://www.ti.com/lit/ds/symlink/tps54394.pdf) cannot provide a latched drive stop. Verify that loss of control inhibits drive through recovery until deliberate reset and rearm. Keep cutoff feedback. No independent wheel fault detection or automatic paired trip is assumed.
+
+Size the drive regulator for both wheels running together. Check a single-output overload with a protected dummy load. The shared limit must protect even the weakest single servo lead. If it cannot, revise protection before release. Check each logic lead separately too. The pack fuse alone cannot protect the regulated outputs. See [P01, P03 and P11–P12](power-tests.csv).
+
 ## Vehicle connections for one brain
 
 | External lead | Where it ends | Requirement at the module |
 |---|---|---|
-| PI PWR, protected 5 V class | Pi Zero 2 W Micro-B **PWR IN**, pin 1 positive, 5 return | Provide 2.5 A continuous capability for the whole branch. Target 5.10 V delivered under load. Use a provisional 5.00–5.20 V operating window at the Pi and meet the stricter downstream checks below. Include wire loss, tolerance, ripple, starts and load removal. |
-| FC POWER, independently protected | Pixracer **POWER**, locking six-position JST-GH | 5.0–5.5 V at the [original](https://ardupilot.org/rover/docs/common-pixracer-overview.html) or [Pro](https://ardupilot.org/rover/docs/common-pixracer-pro.html). Retain the [Pixhawk source target](cables.md#two-six-pin-plugs-with-different-jobs) of 5.3 V and at least 2.5 A continuous capability. Pins 1 and 2 positive, 5 and 6 return. Leave 3 current and 4 voltage open at the source until the analog monitor qualifies. |
-| OUT1 / OUT2, signals leaving the brain | Independent left and right JR bypass leads | One PWM and its ground reference per output. Omit both controller servo positive contacts. Each servo draws supply and load return from the vehicle. No third brain power inlet. |
+| PI PWR, protected 5 V class | Pi Zero 2 W Micro-B **PWR IN**, pin 1 positive, 5 return | Provide 2.5 A continuous capability for the whole branch. Target 5.10 V delivered under load. Rev C starts at 5.166 V nominal before F2. Verify both light-load overshoot and loaded drop against P04. Use a provisional 5.00–5.20 V operating window at the Pi and meet the stricter downstream checks below. Include wire loss, tolerance, ripple, starts and load removal. |
+| FC POWER, independently protected | Pixracer **POWER**, locking six-position JST-GH | 5.0–5.5 V at the [original](https://ardupilot.org/rover/docs/common-pixracer-overview.html) or [Pro](https://ardupilot.org/rover/docs/common-pixracer-pro.html). Retain the [Pixhawk source target](cables.md#two-six-pin-plugs-with-different-jobs) of 5.3 V and at least 2.5 A continuous capability. Pins 1 and 2 positive, 5 and 6 return. Wire 3 to scaled discharge current and 4 to scaled bus voltage. Verify both before mating. E04 F1 is 1.5 A nominal. The 3 A converter rating does not qualify the GH harness or this fused output for 2.5 A. |
+| OUT1 / OUT2, signals leaving the brain | Two preterminated signal pairs to the power board | One PWM and its ground reference per output. Omit both controller servo positive contacts. The [stock servo leads](cables.md#vehicle-connections-and-future-expansion) plug directly into LEFT and RIGHT on the power board. |
 
 **One battery is compatible with two independent outputs.** Give each feed its own positive, matching return, fault protection and load budget. The grounds have signal connections between them. Keep heavy returns on the vehicle and verify ground shift and current in the signal returns. A broken power return must not redirect load current through J4, USB shields or PWM leads. Protect against reverse polarity, overvoltage, overload and battery undervoltage upstream. The carrier has no protection stage for the incoming Pi header rail. Neither 3S nor FC POWER belongs on the Pi.
 

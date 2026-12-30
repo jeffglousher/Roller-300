@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Roller 300 · Direct battery slot</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#21374b);font:14px/1.44 var(--font-sans,system-ui,sans-serif)}
+main{max-width:980px;margin:auto}nav{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:9px}button{font:inherit;color:inherit;border:1px solid var(--border,#c5cdd5);background:transparent;border-radius:var(--radius,8px);padding:5px 10px;cursor:pointer;font-size:13px;font-weight:550}
+button[aria-pressed=true]{color:var(--primary-foreground,#fff);background:var(--primary,#175c72);border-color:transparent}
+figure{position:relative;margin:0;overflow:hidden;aspect-ratio:1.84;border-radius:var(--radius,8px);background:#292d32}
+img{position:absolute;max-width:none;left:50%;top:50%;transform:translate(-58.5%,-55%);width:var(--scale)}
+figure.full img{width:100%;height:100%;object-fit:contain;transform:translate(-50%,-50%)!important}
+figure button,figure span{font-size:11px;position:absolute;top:9px;color:#eef5fa;background:#1c222bd9;border:1px solid #ffffff29;border-radius:6px;padding:4px 8px}figure span{left:10px;letter-spacing:.08em}figure button{right:10px}p{margin:8px 0;min-height:3em}footer{border-top:1px solid var(--border,#c5cdd5);padding:9px 0 2px;display:flex;gap:18px}footer div{flex:1;font-size:13px}b{display:block;font-size:14px}small{color:var(--muted-foreground,#596979)}
+@media(max-width:520px){nav button{flex:1 0 28%;font-size:12px;padding:5px 3px}footer{gap:9px}footer div{font-size:12px}figure span,figure button{font-size:10px;padding:3px 5px;top:4px}p{font-size:13px;min-height:6em}}
+</style></head>
+<body><main>
+<nav aria-label="Limo CAD views"><button aria-pressed="true">Pack in place</button><button aria-pressed="false">Open slot</button><button aria-pressed="false">Removal</button><button aria-pressed="false">Assembly</button><button aria-pressed="false">Rear</button><button aria-pressed="false">Dock</button></nav>
+<figure><img src="bands.png" style="--scale:170%" alt="The pack rests on two side ledges. Recessed straps leave the charging end on the right clear. The pack is a size gauge." ><img src="slot.png" style="--scale:146%;transform:translate(-58.5%,-52%)" alt="The teal lower frame supports both electronics arms. A short lip at the USB end sets the insertion depth. There is no floor pan or removable insert." hidden><img src="remove.png" style="--scale:158%" alt="With the dock, USB lead and straps clear, the pack slides straight back 170 mm. Wheels are hidden for visibility and were included in the fit check." hidden><img src="installed.png" style="--scale:176%" alt="The battery sits below the axle. The power board stays under the forward controller. Both wheels are hidden to show the structure." hidden><img src="end.png" style="--scale:170%" alt="The amber rectangle is the charging end between the wheels. No gate or strap crosses it. Contact compression and alignment still need a physical check." hidden><img src="dock.png" style="--scale:158%" alt="The wall base and outer stops meet the rear at the same depth. One wheel is hidden. This view checks geometry only." hidden>
+<span>S04 &nbsp; / &nbsp; LIMO CAD</span><button id="zoom">Full view</button></figure>
+<p aria-live="polite" id="caption">The pack rests on two side ledges. Recessed straps leave the charging end on the right clear. The pack is a size gauge.</p>
+<footer><div><b>Battery charge</b>Pack → Bluetooth → Pi<br><small>Readout proposed</small></div><div><b>Power draw</b>Rev G → Pixracer → Pi<br><small>Board nets verified</small></div></footer>
+</main><script>
+const buttons=[...document.querySelectorAll('nav button')],images=[...document.querySelectorAll('img')];
+buttons.forEach((b,i)=>b.onclick=()=>{
+  images.forEach((im,j)=>{im.hidden=j!==i;buttons[j].setAttribute('aria-pressed',j===i)});
+  document.getElementById('caption').textContent=images[i].alt
+});
+const z=document.getElementById('zoom');z.onclick=()=>{z.textContent=document.querySelector('figure').classList.toggle('full')?'Zoom in':'Full view'}
+</script></body></html>

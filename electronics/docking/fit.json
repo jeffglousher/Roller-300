@@ -1,0 +1,1176 @@
+{
+  "release": false,
+  "physical_test": false,
+  "units": "mm",
+  "sources": {
+    "design/roller-k10/review/views.json": "db4fbecab8e71f1346ec9cd3b1f80241f02ff5c2bd66c45368eed47b018840e6",
+    "design/roller-k10-review/installed.json": "6931fc2fec2c766f4e7d18c2bc6c16388b7c01db8256bfe38475135793b145eb",
+    "electronics/power/board/mount/fit.json": "6db139c0bc2a76e997f734b2d6d5f4d40c49a19ba71c2683afd6277d92ccf47d",
+    "electronics/hub-r09/installed/assembly.json": "99b41e21df5edfaf53fd38ed1a689894eff339f79ced674ac8ed58078aa21640",
+    "electronics/low-power/shell.json": "27f87278eb873c4e16120d86672b8a6239635b12f3feaf748d15c0d2a5047208",
+    "electronics/low-power/fit.py": "56886ec9e39f4c57007b2184a7de8966993d5fb024d7b576d322278d165a6ec9",
+    "tools/check_battery_corridors.py": "9930561f9b0bccf04e25c0cf06bd7e04eb2fe7ed8c8a43298863dc943f1d02d7",
+    "tools/native_cad_client.py": "555989635907b61b652ecced8d4f057f9792b0848356251107c7b6e6925fc469",
+    "electronics/docking/fit_dock.py": "183f4b1237a363ed1826756b4a06d04866aea11d5960b4fa39e9a1c53ab204b1",
+    "design/roller-k10/review/Roller-300-K10.limo": "184c5d2df3f42bbe04a43bdc9bc870c3f5c9a4b323d65fac44cb8e850c7dce93",
+    "design/roller-kit/relief/frame.step": "7e98010e3c6e90c7040c769e435496a0232743afa49c5adca2a336587178a888",
+    "electronics/power/board/mount/Rear.limo": "08977cc83c7cbd35249c3c3c98b64e9fe64049d58f9337abb3ee3d690a2460fb",
+    "electronics/hub-r09/installed/Dock.limo": "512244621d0fcad2d7346f916a7aacf6972b37ba19a594862765f2466616706c",
+    "design/roller-k9/review/views.json": "612879cc90d620c6da8ecb17eb3cf03d934148c448b56019c4874bab3465a3fd",
+    "design/roller-kit/revision.json": "7b2d80ed535de2a855fa117ad5af15e62f08c9af11723cb3b7f20e0ba0f2ac7f",
+    "electronics/power/board/placement.csv": "860967ca98217416996210a0cc07a4364de8fc8cbdc136721b483ccda088e5b0",
+    "electronics/power/board/Power.step": "7d982970e4786119b3c116809d9a444af35d97ceb8732b9226714d52102ad2ab",
+    "electronics/power/board/Power.kicad_pcb": "c77767ea266484e84ec6e34986b996dbe27540a2350424dba87061891ee49e31",
+    "electronics/power/board/mount.py": "12629f7dfdf1fd9db8a558d017a5f67c6f098952a914647e5f4725a49bd36d18",
+    "design/indoor-wheel-2026-10-17/native/source-s31-frame.step": "9602c7c71cfd4bf11328ebd4b7a05e295a330c844fd27257064b1c1e0789ffa0",
+    "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36"
+  },
+  "K10_wheel_inner_y_abs": 108.4000015258789,
+  "cases": [
+    {
+      "name": "LFP-3S9V1100 aft",
+      "xyz": [
+        [
+          -80.5,
+          -35.0,
+          67
+        ],
+        [
+          -46.5,
+          35.0,
+          129
+        ]
+      ],
+      "size": [
+        34,
+        70,
+        62
+      ],
+      "K10": {
+        "gap": 23.5,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 19298.8161,
+        "clear": false
+      },
+      "K10_drive": [
+        23.927,
+        "left.servo-keeper"
+      ],
+      "R09": [
+        20.0811,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 98.062
+    },
+    {
+      "name": "LFP-3S9V1100 inset",
+      "xyz": [
+        [
+          -59,
+          -35.0,
+          67
+        ],
+        [
+          -25,
+          35.0,
+          129
+        ]
+      ],
+      "size": [
+        34,
+        70,
+        62
+      ],
+      "K10": {
+        "gap": 2.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 1933.653,
+        "clear": false
+      },
+      "K10_drive": [
+        4.0,
+        "left.strap.1"
+      ],
+      "R09": [
+        19.0,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 81.345
+    },
+    {
+      "name": "CU-JAS587 aft",
+      "xyz": [
+        [
+          -75.5,
+          -37.0,
+          66
+        ],
+        [
+          -46.5,
+          37.0,
+          129
+        ]
+      ],
+      "size": [
+        29,
+        74,
+        63
+      ],
+      "K10": {
+        "gap": 23.5,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 13528.4273,
+        "clear": false
+      },
+      "K10_drive": [
+        23.927,
+        "left.servo-keeper"
+      ],
+      "R09": [
+        20.0811,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 94.6
+    },
+    {
+      "name": "CU-JAS587 inset",
+      "xyz": [
+        [
+          -54,
+          -37.0,
+          66
+        ],
+        [
+          -25,
+          37.0,
+          129
+        ]
+      ],
+      "size": [
+        29,
+        74,
+        63
+      ],
+      "K10": {
+        "gap": 2.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 475.0745,
+        "clear": false
+      },
+      "K10_drive": [
+        4.0,
+        "left.strap.1"
+      ],
+      "R09": [
+        19.0,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 78.518
+    },
+    {
+      "name": "LF-H1P2S3R1WR aft",
+      "xyz": [
+        [
+          -79.5,
+          -57.0,
+          59
+        ],
+        [
+          -46.5,
+          57.0,
+          129
+        ]
+      ],
+      "size": [
+        33,
+        114,
+        70
+      ],
+      "K10": {
+        "gap": 23.5,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 36458.5025,
+        "clear": false
+      },
+      "K10_drive": [
+        23.927,
+        "left.servo-keeper"
+      ],
+      "R09": [
+        20.0811,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 102.06
+    },
+    {
+      "name": "LF-H1P2S3R1WR inset",
+      "xyz": [
+        [
+          -58,
+          -57.0,
+          59
+        ],
+        [
+          -25,
+          57.0,
+          129
+        ]
+      ],
+      "size": [
+        33,
+        114,
+        70
+      ],
+      "K10": {
+        "gap": 2.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 8195.268,
+        "clear": false
+      },
+      "K10_drive": [
+        4.0,
+        "left.strap.1"
+      ],
+      "R09": [
+        19.0,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 86.371
+    },
+    {
+      "name": "01DQ0047-06 aft",
+      "xyz": [
+        [
+          -76.7,
+          -44.525,
+          49.400000000000006
+        ],
+        [
+          -46.5,
+          44.525,
+          129.0
+        ]
+      ],
+      "size": [
+        30.2,
+        89.05,
+        79.6
+      ],
+      "K10": {
+        "gap": 23.5,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 22804.972,
+        "clear": false
+      },
+      "K10_drive": [
+        23.927,
+        "left.servo-keeper"
+      ],
+      "R09": [
+        20.0811,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 106.301
+    },
+    {
+      "name": "01DQ0047-06 inset",
+      "xyz": [
+        [
+          -55.2,
+          -44.525,
+          49.400000000000006
+        ],
+        [
+          -25.000000000000004,
+          44.525,
+          129.0
+        ]
+      ],
+      "size": [
+        30.2,
+        89.05,
+        79.6
+      ],
+      "K10": {
+        "gap": 2.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 12076.059,
+        "clear": false
+      },
+      "K10_drive": [
+        4.0,
+        "left.strap.1"
+      ],
+      "R09": [
+        19.0,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 92.0
+    },
+    {
+      "name": "BLF-1203AB aft",
+      "xyz": [
+        [
+          -77.5,
+          -57.0,
+          50
+        ],
+        [
+          -46.5,
+          57.0,
+          129
+        ]
+      ],
+      "size": [
+        31,
+        114,
+        79
+      ],
+      "K10": {
+        "gap": 23.5,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 31742.5707,
+        "clear": false
+      },
+      "K10_drive": [
+        23.927,
+        "left.servo-keeper"
+      ],
+      "R09": [
+        20.0811,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 106.467
+    },
+    {
+      "name": "BLF-1203AB inset",
+      "xyz": [
+        [
+          -56,
+          -57.0,
+          50
+        ],
+        [
+          -25,
+          57.0,
+          129
+        ]
+      ],
+      "size": [
+        31,
+        114,
+        79
+      ],
+      "K10": {
+        "gap": 2.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 15498.1255,
+        "clear": false
+      },
+      "K10_drive": [
+        4.0,
+        "left.strap.1"
+      ],
+      "R09": [
+        19.0,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 92.005
+    },
+    {
+      "name": "BLF-1203W aft",
+      "xyz": [
+        [
+          -89.5,
+          -39.5,
+          53
+        ],
+        [
+          -46.5,
+          39.5,
+          129
+        ]
+      ],
+      "size": [
+        43,
+        79,
+        76
+      ],
+      "K10": {
+        "gap": 23.5,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 25394.9741,
+        "clear": false
+      },
+      "K10_drive": [
+        23.927,
+        "left.servo-keeper"
+      ],
+      "R09": [
+        20.0811,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 113.623
+    },
+    {
+      "name": "BLF-1203W inset",
+      "xyz": [
+        [
+          -68,
+          -39.5,
+          53
+        ],
+        [
+          -25,
+          39.5,
+          129
+        ]
+      ],
+      "size": [
+        43,
+        79,
+        76
+      ],
+      "K10": {
+        "gap": 2.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 15180.3274,
+        "clear": false
+      },
+      "K10_drive": [
+        4.0,
+        "left.strap.1"
+      ],
+      "R09": [
+        19.0,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 97.591
+    },
+    {
+      "name": "A1335 aft",
+      "xyz": [
+        [
+          -85.03,
+          -69.2,
+          70
+        ],
+        [
+          -46.5,
+          69.2,
+          129
+        ]
+      ],
+      "size": [
+        38.53,
+        138.4,
+        59
+      ],
+      "K10": {
+        "gap": 16.2237,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 36880.9754,
+        "clear": false
+      },
+      "K10_drive": [
+        16.2238,
+        "left.keeper-in"
+      ],
+      "R09": [
+        20.0811,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 100.195
+    },
+    {
+      "name": "A1335 inset",
+      "xyz": [
+        [
+          -63.53,
+          -69.2,
+          70
+        ],
+        [
+          -25.0,
+          69.2,
+          129
+        ]
+      ],
+      "size": [
+        38.53,
+        138.4,
+        59
+      ],
+      "K10": {
+        "gap": 2.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 5976.4674,
+        "clear": false
+      },
+      "K10_drive": [
+        4.0,
+        "left.strap.1"
+      ],
+      "R09": [
+        19.0,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 82.735
+    },
+    {
+      "name": "A110B aft",
+      "xyz": [
+        [
+          -94.5,
+          -75.5,
+          75
+        ],
+        [
+          -46.5,
+          75.5,
+          129
+        ]
+      ],
+      "size": [
+        48,
+        151,
+        54
+      ],
+      "K10": {
+        "gap": 10.002,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 36152.8834,
+        "clear": false
+      },
+      "K10_drive": [
+        10.002,
+        "left.keeper-in"
+      ],
+      "R09": [
+        20.0811,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 105.992
+    },
+    {
+      "name": "A110B inset",
+      "xyz": [
+        [
+          -73,
+          -75.5,
+          75
+        ],
+        [
+          -25,
+          75.5,
+          129
+        ]
+      ],
+      "size": [
+        48,
+        151,
+        54
+      ],
+      "K10": {
+        "gap": 2.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 15548.6493,
+        "clear": false
+      },
+      "K10_drive": [
+        4.0,
+        "left.strap.1"
+      ],
+      "R09": [
+        19.0,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 87.367
+    },
+    {
+      "name": "Shargeek 140 aft",
+      "xyz": [
+        [
+          -81.0,
+          -81.0,
+          60
+        ],
+        [
+          -46.5,
+          81.0,
+          129
+        ]
+      ],
+      "size": [
+        34.5,
+        162,
+        69
+      ],
+      "K10": {
+        "gap": 4.7424,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 51810.9155,
+        "clear": false
+      },
+      "K10_drive": [
+        4.7424,
+        "left.keeper-in"
+      ],
+      "R09": [
+        20.0811,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 102.616
+    },
+    {
+      "name": "Shargeek 140 inset",
+      "xyz": [
+        [
+          -59.5,
+          -81.0,
+          60
+        ],
+        [
+          -25.0,
+          81.0,
+          129
+        ]
+      ],
+      "size": [
+        34.5,
+        162,
+        69
+      ],
+      "K10": {
+        "gap": 2.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 12157.9442,
+        "clear": false
+      },
+      "K10_drive": [
+        4.0,
+        "left.strap.1"
+      ],
+      "R09": [
+        19.0,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 86.656
+    },
+    {
+      "name": "A1653 aft",
+      "xyz": [
+        [
+          -75.5,
+          -40.5,
+          88.2
+        ],
+        [
+          -46.5,
+          40.5,
+          129.0
+        ]
+      ],
+      "size": [
+        29,
+        81,
+        40.8
+      ],
+      "K10": {
+        "gap": 23.5,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 5991.01,
+        "clear": false
+      },
+      "K10_drive": [
+        23.927,
+        "left.servo-keeper"
+      ],
+      "R09": [
+        20.0811,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 83.134
+    },
+    {
+      "name": "A1653 inset",
+      "xyz": [
+        [
+          -54,
+          -40.5,
+          88.2
+        ],
+        [
+          -25,
+          40.5,
+          129.0
+        ]
+      ],
+      "size": [
+        29,
+        81,
+        40.8
+      ],
+      "K10": {
+        "gap": 2.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 4.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "K10_drive": [
+        4.0,
+        "left.strap.1"
+      ],
+      "R09": [
+        19.0,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 64.242
+    },
+    {
+      "name": "3S reserve",
+      "xyz": [
+        [
+          -59,
+          -57,
+          59
+        ],
+        [
+          -25,
+          57,
+          129
+        ]
+      ],
+      "size": [
+        34,
+        114,
+        70
+      ],
+      "K10": {
+        "gap": 2.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 8985.9177,
+        "clear": false
+      },
+      "K10_drive": [
+        4.0,
+        "left.strap.1"
+      ],
+      "R09": [
+        19.0,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 87.046
+    },
+    {
+      "name": "3S reserve aft",
+      "xyz": [
+        [
+          -80.5,
+          -57,
+          59
+        ],
+        [
+          -46.5,
+          57,
+          129
+        ]
+      ],
+      "size": [
+        34,
+        114,
+        70
+      ],
+      "K10": {
+        "gap": 23.5,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 37088.7227,
+        "clear": false
+      },
+      "K10_drive": [
+        23.927,
+        "left.servo-keeper"
+      ],
+      "R09": [
+        20.0811,
+        "Back"
+      ],
+      "E04": [
+        1.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 102.841
+    },
+    {
+      "name": "3.52 display at 45 deg",
+      "xyz": [
+        [
+          -38,
+          -101,
+          168
+        ],
+        [
+          48.5,
+          -50,
+          219
+        ]
+      ],
+      "size": [
+        86.5,
+        51,
+        51
+      ],
+      "K10": {
+        "gap": 35.7077,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 17086.789,
+        "clear": false
+      },
+      "K10_drive": [
+        7.4,
+        "right.wheel"
+      ],
+      "R09": [
+        3.0,
+        "Back"
+      ],
+      "E04": [
+        9.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 107.556
+    },
+    {
+      "name": "3.52 display horizontal",
+      "xyz": [
+        [
+          -38,
+          -107,
+          168
+        ],
+        [
+          48.5,
+          -50,
+          183
+        ]
+      ],
+      "size": [
+        86.5,
+        57,
+        15
+      ],
+      "K10": {
+        "gap": 35.7077,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 7065.2104,
+        "clear": false
+      },
+      "K10_drive": [
+        1.4,
+        "right.wheel"
+      ],
+      "R09": [
+        3.0,
+        "Back"
+      ],
+      "E04": [
+        9.0,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 77.151
+    },
+    {
+      "name": "front dock volume",
+      "xyz": [
+        [
+          68,
+          -27,
+          99
+        ],
+        [
+          88,
+          27,
+          121
+        ]
+      ],
+      "size": [
+        20,
+        54,
+        22
+      ],
+      "K10": {
+        "gap": 45.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 0.0,
+        "overlap": 4837.5088,
+        "clear": false
+      },
+      "K10_drive": [
+        46.7039,
+        "left.servo-keeper"
+      ],
+      "R09": [
+        27.6805,
+        "Face"
+      ],
+      "E04": [
+        115.3516,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 91.214
+    },
+    {
+      "name": "dock approach",
+      "xyz": [
+        [
+          88,
+          -30,
+          96
+        ],
+        [
+          158,
+          30,
+          124
+        ]
+      ],
+      "size": [
+        70,
+        60,
+        28
+      ],
+      "K10": {
+        "gap": 65.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "S31": {
+        "gap": 8.0,
+        "overlap": 0.0,
+        "clear": true
+      },
+      "K10_drive": [
+        65.6906,
+        "left.servo-keeper"
+      ],
+      "R09": [
+        35.4572,
+        "Face"
+      ],
+      "E04": [
+        135.1333,
+        "Tray"
+      ],
+      "K10_screen": true,
+      "max_radius_around_axle": 160.29
+    }
+  ],
+  "native_executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7"
+}

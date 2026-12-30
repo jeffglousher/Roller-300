@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller 300 • Robot Studio • Sense • Pixracer</title>
+<style>
+:root{color-scheme:light dark;--ink:var(--foreground,CanvasText);--quiet:var(--muted-foreground,GrayText);--rule:var(--border,color-mix(in srgb,currentColor 20%,transparent));--drive:var(--chart-2,#268479);--signal:var(--chart-1,#567dbb);--hold:var(--warning,#c48222)}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:840px;font:14px/1.43 var(--font-sans,system-ui);color:var(--ink)}
+header,.line{display:flex;justify-content:space-between;align-items:center;gap:8px}
+header{padding:3px 0 12px;border-bottom:1px solid var(--rule);flex-wrap:wrap}
+h2,figure,p{margin:0}
+h2{font-size:16px;letter-spacing:-.02em}
+small,.tag,header{font:600 11px/1.4 var(--font-mono,monospace);letter-spacing:.04em;text-transform:uppercase}
+header,small,.quiet,figcaption{color:var(--quiet)}
+header strong{color:var(--ink)}
+.hold{border-left:4px solid var(--hold);padding-left:8px;color:var(--ink)}
+section{padding:15px 0;border-bottom:1px solid var(--rule)}
+.flow{display:grid;grid-template-columns:1fr 56px 1.2fr 65px 1fr;align-items:center;margin:13px 0}
+.box{border:1px solid var(--rule);padding:16px;border-radius:var(--radius,10px);min-width:0}
+.core{border:1px solid var(--signal);background:color-mix(in srgb,var(--signal) 7%,transparent)}
+.box b,.rail b{display:block;font-size:15px;letter-spacing:-.02em}
+.box small{display:block;margin:0 0 5px;font-size:10px}
+.box span,.rail span{display:block;color:var(--quiet);font-size:12.5px;margin-top:4px}
+.link{text-align:center;font:600 10px var(--font-mono,monospace)}
+.link b{display:block;color:var(--signal);font:23px/1.1 system-ui}
+.outputs{display:grid;gap:5px}
+.outputs .box{border-left:3px solid var(--drive);padding-block:10px}
+.note{font-size:13px;margin-top:8px}
+.rails{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:12px}
+.rail{border-top:3px solid var(--drive);padding-top:7px}
+.rail:first-child{border-color:var(--signal)}
+.rail:last-child{border-color:var(--rule)}
+.rail span{margin:2px 0}
+.picture{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:17px}
+img{display:block;width:100%;height:auto;border-radius:var(--radius,8px)}
+figcaption{font-size:11px;margin-top:5px}
+.metrics{display:flex;gap:8px;align-items:center;margin-top:10px}
+.metrics div{flex:1}
+.metrics b{display:block;font-size:21px;line-height:1.2;letter-spacing:-.04em}
+.metrics span{display:block;color:var(--quiet);font-size:11.5px}
+.bottom{padding:12px 0 4px;font-size:13px}
+@media(max-width:650px){
+.flow,.picture{grid-template-columns:1fr}
+.flow{gap:4px}
+.link{display:flex;align-items:center;justify-content:center;gap:6px}
+.link b{transform:rotate(90deg);font-size:19px}
+.outputs{grid-template-columns:1fr 1fr;gap:10px}
+.box{padding:12px 16px}
+.box small{margin-bottom:1px}
+.rails{grid-template-columns:1fr;gap:9px}
+.rail{border-left:3px solid var(--drive);padding:0 0 0 10px;border-top:0}
+.rail:last-child{border-left:3px solid var(--rule)}
+.picture{gap:10px}
+}
+.chain{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 12px}
+.chain p{font-size:13px;padding-left:11px;border-left:3px solid var(--drive)}
+.chain p:first-child{border-color:var(--signal)}
+.chain b{display:block;margin-bottom:2px}
+.box{padding:13px 12px}
+.hold{font-size:10.5px}
+.metrics{border-top:1px solid var(--rule);padding-top:10px}
+@media(max-width:650px){.chain{grid-template-columns:1fr;gap:10px}.box{padding:10px 14px}.box span{margin-top:2px}.box small{margin-bottom:1px}}
+</style>
+</head>
+<body>
+<header><strong>Roller 300 &nbsp; / &nbsp; S31 &nbsp; · &nbsp; 02</strong><span class="hold">Design review &nbsp;·&nbsp; Unpowered</span></header>
+<section>
+<h2>Proposed drive and telemetry path</h2>
+<div class="flow">
+<div class="box"><small>Windows</small><b>Robot Studio</b><span>Manual input + hold<br>Actual telemetry</span></div>
+<div class="link">Wi-Fi<b>↔</b></div>
+<div class="box core"><small>Carrier A · P08</small><b>XIAO ESP32-S3 Sense</b><span>Link supervision, range data and optional camera</span></div>
+<div class="link">MAVLink<b>↔</b></div>
+<div class="box"><small>TELEM2 · P08</small><b>Pixracer</b><span>Rover mixer + IMUs<br>OUT1 left · OUT2 right</span></div>
+</div>
+<div class="chain">
+<p><b>Optional board B · one sensor plug to A</b>Four range heads stay on the chassis with their power and I²C distribution when P08 comes out.</p>
+<p><b>Two independent servo plugs on A</b>PCB traces carry the Pixracer signals and separate regulated drive power to both original JR leads.</p>
+</div>
+<p class="note"><b>Live control still needs implementation.</b> The current Studio controls drive a simulation. Only fresh manual input should reach Roller. Demo and replay stay isolated.</p>
+</section>
+<section class="picture">
+<figure><img src="../design/interior-refit-2026-10-10/15-connected-packing.png" alt="Native Limo CAD packing view showing the earlier Pi and Pixracer allocations"><figcaption>Earlier Limo CAD view 36 · Pi in green, Pixracer in purple. The proposed PCBs are not shown.</figcaption></figure>
+<div><h2>Reuse the four Pi posts</h2>
+<p class="note">A 65 × 30 mm carrier would take the Pi’s place. The tested Sense reference clears the hood by 24.85 mm. A raised camera envelope leaves 2.41 mm.</p>
+<div class="metrics"><div><b>3 mm</b><span>Side plug clearance</span></div><div><b>490 mm³</b><span>Inward plug overlap</span></div></div>
+<p class="note">Use side entry at B. These are removal trials with plug envelopes. Check the mated cables and lens before layout.</p></div>
+</section>
+<section>
+<h2>Reuse the regulated supplies where ratings permit</h2>
+<div class="rails">
+<div class="rail"><b>Pixracer · 5.2 V target</b><span>Dedicated POWER lead</span><span>Calibrated pack monitor if fitted</span></div>
+<div class="rail"><b>Servos · 4.8–6.0 V</b><span>Physical cutoff → BEC → A</span><span>Peak current still unknown</span></div>
+<div class="rail"><b>Sense · 5 V branch</b><span>Separate sensor feed at B</span><span>Confirm 3.3 V at all four heads</span></div>
+</div>
+</section>
+<p class="bottom"><b>Inventory gate</b> &nbsp;Only one of two drives is recorded. Check the 3S pack, regulators, cutoff, Sense revision and bare sensor pads before selecting parts.</p>
+</body>
+</html>

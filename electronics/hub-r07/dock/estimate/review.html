@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller 300 · R07 carrier and module</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,CanvasText);font:14px/1.43 var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}
+main{max-width:900px;margin:auto;--quiet:var(--muted-foreground,#6b7380);--rule:var(--border,#8796a34d);--teal:var(--chart-2,#108676);--gold:#ffcc72}
+figure,p,h3{margin:0}b,h3{font-weight:600}h3{font-size:15px}small,figcaption{font-size:12px;color:var(--quiet)}figcaption{margin-top:5px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}figure{min-width:0}
+nav{display:flex;gap:5px;align-items:center;margin:0 0 8px;flex-wrap:wrap}
+button{font:inherit;font-size:12px;border:1px solid var(--rule);color:inherit;cursor:pointer;background:transparent;padding:5px 9px;border-radius:var(--radius,7px)}
+button[aria-pressed=true]{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 11%,transparent)}
+[hidden]{display:none!important}
+.frame,.scene{position:relative;aspect-ratio:1 / 1.036;overflow:hidden;border-radius:var(--radius,9px)}
+.frame{background:color-mix(in srgb,var(--quiet) 9%,transparent)}
+img{display:block;width:100%}
+.frame img,.frame svg,.scene img{position:absolute;left:0;top:0}
+.frame svg{width:100%;height:100%;pointer-events:none}
+.scene{aspect-ratio:1.22;background:#292c33}
+.scene img{width:220%;left:-79%;top:-41%}
+.tag{position:absolute;bottom:0px;width:100%;text-align:center;font:600 10px var(--font-mono,monospace);letter-spacing:1.1px;color:var(--quiet)}
+section{margin-top:15px;border-top:1px solid var(--rule);padding-top:12px}
+.zoom{position:relative;aspect-ratio:3.36;overflow:hidden;border-radius:var(--radius,8px);margin:8px 0 11px}
+.zoom img{position:absolute;width:115.5%;top:-19%;left:-7.75%}
+.zoom svg{position:absolute;inset:0;width:100%;height:100%}
+.key{display:grid;grid-template-columns:1fr 1fr;gap:7px 16px;font-size:13px}.key>div{display:flex;gap:7px}
+.key span{flex:none;background:#dafff3;color:#103e36;height:19px;width:19px;font-size:12px;border-radius:50%;text-align:center;font-weight:600;line-height:19px}
+.caption{display:flex;justify-content:space-between;align-items:baseline;gap:5px;flex-wrap:wrap}
+.cmp{display:grid;align-items:center;grid-template-columns:76px 1fr 80px 80px 102px;gap:6px 10px;margin:10px 0;font-size:13px;text-align:right}
+.cmp>*:nth-child(5n+1){text-align:left}.track{height:12px;display:flex;align-items:stretch;border-radius:3px;overflow:hidden}.track i{display:block;background:var(--teal)}.track em{background:var(--chart-1,#4b79d6)}
+.legend{display:flex;flex-wrap:wrap;gap:13px}.legend small:before{content:'';display:inline-block;border-radius:2px;vertical-align:0;width:9px;height:9px;margin-right:5px;background:var(--teal)}.legend small+small:before{background:var(--chart-1,#4b79d6)}
+.details{margin-top:9px;font-size:13px}summary{cursor:pointer;font-weight:600}.details p{margin:6px 0}
+@media(max-width:550px){.pair,.key{grid-template-columns:1fr}.scene{aspect-ratio:1.25}.scene img{top:-41.5%}.cmp{grid-template-columns:39px 1fr 54px 57px 74px;gap:6px;font-size:12px}.cmp small{font-size:11px}.zoom{aspect-ratio:3.36}.key{gap:6px}.key>div{font-size:12px}button{padding:5px 7px}}
+</style></head>
+<body><main>
+<div class="pair">
+<figure>
+<nav aria-label="Board views"><button aria-pressed="true">Placement</button><button>Top</button><button>Underside</button></nav>
+<div class="frame">
+<img src="top.png" alt="KiCad top render. Core parts are along the rear edge.">
+<img src="bottom.png" alt="KiCad underside with 40-pin Pi socket" hidden>
+<svg viewBox="0 0 1100 1140" aria-label="Placement guide. Dashed lines are proposals">
+<g transform="translate(81.4 58.71) scale(10.8977 10.764)" font-family="system-ui" text-anchor="middle">
+<g stroke="#c5e7ff" fill="#9ac9ff" stroke-width=".32" stroke-dasharray="1.25 1" fill-opacity=".12">
+<rect x="24.7" y="34.7" width="36.6" height="36.6" rx="2"/>
+<rect x="7.5" y="37" width="11" height="10" rx="1"/><rect x="3.5" y="51.5" width="7" height="7" rx="1"/>
+</g>
+<rect x="26.5" y="42" width="33" height="20.4" rx="1.3" fill="#20423b"/>
+<g font-size="3.5" fill="white" font-weight="600"><text x="43" y="52">Pixracer</text><text x="43" y="56.5" font-weight="400" font-size="2.9">above carrier</text></g>
+<g stroke="#ffcf7b" stroke-width=".38" stroke-dasharray="1.25 1" fill="#ffcd6c" fill-opacity=".11">
+<rect x="23" y="74" width="40" height="18.2" rx="1.8"/><rect x="37.5" y="82" width="11" height="5" rx=".9" fill="#66542e" fill-opacity="1"/>
+</g>
+<g fill="#ffdf9f" font-size="2.8" font-weight="600"><text x="43" y="80">Thermal cradle</text><text x="43" y="85.6">J7</text></g>
+<g fill="#ffe297" stroke="#704800" stroke-width=".25"><circle cx="21" cy="64" r="1.6"/><circle cx="65" cy="64" r="1.6"/><circle cx="21" cy="84" r="1.6"/><circle cx="65" cy="84" r="1.6"/><path d="M12 92h4l-2 2.5z M70 92h4l-2 2.5z"/></g>
+</g></svg><div class="tag">FRONT ↓</div></div>
+<figcaption>86 × 95 × 1.6 mm · Dashed outlines show planned positions. Gold dots mark the floor lights and triangles mark headlights.</figcaption>
+</figure>
+<figure>
+<nav aria-label="Module views"><button aria-pressed="true">Cradle</button><button>Closed</button><button>Lift</button><button>Socket</button></nav>
+<div class="scene">
+<img src="../module/cradle.png" alt="Native Limo CAD module with the thermal camera on the carrier">
+<img src="../module/installed.png" alt="Closed R07 enclosure" hidden>
+<img src="../module/lift.png" alt="Thermal camera removal study" hidden>
+<img src="../module/socket.png" alt="Vertical socket on the proposed deck" hidden>
+</div>
+<figcaption>102.35 × 94 × 82.2 mm · Limo CAD fit study. The Pi sits below the board and the Pixracer above. Printed guides support the TOPDON over the forward depth sensor. The tracking camera looks down.</figcaption>
+</figure>
+</div>
+<section>
+<div class="caption"><h3>Rear edge · 18 parts in the KiCad design</h3><small>$11.63 in components</small></div>
+<div class="zoom"><img src="top.png" alt="Enlarged component area with six callouts">
+<svg viewBox="0 0 720 214.2857" role="img" aria-label="Connector and chip locations">
+<g stroke="#dcfff4" stroke-width="1.6" fill="none"><path d="M362 20V45 M105 164L134 117 M206 165V126 M295 162L283 120 M131 193L178 172 M470 176L524 139 M625 193L603 170"/></g>
+<g fill="#dcfff4" stroke="#0d4638" stroke-width="1.5"><circle cx="362" cy="20" r="12"/><circle cx="105" cy="164" r="12"/><circle cx="206" cy="165" r="12"/><circle cx="295" cy="162" r="12"/><circle cx="131" cy="193" r="12"/><circle cx="470" cy="176" r="12"/><circle cx="625" cy="193" r="12"/></g>
+<g fill="#123c35" font-family="system-ui" text-anchor="middle" font-weight="700" font-size="14"><text x="362" y="25">1</text><text x="105" y="169">2</text><text x="206" y="170">3</text><text x="295" y="167">4</text><text x="131" y="198">5</text><text x="470" y="181">6</text><text x="625" y="198">7</text></g></svg>
+</div>
+<div class="key">
+<div><span>1</span><p><b>J1</b> · 40-pin Pi socket underneath</p></div>
+<div><span>2</span><p><b>U1</b> · Switched 3.3 V for depth sensing</p></div>
+<div><span>3</span><p><b>J2</b> · Four-pin lead to VL53L7CX depth sensor</p></div>
+<div><span>4</span><p><b>U3</b> · Two-channel I²C switch</p></div>
+<div><span>5</span><p><b>U5</b> · Depth supply current and voltage</p></div>
+<div><span>6</span><p><b>J4</b> · Pixracer TELEM2, TX, RX and ground</p></div>
+<div><span>7</span><p><b>U4</b> · Enclosure temperature and humidity</p></div>
+<div><span>+</span><p>5 capacitors, 5 resistors and a current shunt</p></div>
+</div>
+</section>
+<section>
+<div class="caption"><h3>Planned carrier · about 52 parts</h3><small>$22.22 in components at two boards</small></div>
+<div class="details">
+<p><b>USB dock &nbsp; +$7.79</b> · One short lead from Pi USB to J8. U7 controls camera power at J7, the upright USB-C socket. Includes protection and current limiting.</p>
+<p><b>Lighting &nbsp; +$2.80</b> · Two white headlights and four floor lights in separately switched groups. The floor camera connects directly to Pi CSI.</p>
+</div>
+</section>
+<section>
+<div class="caption"><h3>Factory assembly · USD per board</h3><small>Includes one PCB shipment</small></div>
+<div class="cmp">
+<small>Quantity</small><span></span><small>Each</small><small>Batch</small><small>Batch range</small>
+<b>2</b><div class="track"><i style="width:21.69%"></i><em style="width:78.31%"></em></div><b>$112.68</b><span>$225</span><small>$193–304</small>
+<b>5</b><div class="track"><i style="width:21.69%"></i><em style="width:33.63%"></em></div><b>$62.33</b><span>$312</span><small>$266–407</small>
+<b>10</b><div class="track"><i style="width:18.93%"></i><em style="width:18.43%"></em></div><b>$42.10</b><span>$421</span><small>$353–549</small>
+</div>
+<div class="legend"><small>Parts with 10% allowance</small><small>Boards, factory costs and freight</small></div>
+<details class="details"><summary>What makes up the $225.36 first run?</summary><p>$15 for five bare boards, $83.96 for setup, stencils and fixtures, $39.78 to load feeders, $48.88 for parts, $12.74 for soldering, inspection and packing, and $25 shipping. Three boards stay bare.</p>
+<p>Range varies parts prices, feeder count, fabrication, extra processing and freight. Excludes duties, tax, separate modules and final build labor.</p></details>
+</section>
+</main>
+<script>
+const captions=[
+['86 × 95 × 1.6 mm · Dashed outlines show planned positions. Gold dots mark the floor lights and triangles mark headlights.','Top · 17 surface-mount parts. Four cradle holes are present. USB, lights and optional wheel inputs still need circuits.','Underside · The 40-pin Pi socket is the only fitted part on this face. Six lights would add a second surface-mount pass.'],
+['102.35 × 94 × 82.2 mm · Limo CAD fit study. The Pi sits below the board and the Pixracer above. Printed guides support the TOPDON over the forward depth sensor. The tracking camera looks down.','Installed envelope · The raised roof has 1.53 mm nominal clearance inside the wheel circle. Loaded clearance still needs checking.','Service · Release the front mask and lid first. The rails should carry the camera load. Check insertion and removal with the actual unit.','Camera seat · Four 2.9 mm holes on a 14 × 28 mm pattern. Verify plug depth and case clearance before fixing the rail height.']
+];
+document.querySelectorAll('figure').forEach((fig,k)=>{
+ const buttons=fig.querySelectorAll('button'),images=fig.querySelectorAll('img');
+ buttons.forEach((button,i)=>button.addEventListener('click',()=>{
+   buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+   images.forEach((img,j)=>img.hidden=(j!==(k?i:Math.max(0,i-1))));
+   if(!k){fig.querySelector('svg').style.display=i?'none':'block';fig.querySelector('.tag').hidden=i===2}
+   fig.querySelector('figcaption').textContent=captions[k][i];
+ }));
+});
+</script>
+</body></html>

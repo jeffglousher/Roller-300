@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-28",
+  "currency": "USD",
+  "basis": "One design, Standard PCBA, double-sided. No order submitted.",
+  "sources": [
+    "https://jlcpcb.com/help/article/pcb-assembly-price",
+    "https://jlcpcb.com/capabilities/pcb-assembly-capabilities",
+    "https://jlcpcb.com/blog/reduce-pcb-assembly-cost-prototype",
+    "https://jlcpcb.com/ads/pcb-prototype"
+  ],
+  "rates": {
+    "setup": 51.12,
+    "stencil": 16.42,
+    "feed": 1.53,
+    "fixture_pair": 16.42,
+    "hand_order": 3.58,
+    "smt": 0.0016,
+    "manual": 0.0164,
+    "pack": 0.5,
+    "pack_cm2": 0.00003,
+    "xray_first10": 1.64,
+    "xray_11_to_50": 0.82
+  },
+  "assumptions": {
+    "lean": {
+      "boards5": 5,
+      "boards10": 12,
+      "parts_factor": 0.9,
+      "feeds": 24,
+      "other": 0,
+      "freight": 15
+    },
+    "base": {
+      "boards5": 15,
+      "boards10": 28,
+      "parts_factor": 1.1,
+      "feeds": 26,
+      "other": 0,
+      "freight": 25
+    },
+    "high": {
+      "boards5": 35,
+      "boards10": 60,
+      "parts_factor": 1.35,
+      "feeds": 31,
+      "other": 20,
+      "freight": 45
+    }
+  },
+  "notes": "Boards are allowance dollars per panel order including engineering and edge handling. Other is an order allowance for hard-to-source parts and process extras. Freight per PCB shipment only. X-ray counts two hidden-pad parts per board. Fees rounded by line to cents. No VAT, duties, final installation or testing."
+}

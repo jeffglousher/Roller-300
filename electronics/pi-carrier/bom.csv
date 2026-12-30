@@ -1,0 +1,10 @@
+references,qty,part,manufacturer,package,side,assembly_check,source
+J1,1,M20-7832046,Harwin,PinSocket_2x20_P2.54mm_Vertical,back,Through hole 8.5 mm body candidate. Check square post length insertion drill tail clearance and solder after SMT,https://www.harwin.com/products/M20-7832046
+J2 J3,2,BM04B-SRSS-TB,JST,JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,front,Top entry 1 mm. Fit both sockets. Match SHR-04V-S and verify pin 1 GND,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf
+J4,1,BM06B-GHS-TBT,JST,JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,front,Top entry 1.25 mm. Match GHR-06V-S. TELEM2 only. Pad 1 may be live,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+U1 U2,2,AP2112K-3.3TRG1,Diodes Incorporated,SOT-23-5,front,SOT25 3.3 V. Check pin 1 heat rise and dropout at the installed load,https://www.diodes.com/assets/Datasheets/AP2112.pdf
+U3,1,TCA9543APWR,Texas Instruments,TSSOP-14_4.4x5mm_P0.65mm,front,PW 14 pins. Address pins grounded. Verify pin 1 and reset release,https://www.ti.com/lit/ds/symlink/tca9543a.pdf
+C1 C2 C3 C4,4,CL21B225KOFNFNE,Samsung Electro-Mechanics,C_0805_2012Metric,front,2.2 uF 16 V X7R 10%. Verify at least 1 uF effective at 5 V including bias temperature tolerance and aging,https://product.samsungsem.com/mlcc/CL21B225KOFNFN.do
+C5,1,CL10B104KO8NNNC,Samsung Electro-Mechanics,C_0603_1608Metric,front,100 nF 16 V X7R 10% local bypass,https://uk.farnell.com/samsung-electro-mechanics/cl10b104ko8nnnc/cap-0-1uf-16v-mlcc-0603/dp/3013413
+R1 R2 R3,3,RC0603FR-0710KL,Yageo,R_0603_1608Metric,front,10 kOhm 1%. R1 and R2 bias unused interrupt inputs. R3 pulls RESET high,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL
+H1 H2,2,NPTH,PCB,MountingHole_2.7mm_M2.5,mechanical,2.7 mm unplated holes only. Fit stack hardware separately after checking actual engagement and head diameter,

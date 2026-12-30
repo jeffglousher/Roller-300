@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>R08 lighting and assembly</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 var(--font-sans,system-ui,sans-serif);color:var(--foreground,CanvasText);font-variant-numeric:tabular-nums}
+main{max-width:840px;margin:auto;--ink:var(--foreground,CanvasText);--quiet:var(--muted-foreground,#727a86);--line:var(--border,#89959e55);--gold:#ffbc4b;--blue:#68dcef;--hi:var(--chart-2,#139b88)}
+.row,.keys{display:grid;grid-template-columns:1.22fr 1fr;gap:14px;align-items:start}h3,p,figure{margin:0}h3{font-size:15px;font-weight:600}b{font-weight:600}
+nav,.line{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}nav{justify-content:flex-start;margin:0 0 9px}
+button{border:1px solid var(--line);font:inherit;font-size:12px;color:inherit;padding:5px 9px;background:none;cursor:pointer;border-radius:var(--radius,7px)}
+button[aria-pressed=true]{border-color:var(--hi);background:color-mix(in srgb,var(--hi) 11%,transparent)}
+small,figcaption{font-size:12px;color:var(--quiet)}figcaption{margin-top:5px}
+.pcb,.cad{position:relative;overflow:hidden;border-radius:var(--radius,9px);background:#252a30}
+.pcb{aspect-ratio:1350/1400}.cad{aspect-ratio:1.72;margin-bottom:7px}
+.pcb img,.cad img{display:block;width:100%;position:absolute;left:0;top:0}
+.cad img{width:206%;left:-73%;top:-75%}
+.cad.bot img{width:198%;left:-67%;top:-71%}
+.cad span{position:absolute;top:8px;left:10px;font-size:11px;font-weight:650;letter-spacing:.06em;color:#f3f6fa}
+svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pcb svg text{font:600 36px var(--font-sans,system-ui);letter-spacing:1px;text-anchor:middle;paint-order:stroke;stroke:#19332d;stroke-width:9}
+svg .front{color:var(--gold)}svg .floor{color:var(--blue)}
+.lamp{fill:currentColor;opacity:var(--duty);filter:drop-shadow(0 0 4px currentColor)}.front{--duty:0.8}.floor{--duty:0.45}
+.ring{stroke:currentColor;stroke-width:6;fill:none}
+.keys{grid-template-columns:1fr 1fr;margin:10px 0 6px;gap:20px}
+.keys label{display:flex;align-items:center;gap:6px;font-weight:600;font-size:13px}
+label:before{content:'';width:11px;height:11px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px #0002}
+output{margin-left:auto}input{display:block;width:100%;margin:9px 0;accent-color:color-mix(in srgb,var(--c),#444 14%)}
+.control{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin:12px 0}
+.price{display:grid;grid-template-columns:190px 1fr 65px 65px;align-items:center;gap:9px;font-size:13px;margin:9px 0;text-align:right}
+.price>*:nth-child(4n+1){text-align:left}.price i{display:block;border-radius:3px;background:var(--hi);height:12px}.price i.alt{background:var(--chart-1,#567db8)}.price i.hi{background:var(--quiet)}
+[hidden]{display:none!important}
+@media(max-width:570px){.row{grid-template-columns:1fr}.cadwrap{display:grid;grid-template-columns:1fr 1fr;gap:7px}.cad span{font-size:8px;top:4px;left:4px}.keys{gap:12px}.price{grid-template-columns:118px 1fr 42px 45px;gap:6px;font-size:12px}.keys label{font-size:12px}}
+</style></head><body><main>
+<nav><button aria-pressed="true">Top assembly</button><button aria-pressed="false">Underside</button><button aria-pressed="false">Light guides</button></nav>
+<div class="row">
+<figure><div class="pcb" id="board">
+<img src="top.png" alt="R08 PCB with the front facing down on this drawing">
+<img src="bottom.png" hidden alt="Four LED lenses exposed through the underside">
+<div class="cad" hidden style="aspect-ratio:1350/1400"><img src="m5/emitters.png" alt="Four downward light pipes and two front diffusers" style="width:241%;left:-91.3%;top:-21.9%"></div>
+<svg viewBox="0 0 1350 1400" aria-label="LED positions D1 through D6">
+<g class="floor" id="down"><g class="ring"><circle cx="375" cy="901" r="49"/><circle cx="945" cy="901" r="49"/><circle cx="375" cy="1160" r="49"/><circle cx="945" cy="1160" r="49"/></g>
+<g class="lamp"><circle cx="375" cy="901" r="28"/><circle cx="945" cy="901" r="28"/><circle cx="375" cy="1160" r="28"/><circle cx="945" cy="1160" r="28"/></g>
+<text x="660" y="940" fill="currentColor">D3–D6 · FLOOR</text></g>
+<g class="front" id="head"><g class="ring"><circle cx="284" cy="1280" r="50"/><circle cx="1036" cy="1280" r="50"/></g>
+<path class="lamp" d="M267 1290h34l50 93H217z M1019 1290h34l50 93H969z"/>
+<text x="660" y="1358" fill="currentColor">D1–D2 · FRONT ↓</text></g>
+</svg></div>
+<figcaption id="desc">KiCad · All six white LEDs mount on top. D3–D6 shine through cutouts in the PCB. J8 is shown as pads.</figcaption>
+</figure>
+<div class="cadwrap">
+<div class="cad"><img src="m5/front.png" alt="Face of the assembled hub, thermal camera over two narrow light bars"><svg viewBox="0 0 314 182" class="front"><g class="lamp" fill="currentColor"><rect x="78" y="106" width="36" height="7" rx="3"/><rect x="188" y="106" width="36" height="7" rx="3"/></g></svg><span>FRONT</span></div>
+<div class="cad bot"><img src="m5/floor.png" alt="Four floor windows around the lower camera"><svg viewBox="0 0 314 182" class="floor"><g class="lamp" fill="currentColor"><ellipse cx="83" cy="120" rx="6" ry="4"/><ellipse cx="106" cy="137" rx="6" ry="4"/><ellipse cx="143" cy="87" rx="6" ry="4"/><ellipse cx="166" cy="105" rx="6" ry="4"/></g></svg><span>FLOOR</span></div>
+</div></div>
+<div class="control">
+<div class="line"><h3>Independent dimming</h3><small>Illustration only · Both banks emit white light</small></div>
+<div class="keys">
+<div style="--c:var(--gold)"><label for="f">Front pair <output id="fo">80%</output></label><input aria-label="Front duty" type="range" id="f" min="0" max="100" value="80"><small>Q1 · PWM0 · GPIO12 · pin 32</small></div>
+<div style="--c:var(--blue)"><label for="g">Floor four <output id="go">45%</output></label><input aria-label="Floor duty" type="range" id="g" min="0" max="100" value="45"><small>Q2 · PWM1 · GPIO13 · pin 33</small></div>
+</div>
+<small id="current"></small></div>
+<div class="line"><h3>Assembly cost for one design</h3><small>USD per batch · PCB freight included</small></div>
+<div class="price">
+<small>Factory work</small><small>Cost for two</small><small>Qty 2</small><small>Qty 5</small>
+<span>Loose socket, alternates</span><i style="width:73.45%"></i><b>$170</b><span>$259</span>
+<span>Loose socket, original BOM</span><i style="width:80.08%"></i><b>$185</b><span>$275</span>
+<span>Top + socket insertion</span><i class="alt" style="width:85.41%"></i><b>$198</b><span>$290</span>
+<span>If billed for both faces</span><i class="hi" style="width:100%"></i><b>$231</b><span>$324</span>
+</div>
+<small>51 top placements, 7 USB shield tabs and a 40-pin Pi socket per board. Loose sockets require local soldering. Five alternate part types could save $15 per batch. Estimates exclude tax, plug-in devices and final integration.</small>
+</main><script>
+const board=document.querySelector('#board'),buts=[...document.querySelectorAll("nav button")],desc=document.querySelector('#desc');
+const titles=[desc.textContent,'KiCad · Only the Pi socket inserts from below. Four reverse-mount lenses are visible here.','Limo CAD · Four 6.4 mm rods carry light to the floor. Two short front diffusers align with the side emitters.'];
+buts.forEach((b,i)=>b.onclick=()=>{
+ buts.forEach((z,j)=>z.setAttribute('aria-pressed',j===i));
+ [...board.children].slice(0,3).forEach((z,j)=>z.hidden=i!==j);
+ board.querySelector('svg').style.display=i===2?'none':'block';
+ board.querySelector('#head').style.display=i===0?'block':'none';
+ document.querySelector('#down').setAttribute('transform',i===1?'translate(30 0)':'translate(0 0)');
+ desc.textContent=titles[i];
+});
+let f=document.querySelector('#f'),g=document.querySelector('#g');
+function change(){
+ document.querySelector('#fo').textContent=f.value+'%';document.querySelector('#go').textContent=g.value+'%';
+ document.querySelectorAll('.front').forEach(z=>z.style.setProperty('--duty',f.value/100));
+ document.querySelectorAll('.floor').forEach(z=>z.style.setProperty('--duty',g.value/100));
+ document.querySelector('#current').textContent='Estimated average LED current is '+((2*f.value+4*g.value)*10/220*2).toFixed(1)+' mA at 5 V, assuming 3 V per LED. Designed to start off.';
+}
+f.oninput=g.oninput=change;change();
+</script></body></html>

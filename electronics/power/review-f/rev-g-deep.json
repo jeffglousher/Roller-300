@@ -1,0 +1,294 @@
+{
+  "schema_version": "1.0",
+  "produced_for_run_id": "rev-g",
+  "produced_at": "2026-12-30T04:27:34.944Z",
+  "findings": [
+    {
+      "detector": "deep_review",
+      "category": "compensation",
+      "severity": "info",
+      "confidence": "high",
+      "summary": "C50 joins PI_RAW to COMP across R26 while C26 stays on FB2.",
+      "description": "C50 joins PI_RAW to COMP across R26 while C26 stays on FB2.",
+      "recommendation": "Test on actual downstream load.",
+      "evidence": {
+        "pins": [
+          "C50.1",
+          "C50.2",
+          "R26.1",
+          "R26.2",
+          "C26.2"
+        ],
+        "components": [
+          "C50",
+          "R26",
+          "C26"
+        ],
+        "computation": {
+          "description": "Count capacitors bridging COMP to PI_RAW and screen against 3 x 75 uA/A x 94 uF.",
+          "result": "33 nF versus 21.15 nF.",
+          "script": "measure.py"
+        }
+      },
+      "evidence_checked": "partial",
+      "components": [
+        "C50",
+        "R26",
+        "C26"
+      ],
+      "pins": [
+        "C50.1",
+        "C50.2",
+        "R26.1",
+        "R26.2",
+        "C26.2"
+      ],
+      "finding_id": "deep_review:457b445185df"
+    },
+    {
+      "detector": "deep_review",
+      "category": "inputs",
+      "severity": "info",
+      "confidence": "high",
+      "summary": "U13 buffers the RUN signal and both EDGE loads.",
+      "description": "U13 buffers the RUN signal and both EDGE loads.",
+      "recommendation": "Measure slew at both receivers.",
+      "evidence": {
+        "pins": [
+          "R30.2",
+          "U13.2",
+          "U13.4",
+          "U7.3",
+          "U10.1"
+        ],
+        "components": [
+          "R30",
+          "U13",
+          "U7",
+          "U10"
+        ],
+        "computation": {
+          "description": "Read EDGE endpoints and total length.",
+          "result": "U13.4 drives two loads over 105.547 mm.",
+          "script": "measure.py"
+        }
+      },
+      "evidence_checked": "partial",
+      "components": [
+        "R30",
+        "U13",
+        "U7",
+        "U10"
+      ],
+      "pins": [
+        "R30.2",
+        "U13.2",
+        "U13.4",
+        "U7.3",
+        "U10.1"
+      ],
+      "finding_id": "deep_review:75da55ac5db8"
+    },
+    {
+      "detector": "deep_review",
+      "category": "power_entry",
+      "severity": "error",
+      "confidence": "high",
+      "summary": "CC suppression sits beyond the short direct route to the sink. The downstream converter input has no demonstrated surge margin.",
+      "description": "CC suppression sits beyond the short direct route to the sink. The downstream converter input has no demonstrated surge margin.",
+      "recommendation": "Qualify CC protection and VBUS turnoff or revise before ordering.",
+      "evidence": {
+        "pins": [
+          "J2.A5",
+          "J2.B5",
+          "D1.1",
+          "D2.1",
+          "D3.1",
+          "U5.2",
+          "U5.3",
+          "Q1.4",
+          "U3.1"
+        ],
+        "components": [
+          "J2",
+          "D1",
+          "D2",
+          "D3",
+          "U5",
+          "Q1",
+          "U3"
+        ],
+        "computation": {
+          "description": "Count CC vias and subtract regulator absolute maximum from minimum D3 breakdown.",
+          "result": "Two vias each, 25.4 minus 20 = 5.4 V above the absolute maximum.",
+          "script": "measure.py"
+        }
+      },
+      "evidence_checked": "partial",
+      "components": [
+        "J2",
+        "D1",
+        "D2",
+        "D3",
+        "U5",
+        "Q1",
+        "U3"
+      ],
+      "pins": [
+        "J2.A5",
+        "J2.B5",
+        "D1.1",
+        "D2.1",
+        "D3.1",
+        "U5.2",
+        "U5.3",
+        "Q1.4",
+        "U3.1"
+      ],
+      "finding_id": "deep_review:18c3da915daf"
+    },
+    {
+      "detector": "deep_review",
+      "category": "power_sequencing",
+      "severity": "warning",
+      "confidence": "high",
+      "summary": "Closing the cutoff can connect discharged input capacitors to a live source.",
+      "description": "Closing the cutoff can connect discharged input capacitors to a live source.",
+      "recommendation": "Reconnect only without power pending hot-close qualification.",
+      "evidence": {
+        "pins": [
+          "J4.2",
+          "U4.8",
+          "C17.1",
+          "C18.1",
+          "C19.1"
+        ],
+        "components": [
+          "J4",
+          "U4",
+          "C17",
+          "C18",
+          "C19"
+        ],
+        "computation": {
+          "description": "Charge C17, C18 and C19 to 14 V in an illustrative 50 us.",
+          "result": "5.628 A local average.",
+          "script": "measure.py"
+        }
+      },
+      "evidence_checked": "partial",
+      "components": [
+        "J4",
+        "U4",
+        "C17",
+        "C18",
+        "C19"
+      ],
+      "pins": [
+        "J4.2",
+        "U4.8",
+        "C17.1",
+        "C18.1",
+        "C19.1"
+      ],
+      "finding_id": "deep_review:b77ba3412370"
+    },
+    {
+      "detector": "deep_review",
+      "category": "protection",
+      "severity": "error",
+      "confidence": "high",
+      "summary": "A regenerative servo can drive the protected side high. Negative flyback diodes do not limit this excursion.",
+      "description": "A regenerative servo can drive the protected side high. Negative flyback diodes do not limit this excursion.",
+      "recommendation": "Measure output transients under hard reversal and design a clamp if needed.",
+      "evidence": {
+        "pins": [
+          "U11.6",
+          "U12.6",
+          "C46.1",
+          "C47.1",
+          "D4.1",
+          "D5.1"
+        ],
+        "components": [
+          "U11",
+          "U12",
+          "C46",
+          "C47",
+          "D4",
+          "D5"
+        ],
+        "computation": {
+          "description": "Stored energy difference in 1 uF, 5.373 V to 6 V.",
+          "result": "3.56 uJ per side.",
+          "script": "measure.py"
+        }
+      },
+      "evidence_checked": "partial",
+      "components": [
+        "U11",
+        "U12",
+        "C46",
+        "C47",
+        "D4",
+        "D5"
+      ],
+      "pins": [
+        "U11.6",
+        "U12.6",
+        "C46.1",
+        "C47.1",
+        "D4.1",
+        "D5.1"
+      ],
+      "finding_id": "deep_review:27a198d2d87e"
+    },
+    {
+      "detector": "deep_review",
+      "category": "rails",
+      "severity": "warning",
+      "confidence": "high",
+      "summary": "The Pi lead resistance window is not guaranteed across switch temperature and load.",
+      "description": "The Pi lead resistance window is not guaranteed across switch temperature and load.",
+      "recommendation": "Check real lead drop, startup, full-load release and disconnect.",
+      "evidence": {
+        "pins": [
+          "U6.12",
+          "J3.1",
+          "C42.1",
+          "C43.1",
+          "R26.1"
+        ],
+        "components": [
+          "U6",
+          "J3",
+          "C42",
+          "C43",
+          "R26"
+        ],
+        "computation": {
+          "description": "Subtract typical and hot switch resistance from the allowable total at 2.5 A.",
+          "result": "Requires >=38.59 and <=29.96 milliohms under the two assumptions.",
+          "script": "measure.py"
+        }
+      },
+      "evidence_checked": "partial",
+      "components": [
+        "U6",
+        "J3",
+        "C42",
+        "C43",
+        "R26"
+      ],
+      "pins": [
+        "U6.12",
+        "J3.1",
+        "C42.1",
+        "C43.1",
+        "R26.1"
+      ],
+      "finding_id": "deep_review:87650ed7d07b"
+    }
+  ],
+  "quarantined": []
+}

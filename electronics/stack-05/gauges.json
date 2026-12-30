@@ -1,0 +1,193 @@
+{
+ "source": {
+  "path": "electronics/stack-05/assembly.json",
+  "sha256": "48d83cb79106fba28eac9e3781c2761ba18f6dac4a4e419c9d3c439ca5ca4de9",
+  "bytes": 79360
+ },
+ "script": {
+  "path": "electronics/stack-05/gauges.py",
+  "sha256": "b0d1ede8aaff479c1109f66b1ce1dac40af1ca89c627dbdbe1cafa2b7c73e871",
+  "bytes": 3195
+ },
+ "original": {
+  "volume_cm3": 117.4078,
+  "xyz_mm": [
+   -34.589,
+   -0.0,
+   44.492
+  ],
+  "mesh": {
+   "connected_components": 1,
+   "boundary_edge_count": 0,
+   "nonmanifold_edge_count": 0
+  }
+ },
+ "slot": {
+  "volume_cm3": 68.18,
+  "xyz_mm": [
+   -34.992,
+   0.0,
+   43.888
+  ],
+  "mesh": {
+   "connected_components": 1,
+   "boundary_edge_count": 0,
+   "nonmanifold_edge_count": 0
+  }
+ },
+ "solid_volume_reduction_pct": 41.93,
+ "tests": {
+  "Nominal seat": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "USB stop plus 0.1": {
+   "expect_interference": true,
+   "volume_mm3": 15.0
+  },
+  "Rearward motion 1": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Side ledges minus 0.1": {
+   "expect_interference": true,
+   "volume_mm3": 280.2
+  },
+  "Side shift -0.69": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Side shift -0.71": {
+   "expect_interference": true,
+   "volume_mm3": 9.09
+  },
+  "Side shift 0.69": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Side shift 0.71": {
+   "expect_interference": true,
+   "volume_mm3": 9.09
+  },
+  "Open centre": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Recess -91": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Recess overtravel -91": {
+   "expect_interference": true,
+   "volume_mm3": 23.0
+  },
+  "Recess -49": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Recess overtravel -49": {
+   "expect_interference": true,
+   "volume_mm3": 23.0
+  },
+  "Base overtravel 0.5": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Stop advance -1": {
+   "expect_interference": true,
+   "volume_mm3": 14.0
+  },
+  "Open flank -1": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Washer path (-11, -1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Washer seat (-11, -1)": {
+   "expect_interference": true,
+   "volume_mm3": 2.409798
+  },
+  "M4 fit (-11, -1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Arm screw (-11, -1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Post OD (-11, -1)": {
+   "expect_interference": true,
+   "volume_mm3": 18.016248
+  },
+  "Washer path (11, -1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Washer seat (11, -1)": {
+   "expect_interference": true,
+   "volume_mm3": 2.409798
+  },
+  "M4 fit (11, -1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Arm screw (11, -1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Post OD (11, -1)": {
+   "expect_interference": true,
+   "volume_mm3": 18.016248
+  },
+  "Stop advance 1": {
+   "expect_interference": true,
+   "volume_mm3": 14.0
+  },
+  "Open flank 1": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Washer path (-11, 1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Washer seat (-11, 1)": {
+   "expect_interference": true,
+   "volume_mm3": 2.409798
+  },
+  "M4 fit (-11, 1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Arm screw (-11, 1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Post OD (-11, 1)": {
+   "expect_interference": true,
+   "volume_mm3": 18.016248
+  },
+  "Washer path (11, 1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Washer seat (11, 1)": {
+   "expect_interference": true,
+   "volume_mm3": 2.409798
+  },
+  "M4 fit (11, 1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Arm screw (11, 1)": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Post OD (11, 1)": {
+   "expect_interference": true,
+   "volume_mm3": 18.016248
+  }
+ }
+}

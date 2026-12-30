@@ -1,0 +1,48 @@
+branch,fit,from,via,to,signal,service,condition
+L01,drive,E01 main +,pack-side fuse F0 then master disconnect J0 then monitor input,E04 protected bus +,3S+,P11,Use matched polarized connectors and a DC rated disconnect
+L01,drive,E01 main -,J0 matched return then monitor return,E04 star GND,0V,P11,Keep both contacts intact through the approved monitor
+L01,drive,E01 balance,insulated park,offboard balance charger only,cells,P11,Remove pack for charge
+L03,drive,E04 protected bus + and return,protected FC supply tap,FC regulator input,3S pair,fixed,Use integrated tap instead if matched monitor already includes regulator
+L03,drive,E04 FC regulated +,matched power lead,POWER.1,FC5,P08,Verify pin 1 and trace to correct source
+L03,drive,E04 FC regulated +,matched power lead,POWER.2,FC5,P08,Use both supply contacts
+L03,drive,E04 FC return,matched power lead,POWER.5,0V,P08,Use both return contacts
+L03,drive,E04 FC return,matched power lead,POWER.6,0V,P08,Use both return contacts
+L03,monitor,E04 conditioned current,matched analog lead,POWER.3,ISENSE,P08,0 to 3.3 V only and NC without matching monitor
+L03,monitor,E04 conditioned voltage,matched analog lead,POWER.4,VSENSE,P08,0 to 3.3 V only and NC without matching monitor
+L05,drive,E04 protected bus +,branch protection FM and accessible latching drive cut KM,servo BEC IN+,3S+,fixed,Positive isolation must remain open after reset
+L05,drive,E04 star GND,dedicated return,servo BEC IN-,0V,fixed,Check common reference for nonisolated supply
+L05,drive,OUT1.S,JL signal leg,JR-L.S,PWM-L,P08,Function 73 verify signal threshold
+L05,drive,OUT1.GND,JL reference,JR-L.GND,0V,P08,Reference only join BEC negative at injection
+L05,drive,servo BEC +,JL injection,JR-L.+,ACT,left drive,Center contact after polarity check
+L05,drive,servo BEC -,JL injection,JR-L.GND,0V,left drive,Dedicated load return to BEC
+L05,drive,OUT2.S,JR signal leg,JR-R.S,PWM-R,P08,Function 74 verify signal threshold
+L05,drive,OUT2.GND,JR reference,JR-R.GND,0V,P08,Reference only join BEC negative at injection
+L05,drive,servo BEC +,JR injection,JR-R.+,ACT,right drive,Center contact after polarity check
+L05,drive,servo BEC -,JR injection,JR-R.GND,0V,right drive,Dedicated load return to BEC
+L05,drive,OUT1.+,absent contact,NC,NC,P08,Do not energize Pix servo bus
+L05,drive,OUT2.+,absent contact,NC,NC,P08,Do not energize Pix servo bus
+L02,Pi,E04 protected bus + and return,FPI to Pi buck input,Pi buck,3S pair,fixed,Separate regulator or qualified independent output
+L02,Pi,Pi buck +,rated Micro-B power cable,Pi PWR IN.1,PI5,P08,No data or ID connection
+L02,Pi,Pi buck -,rated Micro-B power cable,Pi PWR IN.5,0V,P08,Check cable drop with all loads
+L04,Pi,Pi.8,C_GPIO10,TELEM2.3,TXD14,P08 internal,3.3 V UART to RX
+L04,Pi,TELEM2.2,C_GPIO10,Pi.10,RXD15,P08 internal,3.3 V UART from TX
+L04,Pi,Pi.6,C_GPIO10,TELEM2.6,0V,P08 internal,Reference only
+L04,Pi,TELEM2.1/4/5,absent contacts,NC,NC,P08 internal,No power or hardware flow control
+L04,Pi,Pi.1/2/4/7,absent contacts,NC,NC,P08 internal,No power from GPIO
+L07,range,Pi.9,C_I2C4.1,JP1.2,0V,P08,Via C_GPIO10
+L07,range,Pi.3,C_I2C4.2,JP1.4,SDA,P08,Via C_GPIO10 GPIO2
+L07,range,Pi.5,C_I2C4.3,JP1.3,SCL,P08,Via C_GPIO10 GPIO3
+L07,range,C_I2C4.4,absent contact,NC,NC,P08,No power crossing
+L07,range,E04 protected bus + and return,protected optics tap,mux and sensor supply inputs,3S pair,fixed,Use rated downconversion only
+L07,range,E04 mux supply +,logic plug +,JP1.1,MUX3V3,fixed,JP1.5 RESET left open per proposal
+L07,range,E04 mux return,logic plug -,JP1.2,0V,fixed,Do not rely on Pi for power return
+L07,range,SH0..3.1,each SH lead,ToF0..3.GND,0V,fixed,One common reference per corresponding branch
+L07,range,SH0..3.2,absent contacts,NC,NC,fixed,Keep VCCIO off externally supplied heads
+L07,range,SH0..3.3,each SH lead,ToF0..3.SDA,SDA,fixed,Confirm pad labels and pull-ups
+L07,range,SH0..3.4,each SH lead,ToF0..3.SCL,SCL,fixed,Verify logic voltage first
+L07,range,E04 sensor supply +,four protected detachable feeds,ToF0..3.VIN,SENSOR,fixed,Voltage pending module identity
+L07,range,E04 sensor return,four detachable returns,ToF0..3.GND,0V,fixed,Return load at each sensor
+L06,thermal,Pi USB OTG,qualified host adapter and extension,TC002C Duo USB-C,USB2 host,P08,Only after driver and power proof
+L08,visible,Pi CSI 22,Zero mini to standard camera FFC,Camera Module 3 CSI 15,CSI,P08,Provisional verify contact sides and latch
+L09,omit,Pi mini HDMI,no permanent lead,NC,NC,P08,Temporary bench only
+L10,omit,wheel readers,deferred,NC,NC,drives,No wheel feedback

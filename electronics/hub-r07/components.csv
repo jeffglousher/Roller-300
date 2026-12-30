@@ -1,0 +1,52 @@
+group,item,original,pro,total,recorded,inventory,note
+Controller,Original Pixracer,1,0,1,1,E02,Owner confirmed. Check exact original revision and installed header
+Controller,mRo Pixracer Pro M10064C,0,1,1,1,E02P,One per purchase confirmation. Verify board markings and right-angle 3x8 header
+Compute,Pi Zero 2 W with 40-pin header,1,1,2,1,E03,One further Pi to allocate or source for concurrent use
+Compute,Pi system microSD,1,1,2,?,-,Unique host identity and recovery image per unit
+Controller,Controller log microSD,1,1,2,?,-,Inspect each slot and supplied cards. Pro slot on underside
+PCB,R07 carrier with camera dock,1,1,2,0,R07,"One artwork. Add 18 fitted core parts per copy. USB circuit, lighting and wheel inputs pending"
+Optics,TOPDON TC002C Duo,1,1,2,1,S02,One additional camera for simultaneous thermal. Share the owned kit for qualification first
+Optics,Adafruit 6574 VL53L7CX,1,1,2,?,R03A,One per nose. Owned TOF400C units are spares and do not replace an 8x8 head
+Optics,Pi Camera Module 3 Standard,1,1,2,0,S03,Standard lens downward. Check focus and flat-floor texture
+Interconnect,Straight 1:1 GH6 to GH6 lead,1,1,2,?,R03C,TELEM2 to J4. Check every pin and mark both ends
+Interconnect,STEMMA QT SH4 cable,1,1,2,?,R03C,J2 to one front depth module
+Interconnect,Mini 22 to standard 15 CSI ribbon,1,1,2,?,CSI,Select length after bend and latch check
+Interconnect,Short Micro-B to Micro-B OTG data jumper,1,1,2,?,USB,Host end at Pi data. Device end at J8. Confirm actual 8 inch lead bends before freezing
+Interconnect,GCT USB4145-03-0170-C vertical 16-contact USB-C J7,1,1,2,?,USB,Candidate. 7.46 mm above board. Verify real plug shoulder and solder stakes
+Mount,Pi M2.5 stack set with spacer,4,4,8,?,H28,Four Pi base seats. Check Pi pin engagement and clearance to carrier underside
+Mount,Original controller M2.5 set,4,0,4,?,H28,Centering shoulder and washer. Verify isolation and thread engagement
+Mount,Pro M3 soft-mount set,0,4,4,?,-,Grommet and compression limiter. Confirm bore and actual kit
+Mount,Cable restraint and baffle set,1,1,2,?,-,Keep lead pull off GPIO and lenses. Keep vent open
+Dock,Vehicle adapter and mounting set,1,1,2,?,-,Proposed four M3 stations. Design once per host. No finished mating part
+Dock,Protected Pi regulator and Micro-B feed,1,1,2,?,E04,5 V. Plan 2.5 A capability per Pi with its loads
+Dock,Protected POWER supply and GH6 lead,1,1,2,?,E04,5 to 5.5 V at controller. Sense pins open until qualified analog module is selected
+Dock,Independent drive power cut and protection set,1,1,2,?,SAFE,Vehicle-specific. Feedback and deliberate reset required
+Dock,Two-channel signal and return harness,1,1,2,?,JDRV,No actuator power through either compute board. Validate receiver levels
+Service,Original switch and buzzer set,1,0,1,?,-,Check original kit. Keep switch accessible
+Service,Pro CAN safety switch if required,0,1,1,?,-,Conditional accessory. Check specific switch and firmware before relying on it
+Service,Micro-B data service lead,1,0,1,?,-,Original controller. Disconnect power and other interfaces
+Service,USB-C data service lead,0,1,1,?,-,Pro controller. Check extraction with carrier fitted
+Lighting,White side LED AA4040VWD1S,2,2,4,?,LED,Candidate. Underside pointing forward
+Lighting,White down LED AA3528VWD1S,4,4,8,?,LED,Candidate. Underside toward light guides
+Lighting,Individual series resistor,6,6,12,?,LED,220 ohm illustration only. Verify extrema
+Lighting,Logic N-MOSFET,2,2,4,?,LED,One per bank. Require specified on-resistance at 2.5 V gate drive
+Lighting,Gate pulldown,2,2,4,?,LED,100 kOhm starting point. Prove boot off
+Lighting,Gate series resistor,2,2,4,?,LED,1 kOhm starting point. Static switching
+Mount,Sole and integral seat set,1,1,2,0,DOCK,"Includes Pi and camera seats, deck posts, thermal cheeks, stops. Add retention and isolate controller"
+Mount,Ventilated cover,1,1,2,0,DOCK,Rear exit and side opening. Check fasteners and extraction
+Mount,Front mask with thermal collar,1,1,2,0,DOCK,Keep thermal path open. Resolve barrel depth and captive retention
+Mount,Rear cable cap,1,1,2,0,DOCK,Strain relief pending
+Mount,Front diffuser,2,2,4,0,LED,19 x 4.2 mm face. Validate beam and eye comfort
+Mount,Floor guide and opaque sleeve,4,4,8,0,LED,"6.4 mm rod x 25.05 mm. Sleeve, finish and retention pending"
+Mount,Deck fixing set,4,4,8,?,DOCK,One per 31/70 x +/-38 deck post. Clear copper and cable
+Mount,Closure and optics restraint kit,1,1,2,?,DOCK,Pending access and tolerance proof. Front screw caps in CAD are visual
+Option,SEN0017 and fixed printed clip,2,2,4,0,S04,Optional per wheel on M4. Two vehicles assumed. Test the integral PETG optical track first
+Option,J5 or J6 plus protection and lead,2,2,4,?,S04,Reserved only. Confirm bundled cable and mating key before adding parts
+Interconnect,Molex 1051330011 vertical Micro-B J8,1,1,2,?,USB,OTG device end on carrier. Check 6.7 mm connector height and boot
+PCB,TPS25810 source controller U7,1,1,2,?,USB,No PD. Set default USB current and verify attach
+PCB,TPS2553 branch limiter candidate,1,1,2,?,USB,"Choose limit by worst-case protected load, cable rating, drop and inrush"
+PCB,USB protection and passive set,1,1,2,?,USB,"Data and CC ESD, reference/limit resistors, fault bias and capacitors pending schematic"
+Mount,Printed guide rails,2,2,4,0,DOCK,Matched left and right pair. Verify spacing before manufacture
+Mount,M2.5 rail screws and nuts,4,4,8,?,DOCK,"Gauge only. Use captive nuts, verify head and thread engagement"
+Mount,Compliant top pads,2,2,4,?,DOCK,Select material and preload after shoulder measurement
+Option,Two-color PETG wheel substitutions,2,2,4,0,S04,One dark body and white inlay material per wheel. Replaces standard wheel if qualified

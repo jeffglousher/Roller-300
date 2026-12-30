@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roller 300 balance estimate</title>
+<style>
+body{margin:0;color:var(--foreground,#29394b);font-family:var(--font-sans,system-ui);font-size:14px}
+*{box-sizing:border-box}.line{stroke:currentColor;stroke-opacity:.68;fill:none;stroke-width:1}text{fill:currentColor;font-size:14px}
+svg{width:100%;height:265px;display:block}.big{font-weight:650}.small{font-size:12px}
+.row,.pair{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.row{flex-wrap:wrap;border-bottom:1px solid var(--border,#bcc5d1);padding:6px 0 9px}
+.pair{margin:8px 0}.pair label{flex:0 0 128px}.pair output{min-width:54px;text-align:right;font-weight:600}
+button,select{border:1px solid var(--border,#9cabb4);padding:5px 8px;font:inherit;border-radius:6px;background:var(--secondary,#eee);color:inherit}
+input{min-width:64px;flex:1;accent-color:#188c81}output{font-variant-numeric:tabular-nums}
+small{font-size:12px;line-height:1.4}#warning{display:block;margin-top:6px}.results{display:flex;gap:24px;flex-wrap:wrap;padding:3px 0}
+.results b{font-size:19px;display:block;font-weight:620} .results span{font-size:12px}
+@media(max-width:500px){svg{height:196px}.pair{gap:4px}.pair label{flex:0 0 115px}select,button{font-size:12px}.results{gap:15px}.results b{font-size:16px}}
+</style></head><body>
+<div class="row"><label for="loc" class="big">Power board</label>
+<select id="loc"><option value="90">Forward · 90 mm</option><option value="0">On the axle</option><option value="-63">Aft · 63 mm</option></select>
+<button id="reset">Reset</button></div>
+<svg viewBox="0 0 598 264" role="img" aria-label="Side projection showing the horizontal battery under the axle and the required forward location of the controller. The power board is beside the hub.">
+<path d="M22 243H580" class="line"/>
+<g transform="translate(268,129) scale(.92)">
+<circle r="123" fill="none" stroke="#8193a4" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M123 -109V115M-123 0V115M0 -34V123" class="line" stroke-dasharray="3 3"/>
+<rect x="-128" width="147" y="43" height="44" rx="4" fill="#eeb35a"/>
+<path d="M-128 54V76" stroke="#ce7614" stroke-width="4"/>
+<circle cx="-54.5" cy="65" r="4.5" fill="#774100"/>
+<path d="M-54.5 60V19H-163" class="line"/>
+<g id="board" transform="translate(90 0)"><rect x="-43" y="-5" width="86" height="56" rx="2" fill="#87a7d2" fill-opacity=".35" stroke="#809abd"/>
+<circle r="3.8" cy="23" fill="#809abd"/></g>
+<g id="hub" transform="translate(91.188 0)">
+<rect x="-56.38" y="-74.2" width="102.35" height="82.2" rx="4" fill="#17857a"/>
+<path d="M45.92 -61v14" stroke="#8fedd7" stroke-width="4"/>
+<circle cx="0" cy="-30.5" r="4.3" fill="#c6fce5"/>
+<path d="M0 -36V-94" class="line"/>
+</g>
+<circle r="8" fill="#9baabd"/><circle r="4.5" fill="#2e495e"/>
+</g>
+<text x="16" y="137" class="big">Battery</text><text x="16" y="155">510 g</text>
+<text x="16" y="172" class="small">54.5 mm aft</text>
+<text x="257" y="109" text-anchor="end" class="big">Axle</text>
+<path d="M352 42.5H469" id="topline" class="line"/><text x="476" y="35" class="big">Hub center</text><text x="476" y="53" id="xtext"></text>
+<path d="M29 28h42m-30 -8L29 28l12 8" stroke="currentColor" fill="none"/><text x="28" y="49" class="small">REAR</text>
+<text x="474" y="140" class="big">Front lens</text><text x="474" y="158" id="nose"></text>
+<text x="474" y="175" class="small" id="edge"></text>
+<path id="leader" class="line"/><path id="blead" class="line"/>
+<text x="474" y="212" class="small">Power board</text>
+</svg>
+<div class="results" aria-live="polite"><span>Required hub center<b id="center"></b></span><span>Front overhang<b id="over"></b></span><span>Battery torque<b>0.273 N·m</b></span></div>
+<div class="pair"><label for="hg">Loaded hub</label><input type="range" min="220" max="320" step="5" id="hg" value="270"><output for="hg" id="hw"></output></div>
+<div class="pair"><label for="pg">Power assembly</label><input type="range" min="20" max="50" step="5" id="pg" value="35"><output for="pg" id="pw"></output></div>
+<small id="warning"></small>
+<script>
+const $=id=>document.getElementById(id);
+function update(){
+ const p=+$('loc').value,h=+$('hg').value,g=+$('pg').value,x=(510*54.5-g*p)/h,over=x+45.924-123;
+ const mm=a=>Math.abs(a).toFixed(1)+' mm';
+ $('hw').innerText=h+' g';$('pw').innerText=g+' g';
+ $('center').innerText=mm(x)+' forward';$('xtext').textContent=h+' g';
+ $('over').innerText=(over<0?'−':'')+mm(over);$('nose').textContent=mm(over);$('edge').textContent=over<0?'inside tires':'past tires';
+ $('hub').setAttribute('transform','translate('+x+' 0)');
+ $('board').setAttribute('transform','translate('+p+' '+(p<0?-60:0)+')');
+ $('topline').setAttribute('d','M'+(268+.92*x)+' 42.52H469');
+ $('leader').setAttribute('d','M'+(268+.92*(x+45.924))+' 79L456 134H469');
+ $('blead').setAttribute('d','M'+(268+.92*p)+' '+(p<0?94.96:150.16)+'V208H468');
+ $('warning').innerText='Side projection · Level balance with other masses centered. The forward board sits beside the hub. '+(p===90&&h===270&&g===35?'The initial envelopes clear the drive parts.':'Adjusted positions show leverage only. Fit needs checking.');
+}
+document.querySelectorAll('input,select').forEach(el=>el.oninput=update);
+$('reset').onclick=()=>{$('hg').value=270;$('pg').value=35;$('loc').value=90;update()};update();
+</script></body></html>

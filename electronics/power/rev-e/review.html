@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E04 E · Power board review</title>
+<style>
+body{margin:0;color:var(--foreground,inherit);font:14px/1.43 var(--font-sans,system-ui);max-width:980px;margin-inline:auto}
+*{box-sizing:border-box}header{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:var(--font-mono,monospace);font-size:12px}
+header span{color:var(--muted-foreground,inherit)}header b:last-child{margin-left:auto;color:var(--warning,inherit)}
+figure{position:relative;margin:0}img{width:100%;display:block}svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+rect{fill:none;stroke:var(--chart-2,teal);stroke-width:4;stroke-dasharray:11 7;filter:drop-shadow(0 1px 2px black)}
+circle{fill:var(--card,white);stroke:var(--chart-2,teal);stroke-width:4}
+svg text{font:bold 30px system-ui;fill:var(--foreground,black);text-anchor:middle;dominant-baseline:central}
+g{transition:opacity 160ms}figure[data-pick="1"] g:not(.one),figure[data-pick="2"] g:not(.two),figure[data-pick="3"] g:not(.three){opacity:.07}
+nav{display:flex;gap:6px}button{flex:1;border:1px solid var(--border,GrayText);background:none;border-radius:var(--radius,8px);color:inherit;padding:9px 3px;cursor:pointer;font:600 13px var(--font-sans,system-ui)}button[aria-pressed=true]{background:var(--accent,ButtonFace);color:var(--accent-foreground,ButtonText);border-color:var(--chart-2,teal)}
+section{margin-top:12px;min-height:76px}section b{font-variant-numeric:tabular-nums}p{margin:3px 0 0;color:var(--muted-foreground,inherit)}@media(max-width:460px){header{font-size:10px}button{font-size:12px}section{min-height:106px}svg text{font-size:36px}}
+</style></head><body>
+<header><b>E04 · REV E</b><span>86 × 56 mm · KiCad 10</span><b>Engineering sample</b></header>
+<figure data-pick="0"><img alt="Native top view of Roller 300 power board with USB-C on the left and Pi supply upper right" src="top.png">
+<svg viewBox="0 0 1680 1152" aria-hidden="true">
+<g class="one"><rect x="1142" y="78" width="415" height="400" rx="18"/><circle cx="1142" cy="108" r="33"/><text x="1142" y="108">1</text></g>
+<g class="two"><rect x="552" y="74" width="281" height="354" rx="18"/><circle cx="552" cy="104" r="33"/><text x="552" y="104">2</text></g>
+<g class="three"><rect x="1159" y="699" width="403" height="350" rx="18"/><circle cx="1159" cy="719" r="33"/><text x="1159" y="719">3</text></g>
+</svg></figure>
+<nav aria-label="Inspect the circuits"><button aria-pressed="false">1 · Pi supply</button><button aria-pressed="false">2 · Pixracer</button><button aria-pressed="false">3 · Drive latch</button></nav>
+<section aria-live="polite"><b>All ten connectors stay in place.</b><p>Select a circuit to inspect it. Power enters at the left. The two servo plugs remain on the bottom edge.</p></section>
+<script>
+const info=[['All ten connectors stay in place.','Select a circuit to inspect it. Power enters at the left. The two servo plugs remain on the bottom edge.'],['U6 · Compensated USB-A power','The switch below J3 limits current and adjusts the regulator for cable drop. Test 5.00–5.20 V at the Pi through 2.5 A with the actual lead.'],['J1 · Six-pin POWER','F1 feeds the original Pixracer or Pro. The 0.75 A branch budget includes monitoring and the arm logic. Measure both controllers.'],['U7–U10 · Shared drive shutdown','A detected rail fault clears the latch. Reapplying power with RUN held high must leave both wheels off. A jam with normal rail voltage needs separate detection.']];
+const buttons=[...document.querySelectorAll('button')],fig=document.querySelector('figure');
+buttons.forEach((button,i)=>button.onclick=()=>{let k=+fig.dataset.pick===i+1?0:i+1;fig.dataset.pick=k;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j+1===k));document.querySelector('section b').textContent=info[k][0];document.querySelector('section p').textContent=info[k][1]})
+</script></body></html>

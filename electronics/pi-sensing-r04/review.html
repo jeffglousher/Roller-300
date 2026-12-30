@@ -1,0 +1,27 @@
+<!doctype html><html><head><title>Roller 300 · R04 sensor placement</title><meta charset="utf-8"><style>
+:root{color-scheme:light dark;--font-sans:system-ui,sans-serif;--font-mono:Consolas,monospace;--foreground:CanvasText;--muted-foreground:color-mix(in srgb, CanvasText 76%, Canvas);--card:color-mix(in srgb, CanvasText 5%, Canvas);--secondary:color-mix(in srgb, CanvasText 9%, Canvas);--border:color-mix(in srgb, CanvasText 27%, Canvas);--chart-2:light-dark(#047566,#4ed5bc);--radius:10px}
+html body{margin:20px auto;padding:0 12px;max-width:850px}
+</style><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground);font:14px/1.45 var(--font-sans)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+small,.id{font:12px/1.5 var(--font-mono);color:var(--muted-foreground)}
+.media{position:relative;width:100%;margin-top:-1%}img{width:100%;display:block}
+.ring{position:absolute;width:6.5%;aspect-ratio:1;border-radius:50%;left:19.15%;top:74.3%;transform:translate(-50%,-50%);border:2px solid var(--chart-2);box-shadow:0 0 0 2px #14201c96;pointer-events:none}
+.stem{position:absolute;height:12%;top:83.9%;left:19.15%;border-right:2px solid var(--chart-2)}
+.options{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:-1%}
+button{display:block;text-align:left;padding:10px 9px;border:none;border-top:2px solid var(--border);appearance:none;background:none;color:inherit;font:600 14px/1.42 var(--font-sans);cursor:pointer}
+button[aria-pressed="true"]{border-color:var(--chart-2);background:var(--secondary);border-radius:0 0 var(--radius) var(--radius)}
+.id{display:block;margin-bottom:3px}
+.detail{padding:16px;background:var(--card);border-radius:var(--radius);margin-top:12px;min-height:92px}
+.detail b{display:block;margin-bottom:4px}#detail{color:var(--muted-foreground)}
+@media(max-width:490px){small,.id{font-size:10px}.row{font-size:12px}button{padding:7px 3px;font-size:12px}.options{gap:5px}.detail{font-size:13px;min-height:139px}.ring{width:7.1%;border-width:1.5px}}
+</style></head><body><div class="row"><b>Onboard Pi sensors</b><small>R04 &nbsp; / &nbsp; 65 × 21 mm &nbsp; / &nbsp; KiCad</small></div>
+<div class="media"><img alt="Routed Roller 300 Pi board with two depth connectors and a Pixracer port" src="top.png"><div id="ring" class="ring"></div><div id="stem" class="stem"></div></div>
+<div class="options"><button aria-pressed="true"><span class="id">U5 · INA219</span>Power</button><button aria-pressed="false"><span class="id">U6 · LIS2DW12</span>Vibration</button><button aria-pressed="false"><span class="id">U4 · HDC2080</span>Temperature &amp; RH</button></div>
+<div class="detail" aria-live="polite"><b id="headline"></b><div id="detail"></div></div>
+<script>
+const data=[[19.25,76.2,"What happens when the depth sensors start?","The Pi can log supply voltage and the combined current into the two range regulators. The Pi itself, USB camera and motors draw power elsewhere."],[52.7,76.2,"How much vibration reaches the Pi?","Compare local three-axis acceleration with Pixracer motion and camera timestamps. This chip can be omitted if the Pixracer data is enough."],[91,75.0,"Is heat or moisture building up inside?","The vent faces up at the board edge. The Pi can track temperature and relative humidity inside the hood. Keep the telemetry lead clear of the vent."]];
+const buttons=document.querySelectorAll('button'),el=id=>document.getElementById(id);
+function choose(i){let [x,y,t,d]=data[i]; el('ring').style.left=el('stem').style.left=x+'%';el('ring').style.top=y+'%';el('headline').textContent=t;el('detail').textContent=d;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}
+buttons.forEach((b,i)=>b.onclick=()=>choose(i));choose(0);
+</script></body></html>

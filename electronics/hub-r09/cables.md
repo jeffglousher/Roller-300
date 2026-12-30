@@ -4,7 +4,7 @@
 
 ## Two external power inputs
 
-Use the [brain power requirements](power.md) for either build. Keep **PI PWR** at the Pi and **FC POWER** at the Pixracer. The Pi's USB data port powers J8 through the short internal lead. J7 supplies the camera. Neither is an external brain power input. Use independent PWM and signal ground pairs to the vehicle. Keep the continuous high-current actuator feeds on the vehicle side of the bypass harnesses.
+Use the [brain power requirements](power.md) for either build. Keep **PI PWR** at the Pi and **FC POWER** at the Pixracer. The Pi's USB data port powers J8 through the short internal lead. J7 supplies the camera. Neither is an external brain power input. The [vehicle power board](power.md#vehicle-power-board) routes drive power directly to both stock servo plugs.
 
 ## Four internal leads per hub
 
@@ -47,11 +47,11 @@ The 868-feature derivative retains the 144 original bodies and adds three connec
 
 The [original pinout](https://docs.px4.io/main/en/flight_controller/pixracer) and [mRo M10064C wiring sheet](https://docs.mrobotics.io/assets/PRP_visual-datasheet-7d9beca3.jpeg) identify the six-pin ports. On the Pro use **Serial 2**, avoiding the four-pin FrSky socket marked **Telemetry**. The [mRo kit list](https://docs.mrobotics.io/autopilots/pixracer-pro) lists two MRC0206 cables. Actual contents, lengths and continuity remain unconfirmed. Use the diagram for the received revision.
 
-**FC POWER.** Keep the DS-009 analog POWER assignment on the Pixracer. Use both positive and both return conductors. With monitoring deferred, require pins 3 and 4 electrically open at the source. A six-wire stock cable is fine if the source leaves those positions unconnected. If a monitor drives them, qualify both 0–3.3 V signals and their calibration before mating. Disabling monitoring in firmware does not disconnect the pins. No raw battery feed here.
+**FC POWER.** Use a straight, fully populated six-wire JST-GH lead between the [power PCB](../power/board/README.md) and either controller. Use both positive and both return conductors. Pin 3 carries scaled discharge current. Pin 4 carries scaled battery bus voltage. Qualify the 0–3.3 V signals, power sequencing and lead before mating. No raw battery input. Keep separate from T2.
 
 - [DS-009 pp. 8–9](https://raw.githubusercontent.com/pixhawk/Pixhawk-Standards/master/DS-009%20Pixhawk%20Connector%20Standard.pdf#page=9) specifies a nominal 5.3 V source with at least 2.5 A continuous capability. Check 5.0–5.5 V at the [original](https://ardupilot.org/rover/docs/common-pixracer-overview.html) and [Pro](https://ardupilot.org/rover/docs/common-pixracer-pro.html) inputs including drop and transients.
 - [JST rates GH at 1 A with AWG 26](https://www.jst-mfg.com/product/index.php?lang=2&series=105). Even ideal sharing of 2.5 A would put 1.25 A through each positive and each return. **No 2.5 A harness rating is assumed.** Verify wire, crimp, current sharing, protection and temperature rise against actual controller and peripheral loads. Keep Pi and servo loads off this lead. Full DS-009 power compliance remains unproven.
-- Identify the owned regulator first. If a prewired analog monitor is needed later, [Holybro PM02 V3](https://holybro.com/products/pm02-v3-12s-power-module) is a candidate for 3S with preinstalled XT60 and a GH lead. Check pack fit, polarity, scaling and the lead first. Its 5.2 V, 3 A maximum listing does not establish continuous harness capacity. Exclude the [digital PM02D](https://holybro.com/products/pm02d-power-module) for these analog inputs. No module selection or purchase is implied.
+- The monitor shares the vehicle PCB. Do not insert a second power module or parallel another sensor on these pins. The analog input requires separate calibration for each complete controller and cable.
 
 ### Six-pin lead reach
 
@@ -74,11 +74,14 @@ Before power, try each disconnected end against every unintended six-way socket 
 | Label | Rule |
 |---|---|
 | PI PWR | Protected 5 V to the Pi PWR IN Micro-B port. Retain the separate 2.5 A design allowance and verify voltage under combined loads. Mark the similarly shaped OTG plug at the Pi. |
-| OUT1 / OUT2 | Preserve the [INJS035-360 JR leads](https://www.injora.com/products/injora-injs035-360-35kg-waterproof-digital-servo-360-steering-winch-wheel-for-rc). Use two independent PWM signals with ground returns. A pair of [single-servo receiver bypass harnesses](https://nsdrcscaleparts.com/products/receiver-bypass-harness-dual-servo-dual-bec) is a stock candidate. Check connector orientation, separate switched servo positive, independent channels, shared signal reference and peak ratings. Reject a signal-splitting Y cable. No servo current through either compute board. |
+| OUT1 / OUT2 | Two preterminated JR signal leads from Pixracer OUT1 → IN1 and OUT2 → IN2 on the power board. Each carries signal and reference ground only. Leave the positive position vacant at both ends. Verify polarity and fit on both controllers. |
+| LEFT / RIGHT | Plug the stock [INJS035-360 JR leads](https://www.injora.com/products/injora-injs035-360-35kg-waterproof-digital-servo-360-steering-winch-wheel-for-rc) into the power board. LEFT gets IN1 signal, switched drive positive and drive return. RIGHT gets IN2 signal, the same switched rail and its own return. Separate and mark inputs and outputs. Verify orientation, continuity, current rating and strain relief. No Y cable or receiver bypass harness. |
 | SAFETY / SERVICE | Retain the original switch/buzzer harness and Micro-B service lead. Pro uses USB-C and a separately qualified CAN safety switch if required. Preserve the physical drive cutoff for both. |
 | CAN | Prefer the Pixracer's existing port for future vehicle peripherals. DS-009 GH4 order is 5 V, CAN_H, CAN_L, ground. Require a twisted data pair, endpoint termination, verified supply budget and supported protocol. No new CAN hardware on this carrier. |
 | Local I²C | J2 uses [QT](https://learn.adafruit.com/introducing-adafruit-stemma-qt/technical-specs) order ground, switched 3.3 V, SDA, SCL for the [6574](https://learn.adafruit.com/adafruit-vl53l7cx-time-of-flight-distance-8x8-pixel-camera/pinouts). DS-009 I²C uses GH4 in the order 5 V, SCL, SDA, ground with 3.3 V signals. Converting J2 would change power, pin order, footprint and the sensor lead. Keep the two buses separate. GH4 CAN and GH4 I²C are also incompatible. |
 | Wheel inputs | J5/J6 stay unpopulated. Their three-pin GPIO assignment is private to Roller. Choose a matching preterminated sensor interface before populating either. |
+
+See the [E04 edge layout and cable allowances](../power/board/installation.md) for the external harness. The proposed lengths exclude plugs and are subject to bend, reach and resistance checks.
 
 ## Acceptance before use
 

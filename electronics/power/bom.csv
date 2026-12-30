@@ -1,0 +1,7 @@
+references,per_board,two_boards,value,mpn,package,use
+U1,1,2,INA250A1PWR,INA250A1PWR,TSSOP-16 PW,High-side current sensor with internal 2 milliohm shunt
+U2,1,2,TMUX2821DSGR,TMUX2821DSGR,WSON-8 DSG exposed pad,Isolate the two measurement lines on FC supply loss
+R1 R2 R3 R4 R7,5,10,5k10,RC0603FR-075K1L,0603 1%,Current divider and voltage upper arm and FC_PG pull-up
+R5 R6 R8 R9,4,8,2k20,RC0603FR-072K2L,0603 1%,Voltage lower arm and two series output resistors
+C1 C2 C3 C4,4,8,100n,CL10B104KO8NNNC,0603 X7R 16 V,Two filters and two local bypass capacitors
+J1,1,2,BM06B-GHS-TBT,BM06B-GHS-TBT,JST GH 6 vertical,Already planned FC POWER port. Count once on parent PCB

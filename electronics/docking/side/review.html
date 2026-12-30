@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller 300 · Low rear dock</title>
+<style>
+body{margin:0;font-family:var(--font-sans,system-ui);color:var(--foreground,#25344b);font-size:14px}
+*{box-sizing:border-box}svg{display:block;width:100%;max-height:462px}
+.toolbar,.control{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+button{border-radius:7px;border:1px solid var(--border,#bfc9ce);background:transparent;color:inherit;font:inherit;padding:6px 11px;cursor:pointer}
+button[aria-pressed=true]{background:var(--secondary,#dae4ee);font-weight:650;border-color:var(--ring,#758b99)}
+text{fill:currentColor;font-size:14px} .guide{stroke:currentColor;opacity:.6;fill:none;stroke-width:1}
+.mini{font-size:12px}.accent{font-weight:650}.ghost{opacity:.6}
+p{line-height:1.38;margin:7px 0 2px}.control{gap:10px;margin:5px 0}input{flex:1;min-width:90px;accent-color:#168e99}
+output{font-variant-numeric:tabular-nums;min-width:42px}img{max-width:100%;height:auto;border-radius:8px;margin-top:8px}
+[hidden]{display:none!important}.controls{border-top:1px solid var(--border,#ccd5df);padding-top:6px}
+@media(max-width:520px){button{font-size:12px;padding:6px 8px}.toolbar{gap:4px}.control{font-size:13px}p{font-size:13px}}
+</style></head><body>
+<p><strong>Archived recessed fit study.</strong> See the <a href="rear-interface.html">current rear charging interface</a> for the projecting pack.</p>
+<div class="toolbar" aria-label="View selector"><button aria-pressed="true">Side view</button><button>Top view</button><button>Limo CAD</button><button>Inside</button><button>Sled</button></div>
+<section>
+<svg viewBox="0 0 640 392" role="img" aria-label="The vertical base projects between the wheels and meets the end of a center-mounted power bank. The rear of the vehicle is on the left.">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0 V6" stroke="currentColor" stroke-width="1.6" opacity=".35"/></pattern></defs>
+<path d="M125 102V368H568" class="guide"/>
+<rect x="115" y="102" width="10" height="266" fill="url(#hatch)"/>
+<g transform="translate(316.1 195.8) scale(1.4)">
+<circle r="118" fill="none" stroke="#8695a5" opacity=".24" stroke-width="10"/><circle r="123" fill="none" stroke="#8799a7" stroke-dasharray="4 3"/>
+<rect x="-136.5" y="26" width="40" height="78" fill="#7891a4" rx="2"/>
+<rect x="-96.5" y="13.5" width="23" height="103" fill="#32445c" rx="3"/>
+<rect x="-76" y="54" width="2.5" height="22" fill="#53cdad"/>
+<g id="body">
+<rect x="-40" y="-107" width="102.3" height="82.2" rx="4" fill="#48677c"/>
+<rect x="-71.4" y="-65" width="16.6" height="56" fill="#248f80" rx="1.5"/>
+<rect x="-10" y="-18.25" width="20" height="56" rx="2" fill="#849aaa"/>
+<rect x="33" y="-24.8" width="8" height="67.8" fill="#d05b47" opacity=".26"/>
+<path d="M37 -24.8V43" stroke="#d05b47" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="73.5" y="48" width="36" height="34" fill="#8699a9" rx="3" opacity=".8"/>
+<rect x="-73.5" y="43" height="44" width="147" fill="#f3ad48" rx="3"/>
+<path d="M-70.5 87H70.5V89H19.7V93H-19.7V89H-70.5Z" fill="#1199a9"/>
+<path d="M-73.5 55v20" stroke="#1bb893" stroke-width="2.2"/>
+<text x="11" y="-67" style="fill:white;font-size:11px" text-anchor="middle">Pi + Pixracer</text>
+<text x="0" y="62" style="fill:#432c0a;font-size:11px;font-weight:650" text-anchor="middle">A110B · 510 g</text>
+<text x="0" y="76" style="fill:#432c0a;font-size:10px" text-anchor="middle">147 × 50 × 44 mm</text>
+</g>
+<circle r="6" fill="#eff5f8" stroke="#46607b" stroke-width="2"/><circle r="2" fill="#46607b"/>
+</g>
+<g id="notes">
+<path class="guide" d="M125 160V146M143.9 179V146M125 154H143.9M125 154H32M125 355V384M213.2 317V384M125 379H213.2"/>
+<text x="30" y="132" class="accent">13.5 mm</text><text x="30" y="147" class="mini">tire to wall</text>
+<text x="14" y="239" class="accent">Wall dock</text><text x="14" y="258">A1903</text>
+<path class="guide" d="M72 265L166 282H194"/>
+<text x="18" y="341" class="accent">63 mm</text><text x="18" y="358" class="mini">total reach</text><path d="M78 344L112 379H125" class="guide"/>
+<path d="M324 195.8H491M344 326H417L445 349H478M368 223L463 131H506M439 284L496 273H507M213.2 306V340L228 349" class="guide"/>
+<text x="503" y="193" class="accent">Axle</text><text x="503" y="210">123 mm</text>
+<text x="510" y="105" class="accent">Floor lens</text><text x="510" y="122">view blocked</text>
+<text x="516" y="270" class="accent">USB-C</text><text x="516" y="288">to power PCB</text>
+<text x="483" y="344" class="accent">30 mm</text><text x="483" y="360" class="mini">ground clearance</text>
+<text x="232" y="353" class="mini">3 mm past sled</text>
+</g>
+<text x="10" y="22" class="mini ghost">REAR</text><text x="627" y="22" class="mini ghost" text-anchor="end">FRONT</text>
+</svg>
+<div class="controls"><label class="control">Pitch <input type="range" min="-5" max="5" step=".5" value="0" aria-label="Body pitch in degrees"><output>0°</output><button id="level">Level</button></label>
+<p id="error" aria-live="polite">The 40 mm bracket and 23 mm base reach the charging face, centered 58 mm above the floor.</p></div>
+</section>
+<section hidden>
+<svg viewBox="0 0 640 402" role="img" aria-label="Plan view showing rear battery face recessed between both wheels, two bump stops, and the proposed floor camera position.">
+<g transform="translate(303 202) scale(1.25 -1.25)">
+<rect x="-144" y="-128" height="256" width="7.5" fill="url(#hatch)"/>
+<path d="M-136.5 -135V135M0 -148V148" class="guide" stroke-dasharray="4 3"/>
+<g fill="#8594a4" opacity=".52">
+<rect x="-123" y="108.4" width="246" height="39.9" rx="7"/>
+<rect x="-123" y="-148.3" width="246" height="39.9" rx="7"/>
+</g>
+<g fill="#8896aa" opacity=".43">
+<rect x="-41.5" y="79.8" width="83" height="47.7" rx="2"/>
+<rect x="-41.5" y="-127.5" width="83" height="47.7" rx="2"/>
+<rect x="-19.7" y="-80" width="39.4" height="160" rx="2"/>
+</g>
+<path d="M-136.5 -39H-96.5V39H-136.5Z" fill="#7891a4"/>
+<rect x="-96.5" y="-51.5" width="23" height="103" fill="#32445c" rx="3"/>
+<path d="M-136.5 58.5H-78.5M-136.5 -58.5H-78.5" stroke="#5bbf94" stroke-width="10"/>
+<path d="M-78.5 58.5H-37.5V25M-78.5 -58.5H-37.5V-25" stroke="#2197ac" stroke-width="10" fill="none"/>
+<rect x="-70.5" y="-26.5" width="141" height="53" fill="#168b9a"/>
+<rect x="-73.5" y="-25" height="50" width="147" fill="#f3ad48" rx="3"/>
+<path d="M-73.5 -12V12" stroke="#64d6ba" stroke-width="3.5"/>
+<rect x="73.5" y="-21" width="36" height="42" fill="#899cae" rx="3"/>
+<circle r="4.5" fill="#493207"/>
+<circle cx="37" cy="0" r="6" stroke="#ac432b" fill="none" stroke-width="1.6" stroke-dasharray="3 1"/>
+<rect x="13.3" width="149.4" y="18" height="86" fill="#22a498" fill-opacity=".12" stroke="#22a498" stroke-dasharray="4 3"/>
+<rect x="74" y="47" width="28" height="28" rx="3" fill="#179486"/><circle cx="88" cy="61" r="7" fill="#193b48" stroke="#9ce7da" stroke-width="2"/>
+<path d="M46 38L88 61M56 38L88 61M46 -38L88 -61M56 -38L88 -61" stroke="#c78724" stroke-dasharray="2 2" fill="none"/>
+<g fill="#d89f2e"><circle cx="46" cy="38" r="2.5"/><circle cx="56" cy="38" r="2.5"/><circle cx="46" cy="-38" r="2.5"/><circle cx="56" cy="-38" r="2.5"/></g>
+<path d="M-123 92H-73.5M-123 85V108.4M-73.5 85V99" class="guide"/>
+</g>
+<g class="guide"><path d="M85 200H170M67 278H163M430 126H519M363 205L481 232H508M378 253L449 296H489M230 317L298 226V207"/></g>
+<text x="12" y="180" class="accent">Rear dock</text><text x="12" y="197" class="mini">inside wheels</text>
+<text x="12" y="260" class="accent">Stop pads</text><text x="12" y="275" class="mini">take the load</text>
+<text x="179" y="80" class="mini" text-anchor="middle">49.5 mm inset</text>
+<text x="527" y="122" class="accent">New lens</text><text x="527" y="141" class="mini">floor patch</text><text x="527" y="157" class="mini">149 × 86 mm</text>
+<text x="516" y="228" class="accent">Old lens</text><text x="516" y="246" class="mini">over battery</text>
+<text x="495" y="294" class="accent">Light exits</text><text x="495" y="311" class="mini">proposed</text>
+<text x="156" y="322" class="mini">Pack center</text>
+<text x="302" y="45" class="accent" text-anchor="middle">Left wheel</text><text x="302" y="368" class="accent" text-anchor="middle">Right wheel</text>
+</svg>
+<p>Looking down with the hub hidden. The rear dock reaches between the wheels. The dotted rectangle shows the proposed camera’s view of the floor.</p>
+</section>
+<section hidden><img src="approach.png" alt="K13 wheels around the A110B dock opening."><p>Native Limo view with the stationary dock pulled back 66 mm for visibility. The blue shoulders meet the two green stops.</p></section>
+<section hidden><img src="core.png" alt="Power bank below the two servos with the near wheels hidden."><p>Wheels hidden. The charging end sits between two separate stops. The charger, hub, battery and plug are fit envelopes.</p></section>
+<section hidden><img src="sled.png" alt="View below the K13 derivative with the tie under the pack."><p>The revised crossmember passes under the sled. This is a new frame proposal, pending load and print checks.</p></section>
+<script>
+const buttons=[...document.querySelectorAll(".toolbar button")], secs=[...document.querySelectorAll("section")];
+buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach((e,j)=>e.setAttribute("aria-pressed",j===i));secs.forEach((e,j)=>e.hidden=i!==j)});
+const slider=document.querySelector("input"),summary=document.querySelector("#error"),orig=summary.innerText;
+function update(){
+ const a=Number(slider.value), t=a*Math.PI/180, dx=73.5*(1-Math.cos(t))+65*Math.sin(t), dz=-73.5*Math.sin(t)+65*(1-Math.cos(t));
+ document.querySelector("#body").setAttribute("transform","rotate("+(-a)+")");
+ document.querySelector("#notes").style.opacity=a?0:1;
+ document.querySelector("output").innerText=a+"°";
+ summary.innerText=a?"With the axle fixed, the contact center shifts "+Math.abs(dz).toFixed(1)+" mm "+(dz<0?"down":"up")+" and "+Math.abs(dx).toFixed(1)+" mm "+(dx<0?"toward":"away from")+" the wall. Overlap indicates interference before alignment.":orig;
+}
+slider.oninput=update;document.querySelector("#level").onclick=()=>{slider.value=0; update()};
+</script></body></html>

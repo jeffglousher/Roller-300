@@ -1,0 +1,301 @@
+{
+  "scope": "System integration screening only. Counts include informational findings and inferred conditions. No physical tests or production release.",
+  "Hub": {
+    "erc": [
+      "ERC report (2026-12-30T11:16:40, Encoding UTF8)",
+      "Report includes: Errors, Warnings",
+      "***** Sheet /",
+      "** ERC messages: 0  Errors 0  Warnings 0",
+      "** Ignored checks:",
+      "- Global label only appears once in the schematic",
+      "- Four connection points are joined together",
+      "- SPICE model issue",
+      "- Assigned footprint doesn't match footprint filters"
+    ],
+    "drc": [
+      "** Drc report for Hub.kicad_pcb **",
+      "** Created on 2026-12-30T11:16:47 **",
+      "** Report includes: Errors, Warnings **",
+      "** Found 0 DRC violations **",
+      "** Found 0 unconnected pads **",
+      "** Found 0 Footprint errors **",
+      "** Ignored checks **",
+      "- Footprint has no courtyard defined",
+      "- Track endpoint not centered on via",
+      "- Tuning profile track geometries",
+      "- Footprint doesn't match symbol's footprint filters",
+      "- Footprint component type doesn't match footprint pads",
+      "** End of Report **"
+    ],
+    "Hub.kicad_sch": "08a7c54307fb51f071808ba6746283a88fbd8ab65a1f0d2407fdd2c39f15c259",
+    "schematic": {
+      "count": 53,
+      "trust": {
+        "deterministic": 34,
+        "heuristic": 19
+      },
+      "flags": [
+        {
+          "rule_id": "PR-001",
+          "summary": "I2C bus SDA/SCL: SCL missing pull-up",
+          "severity": "error"
+        },
+        {
+          "rule_id": "PR-001",
+          "summary": "I2C bus SDA/SCL: SDA missing pull-up",
+          "severity": "error"
+        }
+      ]
+    },
+    "Hub.kicad_pcb": "8a11c884fb7e29204540137f4391a3a0cd86b8ad0b014986b0eb60a8ecc43eb7",
+    "pcb": {
+      "count": 14,
+      "trust": {
+        "deterministic": 13,
+        "heuristic": 1
+      },
+      "flags": [
+        {
+          "rule_id": "FD-001",
+          "summary": "No fiducials on F.Cu (63 SMD components) (finest pad dim 0.20mm — BGA/fine-pitch QFN present)",
+          "severity": "error"
+        },
+        {
+          "rule_id": "PM-002",
+          "component": "D1",
+          "summary": "D1 is 0.12mm from board edge",
+          "severity": "error",
+          "edge_clearance_mm": 0.12
+        },
+        {
+          "rule_id": "PM-002",
+          "component": "D2",
+          "summary": "D2 is 0.12mm from board edge",
+          "severity": "error",
+          "edge_clearance_mm": 0.12
+        }
+      ]
+    },
+    "cross_analysis": {
+      "count": 3,
+      "trust": {
+        "heuristic": 3
+      },
+      "flags": [
+        {
+          "rule_id": "EG-001",
+          "summary": "Connector J7: 3 unprotected signal pin(s)",
+          "severity": "info"
+        },
+        {
+          "rule_id": "EG-001",
+          "summary": "Connector J8: 2 unprotected signal pin(s)",
+          "severity": "info"
+        },
+        {
+          "rule_id": "DA-001",
+          "summary": "Rail OPT_5V: 1 caps for 2 ICs",
+          "severity": "info"
+        }
+      ]
+    },
+    "analyze_thermal": {
+      "count": 0,
+      "trust": {},
+      "flags": [],
+      "summary": {
+        "total_findings": 0,
+        "components_assessed": 0,
+        "components_skipped": 3,
+        "active": 0,
+        "suppressed": 0,
+        "by_severity": {
+          "error": 0,
+          "warning": 0,
+          "info": 0
+        },
+        "thermal_score": null,
+        "skipped_reason": "No components had quantifiable power dissipation data (missing MPNs or no datasheet extraction cache)",
+        "total_board_dissipation_w": 0,
+        "components_analyzed": 0,
+        "components_above_85c": 0,
+        "components_above_tjmax": 0,
+        "ambient_c": 25.0
+      }
+    },
+    "analyze_emc": {
+      "count": 36,
+      "trust": {
+        "heuristic": 13,
+        "deterministic": 23
+      },
+      "flags": [
+        {
+          "rule_id": "GP-001",
+          "summary": "Signal has partial reference plane gap",
+          "severity": "error"
+        },
+        {
+          "rule_id": "RP-001",
+          "summary": "Missing stitching via at layer transition: /USB_FAULT_N",
+          "severity": "error"
+        }
+      ]
+    },
+    "gerbers": {
+      "count": 1,
+      "trust": {
+        "heuristic": 1
+      },
+      "flags": [
+        {
+          "rule_id": "GR-004",
+          "summary": "F paste layer: 184 flashes vs 377 copper (49%)",
+          "severity": "warning"
+        }
+      ]
+    },
+    "context_prompts_only": {
+      "checklist_example": 24,
+      "connector_power": 14,
+      "half_bridge_gate_drive": 22,
+      "current_sensing": 20,
+      "signal_power_integrity": 17,
+      "power_entry_inrush": 17,
+      "mcu_adc": 15
+    }
+  },
+  "Power": {
+    "erc": [
+      "ERC report (2026-12-30T11:16:57, Encoding UTF8)",
+      "Report includes: Errors, Warnings",
+      "***** Sheet /",
+      "** ERC messages: 0  Errors 0  Warnings 0",
+      "** Ignored checks:",
+      "- Global label only appears once in the schematic",
+      "- Four connection points are joined together",
+      "- SPICE model issue",
+      "- Assigned footprint doesn't match footprint filters"
+    ],
+    "drc": [
+      "** Drc report for Power.kicad_pcb **",
+      "** Created on 2026-12-30T11:17:03 **",
+      "** Report includes: Errors, Warnings **",
+      "** Found 0 DRC violations **",
+      "** Found 0 unconnected pads **",
+      "** Found 0 Footprint errors **",
+      "** Ignored checks **",
+      "- Tuning profile track geometries",
+      "** End of Report **"
+    ],
+    "Power.kicad_sch": "7c7c49728d2a9283a56f355fe542c2b83ce14a216e9f15b02f10cb14b91b8a25",
+    "schematic": {
+      "count": 80,
+      "trust": {
+        "deterministic": 57,
+        "heuristic": 23
+      },
+      "flags": [
+        {
+          "rule_id": "PR-001",
+          "summary": "I2C bus PD_SDA/PD_SCL: SCL missing pull-up",
+          "severity": "error"
+        },
+        {
+          "rule_id": "PR-001",
+          "summary": "I2C bus PD_SDA/PD_SCL: SDA missing pull-up",
+          "severity": "error"
+        }
+      ]
+    },
+    "Power.kicad_pcb": "21ced50691f8a37d6f4bb2df7d4dec2322d2db0e5f3770a4cfeb65f213de4a58",
+    "pcb": {
+      "count": 32,
+      "trust": {
+        "deterministic": 31,
+        "heuristic": 1
+      },
+      "flags": [
+        {
+          "rule_id": "PM-002",
+          "component": "J3",
+          "summary": "J3 courtyard overhangs board edge by 0.41mm",
+          "severity": "error",
+          "edge_clearance_mm": -0.41
+        }
+      ]
+    },
+    "cross_analysis": {
+      "count": 1,
+      "trust": {
+        "heuristic": 1
+      },
+      "flags": [
+        {
+          "rule_id": "EG-001",
+          "summary": "Connector J2: 6 unprotected signal pin(s)",
+          "severity": "info"
+        }
+      ]
+    },
+    "analyze_thermal": {
+      "count": 0,
+      "trust": {},
+      "flags": [],
+      "summary": {
+        "total_findings": 0,
+        "components_assessed": 2,
+        "components_skipped": 2,
+        "active": 0,
+        "suppressed": 0,
+        "by_severity": {
+          "error": 0,
+          "warning": 0,
+          "info": 0
+        },
+        "thermal_score": 100,
+        "total_board_dissipation_w": 0.066,
+        "hottest_component": {
+          "ref": "U3",
+          "tj_estimated_c": 31.1
+        },
+        "components_analyzed": 2,
+        "components_above_85c": 0,
+        "components_above_tjmax": 0,
+        "ambient_c": 25.0
+      }
+    },
+    "analyze_emc": {
+      "count": 48,
+      "trust": {
+        "heuristic": 23,
+        "deterministic": 25
+      },
+      "flags": [
+        {
+          "rule_id": "IO-001",
+          "summary": "No EMC filtering near J3",
+          "severity": "error"
+        }
+      ]
+    },
+    "context_prompts_only": {
+      "checklist_example": 24,
+      "motor_driver": 29,
+      "connector_power": 14,
+      "dcdc": 26,
+      "dcdc_bringup_test": 14,
+      "current_sensing": 20,
+      "signal_power_integrity": 17,
+      "power_entry_inrush": 17,
+      "mcu_adc": 15
+    }
+  },
+  "ngspice": {
+    "tests": "Ideal RC networks only",
+    "full_circuit": false,
+    "Rev_F_disconnected_ns_per_V": 186.3125,
+    "Rev_G_nominal_PG_grounded_blank_ms": 7.37415,
+    "Rev_G_sense_tau_us": 42.90000000000001
+  }
+}

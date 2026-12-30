@@ -1,0 +1,101 @@
+{
+  "release": false,
+  "scope": "Offline comparison only. No board or sensor tested.",
+  "kicad": "10.0.9",
+  "copper_matching_sha256": {
+    "Hub-B_Cu.gbr": "cadd0fdd1d93e6b3c29e8eb1539e9465037172833193a2b400b1bc788772d10a",
+    "Hub-F_Cu.gbr": "043d613c378a83b5ebb4e7a322df1eea927937e9c716f43e7e789306368a7e70",
+    "Hub-In1_Cu.gbr": "4b9a4dbce80ce38197db05f8b7c1aaf9f34e3e188a9ccb80f7a0218cb94449ac",
+    "Hub-In2_Cu.gbr": "225f6a88aa89927d8d71a3ead1fd31228c78ad96c94facdc06eb87c5cee14911"
+  },
+  "changed_pins": [
+    [
+      "J1",
+      "16"
+    ],
+    [
+      "J1",
+      "18"
+    ]
+  ],
+  "parts": 56,
+  "added": [
+    "J5",
+    "J6",
+    "R18",
+    "R19"
+  ],
+  "feedback": [
+    {
+      "side": "L",
+      "hub": "J5",
+      "resistor": "R18",
+      "BCM": 24,
+      "pi_pin": "18",
+      "servo_output": "J5",
+      "servo_net": "PWM_L"
+    },
+    {
+      "side": "R",
+      "hub": "J6",
+      "resistor": "R19",
+      "BCM": 23,
+      "pi_pin": "16",
+      "servo_output": "J6",
+      "servo_net": "PWM_R"
+    }
+  ],
+  "guard_example": {
+    "deployed": false,
+    "physical_test": false,
+    "run_at_ms": 1000,
+    "command_at_ms": 1010,
+    "stop_request_ms": 2100,
+    "next_arm_ms": 3200,
+    "pulses_per_rev": 24,
+    "min_rpm": 15,
+    "max_pulse_gap_ms": 500.0,
+    "max_data_age_ms": 150,
+    "first_RUN_low_ms": {
+      "healthy": 2100,
+      "pivot": 2100,
+      "left jam": 1510,
+      "right jam": 1510,
+      "both jam": 1510,
+      "lost Pi": 1150,
+      "bad rail": 1100,
+      "crawl": 1010,
+      "pulsed": 1750,
+      "pulsed R": 1750
+    },
+    "boot_high_inhibited": true,
+    "early_arm_inhibited": true,
+    "moving_arm_inhibited": true,
+    "pulsed_jam_ms": 740,
+    "low_after_stop_ms": 200,
+    "power_stable_ms": 1000
+  },
+  "trust_summary": {
+    "high": "KiCad file agreement, population and copper comparison",
+    "medium": "Rigid port envelope and STEP screen",
+    "unknown": "Real cables, sensor signals, timing and stopping behaviour"
+  },
+  "inputs": {
+    "hub-r09/factory-bom.csv": "75f27954ee45060d73b86862e997fd77ce3aa98944b0bd6b612e9a260cbff52f",
+    "power/rev-g/guard.py": "11f444074104dcf4d9330ac5601800df55da5738c54498fbec52e301381d51b3",
+    "power/rev-g/guard.json": "7ceea2f56e3b34613ebc1b396ca98baff455813fa63bdaa7b8b89f126fc288c6",
+    "power/rev-g/Power.kicad_sch": "7c7c49728d2a9283a56f355fe542c2b83ce14a216e9f15b02f10cb14b91b8a25",
+    "installed-s05/carrier.py": "5c24bebc2907057dc654aa255a1fdaee36c7ea8d6df6d7f4bec6970b4caa897f",
+    "installed-s05/port-fit.json": "58ff1e2e349374b78d06aeab848438eb6addf68761618a1883283ebd2a53f4e0",
+    "installed-s05/compare.py": "98e310260f4096727567ad17b805031650f4c20da5f889a7e53f310b737b677b",
+    "installed-s05/hub-r10/Hub.kicad_pcb": "ea3d8715044672f0f02877735f1ed10a6dd48b15d6256e1d6281189b5cec220b",
+    "installed-s05/hub-r10/Hub.kicad_sch": "655caa8ccbd2a072a1f3a463e5dda1d3bda231960dbac547aa45cea7919d553f",
+    "installed-s05/hub-r10/Hub.kicad_pro": "25db803ef8089a5cee1d2fb59ab724e9f752f4df0b8299401229418e2dfd885e",
+    "hub-r09/Hub.kicad_pcb": "8a11c884fb7e29204540137f4391a3a0cd86b8ad0b014986b0eb60a8ecc43eb7",
+    "hub-r09/Hub.kicad_sch": "08a7c54307fb51f071808ba6746283a88fbd8ab65a1f0d2407fdd2c39f15c259",
+    "hub-r09/Hub.kicad_pro": "25db803ef8089a5cee1d2fb59ab724e9f752f4df0b8299401229418e2dfd885e",
+    "installed-s05/hub-r10/erc.rpt": "b07735e1e23824d8872440b67d2477502c924abf18700cbeae28b18b2df31470",
+    "installed-s05/hub-r10/drc.rpt": "865990812492ffb6f351f540747a6fedb265ec6194df5977ed4da230e05f21b0",
+    "installed-s05/hub-r10/top-review.csv": "73383e217999216bb1c2707fef56154847e83dbf49a3bf0de779a6f37e8f630c"
+  }
+}

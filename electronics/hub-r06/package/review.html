@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R06 assembly review</title>
+<style>
+*{box-sizing:border-box}body{font:14px/1.48 var(--font-sans,system-ui,sans-serif);margin:0;color:var(--foreground,CanvasText)}
+main{max-width:960px;margin:auto}button{font:inherit;color:inherit;background:none;border:1px solid var(--border,#8887);border-radius:var(--radius,8px);cursor:pointer;padding:5px 11px}
+button[aria-pressed=true]{background:var(--secondary,#71839920);border-color:var(--chart-2,#198f8a);font-weight:600}
+.row{display:flex;align-items:center;flex-wrap:wrap;gap:6px}.row small{margin-left:auto}small,figcaption{color:var(--muted-foreground,#788392);font-size:12px}
+figure{margin:9px 0 16px}.scene{position:relative;overflow:hidden;aspect-ratio:1.48;border-radius:var(--radius,10px)}img{width:200%;height:auto;display:block;position:absolute;left:-67%;top:-47%}img:last-child{top:-51%}
+[hidden]{display:none!important}figcaption{padding:6px 0 0;min-height:43px}
+.flow{display:flex;gap:10px;align-items:center;justify-content:space-between;border-block:1px solid var(--border,#8886);padding:10px 0;margin:15px 0}
+.flow small{display:block}strong{font-weight:640}.arr{color:var(--chart-2,#17958a)}
+table{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed}td,th{padding:7px 5px;border-bottom:1px solid var(--border,#8885);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th:first-child,td:first-child{padding-left:0;width:24%}th:nth-child(2){width:35%}tr:last-child td{border:0}
+h3{font-size:15px;margin:17px 0 6px}p{margin:6px 0 8px}.note{padding:13px 16px;border-radius:var(--radius,9px);background:var(--muted,#90909012);font-size:13px}
+@media(max-width:495px){body{font-size:13px}.flow{gap:6px}.row small{width:100%;margin:0}button{padding:5px 9px}td,th{font-size:12px;padding:6px 3px}figcaption{min-height:58px}}
+</style></head>
+<body><main>
+<div class="row" role="group" aria-label="CAD views"><button aria-pressed="true">Assembled</button><button aria-pressed="false">Shared tray</button><button aria-pressed="false">Exploded</button><small>R06 · 116.5 × 115 × 98 mm study</small></div>
+<figure><div class="scene">
+<img src="tray/installed.png" alt="R06 module on common tray with purple Pro outline and provisional harness blocks">
+<img hidden src="tray/tray.png" alt="Open web, Pi and controller posts, forward fork supports and dock holes">
+<img hidden src="tray/lift.png" alt="Electronics and optical frame separated vertically from the common base">
+</div><figcaption aria-live="polite">The purple plate marks the Pro. Colored blocks reserve connector space. Final cable bends, screws and dock are excluded.</figcaption>
+</figure>
+<div class="flow"><div><strong>Robot Studio</strong><small>Windows · live link pending</small></div><span class="arr">↔</span><div><strong>Pi Zero 2 W</strong><small>Wi-Fi · USB · CSI · I²C</small></div><span class="arr">↔</span><div><strong>Pixracer</strong><small>TELEM2 · drive and stop</small></div></div>
+<p><strong>Shared sensing</strong> · Forward thermal and 8 × 8 depth, downward CSI camera, four planned white LEDs, enclosure temperature and humidity, depth-rail voltage and current.</p>
+<table aria-label="Controller compatibility">
+<thead><tr><th>Controller</th><th>A · Original</th><th>B · M10064C Pro</th></tr></thead><tbody>
+<tr><td>Rover target</td><td>Pixracer · 11</td><td>mRoPixracerPro · 1017</td></tr>
+<tr><td>Compute</td><td>F427 · 2 IMUs</td><td>H743 · 3 IMUs</td></tr>
+<tr><td>Expansion</td><td>6 PWM · 1 exposed CAN</td><td>8 PWM · 2 CAN · SPI</td></tr>
+<tr><td>Monitor V / I</td><td>Parameters 2 / 3</td><td>Parameters 14 / 15</td></tr>
+<tr><td>Safety</td><td>Wired switch port</td><td>CAN switch if required</td></tr>
+<tr><td>Service</td><td>Micro-USB</td><td>USB-C · underside card</td></tr>
+<tr><td>Mount study</td><td>M2.5 with centering</td><td>M3 with grommets</td></tr>
+</tbody></table>
+<p class="note"><strong>Common 30.5 mm pattern</strong> · Both manufacturer meshes agree. Verify actual hole centers, grommets and plug exits before printing. Tightest cable check is 0.76 mm at the controller power plug. Each vehicle requires an independent drive cutoff.</p>
+<h3>For two fully equipped units</h3>
+<table aria-label="Two-unit inventory"><thead><tr><th>Part</th><th>On record</th><th>Still needed</th></tr></thead><tbody>
+<tr><td>Controllers</td><td>1 original + 1 Pro</td><td>Verify both kits</td></tr>
+<tr><td>Pi / thermal</td><td>1 Pi + 1 TOPDON</td><td>1 more of each for simultaneous use</td></tr>
+<tr><td>Depth / floor</td><td>Depth stock unknown · 0 floor cameras</td><td>Check for 2 × 6574 and allocate 2 × Camera Module 3 Standard</td></tr>
+<tr><td>Carrier / tray</td><td>CAD study</td><td>2 boards and 2 trays after fit and circuit review</td></tr>
+</tbody></table>
+</main>
+<script>
+const captions=[document.querySelector('figcaption').textContent,'The blue tray measures 71 × 115 × 17 mm. Four vehicle holes on a 50 × 58 mm pattern. The two tall pedestals support the existing optical forks. Eight smaller posts support the Pi and controller.','The upper group is offset 32 mm to expose its mounts. This illustration does not establish a service path.'];
+const tabs=[...document.querySelectorAll('button')],pics=[...document.images];
+tabs.forEach((tab,i)=>tab.addEventListener('click',()=>{
+ tabs.forEach((t,j)=>{t.setAttribute('aria-pressed',String(i===j));pics[j].hidden=i!==j});
+ document.querySelector('figcaption').textContent=captions[i];
+}));
+</script></body></html>

@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller 300 · Power board costs</title>
+<style>
+body{font:13px/1.44 var(--font-sans,system-ui);font-variant-numeric:tabular-nums;max-width:760px;margin:auto}
+header,.row{display:flex;gap:8px;align-items:baseline;justify-content:space-between}
+header{flex-wrap:wrap;margin-bottom:8px}b,strong{font-weight:620}strong{font-size:17px}
+small,footer{color:var(--muted-foreground,#737980);font-size:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.bar{height:18px;display:flex;gap:1px;border-radius:4px;overflow:hidden;margin:10px 0}
+.costs{display:grid;grid-template-columns:1fr auto;gap:6px 5px;align-items:center}
+b{text-align:right}i{display:inline-block;width:8px;height:8px;margin-right:7px;border-radius:2px}
+.total{margin:11px 0 3px;border-top:1px solid var(--border,#9a9a9a55);padding-top:7px}
+footer{margin-top:10px}figure{margin:16px 0 0;padding-top:13px;border-top:1px solid var(--border,#9a9a9a55)}
+.pcb{position:relative;margin:0 auto;max-width:510px}img{width:100%;display:block}
+.dot{position:absolute;transform:translate(-50%,-50%);line-height:1;display:grid;place-items:center;border-radius:50%;width:19px;height:19px;font-weight:bold;background:#ffdd73;color:#231c11;box-shadow:0 0 0 1px #000}
+figcaption{font-size:12px;text-align:center}
+@media(max-width:530px){.grid{grid-template-columns:1fr;gap:18px}}
+</style>
+<header><strong>Rev G · Fully assembled power boards</strong><small>Planning estimate in USD · Before tax and duty</small></header><div class="grid"><section><div class="row"><strong>2 assembled</strong><small>5 bare boards</small></div><div class="bar"><div style="background:var(--chart-1,#3876bd);width:28.9634%" title="Parts and sourcing · $112.21"></div><div style="background:var(--chart-2,#209e8c);width:18.1173%" title="Boards and setup · $70.19"></div><div style="background:var(--chart-3,#deb12b);width:23.6952%" title="Feeder loading · $91.80"></div><div style="background:var(--chart-4,#ae72d2);width:4.7029%" title="Solder and inspection · $18.22"></div><div style="background:var(--chart-5,#c65351);width:6.4529%" title="Shipping · $25.00"></div><div style="background:var(--chart-6,#5c9b50);width:18.0682%" title="Programming and checkout · $70.00"></div></div>
+    <div class="costs"><span><i style="background:var(--chart-1,#3876bd)"></i>Parts and sourcing</span><b>$112.21</b><span><i style="background:var(--chart-2,#209e8c)"></i>Boards and setup</span><b>$70.19</b><span><i style="background:var(--chart-3,#deb12b)"></i>Feeder loading</span><b>$91.80</b><span><i style="background:var(--chart-4,#ae72d2)"></i>Solder and inspection</span><b>$18.22</b><span><i style="background:var(--chart-5,#c65351)"></i>Shipping</span><b>$25.00</b><span><i style="background:var(--chart-6,#5c9b50)"></i>Programming and checkout</span><b>$70.00</b></div><div class="total row"><span>Batch total</span><strong>$387.42</strong></div>
+    <div class="row"><span>Each assembled board</span><b>$193.71</b></div>
+    <div class="row"><span>Rev F batch</span><b>$393.84</b></div></section><section><div class="row"><strong>5 assembled</strong><small>5 bare boards</small></div><div class="bar"><div style="background:var(--chart-1,#3876bd);width:44.3495%" title="Parts and sourcing · $259.56"></div><div style="background:var(--chart-2,#209e8c);width:11.9930%" title="Boards and setup · $70.19"></div><div style="background:var(--chart-3,#deb12b);width:15.6853%" title="Feeder loading · $91.80"></div><div style="background:var(--chart-4,#ae72d2);width:6.6142%" title="Solder and inspection · $38.71"></div><div style="background:var(--chart-5,#c65351);width:4.2716%" title="Shipping · $25.00"></div><div style="background:var(--chart-6,#5c9b50);width:17.0864%" title="Programming and checkout · $100.00"></div></div>
+    <div class="costs"><span><i style="background:var(--chart-1,#3876bd)"></i>Parts and sourcing</span><b>$259.56</b><span><i style="background:var(--chart-2,#209e8c)"></i>Boards and setup</span><b>$70.19</b><span><i style="background:var(--chart-3,#deb12b)"></i>Feeder loading</span><b>$91.80</b><span><i style="background:var(--chart-4,#ae72d2)"></i>Solder and inspection</span><b>$38.71</b><span><i style="background:var(--chart-5,#c65351)"></i>Shipping</span><b>$25.00</b><span><i style="background:var(--chart-6,#5c9b50)"></i>Programming and checkout</span><b>$100.00</b></div><div class="total row"><span>Batch total</span><strong>$585.26</strong></div>
+    <div class="row"><span>Each assembled board</span><b>$117.05</b></div>
+    <div class="row"><span>Rev F batch</span><b>$606.61</b></div></section></div><footer>Includes factory soldering of all connectors and an allowance for USB power controller setup and basic checks. No supplier quote or hardware test yet.</footer>
+<figure><header><strong>KiCad · Top side</strong><small>86 × 56 mm · 136 placements</small></header>
+<div class="pcb"><img src="../rev-g/top.png" alt="Rev G board with power sensing near the upper left, Pi compensation right of center and RUN conditioning on the lower left">
+<div class="dot" style="left:33.6%;top:25.4%">1</div><div class="dot" style="left:75%;top:56.2%">2</div><div class="dot" style="left:7.5%;top:74.4%">3</div></div>
+<figcaption>1 &nbsp; Current monitor &nbsp; · &nbsp; 2 &nbsp; Pi compensation &nbsp; · &nbsp; 3 &nbsp; RUN buffer</figcaption></figure></html>

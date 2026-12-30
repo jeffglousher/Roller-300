@@ -1,0 +1,153 @@
+"""Offline R03 design checks. Run with --kicad to verify native connectivity."""
+import argparse
+import csv
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import tempfile
+import xml.etree.ElementTree as ET
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+
+
+def require(ok, reason):
+    if not ok:
+        raise ValueError(reason)
+
+
+def rows(name):
+    with (HERE / name).open(encoding="utf-8-sig", newline="") as f:
+        items = list(csv.DictReader(f))
+    require(items and all(None not in row and None not in row.values() for row in items), name)
+    return items
+
+
+def contacts():
+    pi = {2:"SYS_5V", 3:"SDA", 4:"SYS_5V", 5:"SCL", 8:"PI_TX", 10:"PI_RX",
+          11:"MUX_RST", 17:"PI_3V3"}
+    pi.update(dict.fromkeys([6, 9, 14, 20, 25, 30, 34, 39], "GND"))
+    wiring = {
+        "J1": " ".join(pi.get(i, "NC") for i in range(1, 41)),
+        "J2": "GND V3A SDA_A SCL_A",
+        "J3": "GND V3B SDA_B SCL_B",
+        "J4": "NC PI_RX PI_TX NC NC GND",
+        "U3": "GND GND MUX_RST INTA SDA_A SCL_A GND INTB SDA_B SCL_B NC SCL SDA PI_3V3",
+        "C5": "PI_3V3 GND", "R3": "PI_3V3 MUX_RST",
+    }
+    for i, branch in enumerate("AB", 1):
+        wiring[f"U{i}"] = f"SYS_5V GND SYS_5V NC V3{branch}"
+        wiring[f"C{2*i-1}"] = "SYS_5V GND"
+        wiring[f"C{2*i}"] = f"V3{branch} GND"
+        wiring[f"R{i}"] = f"V3{branch} INT{branch}"
+    expected = {(ref, str(i)): net for ref, line in wiring.items()
+                for i, net in enumerate(line.split(), 1)}
+    pins = rows("pin-map.csv")
+    require(len(pins) == len(expected) == 94, "pin count")
+    require({(r["reference"], r["pin"]): r["net"] for r in pins} == expected, "pin map")
+    bom = {}
+    for part in rows("bom.csv"):
+        refs = part["references"].split()
+        require(int(part["qty"]) == len(refs), refs)
+        for ref in refs:
+            require(ref not in bom and part["part"] and part["package"], ref)
+            require(part["side"] == ("mechanical" if ref.startswith("H") else
+                                     "back" if ref == "J1" else "front"), ref)
+            bom[ref] = part
+    require(set(bom) == set(wiring) | {"H1", "H2"}, "BOM coverage")
+    return pins, bom
+
+
+def check_native(pins, bom):
+    cli = shutil.which("kicad-cli") or str(Path(os.environ.get("LOCALAPPDATA", "")) /
+                                          "Programs/KiCad/10.0/bin/kicad-cli.exe")
+    env = os.environ.copy()
+    share = Path(cli).resolve().parents[1] / "share/kicad"
+    if (share / "footprints").is_dir():
+        for key, folder in (("FOOTPRINT", "footprints"), ("SYMBOL", "symbols")):
+            env.setdefault("KICAD10_" + key + "_DIR", str(share / folder))
+    with tempfile.TemporaryDirectory(dir=HERE) as scratch:
+        target = Path(scratch)
+        for name in ("RollerPi.kicad_sch", "RollerPi.kicad_pro", "RollerPi.kicad_pcb",
+                     "R300.kicad_sym", "sym-lib-table"):
+            shutil.copyfile(HERE / name, target / name)
+        for args, dest in ((["sch", "erc"], "erc.rpt"),
+                           (["pcb", "drc", "--all-track-errors", "--refill-zones",
+                             "--schematic-parity"], "drc.rpt"),
+                           (["sch", "export", "netlist", "--format", "kicadxml"], "pins.xml")):
+            if dest.endswith(".rpt"):
+                args += ["--severity-all", "--exit-code-violations"]
+            src = target / ("RollerPi.kicad_" + args[0])
+            subprocess.run([cli, *args, "-o", target / dest, src], cwd=HERE, env=env,
+                           check=True, timeout=90)
+        doc = ET.parse(target / "pins.xml")
+        actual = {}
+        for net in doc.findall("./nets/net"):
+            name = net.get("name").lstrip("/")
+            nc = name.startswith("unconnected-")
+            nodes = net.findall("node")
+            require(len(nodes) == 1 if nc else len(nodes) >= 2, name)
+            for n in nodes:
+                key = n.get("ref"), n.get("pin")
+                require(key not in actual and ("no_connect" in n.get("pintype")) == nc, key)
+                actual[key] = (n.get("pinfunction"), "NC" if nc else name)
+        expected = {(r["reference"], r["pin"]): (r["function"] + "_" + r["pin"], r["net"])
+                    for r in pins}
+        require(actual == expected, f"netlist mismatch {set(actual.items()) ^ set(expected.items())}")
+        comps = {c.get("ref"): c for c in doc.findall("./components/comp")}
+        require(comps.keys() == bom.keys(), "netlist BOM")
+        for ref, c in comps.items():
+            require(c.findtext("footprint").split(":")[-1] == bom[ref]["package"], ref)
+            if ref.startswith("U"):
+                require(c.findtext("value") == bom[ref]["part"], ref)
+        print("PASS native ERC, DRC, schematic parity, every pin and BOM footprint")
+
+
+def fit():
+    report = json.loads((HERE / "fit.json").read_bytes())
+    params = json.loads((ROOT / "parameters.json").read_bytes())
+    for path, digest in [(ROOT / "Roller-300.nbcad", report["source"]),
+                         (HERE / "RollerPi.kicad_pcb", report["pcb"]),
+                         (HERE / "RollerPi.step", report["step_sha256"])] + [
+                             (ROOT / path, sha) for path, sha in report["steps"].values()]:
+        require(hashlib.sha256(path.read_bytes()).hexdigest() == digest, path)
+    require(params["revision"] == "S31" and params["native_model"]["source_sha256"] == report["source"],
+            "chassis revision")
+    require(params["electronics_carrier"]["Pi_support_points_xy_mm"][:2] ==
+            [[-3.5, -53.5], [-3.5, 4.5]], "P08 supports")
+    pairs = {tuple(row["labels"]): row["native"] for row in report["pairs"]}
+    conflicts = {("carrier", "pi_full_5p2"), ("hood", "gh_plus_2"), ("hood", "view")}
+    require(len(pairs) == len(report["pairs"]) == 20 and
+            {k for k,v in pairs.items() if v["interfering"]} == conflicts, "trial outcomes")
+    for k, item in pairs.items():
+        require(item["overlap_volume_mm3"] > 0 if k in conflicts else
+                item["minimum_clearance_mm"] > 0, k)
+    for b, expected in (("gh", 7.264), ("sh_a", 7.264), ("sh_b", 7.264), ("gh_taller", 1.335)):
+        require(abs(pairs["hood", b]["minimum_clearance_mm"] - expected) < 0.001, b)
+    x, _, _ = report["bounds_mm"]["view"][0]
+    width = params["body"]["nominal_shaft_width_mm"]
+    half = math.tan(math.radians(30))
+    full = width / (2 * half)
+    beyond = full + x - params["wheel_diameter"]/2
+    require((width, x, round(full), round(beyond)) == (302, 60, 262, 199), "coverage")
+    print(f"PASS 20 retained trial pairs including 3 conflicts. Ideal width {width} mm "
+          f"at {full:.1f} mm from lens ({beyond:.1f} mm beyond wheel fronts).")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--kicad", action="store_true")
+    options = parser.parse_args()
+    pins, bom = contacts()
+    print("PASS 94 contacts, 15 fitted parts and 2 holes")
+    fit()
+    for url in re.findall(r"\]\(([^)]+)\)", (HERE / "README.md").read_text(encoding="utf-8")):
+        if "://" not in url:
+            require((HERE / url.split("#")[0]).is_file(), url)
+    if options.kicad:
+        check_native(pins, bom)

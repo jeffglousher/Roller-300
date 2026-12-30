@@ -8,7 +8,7 @@
 
 Plug **PI PWR** into the Pi and **FC POWER** into the controller. Both are required for normal operation. The Pi supplies the carrier over J1 and sends USB host power through J8 to the switched J7 thermal dock. J4 transfers data with the controller and has no power connection. The two wheel feeds stay on the vehicle. Qualify full continuous drive loads while checking both brain inputs.
 
-[Input and load review](power.html) · [Power architecture](power.md) · [Calculated budget](power-budget.json) · [Acceptance by build](power-tests.csv) · [Battery context](power-trace.html)
+[Input and load review](power.html) · [Power architecture](power.md) · [Calculated budget](power-budget.json) · [Acceptance by build](power-tests.csv) · [Battery context](power-trace.html) · [Battery monitor schematic](../power/Monitor.pdf)
 
 ## What the carrier connects
 
@@ -27,7 +27,7 @@ The [design methodology](../design-methodology.md) uses Pixhawk DS-009 on contro
 | J8 to J7 · thermal dock | USB data pair, ESD protection, U8 current limiting and latch-off, U7 Type-C attachment and switched power. Pi enable and fault lines. | Pi USB data to J8 via OTG. TOPDON directly into J7 |
 | Q1/Q2 and D1–D6 | Two independent dimming channels, default-off bias and individual LED resistors | None |
 
-Four internal cables remain. Three meet the carrier at J4, J2 and J8. The fourth connects the downward camera directly to Pi CSI. J3 and the optional wheel inputs J5/J6 are empty footprints. FC POWER, PI PWR, both independent servo feeds, the drive cutoff and any CAN device stay off this board.
+Four internal cables remain. Three meet the carrier at J4, J2 and J8. The fourth connects the downward camera directly to Pi CSI. J3 and the optional wheel inputs J5/J6 are empty footprints. The [vehicle power board](power.md#vehicle-power-board) supplies FC POWER, PI PWR and both servo plugs. The shared drive cutoff and any CAN device stay off the carrier.
 
 ## Cable selection
 

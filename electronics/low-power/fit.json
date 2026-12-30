@@ -1,0 +1,857 @@
+{
+  "source": {
+    "electronics/power/board/mount/fit.json": "6db139c0bc2a76e997f734b2d6d5f4d40c49a19ba71c2683afd6277d92ccf47d",
+    "design/positioning-allowance-review.json": "0ee7c11af11265ffe89f6381cadb0c836393d54e428247602fd1633793709589",
+    "design/battery-corridor-review.json": "cf14ca9b9fda135297e52f7dffa0dafa65768d6af0d004767b639ef087c65a71",
+    "Roller-300.nbcad": "36d1d909325a91d280ef30f454e5e84f53d507e59b0661adcdc77852c77a1f36",
+    "electronics/power/board/mount/Rear.limo": "08977cc83c7cbd35249c3c3c98b64e9fe64049d58f9337abb3ee3d690a2460fb",
+    "tools/check_battery_corridors.py": "9930561f9b0bccf04e25c0cf06bd7e04eb2fe7ed8c8a43298863dc943f1d02d7",
+    "tools/native_cad_client.py": "555989635907b61b652ecced8d4f057f9792b0848356251107c7b6e6925fc469",
+    "electronics/low-power/fit.py": "56886ec9e39f4c57007b2184a7de8966993d5fb024d7b576d322278d165a6ec9"
+  },
+  "release": false,
+  "physical_test": false,
+  "units": "mm",
+  "omitted": "new cradle, grip, loom, latch, pack variation, shell on rear path, later prototypes",
+  "trials": [
+    {
+      "gauge": "58x30x25 body",
+      "path": "seated",
+      "bounds": [
+        [
+          -59.0,
+          -29.0,
+          102
+        ],
+        [
+          -29.0,
+          29.0,
+          127
+        ]
+      ],
+      "S31_contained_in": "CURRENT_850_ALLOCATION",
+      "K9_other_min_box_gap": 8.0,
+      "native": {
+        "Tray": {
+          "gap": 3.0,
+          "overlap_mm3": 0.0
+        },
+        "K9 frame": {
+          "gap": 6.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 20.8,
+          "overlap_mm3": 0.0
+        },
+        "E04": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "box_cleared_over_6mm": [
+        "Head0",
+        "Head1",
+        "Head2",
+        "Head3",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7",
+        "J8"
+      ],
+      "blockers": []
+    },
+    {
+      "gauge": "58x30x25 body",
+      "path": "up 140",
+      "bounds": [
+        [
+          -59.0,
+          -29.0,
+          102
+        ],
+        [
+          -29.0,
+          29.0,
+          267
+        ]
+      ],
+      "S31_contained_in": "CURRENT_850_ALLOCATION",
+      "K9_other_min_box_gap": 6.0,
+      "native": {
+        "Tray": {
+          "gap": 0.0,
+          "overlap_mm3": 3712.0
+        },
+        "J1": {
+          "gap": 5.8,
+          "overlap_mm3": 0.0
+        },
+        "J3": {
+          "gap": 0.0,
+          "overlap_mm3": 787.5
+        },
+        "J5": {
+          "gap": 2.25,
+          "overlap_mm3": 0.0
+        },
+        "J6": {
+          "gap": 2.25,
+          "overlap_mm3": 0.0
+        },
+        "J7": {
+          "gap": 2.25,
+          "overlap_mm3": 0.0
+        },
+        "J8": {
+          "gap": 2.25,
+          "overlap_mm3": 0.0
+        },
+        "K9 frame": {
+          "gap": 6.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 0.0,
+          "overlap_mm3": 52443.6017
+        },
+        "E04": {
+          "gap": 0.0,
+          "overlap_mm3": 5085.9218
+        }
+      },
+      "box_cleared_over_6mm": [
+        "Head0",
+        "Head1",
+        "Head2",
+        "Head3",
+        "J2",
+        "J4"
+      ],
+      "blockers": [
+        "Tray",
+        "J3",
+        "R09 perimeter",
+        "E04"
+      ]
+    },
+    {
+      "gauge": "58x30x25 body",
+      "path": "rear 100",
+      "bounds": [
+        [
+          -159.0,
+          -29.0,
+          102
+        ],
+        [
+          -29.0,
+          29.0,
+          127
+        ]
+      ],
+      "S31_contained_in": null,
+      "K9_other_min_box_gap": 8.0,
+      "native": {
+        "Tray": {
+          "gap": 3.0,
+          "overlap_mm3": 0.0
+        },
+        "K9 frame": {
+          "gap": 6.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 20.8,
+          "overlap_mm3": 0.0
+        },
+        "E04": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "box_cleared_over_6mm": [
+        "Head0",
+        "Head1",
+        "Head2",
+        "Head3",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7",
+        "J8"
+      ],
+      "blockers": []
+    },
+    {
+      "gauge": "62x34x27 reserve",
+      "path": "seated",
+      "bounds": [
+        [
+          -61.0,
+          -31.0,
+          102
+        ],
+        [
+          -27.0,
+          31.0,
+          129
+        ]
+      ],
+      "S31_contained_in": "TATTU_1300_ALLOWANCE",
+      "K9_other_min_box_gap": 6.0,
+      "native": {
+        "Tray": {
+          "gap": 1.0,
+          "overlap_mm3": 0.0
+        },
+        "Head0": {
+          "gap": 7.1301,
+          "overlap_mm3": 0.0
+        },
+        "Head2": {
+          "gap": 7.1301,
+          "overlap_mm3": 0.0
+        },
+        "J5": {
+          "gap": 5.0062,
+          "overlap_mm3": 0.0
+        },
+        "J6": {
+          "gap": 5.0062,
+          "overlap_mm3": 0.0
+        },
+        "K9 frame": {
+          "gap": 4.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 18.8,
+          "overlap_mm3": 0.0
+        },
+        "E04": {
+          "gap": 3.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "box_cleared_over_6mm": [
+        "Head1",
+        "Head3",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J7",
+        "J8"
+      ],
+      "blockers": []
+    },
+    {
+      "gauge": "62x34x27 reserve",
+      "path": "up 140",
+      "bounds": [
+        [
+          -61.0,
+          -31.0,
+          102
+        ],
+        [
+          -27.0,
+          31.0,
+          269
+        ]
+      ],
+      "S31_contained_in": "TATTU_1300_ALLOWANCE",
+      "K9_other_min_box_gap": 4.0,
+      "native": {
+        "Tray": {
+          "gap": 0.0,
+          "overlap_mm3": 3968.0
+        },
+        "Head0": {
+          "gap": 4.5,
+          "overlap_mm3": 0.0
+        },
+        "Head1": {
+          "gap": 4.5,
+          "overlap_mm3": 0.0
+        },
+        "Head2": {
+          "gap": 4.5,
+          "overlap_mm3": 0.0
+        },
+        "Head3": {
+          "gap": 4.5,
+          "overlap_mm3": 0.0
+        },
+        "J1": {
+          "gap": 3.8,
+          "overlap_mm3": 0.0
+        },
+        "J3": {
+          "gap": 0.0,
+          "overlap_mm3": 1669.5
+        },
+        "J5": {
+          "gap": 0.25,
+          "overlap_mm3": 0.0
+        },
+        "J6": {
+          "gap": 0.25,
+          "overlap_mm3": 0.0
+        },
+        "J7": {
+          "gap": 0.25,
+          "overlap_mm3": 0.0
+        },
+        "J8": {
+          "gap": 0.25,
+          "overlap_mm3": 0.0
+        },
+        "K9 frame": {
+          "gap": 4.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 0.0,
+          "overlap_mm3": 66253.2014
+        },
+        "E04": {
+          "gap": 0.0,
+          "overlap_mm3": 6230.4833
+        }
+      },
+      "box_cleared_over_6mm": [
+        "J2",
+        "J4"
+      ],
+      "blockers": [
+        "Tray",
+        "J3",
+        "R09 perimeter",
+        "E04"
+      ]
+    },
+    {
+      "gauge": "62x34x27 reserve",
+      "path": "rear 100",
+      "bounds": [
+        [
+          -161.0,
+          -31.0,
+          102
+        ],
+        [
+          -27.0,
+          31.0,
+          129
+        ]
+      ],
+      "S31_contained_in": null,
+      "K9_other_min_box_gap": 6.0,
+      "native": {
+        "Tray": {
+          "gap": 1.0,
+          "overlap_mm3": 0.0
+        },
+        "Head0": {
+          "gap": 7.1301,
+          "overlap_mm3": 0.0
+        },
+        "Head2": {
+          "gap": 7.1301,
+          "overlap_mm3": 0.0
+        },
+        "J5": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        },
+        "J6": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        },
+        "K9 frame": {
+          "gap": 4.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 18.8,
+          "overlap_mm3": 0.0
+        },
+        "E04": {
+          "gap": 3.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "box_cleared_over_6mm": [
+        "Head1",
+        "Head3",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J7",
+        "J8"
+      ],
+      "blockers": []
+    },
+    {
+      "gauge": "81x38x27 study",
+      "path": "seated",
+      "bounds": [
+        [
+          -63.0,
+          -40.5,
+          102
+        ],
+        [
+          -25.0,
+          40.5,
+          129
+        ]
+      ],
+      "S31_contained_in": "TATTU_1300_ALLOWANCE",
+      "K9_other_min_box_gap": 4.0,
+      "native": {
+        "Tray": {
+          "gap": 1.0,
+          "overlap_mm3": 0.0
+        },
+        "Head0": {
+          "gap": 3.5,
+          "overlap_mm3": 0.0
+        },
+        "Head2": {
+          "gap": 3.5,
+          "overlap_mm3": 0.0
+        },
+        "J5": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        },
+        "J6": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        },
+        "K9 frame": {
+          "gap": 2.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 18.8,
+          "overlap_mm3": 0.0
+        },
+        "E04": {
+          "gap": 3.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "box_cleared_over_6mm": [
+        "Head1",
+        "Head3",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J7",
+        "J8"
+      ],
+      "blockers": []
+    },
+    {
+      "gauge": "81x38x27 study",
+      "path": "up 140",
+      "bounds": [
+        [
+          -63.0,
+          -40.5,
+          102
+        ],
+        [
+          -25.0,
+          40.5,
+          269
+        ]
+      ],
+      "S31_contained_in": "TATTU_1300_ALLOWANCE",
+      "K9_other_min_box_gap": 2.0,
+      "native": {
+        "Tray": {
+          "gap": 0.0,
+          "overlap_mm3": 7335.8723
+        },
+        "Head0": {
+          "gap": 0.0,
+          "overlap_mm3": 107.0572
+        },
+        "Head1": {
+          "gap": 0.0,
+          "overlap_mm3": 107.0572
+        },
+        "Head2": {
+          "gap": 0.0,
+          "overlap_mm3": 107.0572
+        },
+        "Head3": {
+          "gap": 0.0,
+          "overlap_mm3": 107.0572
+        },
+        "J1": {
+          "gap": 1.8,
+          "overlap_mm3": 0.0
+        },
+        "J3": {
+          "gap": 0.0,
+          "overlap_mm3": 3003.0
+        },
+        "J5": {
+          "gap": 0.0,
+          "overlap_mm3": 48.51
+        },
+        "J6": {
+          "gap": 0.0,
+          "overlap_mm3": 48.51
+        },
+        "J7": {
+          "gap": 0.0,
+          "overlap_mm3": 48.51
+        },
+        "J8": {
+          "gap": 0.0,
+          "overlap_mm3": 48.51
+        },
+        "K9 frame": {
+          "gap": 2.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 0.0,
+          "overlap_mm3": 99873.0014
+        },
+        "E04": {
+          "gap": 0.0,
+          "overlap_mm3": 8500.5365
+        }
+      },
+      "box_cleared_over_6mm": [
+        "J2",
+        "J4"
+      ],
+      "blockers": [
+        "Tray",
+        "Head0",
+        "Head1",
+        "Head2",
+        "Head3",
+        "J3",
+        "J5",
+        "J6",
+        "J7",
+        "J8",
+        "R09 perimeter",
+        "E04"
+      ]
+    },
+    {
+      "gauge": "81x38x27 study",
+      "path": "rear 100",
+      "bounds": [
+        [
+          -163.0,
+          -40.5,
+          102
+        ],
+        [
+          -25.0,
+          40.5,
+          129
+        ]
+      ],
+      "S31_contained_in": null,
+      "K9_other_min_box_gap": 4.0,
+      "native": {
+        "Tray": {
+          "gap": 1.0,
+          "overlap_mm3": 0.0
+        },
+        "Head0": {
+          "gap": 3.5,
+          "overlap_mm3": 0.0
+        },
+        "Head2": {
+          "gap": 3.5,
+          "overlap_mm3": 0.0
+        },
+        "J5": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        },
+        "J6": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        },
+        "K9 frame": {
+          "gap": 2.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 18.8,
+          "overlap_mm3": 0.0
+        },
+        "E04": {
+          "gap": 3.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "box_cleared_over_6mm": [
+        "Head1",
+        "Head3",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J7",
+        "J8"
+      ],
+      "blockers": []
+    },
+    {
+      "gauge": "81x42x27 limit",
+      "path": "seated",
+      "bounds": [
+        [
+          -65.0,
+          -40.5,
+          102
+        ],
+        [
+          -23.0,
+          40.5,
+          129
+        ]
+      ],
+      "S31_contained_in": "TATTU_1300_ALLOWANCE",
+      "K9_other_min_box_gap": 2.0,
+      "native": {
+        "Tray": {
+          "gap": 1.0,
+          "overlap_mm3": 0.0
+        },
+        "Head0": {
+          "gap": 3.5,
+          "overlap_mm3": 0.0
+        },
+        "Head2": {
+          "gap": 3.5,
+          "overlap_mm3": 0.0
+        },
+        "J5": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        },
+        "J6": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        },
+        "K9 frame": {
+          "gap": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 18.8,
+          "overlap_mm3": 0.0
+        },
+        "E04": {
+          "gap": 3.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "box_cleared_over_6mm": [
+        "Head1",
+        "Head3",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J7",
+        "J8"
+      ],
+      "blockers": [
+        "K9 frame"
+      ]
+    },
+    {
+      "gauge": "81x42x27 limit",
+      "path": "up 140",
+      "bounds": [
+        [
+          -65.0,
+          -40.5,
+          102
+        ],
+        [
+          -23.0,
+          40.5,
+          269
+        ]
+      ],
+      "S31_contained_in": "TATTU_1300_ALLOWANCE",
+      "K9_other_min_box_gap": 0.0,
+      "native": {
+        "Tray": {
+          "gap": 0.0,
+          "overlap_mm3": 7335.8723
+        },
+        "Head0": {
+          "gap": 0.0,
+          "overlap_mm3": 107.0572
+        },
+        "Head1": {
+          "gap": 0.0,
+          "overlap_mm3": 107.0572
+        },
+        "Head2": {
+          "gap": 0.0,
+          "overlap_mm3": 107.0572
+        },
+        "Head3": {
+          "gap": 0.0,
+          "overlap_mm3": 107.0572
+        },
+        "J1": {
+          "gap": 0.0,
+          "overlap_mm3": 14.08
+        },
+        "J2": {
+          "gap": 5.5,
+          "overlap_mm3": 0.0
+        },
+        "J3": {
+          "gap": 0.0,
+          "overlap_mm3": 3927.0
+        },
+        "J5": {
+          "gap": 0.0,
+          "overlap_mm3": 103.95
+        },
+        "J6": {
+          "gap": 0.0,
+          "overlap_mm3": 103.95
+        },
+        "J7": {
+          "gap": 0.0,
+          "overlap_mm3": 103.95
+        },
+        "J8": {
+          "gap": 0.0,
+          "overlap_mm3": 103.95
+        },
+        "K9 frame": {
+          "gap": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 0.0,
+          "overlap_mm3": 113189.4009
+        },
+        "E04": {
+          "gap": 0.0,
+          "overlap_mm3": 8647.6674
+        }
+      },
+      "box_cleared_over_6mm": [
+        "J4"
+      ],
+      "blockers": [
+        "Tray",
+        "Head0",
+        "Head1",
+        "Head2",
+        "Head3",
+        "J1",
+        "J3",
+        "J5",
+        "J6",
+        "J7",
+        "J8",
+        "K9 frame",
+        "R09 perimeter",
+        "E04",
+        "K9 drive bounding box"
+      ]
+    },
+    {
+      "gauge": "81x42x27 limit",
+      "path": "rear 100",
+      "bounds": [
+        [
+          -165.0,
+          -40.5,
+          102
+        ],
+        [
+          -23.0,
+          40.5,
+          129
+        ]
+      ],
+      "S31_contained_in": null,
+      "K9_other_min_box_gap": 2.0,
+      "native": {
+        "Tray": {
+          "gap": 1.0,
+          "overlap_mm3": 0.0
+        },
+        "Head0": {
+          "gap": 3.5,
+          "overlap_mm3": 0.0
+        },
+        "Head2": {
+          "gap": 3.5,
+          "overlap_mm3": 0.0
+        },
+        "J5": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        },
+        "J6": {
+          "gap": 5.0,
+          "overlap_mm3": 0.0
+        },
+        "K9 frame": {
+          "gap": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "R09 perimeter": {
+          "gap": 18.8,
+          "overlap_mm3": 0.0
+        },
+        "E04": {
+          "gap": 3.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "box_cleared_over_6mm": [
+        "Head1",
+        "Head3",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J7",
+        "J8"
+      ],
+      "blockers": [
+        "K9 frame"
+      ]
+    }
+  ],
+  "native_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7"
+}

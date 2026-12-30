@@ -1,0 +1,197 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Roller 300 · Installed S05</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.44 var(--font-sans,system-ui);color:var(--foreground,#223e50)}main{max-width:1120px;margin:auto}
+nav,.foot,.tune{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+button{font:inherit;font-size:13px;font-weight:560;padding:5px 10px;border:1px solid var(--border,#b7c6cf);background:transparent;color:inherit;cursor:pointer;border-radius:var(--radius,7px)}
+button[aria-pressed=true]{background:var(--primary,#0b6672);color:var(--primary-foreground,white);border-color:transparent}
+#stage{position:relative;border-radius:var(--radius,10px);margin:9px 0 8px;overflow:hidden;background:#162635;aspect-ratio:1.63}
+#board{position:absolute;inset:0;text-align:center;background:#203240}#board img{height:100%;max-width:100%;object-fit:contain}canvas,#backup{width:100%;height:100%;position:absolute;inset:0}canvas{touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+#backup{overflow:hidden;background:#292d32}#backup img{position:absolute;width:var(--mag);left:50%;top:50%;transform:translate(-58.5%,-53%);max-width:none}
+.badge{position:absolute;top:12px;left:14px;pointer-events:none;font-size:11px;letter-spacing:1.4px;color:#bacddb;font-weight:600}
+#corner{position:absolute;bottom:10px;right:14px;pointer-events:none;color:#b2c7d9;font-size:11px;letter-spacing:.4px}
+.foot{justify-content:space-between;gap:8px;font-size:12px}.tune button{font-size:12px;padding:4px 9px}
+#key{display:flex;flex-wrap:wrap;gap:5px 14px}#key span{display:flex;align-items:center;gap:5px}#key i{width:10px;height:10px;border-radius:3px}
+p{margin:10px 0 0;border-top:1px solid var(--border,#bacbd5);padding-top:9px;font-size:13px;min-height:3.7em}
+@media(max-width:600px){nav button{flex:1 0 28%;padding:5px;font-size:12px}#stage{aspect-ratio:1.16}.badge{font-size:9px;top:7px;left:9px}#corner{font-size:10px;bottom:6px;right:9px}.foot{font-size:11px}.tune{width:100%;justify-content:flex-end}.tune button{flex:1}#backup img{width:calc(var(--mag) * 1.06)}}
+</style></head>
+<body><main>
+<nav aria-label="Installed assembly views"><button aria-pressed="true">Rear</button><button>Front</button><button>Cutaway</button><button>Controller</button><button>Power PCB</button><button>Overhead</button><button>R10 draft</button></nav>
+<div id="stage">
+<div id="board" hidden><img src="__R10__" alt="KiCad R10 with the forward edge at the bottom and wheel inputs flanking the Raspberry Pi header."></div><div id="backup" hidden>__IMAGES__</div>
+<canvas aria-label="Installed Roller 300. Drag or use arrow keys to orbit the model." tabindex="0"></canvas>
+<div class="badge">ROLLER 300 &nbsp;/&nbsp; S05</div><div id="corner">Drag to rotate</div>
+</div>
+<div class="foot"><div id="key"></div><div class="tune"><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Reset</button><button>CAD view</button></div></div>
+<p id="caption"></p></main>
+<script>
+const batches=__BATCHES__,canvas=document.querySelector('canvas'),card=document.querySelector('#stage')
+const captions=[
+'Both wheels are installed. The amber A110B pack sits below the axle. The Pi and Pixracer Pro are inside the white enclosure on the far side.',
+'The thermal camera faces forward above the lights and depth sensor. The Rev G power board sits below the controller. The battery is a size reference.',
+'Wheels and enclosure panels hidden. The battery stays in its slot and all boards remain in their installed positions.',
+'Controller stack with the shell hidden. The Pi Zero 2 W connects to the R09 carrier through its header. The Pixracer Pro connects via TELEM2.',
+'Underside of the controller module. The Rev G power PCB sits on the same support arms as the Pi carrier. Its vehicle-side servo leads are still to be routed.',
+'Overhead with the cover removed. The Pi, Pixracer Pro and R09 carrier are shown between the installed wheels.',
+'KiCad R10 draft, front edge down. The two white sockets at the top are the right and left wheel inputs. The OTG socket at J8 is fitted in the parts list but its 3D model is missing.']
+const presets=[[2.52,.47], [-.58,.19],[-1.29,.26],[-2.23,.66],[.99,-1.06],[-1.24,1.27],[0,0]]
+let mode=0,az=presets[0][0],el=presets[0][1],zoom=1,native=false,ready=false,failed=false,queued=false,drag=null,gl
+const nav=[...document.querySelectorAll('nav button')],ui=[...document.querySelectorAll('.tune button')],images=[...document.querySelectorAll('#backup img')]
+const legend=[['#f0ad40','Battery'],['#ccd9e4','Enclosure'],['#4eb8a4','Power PCB'],['#a67be0','Pixracer Pro'],['#64bd70','Pi Zero 2 W'],['#218967','R09 carrier']]
+function update(){
+ nav.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode))
+ const fallback=native||failed
+ canvas.hidden=fallback||mode===6
+ document.querySelector('#board').hidden=mode!==6
+ document.querySelector('.badge').hidden=mode===6
+ document.querySelector('#corner').hidden=mode===6
+ document.querySelector('.foot').style.display=mode===6?'none':''
+ document.querySelector('#backup').hidden=!fallback||mode===6
+ images.forEach((im,i)=>im.hidden=i!==mode)
+ ui[3].textContent=native?'3D model':'CAD view'
+ ui.forEach((b,i)=>b.hidden=failed||(native&&i!==3))
+ document.querySelector('#corner').textContent=fallback?'Limo CAD':'Drag to rotate'
+ document.querySelector('#caption').textContent=captions[mode]
+ document.querySelector('#key').innerHTML=(fallback?[]:mode===0?[0,1]:mode===1?[1,2]:mode===2?[0,2,4,3]:mode===4?[2,5]:[4,3,5]).map(i=>'<span><i style="background:'+legend[i][0]+'"></i>'+legend[i][1]+'</span>').join('')
+}
+function select(i){mode=i;[az,el]=presets[i];zoom=1;update();requestDraw()}
+nav.forEach((b,i)=>b.onclick=()=>select(i))
+ui[0].onclick=()=>{zoom=Math.max(.55,zoom/1.2);requestDraw()}
+ui[1].onclick=()=>{zoom=Math.min(3,zoom*1.2);requestDraw()}
+ui[2].onclick=()=>select(mode)
+ui[3].onclick=()=>{native=!native;update();requestDraw()}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]}
+function turn(dx,dy){az-=dx;el=Math.max(-1.568,Math.min(1.568,el+dy));requestDraw()}
+canvas.onpointermove=e=>{if(drag){turn((e.clientX-drag[0])*.009,(e.clientY-drag[1])*.009);drag=[e.clientX,e.clientY]}}
+canvas.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();turn(.13*((e.key==='ArrowRight')-(e.key==='ArrowLeft')),.13*((e.key==='ArrowUp')-(e.key==='ArrowDown')))}}
+function requestDraw(){if(!queued&&ready&&!native&&mode!==6){queued=true;requestAnimationFrame(()=>{queued=false;draw()})}}
+addEventListener('resize',requestDraw)
+function visible(k){
+ if(mode<=1)return true
+ if(k==='shell')return false
+ if(mode===5)return true
+ if(k==='left'||k==='right')return false
+ if(mode===2)return true
+ return ['board','hub','pi','power','fc'].includes(k)
+}
+async function unpack(b){
+ const zip=Uint8Array.from(atob(b.mesh),x=>x.charCodeAt(0))
+ const stream=new Blob([zip]).stream().pipeThrough(new DecompressionStream('deflate'))
+ const buf=await new Response(stream).arrayBuffer()
+ b.v=new Int16Array(buf,0,3*b.num)
+ b.t=b.index=='uint16'?new Uint16Array(buf,6*b.num):new Uint32Array(buf,6*b.num)
+ if(b.t.length!=b.triangles*3)throw Error('Incomplete mesh')
+}
+const palette={fc:[159,107,221],pi:[75,185,104],power:[48,179,154],board:[29,134,92]}
+let solid,finish,fb,rgb,depth,W=0,H=0
+function program(v,f){
+ const pr=gl.createProgram()
+ for(const [src,type] of [[v,gl.VERTEX_SHADER],[f,gl.FRAGMENT_SHADER]]){
+  const s=gl.createShader(type);gl.shaderSource(s,'#version 300 es\nprecision highp float;\n'+src);gl.compileShader(s)
+  if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s))
+  gl.attachShader(pr,s)
+ }
+ gl.linkProgram(pr)
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(pr))
+ return pr
+}
+function init(){
+ gl=canvas.getContext('webgl2',{antialias:false,alpha:false,preserveDrawingBuffer:true})
+ if(!gl)throw Error('WebGL unavailable')
+ solid=program(`
+ layout(location=0) in vec3 pt;
+ uniform mat3 cam;uniform vec2 scale,offset;
+ out vec3 q;
+ void main(){q=cam*(pt*.01);gl_Position=vec4((q.xy-offset)*scale,-q.z/512.,1.);}
+ `,`
+ in vec3 q;uniform vec3 base;out vec4 o;
+ void main(){
+ vec3 n=normalize(cross(dFdx(q),dFdy(q)));
+ if(n.z<0.)n=-n;
+ vec3 l=normalize(vec3(-.53,.78,.62));
+ float diffuse=.53+.54*max(dot(n,l),0.)+.11*n.y+.18*max(dot(n,normalize(vec3(.95,.2,-.2))),0.);
+ float spec=.135*pow(max(0.,dot(n,normalize(l+vec3(0,0,1)))),23.);
+ o=vec4(base*diffuse+spec+.07*pow(1.-n.z,2.),1.);}`)
+ finish=program(`
+ out vec2 uv;
+ void main(){uv=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(uv*2.-1.,0.,1.);}`,`
+ precision highp sampler2D;
+ in vec2 uv;uniform sampler2D rgb,zmap;uniform vec2 pixel;uniform float mpp;out vec4 o;
+ void main(){
+ float z=texture(zmap,uv).r;
+ if(z>.999){float vignette=clamp(length((uv-.5)*vec2(1.,1.2)),0.,.78);o=vec4(mix(vec3(.178,.248,.302),vec3(.058,.107,.16),vignette*1.21),1.);return;}
+ float ao=0.;float edge=0.;
+ for(int j=0;j<12;j++){
+ float a=2.39996*float(j),rad=2.+float(j)*1.55;
+ vec2 d=vec2(cos(a),sin(a))*pixel;
+ float dz=(z-texture(zmap,uv+d*rad).r)*1024.;
+ ao+=smoothstep(.22,2.,dz/(rad*mpp))*(1.-smoothstep(8.,32.,dz));
+ if(j<5){float k=(texture(zmap,uv+d*1.42).r-z)*1024.;edge=max(edge,smoothstep(1.2,3.,k));}
+ }
+ o=vec4(texture(rgb,uv).rgb*(1.-.034*ao)*(1.-.30*edge),1.);
+ }`)
+ fb=gl.createFramebuffer()
+ gl.useProgram(finish)
+ gl.uniform1i(gl.getUniformLocation(finish,'rgb'),0)
+ gl.uniform1i(gl.getUniformLocation(finish,'zmap'),1)
+ for(const b of batches){
+    b.vao=gl.createVertexArray();gl.bindVertexArray(b.vao)
+    for(const [target,data]of [[gl.ARRAY_BUFFER,b.v],[gl.ELEMENT_ARRAY_BUFFER,b.t]]){
+        gl.bindBuffer(target,gl.createBuffer());gl.bufferData(target,data,gl.STATIC_DRAW)
+    }
+    gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.SHORT,false,0,0)
+ }
+ gl.bindVertexArray(null)
+}
+function target(w,h){
+ if(w===W&&h===H)return
+ W=canvas.width=w;H=canvas.height=h
+ gl.viewport(0,0,W,H)
+ gl.bindFramebuffer(gl.FRAMEBUFFER,fb)
+ if(rgb){gl.deleteTexture(rgb);gl.deleteTexture(depth)}
+ function texture(fmt,attachment){
+  const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t)
+  gl.texStorage2D(gl.TEXTURE_2D,1,fmt,W,H)
+  for(const e of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,e,gl.NEAREST)
+  for(const e of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,e,gl.CLAMP_TO_EDGE)
+  gl.framebufferTexture2D(gl.FRAMEBUFFER,attachment,gl.TEXTURE_2D,t,0)
+  return t
+ }
+ rgb=texture(gl.RGBA8,gl.COLOR_ATTACHMENT0);depth=texture(gl.DEPTH_COMPONENT24,gl.DEPTH_ATTACHMENT)
+ if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('No depth target')
+}
+function draw(){
+ if(!ready||native||mode===6)return
+ const factor=drag?1.25:2
+ target(Math.max(1,Math.round(card.clientWidth*factor)),Math.max(1,Math.round(card.clientHeight*factor)))
+ const a=Math.cos(az),b=Math.sin(az),c=Math.cos(el),d=Math.sin(el)
+ const visibleBatches=batches.filter(k=>visible(k.key))
+ let x0=1e5,x1=-1e5,y0=1e5,y1=-1e5
+ for(const {v} of visibleBatches)for(let i=0;i<v.length;i+=3){
+    const u=-b*v[i]+a*v[i+1],w=-d*(a*v[i]+b*v[i+1])+c*v[i+2]
+    x0=Math.min(x0,u);x1=Math.max(x1,u);y0=Math.min(y0,w);y1=Math.max(y1,w)
+ }
+ const k=zoom*Math.min(.89*W*100/(x1-x0),.855*H*100/(y1-y0))
+ gl.bindFramebuffer(gl.FRAMEBUFFER,fb)
+ gl.enable(gl.DEPTH_TEST);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
+ gl.useProgram(solid)
+ gl.uniformMatrix3fv(gl.getUniformLocation(solid,'cam'),false,[-b,-d*a,c*a,a,-d*b,c*b,0,c,d])
+ gl.uniform2f(gl.getUniformLocation(solid,'scale'),2*k/W,2*k/H)
+ gl.uniform2f(gl.getUniformLocation(solid,'offset'),(x0+x1)/200,(y0+y1)/200)
+ for(const b of visibleBatches){
+  gl.bindVertexArray(b.vao)
+  const col=palette[b.key]||b.colour
+  gl.uniform3f(gl.getUniformLocation(solid,'base'),col[0]/255,col[1]/255,col[2]/255)
+  gl.drawElements(gl.TRIANGLES,b.t.length,b.index==='uint16'?gl.UNSIGNED_SHORT:gl.UNSIGNED_INT,0)
+ }
+ gl.bindVertexArray(null);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.disable(gl.DEPTH_TEST)
+ gl.useProgram(finish)
+ gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,rgb)
+ gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,depth)
+ gl.uniform2f(gl.getUniformLocation(finish,'pixel'),1/W,1/H);gl.uniform1f(gl.getUniformLocation(finish,'mpp'),1/k)
+ gl.drawArrays(gl.TRIANGLES,0,3)
+}
+canvas.onlostpointercapture=canvas.onpointerup=canvas.onpointercancel=()=>{drag=null;requestDraw()}
+update()
+Promise.all(batches.map(unpack)).then(()=>{init();ready=true;draw()}).catch(e=>{console.warn(e.message);failed=true;update()})
+</script></body></html>

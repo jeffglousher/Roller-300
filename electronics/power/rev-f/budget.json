@@ -1,0 +1,132 @@
+{
+  "measured": false,
+  "release": false,
+  "duty": {
+    "stationary": 0.2,
+    "rolling": 0.55,
+    "hard pull": 0.25
+  },
+  "factor": 1.25,
+  "efficiencies": [
+    0.88,
+    0.85
+  ],
+  "aux_W": 0.3,
+  "pps_target_V": 14.0,
+  "pps_target_A": 5.0,
+  "mission": {
+    "original": {
+      "expected": {
+        "weighted_W": 15.848030753559694,
+        "hard_W": 27.06746547535597,
+        "input_rms_A": 1.2533054577078189,
+        "hard_pi_A": 1.288,
+        "hard_fc_A": 0.34,
+        "hard_per_wheel_A": 1.4,
+        "wheel_rms_A": 0.8726396736339691
+      },
+      "design": {
+        "weighted_W": 20.522963670047844,
+        "hard_W": 35.074715262225375,
+        "input_rms_A": 1.6234036754308077,
+        "hard_pi_A": 1.61,
+        "hard_fc_A": 0.425,
+        "hard_per_wheel_A": 1.75,
+        "wheel_rms_A": 1.0907995920424614
+      }
+    },
+    "M10064C": {
+      "expected": {
+        "weighted_W": 16.247126351861997,
+        "hard_W": 27.547580480832426,
+        "input_rms_A": 1.281388497207969,
+        "hard_pi_A": 1.288,
+        "hard_fc_A": 0.42,
+        "hard_per_wheel_A": 1.4,
+        "wheel_rms_A": 0.8726396736339691
+      },
+      "design": {
+        "weighted_W": 21.039440326674345,
+        "hard_W": 35.696040563430195,
+        "input_rms_A": 1.6597410704362578,
+        "hard_pi_A": 1.61,
+        "hard_fc_A": 0.525,
+        "hard_per_wheel_A": 1.75,
+        "wheel_rms_A": 1.0907995920424614
+      }
+    }
+  },
+  "faults": {
+    "one jam": {
+      "usb_W": 51.05013424124422,
+      "usb_A": 3.646438160088873,
+      "reserve_W": 18.949865758755777,
+      "servo_bus_A": 4.75
+    },
+    "two jams low": {
+      "usb_W": 52.63055592799121,
+      "usb_A": 3.7593254234279434,
+      "reserve_W": 17.36944407200879,
+      "servo_bus_A": 5.0
+    },
+    "two jams high": {
+      "usb_W": 58.95224267497917,
+      "usb_A": 4.210874476784226,
+      "reserve_W": 11.047757325020832,
+      "servo_bus_A": 6
+    }
+  },
+  "breaker": {
+    "drive_screen_V": [
+      5.263054231924703,
+      5.48416902144313
+    ],
+    "common_loop_target_mOhm": 15,
+    "per_wheel_path": {
+      "1.75": {
+        "max_other_loop_mOhm": 189.60241824268746,
+        "volts_with_70mOhm": 5.009304231924703
+      },
+      "2.5": {
+        "max_other_loop_mOhm": 110.22169276988124,
+        "volts_with_70mOhm": 4.900554231924703
+      },
+      "3.0": {
+        "max_other_loop_mOhm": 79.3514106415677,
+        "volts_with_70mOhm": 4.828054231924703
+      }
+    },
+    "assumed_jam_A": [
+      2.5,
+      3.0
+    ],
+    "threshold_A": [
+      1.7982017982017984,
+      2.028,
+      2.2022022022022023
+    ],
+    "itimer_ms": [
+      41.152,
+      83.88888888888889,
+      174.10000000000002
+    ],
+    "eFuse_drop_V_at_3A": [
+      0.0846,
+      0.135
+    ],
+    "eFuse_loss_W_at_3A": [
+      0.25379999999999997,
+      0.40499999999999997
+    ],
+    "single_wheel_J_during_slow_timer_at_3A": 2.806544439759037,
+    "design_heavy_margin_A": 0.048201798201798374,
+    "nominal_3A_9ms_on_1ms_off": {
+      "mean_A": 2.7,
+      "rms_A": 2.846049894151541,
+      "peak_timer_drop_V": 0.33293403104917496,
+      "trip": false
+    },
+    "shared_6A_reserve_at_3A_each_A": 0,
+    "header_reserve_at_3A_A": 0
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "release": false,
+  "features": 400,
+  "bodies": 81,
+  "checked_near_pairs": 219,
+  "connector_overlaps": [
+    [
+      "GH cable",
+      "PCB"
+    ],
+    [
+      "QT cable",
+      "PCB"
+    ]
+  ],
+  "thermal_to_csi_mm": 1.95,
+  "bounds": [
+    [
+      -7.0,
+      -47.0,
+      147.8
+    ],
+    [
+      95.35,
+      47.0,
+      226.0
+    ]
+  ],
+  "size_mm": [
+    102.35,
+    94.0,
+    78.2
+  ],
+  "box_reduction_pct": 42.7,
+  "M3_body_count": 77,
+  "Roller_installation": {
+    "reference": "M3 vehicle frame",
+    "module_to_vehicle_mm": [
+      -33,
+      0,
+      0
+    ],
+    "rotation_deg": [
+      0,
+      0,
+      0
+    ],
+    "bounds": [
+      [
+        -40.0,
+        -47.0,
+        147.8
+      ],
+      [
+        62.35,
+        47.0,
+        226.0
+      ]
+    ],
+    "underside_holes_mm": [
+      [
+        -29,
+        -38,
+        148
+      ],
+      [
+        -29,
+        38,
+        148
+      ],
+      [
+        21,
+        -38,
+        148
+      ],
+      [
+        21,
+        38,
+        148
+      ]
+    ],
+    "box_radius_mm": 120.4,
+    "nominal_wheel_margin_mm": 2.6,
+    "static_bounds_hits": [],
+    "front_optics_hits": [],
+    "floor_lens": [
+      37,
+      0,
+      147.8
+    ],
+    "rear_field_candidates": [
+      "83",
+      "114",
+      "120",
+      "152",
+      "157"
+    ],
+    "minimum_forward_half_clearance_x_mm": 5.0,
+    "tracking_region": "Forward half after calibration and undistortion",
+    "usable_level_mm": [
+      191.96,
+      55.26
+    ],
+    "optical_axis_x_at_10_deg_nose_down_mm": 15.88
+  },
+  "rejected_unshifted": {
+    "profile": {
+      "wheel_radius_mm": 123,
+      "front_top_radius_mm": 140.05,
+      "rear_shift_to_cover_face_mm": 27.67,
+      "rear_shift_until_possible_spine_shadow_mm": 2.93,
+      "possible_shadows_if_shifted": [
+        "83",
+        "114",
+        "120",
+        "152",
+        "157"
+      ]
+    },
+    "optics": [
+      {
+        "name": "Thermal lens",
+        "origin": [
+          95.3,
+          0,
+          201
+        ],
+        "angles": [
+          56,
+          42
+        ],
+        "bounds_hits": []
+      },
+      {
+        "name": "Depth",
+        "origin": [
+          95.35,
+          0,
+          160.8
+        ],
+        "angles": [
+          60,
+          60
+        ],
+        "bounds_hits": []
+      },
+      {
+        "name": "Floor lens",
+        "origin": [
+          70,
+          0,
+          147.8
+        ],
+        "angles": [
+          66,
+          41
+        ],
+        "bounds_hits": []
+      }
+    ],
+    "full_floor_mm": [
+      191.96,
+      110.52
+    ]
+  },
+  "wheel": {
+    "source": {
+      "path": "design/modular-drive/wheel-f/wheel.stl",
+      "sha256": "50f0cf52cf51c07f6107f8dbda35a41e124ddfcb32761c4c72d9b688f816f751",
+      "bytes": 808684
+    },
+    "area_mm2": 4639.23,
+    "radii_mm": [
+      116.0,
+      122.2
+    ],
+    "radial_margin_mm": [
+      0.7,
+      0.685
+    ],
+    "plane_y_mm": 110,
+    "stand_off_mm": 15,
+    "target_xyz_mm": [
+      80,
+      "±110",
+      211.23
+    ],
+    "face_y_mm": "±95",
+    "pairs": 24,
+    "mm_per_rising_edge": 32.2,
+    "Hz_at_61_rpm": 24.4,
+    "Hz_at_10_rpm": 4
+  }
+}

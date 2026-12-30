@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller 300 · Lower frame comparison</title><style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#233849);font:14px/1.4 var(--font-sans,system-ui,sans-serif)}
+main{max-width:1040px;margin:auto}nav,.tools{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+button{font:inherit;font-size:13px;font-weight:550;padding:5px 10px;border:1px solid var(--border,#aec1cb);background:transparent;color:inherit;cursor:pointer;border-radius:var(--radius,7px)}
+button[aria-pressed=true]{background:var(--primary,#0b6066);color:var(--primary-foreground,white);border-color:transparent}
+#stage{margin-top:10px}#compare{display:grid;grid-template-columns:1fr 1fr;gap:7px}#compare[hidden],figure[hidden]{display:none}
+section,figure{position:relative;border-radius:var(--radius,10px);overflow:hidden;background:radial-gradient(ellipse at 60% 60%,#233746,#12212c);color:#f0f6f9}
+section label{position:absolute;top:10px;left:13px;font-size:13px;font-weight:600;pointer-events:none}label span{color:#9db2c2;font-size:12px;font-weight:500;margin-right:7px}
+canvas{display:block;width:100%;aspect-ratio:1.19;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}figure{margin:0;aspect-ratio:1.84}
+figure img{position:absolute;width:var(--zoom);top:50%;left:50%;transform:translate(-58.5%,-54%);max-width:none}
+.tools{margin:8px 0}.tools span{flex:1;font-size:12px}.tools button{font-size:12px;padding:4px 9px}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:12px;border-top:1px solid var(--border,#c1ccd3);padding-top:10px}
+b{font-weight:600}footer b{display:flex;justify-content:space-between;gap:4px}footer em{font-style:normal;color:var(--success,#11806e)}.metric{display:grid;grid-template-columns:31px 1fr 75px;gap:6px;align-items:center;margin-top:5px;font-size:12px;font-variant-numeric:tabular-nums}
+.metric i{height:8px;border-radius:3px;background:#8899ae}.metric:last-child i{background:#1cae9d}.metric span{text-align:right}
+p{margin:9px 0 0;font-size:13px}#note{opacity:.78;font-size:12px}
+@media(max-width:540px){nav button{flex:1;font-size:12px;padding:5px 6px}#compare{gap:4px}section label{left:6px;top:5px;font-size:11px}label span{font-size:10px;margin-right:4px}canvas{aspect-ratio:1.02}footer{grid-template-columns:1fr;gap:10px}.tools span{flex-basis:100%}}
+</style></head>
+<body><main><nav aria-label="CAD views">
+<button aria-pressed="true">Compare</button><button>Pack</button><button>Withdrawal</button><button>Assembly</button><button>Dock</button><button>Underside</button><button>Frame</button>
+</nav>
+<div id="stage">
+<div id="compare"><section><label><span>S04</span>Previous</label><canvas tabindex="0" aria-label="Previous frame, rotate with arrow keys"></canvas></section>
+<section><label><span>S05</span>New frame</label><canvas tabindex="0" aria-label="New frame, rotate with arrow keys"></canvas></section></div>
+<figure hidden>
+<img src="bands.png" style="--zoom:171%" alt="The two straps wrap around the guides and tuck into open recesses below. The amber block represents the battery.">
+<img src="remove.png" style="--zoom:169%" alt="With both bands released, the lead parked and the dock clear, the pack slides out 170 mm. The check includes the wheels, hidden here." hidden>
+<img src="installed.png" style="--zoom:175%" alt="The chassis posts, electronics arms and controller stack keep the same mounting points. The wheels are hidden." hidden>
+<img src="dock.png" style="--zoom:168%" alt="Two short pads take the dock stops. The charger face remains open. One wheel is hidden. Physical engagement still needs a test." hidden>
+<img src="under.png" style="--zoom:176%" alt="The underside remains accessible. Both loops run in shallow recesses, nominally 0.6 mm above the bottom of the rails." hidden>
+<img src="slot.png" style="--zoom:146%;transform:translate(-58.5%,-52%)" alt="Native Limo view. The crosspiece at the charging end ties both rails to the two dock pads. The low lip at the opposite end limits forward travel." hidden>
+</figure></div>
+<div class="tools"><span>Drag either frame to rotate both.</span><button>Top</button><button>Bottom</button><button>Reset</button></div>
+<p id="description" aria-live="polite">Four hollow posts replace the mounting blocks. Short dock pads replace the long outer rails.</p>
+<footer>
+<div><b>Filament <em>−36.7%</em></b><div class="metric">S04<i></i><span>97.2 g</span></div><div class="metric">S05<i style="width:63.32%"></i><span>61.6 g</span></div></div>
+<div><b>Print time <em>−64 min</em></b><div class="metric">S04<i></i><span>3 h 10 min</span></div><div class="metric">S05<i style="width:66.34%"></i><span>2 h 06 min</span></div></div>
+</footer><p id="note">Same X2D PETG profile, 0.20 mm layers, four walls, 15% infill. Estimates include brim. No supports.</p>
+</main>
+<script>
+const raw=__MESHES__
+const models=raw.map(s=>{
+ const b=Uint8Array.from(atob(s),v=>v.charCodeAt(0)).buffer,n=new Uint16Array(b,0,1)[0]
+ return {xyz:new Int16Array(b,2,n*3),faces:new Uint16Array(b,2+6*n)}
+})
+let az=-2.23,el=.59
+const canvases=[...document.querySelectorAll('canvas')]
+function paint(canvas,model,color) {
+ const {xyz,faces}=model,box=canvas.getBoundingClientRect()
+ if(!box.width)return
+ const w=canvas.width=Math.min(Math.round(2.2*box.width),1050),h=canvas.height=Math.round(w*box.height/box.width)
+ const ctx=canvas.getContext('2d'),pic=ctx.createImageData(w,h),pixels=pic.data
+ const zbuf=new Float32Array(w*h).fill(-9999),light=new Float32Array(w*h),p=new Float32Array(xyz.length)
+ const ca=Math.cos(az),sa=Math.sin(az),ce=Math.cos(el),se=Math.sin(el)
+ let lx=1e5,ly=1e5,hx=-1e5,hy=-1e5
+ for(let j=0;j<xyz.length;j+=3) {
+   const x=xyz[j]/200,y=xyz[j+1]/200,z=xyz[j+2]/200,d=x*ca+y*sa
+   const u=p[j]=y*ca-x*sa,v=p[j+1]=d*se-z*ce
+   p[j+2]=d*ce+z*se
+   lx=Math.min(lx,u);ly=Math.min(ly,v);hx=Math.max(hx,u);hy=Math.max(hy,v)
+ }
+ const scale=Math.min(.88*w/(hx-lx),.78*h/(hy-ly))
+ for(let j=0;j<p.length;j+=3){
+   p[j]=w*.5+(p[j]-(lx+hx)*.5)*scale
+   p[j+1]=h*.54+(p[j+1]-(ly+hy)*.5)*scale
+   p[j+2]*=scale
+ }
+ for(let j=0;j<faces.length;j+=3){
+   const a=3*faces[j],b=3*faces[j+1],c=3*faces[j+2],x=p[a],y=p[a+1],z=p[a+2]
+   const u=p[b]-x,v=p[b+1]-y,t=p[b+2]-z,r=p[c]-x,s=p[c+1]-y,q=p[c+2]-z
+   const det=u*s-v*r
+   if(Math.abs(det)<.001)continue
+   const nx=(v*q-t*s)/det,ny=(t*r-u*q)/det
+   const l=.43+.68*Math.max(0,(-.43*nx-.66*ny+.65)/Math.hypot(nx,ny,1))
+   const xmin=Math.ceil(Math.min(x,x+u,x+r)),xmax=Math.floor(Math.max(x,x+u,x+r))
+   const ymin=Math.ceil(Math.min(y,y+v,y+s)),ymax=Math.floor(Math.max(y,y+v,y+s))
+   for(let yy=ymin;yy<=ymax;yy++)for(let xx=xmin;xx<=xmax;xx++){
+      const alpha=((xx-x)*s-(yy-y)*r)/det
+      if(alpha<-.00001 || alpha>1.00001)continue
+      const beta=((yy-y)*u-(xx-x)*v)/det
+      if(beta<-.00001 || alpha+beta>1.00001)continue
+      const id=yy*w+xx,depth=z+t*alpha+q*beta
+      if(depth>zbuf[id]){zbuf[id]=depth;light[id]=l}
+   }
+ }
+ for(let k=0;k<zbuf.length;k++){
+    if(zbuf[k]<-9000)continue
+    const val=zbuf[k],edge=Math.max(val-zbuf[k-1],val-zbuf[k+1],val-zbuf[k-w],val-zbuf[k+w])
+    let f=light[k]*(edge>4?.45:1)
+    pixels[k*4]=color[0]*f;pixels[k*4+1]=color[1]*f;pixels[k*4+2]=color[2]*f;pixels[k*4+3]=255
+ }
+ ctx.putImageData(pic,0,0)
+}
+let queued=false
+function redraw(){queued=false;paint(canvases[0],models[0],[165,184,205]);paint(canvases[1],models[1],[56,206,185])}
+function turn(x,y){az=x;el=Math.max(-1.571,Math.min(1.571,y));if(!queued){queued=true;requestAnimationFrame(redraw)}}
+for(const c of canvases) {
+ let last=null
+ c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);last=[e.clientX,e.clientY]}
+ c.onpointermove=e=>{if(last){turn(az-(e.clientX-last[0])*.012,el+(e.clientY-last[1])*.012);last=[e.clientX,e.clientY]}}
+ c.onlostpointercapture=c.onpointerup=c.onpointercancel=()=>last=null
+ c.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();turn(az+.16*((e.key=='ArrowLeft')-(e.key=='ArrowRight')),el+.16*((e.key=='ArrowUp')-(e.key=='ArrowDown')))}}
+}
+const tools=document.querySelector('.tools'),buttons=[...document.querySelectorAll('nav button')],images=[...document.querySelectorAll('figure img')]
+const description=document.getElementById('description'),def=description.textContent
+document.querySelectorAll('.tools button').forEach((b,i)=>b.onclick=()=>turn(...[[-1.571,Math.PI/2],[-1.571,-Math.PI/2],[-2.23,.59]][i]))
+buttons.forEach((b,i)=>b.onclick=()=>{
+ buttons.forEach((v,j)=>v.setAttribute('aria-pressed',j===i))
+ document.getElementById('compare').hidden=i!==0
+ document.querySelector('figure').hidden=i===0
+ tools.style.display=i===0?'flex':'none'
+ images.forEach((x,j)=>x.hidden=i!==j+1)
+ description.textContent=i===0?def:images[i-1].alt
+ if(i===0)redraw()
+})
+addEventListener('resize',redraw)
+redraw()
+</script></body></html>

@@ -1,0 +1,93 @@
+{
+ "source": {
+  "path": "electronics/stack-04/assembly.json",
+  "sha256": "09f469d66d8c4f5d828c62d9be59a031c98ce715a89ff601668cdfe1aa6bd697",
+  "bytes": 79064
+ },
+ "script": {
+  "path": "electronics/stack-04/gauges.py",
+  "sha256": "82aa9f354e38105062797e9e7065909a50cbd0d6b53508baee5a673d505dafe7",
+  "bytes": 2264
+ },
+ "original": {
+  "volume_cm3": 128.6242,
+  "xyz_mm": [
+   -38.213,
+   0.0,
+   43.474
+  ],
+  "mesh": {
+   "connected_components": 1,
+   "boundary_edge_count": 0,
+   "nonmanifold_edge_count": 0
+  }
+ },
+ "slot": {
+  "volume_cm3": 117.4078,
+  "xyz_mm": [
+   -34.589,
+   -0.0,
+   44.492
+  ],
+  "mesh": {
+   "connected_components": 1,
+   "boundary_edge_count": 0,
+   "nonmanifold_edge_count": 0
+  }
+ },
+ "solid_volume_reduction_pct": 8.72,
+ "tests": {
+  "Nominal seat": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "USB stop plus 0.1": {
+   "expect_interference": true,
+   "volume_mm3": 15.0
+  },
+  "Rearward motion 1": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Side ledges minus 0.1": {
+   "expect_interference": true,
+   "volume_mm3": 256.2
+  },
+  "Side shift -0.69": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Side shift -0.71": {
+   "expect_interference": true,
+   "volume_mm3": 8.91
+  },
+  "Side shift 0.69": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Side shift 0.71": {
+   "expect_interference": true,
+   "volume_mm3": 8.91
+  },
+  "Open centre": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Recess -91": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Recess overtravel -91": {
+   "expect_interference": true,
+   "volume_mm3": 23.0
+  },
+  "Recess -49": {
+   "expect_interference": false,
+   "volume_mm3": 0.0
+  },
+  "Recess overtravel -49": {
+   "expect_interference": true,
+   "volume_mm3": 23.0
+  }
+ }
+}

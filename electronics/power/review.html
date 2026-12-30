@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller 300 · Analog POWER lead</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--foreground,CanvasText);font:14px/1.45 var(--font-sans,system-ui,sans-serif)}
+main{max-width:790px;margin:auto;--line:var(--border,#8886);--soft:var(--muted-foreground,#74787c);--a:var(--chart-2,#117969);--v:var(--chart-3,#7443a6)}
+header,.caption,.line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px}
+h2{font-size:17px;letter-spacing:-.25px;margin:0}
+small,p{font-size:12px;color:var(--soft);margin:0}
+.path{display:grid;grid-template-columns:1fr auto 1.28fr auto 1.22fr;align-items:center;gap:10px;margin:18px 0;text-align:center}
+.path div{padding:9px 4px;border:1px solid var(--line);border-radius:7px}
+.path small{display:block;margin-top:2px}
+.path span{color:var(--soft)}
+.path b{font-size:13px}
+.path .sensor{border-color:var(--a)}
+.caption{border-top:1px solid var(--line);padding:12px 0 10px;font-size:13px}
+.plug{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.plug div{text-align:center;padding:7px 0 8px;border-radius:5px;background:var(--muted,#8881);border-bottom:2px solid currentColor}
+.plug small{display:block;font:12px var(--font-mono,monospace);color:inherit}
+.plug b{display:block;font-size:13px;margin-top:3px}
+.current{color:var(--a)}
+.voltage{color:var(--v)}
+.sliders{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:15px 0 12px}
+label{font-size:13px;font-weight:540}
+output{font-variant-numeric:tabular-nums}
+input{width:100%;display:block;margin:10px 0 0;cursor:pointer}
+#amps{accent-color:var(--a)}
+#volts{accent-color:var(--v)}
+footer{border-top:1px solid var(--line);padding-top:10px}
+@media(max-width:560px){
+.path{gap:3px;grid-template-columns:1fr auto 1fr auto 1fr;font-size:11px}
+.path div{padding:7px 1px}.path b,.path small{font-size:11px}.plug b{font-size:10px}
+.plug{gap:3px}.sliders{grid-template-columns:1fr;gap:14px}
+}
+</style>
+</head>
+<body><main>
+<header><h2>Roller 300 · Battery sensing</h2><small>Draft A · calculated signals</small></header>
+<section class="path" aria-label="Current through the vehicle power board">
+<div><b>3S battery</b><small>Fuse + protection</small></div><span>→</span>
+<div class="sensor"><b>One monitor</b><small>Current + voltage</small></div><span>→</span>
+<div><b>All supplies</b><small>Pi · Pixracer · drive</small></div>
+</section>
+<div class="caption"><b>Pixracer POWER · same cable for both models</b><small>Pin functions in numerical order</small></div>
+<section class="plug" aria-label="JST GH six-pin functions">
+<div><small>1</small><b>+5.3 V</b></div><div><small>2</small><b>+5.3 V</b></div>
+<div class="current"><small>3 · I</small><b id="isense">0.500 V</b></div>
+<div class="voltage"><small>4 · V</small><b id="vsense">1.227 V</b></div>
+<div><small>5</small><b>GND</b></div><div><small>6</small><b>GND</b></div>
+</section>
+<section class="sliders">
+<label for="amps"><span class="line">Total discharge <output class="current" id="i" for="amps">5.0 A</output></span>
+<input type="range" id="amps" min="0.5" max="10" step="0.1" value="5"></label>
+<label for="volts"><span class="line">Battery bus <output class="voltage" id="v" for="volts">12.6 V</output></span>
+<input type="range" id="volts" min="9" max="12.6" step="0.1" value="12.6"></label>
+</section>
+<footer><p>Adjust either example to see the ideal reading at the connector. The ranges are illustrative. Actual loads, limits and calibration remain open.</p></footer>
+</main>
+<script>
+const byId=id=>document.getElementById(id);
+function update(){
+ const amps=byId('amps').valueAsNumber, volts=byId('volts').valueAsNumber;
+ byId('i').value=amps.toFixed(1)+' A';
+ byId('v').value=volts.toFixed(1)+' V';
+ byId('isense').textContent=(amps/10).toFixed(3)+' V';
+ byId('vsense').textContent=(volts*1100/11300).toFixed(3)+' V';
+}
+document.querySelectorAll('input').forEach(input=>input.addEventListener('input',update));
+update();
+</script>
+</body></html>

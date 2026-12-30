@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R06 · Roller sensor assembly</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#1d2931);font:14px/1.42 var(--font-sans,system-ui);max-width:960px;margin-inline:auto}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:10px}button{padding:6px 10px;border-radius:var(--radius,6px);border:1px solid var(--border,#9caab1);background:transparent;font:inherit;color:inherit;cursor:pointer}button[aria-selected=true]{background:var(--foreground,#20353b);color:var(--background,white);border-color:transparent}
+#cad{overflow:hidden;position:relative;aspect-ratio:1.92;border-radius:var(--radius,8px);background:#272b30}
+#cad img{position:absolute;max-width:none;height:auto}
+#cad span{position:absolute;font:600 12px/20px var(--font-sans,system-ui);border:1px solid #fffa;box-shadow:0 0 0 2px #10212b80;background:#f9fcfa;color:#1b3541;border-radius:50%;width:22px;height:22px;text-align:center;transform:translate(-50%,-50%)}
+#key{display:flex;gap:6px 17px;flex-wrap:wrap;font-size:13px;margin:9px 0}#key b{margin-right:5px;font:600 12px var(--font-mono,monospace);color:var(--chart-2,#127468)}
+small{font-size:12px;color:var(--muted-foreground,#596674)}
+#pitch{border-top:1px solid var(--border,#d3dbde);padding-top:12px;margin-top:13px}.flex{display:flex;gap:8px;align-items:center}.spread{justify-content:space-between}input{accent-color:var(--chart-2,#117879);flex:1;width:90px} output{font:600 14px var(--font-mono,monospace)}svg{width:100%;display:block;max-height:226px}svg text{font-family:var(--font-sans,system-ui);fill:currentColor;font-size:13px} .foot{font-size:13px;margin-top:5px}#scene{margin:0}#pitch strong{font-size:14px}
+@media(max-width:530px){nav button{padding:5px 7px;font-size:12px}#key{font-size:12px}#cad span{width:18px;height:18px;line-height:16px}svg text{font-size:17px}}
+
+#light{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:9px 0}
+#light div{min-width:0} #light canvas{width:100%;height:94px;display:block;margin:6px 0;border-radius:4px}
+#light b{font-size:13px}#light small{display:block}
+@media(max-width:530px){#light canvas{height:78px}}
+</style>
+<nav role="tablist" aria-label="Native CAD views"></nav>
+<figure id="scene"><div id="cad"><img id="img-roller" alt="roller CAD" src='roller.png' hidden><img id="img-hub" alt="hub CAD" src='hub.png' hidden><img id="img-underside" alt="underside CAD" src='underside.png' hidden><img id="img-chassis" alt="chassis CAD" src='chassis.png' hidden><img id="img-top" alt="top CAD" src='top.png' hidden></div><figcaption><div id="key"></div><small id="detail"></small></figcaption></figure>
+<div id="pitch">
+<div class="flex spread"><strong>Floor camera · side view</strong><output id="angle"></output></div>
+<svg viewBox="0 0 650 220" role="img" aria-label="Pitch sweeps the camera footprint over the floor">
+<path d="M14 192H636" stroke="currentColor" opacity=".4"/><circle cx="230" cy="80" r="111" fill="none" stroke="currentColor" opacity=".26" stroke-dasharray="4 4"/>
+<path d="M230 79V192" stroke="currentColor" stroke-dasharray="4 4" opacity=".3"/><circle cx="230" cy="80" r="4" fill="currentColor"/><text x="145" y="74">Axle</text>
+<g id="section"><rect x="201" y="129" width="58" height="14" rx="2" fill="var(--muted-foreground,#788994)"/><path d="M230 80H290V84" stroke="currentColor" stroke-width="2" fill="none"/><rect x="279" y="72" width="22" height="10" rx="2" fill="var(--chart-1,#ce8d46)"/><rect x="286" y="82" width="8" height="4" fill="currentColor"/></g>
+<path id="cone" fill="var(--chart-2,#0b937f)" opacity=".24"/><path id="axis" stroke="var(--chart-2,#0b937f)" stroke-dasharray="4 3" stroke-width="2"/><path id="line" stroke="var(--chart-2,#0b937f)" stroke-width="5" stroke-linecap="round"/>
+<text x="453" y="43">Lens height</text><text x="453" y="69" id="height" style="font-weight:650;font-size:21px"></text>
+<text x="453" y="108">View centre</text><text x="453" y="134" id="centre" style="font-weight:650;font-size:21px"></text>
+<text x="230" y="212" text-anchor="middle">0</text><text x="450" y="212">Forward →</text><text x="14" y="181">Floor</text>
+</svg>
+<div class="flex"><small>Nose up</small><input aria-label="Nose-down pitch in degrees" id="tilt" type="range" min="-20" max="20" value="10" step="1"><small>Nose down</small><button id="reset">Level</button></div>
+<div class="foot" id="note"></div>
+<small>Ideal 41° fore-aft view, fixed axle 123 mm above level ground. Motion, lens distortion and wheel slip need calibration.</small>
+</div>
+<div style="margin-top:12px;border-top:1px solid var(--border,#d3dbde);padding-top:12px"><strong>Floor lighting · level position</strong><div id="light"></div>
+<small>Each square is a sightline test. Dark squares are in shadow. Brighter squares see more emitters. Light output and glare remain unmeasured.</small></div>
+<script>
+const views=[
+['Roller','roller',203,59.1,54,[[49,29,'Thermal'],[48,49,'8×8 depth'],[44,58,'Floor camera']],'R06 on the M2 reference. M3 checked separately by bounds. The old hood interferes and is omitted.'],
+['Assembly','hub',216,59.2,52,[[39,28,'TOPDON'],[35,62,'Depth'],[37,81,'Floor camera'],[65,38,'Pixracer'],[32,45,'Pi carrier']],'The Pi sits under the green board. Orange supports form the proposed optical mount. Blue uprights stay with Roller.'],
+['Underside','underside',219,58.7,54,[[63,67,'CSI camera'],[75,43,'Depth module'],[38,54,'Pi and tray']],'The downward camera looks past the front of the spine. Stock camera ribbon and cable bends still need fitting.'],
+['Chassis','chassis',223,59.4,54.6,[[37,27,'Forward optics'],[54,69,'Dock'],[67,54,'Drive']],'Wheels hidden. The printed dock still needs fasteners, a load test and cable restraints.'],
+['PCB','top',58,50,50,[],'87 × 98 mm envelope. The opening clears a provisional thermal plug. Use four floor lights. The two forward marker positions are unused.']
+]
+const $=id=>document.getElementById(id);
+const nav=document.querySelector('nav')
+views.forEach((v,i)=>{let btn=document.createElement('button');btn.setAttribute('role','tab');btn.textContent=v[0];btn.onclick=()=>select(i);nav.append(btn)})
+function select(i){
+const [title,file,scale,x,y,labels,desc]=views[i]
+Array.from(nav.children).forEach((n,j)=>n.setAttribute('aria-selected',i===j))
+$('cad').querySelectorAll('img').forEach(el=>el.hidden=true)
+$('cad').querySelectorAll('span').forEach(el=>el.remove())
+let el=$('img-'+file);el.hidden=false;el.style.width=scale+'%';el.style.left='50%';el.style.top='50%';el.style.transform='translate(-'+x+'%,-'+y+'%)'
+$('key').innerHTML=''
+labels.forEach(([a,b,t],j)=>{$('cad').insertAdjacentHTML('beforeend','<span style="left:'+a+'%;top:'+b+'%">'+(j+1)+'</span>');$('key').insertAdjacentHTML('beforeend','<div><b>'+(j+1)+'</b>'+t+'</div>')})
+$('detail').textContent=desc
+}
+function pitch(){let n=+$('tilt').value,t=n*Math.PI/180,h=123-66*Math.sin(t)-5*Math.cos(t),x=66*Math.cos(t)-5*Math.sin(t),X=x=>230+x*112/123,p=X(x),q=192-h*112/123,r=a=>x-h*Math.tan(t+a*Math.PI/180),a=X(r(20.5)),b=X(r(-20.5))
+$('angle').textContent=n===0?'Level':Math.abs(n)+'° '+(n>0?'down':'up')
+$('height').textContent=h.toFixed(1)+' mm';$('centre').textContent=r(0).toFixed(1)+' mm'
+$('section').setAttribute('transform','rotate('+n+' 230 80)')
+$('cone').setAttribute('d','M'+p+' '+q+'L'+a+' 192H'+b+'Z')
+$('axis').setAttribute('d','M'+p+' '+q+'L'+X(r(0))+' 192')
+$('line').setAttribute('d','M'+a+' 192H'+b)
+$('note').textContent='The view moves '+Math.abs(r(0)-66).toFixed(1)+' mm from its level position even with the wheels stationary.'}
+$('tilt').oninput=pitch;$('reset').onclick=()=>{$('tilt').value=0;pitch()};pitch();select(1)
+
+const tests=[{"pitch":0,"pattern":"outer","mounts":[[67,36],[67,-36]],"points":187,"blocked":45,"multiple":40,"centre_reached":0,"grid":["11222210001222211","11222210001222211","11111100000111111","11111100000111111","11111100000111111","11111100000111111","11111100000111111","11111100000111111","11222210001222211","11222210001222211","11222210001222211"]},{"pitch":0,"pattern":"offset","mounts":[[67,36],[67,-36],[55,19],[55,-47]],"points":187,"blocked":1,"multiple":127,"centre_reached":2,"grid":["33444432223433211","33444432222332211","22222222221221111","22222211221221111","22222211221221122","22222211221221122","22222211221221122","22222211110111111","22333321111222211","22333321111222211","22333321111222211"]}]
+tests.forEach((test,k)=>{
+const d=document.createElement('div')
+d.innerHTML='<b>'+(k?'4 LEDs · offset fill':'2 LEDs · outer pair')+'</b><canvas width="510" height="165" aria-label="Shadow coverage"></canvas><small>'+test.blocked+' of 187 points blocked</small>'
+$('light').append(d)
+const c=d.querySelector('canvas').getContext('2d')
+test.grid.slice().reverse().forEach((row,i)=>Array.from(row).forEach((n,j)=>{
+c.fillStyle=['#323940','#568e89','#69bdb3','#81deca','#ceffeb'][Number(n)];c.fillRect((16-j)*30,i*15,28,13)
+}))
+})
+</script></html>

@@ -1,0 +1,138 @@
+{
+  "release": false,
+  "physical_tests": false,
+  "source_sha256": {
+    "electronics/hub-r09/installed/assembly.json": "99b41e21df5edfaf53fd38ed1a689894eff339f79ced674ac8ed58078aa21640",
+    "electronics/hub-r09/harness/check.json": "243d1f77149c66b1c63274753c1af4901dc313990f841e825b5114fbc7df13f1",
+    "design/roller-k9/review/views.json": "612879cc90d620c6da8ecb17eb3cf03d934148c448b56019c4874bab3465a3fd",
+    "electronics/power/board/mount/fit.json": "6db139c0bc2a76e997f734b2d6d5f4d40c49a19ba71c2683afd6277d92ccf47d",
+    "electronics/power/board/planning.json": "eccf20d485304779b3fd598a13bd930871964e83890c5502541720821716e01d",
+    "electronics/hub-r09/power-budget.json": "86aebedc30d1e9d77f6970699975bab4391a233502bdf614c10226e787e54a48",
+    "electronics/interaction-02/array.json": "757ea0141e01080a6e99d9e82fc78b83f19ae20a0d383fe94db7408729320a48",
+    "electronics/hub-r09/Hub.kicad_sch": "08a7c54307fb51f071808ba6746283a88fbd8ab65a1f0d2407fdd2c39f15c259",
+    "electronics/hub-r09/Hub.kicad_pcb": "8a11c884fb7e29204540137f4391a3a0cd86b8ad0b014986b0eb60a8ecc43eb7",
+    "electronics/interaction-02/Interaction2.kicad_sch": "e90846d862313c6dbba23c7a8d637b05216bb78093f0e6482a371e756977f1fc",
+    "electronics/interaction-02/PanelIO.kicad_sym": "cb91d21df5ecec74790be7fc199896aa00e574614b8fe648fbd13d514848f314",
+    "electronics/interaction-02/additions.csv": "7108030e012f1a075fdc014676b51776b09105bc3e718610127d542e4ababb5f",
+    "electronics/interaction-02/gpio.csv": "9a7f24bbda1a08780bd0fa2af14f0b9717bfa37ed8afde049633068d0f845cfd"
+  },
+  "units": "mm",
+  "bodies": {
+    "array": {
+      "box": [
+        [
+          -35.51,
+          -37.51,
+          223
+        ],
+        [
+          39.51,
+          37.51,
+          235
+        ]
+      ],
+      "rigid_gap_mm": 1.2,
+      "nearest": "R09 Guide -1",
+      "wire_gap_mm": [
+        6.5,
+        "T2"
+      ],
+      "radial_margin_mm": 4.235
+    },
+    "hub": {
+      "box": [
+        [
+          -27,
+          -74,
+          151
+        ],
+        [
+          30.4,
+          -56,
+          203.4
+        ]
+      ],
+      "rigid_gap_mm": 7.518,
+      "nearest": "K9 right receiver",
+      "wire_gap_mm": [
+        21.451,
+        "T2"
+      ],
+      "radial_margin_mm": 37.045
+    },
+    "lcd": {
+      "box": [
+        [
+          -36.53,
+          -100.54,
+          218
+        ],
+        [
+          36.53,
+          -50,
+          228.06
+        ]
+      ],
+      "rigid_gap_mm": 3.185,
+      "nearest": "R09 Back",
+      "wire_gap_mm": [
+        20.316,
+        "T2"
+      ],
+      "radial_margin_mm": 11.77
+    }
+  },
+  "rear_conflicts": [
+    "J1",
+    "J7",
+    "J8"
+  ],
+  "rear_gap_screen_mm": {
+    "J1": -1.113,
+    "J3": 11.75,
+    "J7": -2.25,
+    "J8": -1.957,
+    "T2": 27.061,
+    "depth": 58.199
+  },
+  "ideal_signatures_for_2_3_4": [
+    181,
+    360,
+    360
+  ],
+  "screen_gaps_to_wheel_mm": {
+    "2.4": 15.1,
+    "2.66": 21.4,
+    "2.8": 7.86,
+    "3.5": -2.6
+  },
+  "spi_ms_at_8MHz": {
+    "6400": 12.8,
+    "76800": 153.6,
+    "153600": 307.2
+  },
+  "pi_without_hub_load_mA": 1600,
+  "kicad": {
+    "erc": 0,
+    "kicad": "10.0.9",
+    "old_pins": 259,
+    "preserved": 252,
+    "proposed_pins": 317,
+    "fitted": 68,
+    "unfitted": [
+      "C8",
+      "C9",
+      "J3",
+      "J5",
+      "J6",
+      "R18",
+      "R19",
+      "U6"
+    ],
+    "skill_screen": {
+      "deterministic": 37,
+      "heuristic": 22,
+      "datasheet_backed": 0
+    }
+  }
+}

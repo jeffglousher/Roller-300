@@ -4,7 +4,7 @@ E02,Original Pixracer,1,1,reuse,Identify revision and firmware plus case orienta
 E02P,mRo Pixracer Pro M10064C,1,1,second controller per user order confirmation,Verify PCB markings grommets header and physical ports. Use Pro-specific image and monitor pin settings. No wired original safety switch
 E03,Pi Zero 2 W with GPIO header,1,1,reuse for Wi-Fi and sensing,Check TOPDON stream and load plus header pin 1 and microSD image and both USB plugs
 E01,3S pack,1,1,identity open,BOM quantity is a placeholder for selection purposes until chemistry capacity connector balance lead weight and fit match
-E04,Complete power and protection set,unknown,unknown,inspect first,Random RC and drone regulators confirmed but no model ratings count or complete module confirmed
+E04,Vehicle power board,1,unknown,revision C edge layout and rear mounting study per vehicle,See power/board. No complete board confirmed. Verify FC limit and Pi cable drop and simultaneous drive loads
 S01,ACEIRMC TOF400C seller identity,4,4,spares only. Original quantity retained,No headers installed verify PCB revision pad order protocol supply current address and aperture before reuse
 R03A,Adafruit 6574 VL53L7CX,1,unrecorded,one forward head on J2,Confirm aperture and connector exit plus bus power and pull-ups
 R07,Roller 300 Pi hub,1,0,archived design,See R09 for the active carrier and two-unit list
@@ -21,6 +21,6 @@ H02,Harness set,unknown,unknown,inspect first,Count matching GH and JR leads pro
 H28,Board screw and nut sets,8,unknown,inspect first,Pi and controller sets only. See hub-r09/components.csv for additional supports. Confirm threaded stack
 H29,10 mm pack straps,2,unknown,inspect first,Check usable closure length against pack and P11 proposed minimum length 180 mm
 UI,Robot Studio on Windows,1 set,source only,selected,Robot Lab Studio simulation exists but physical command and telemetry integration remain open
-SAFE,Main protection and drive isolation,1 set,unknown,inspect first,Part of E04 verify fault current DC interruption access reset behavior and retained control power
-PM,Analog supply and battery monitor,0 or 1,unknown,defer sensing. Reserve POWER pins 3 and 4,Part of E04 verify source mapping and calibration or provide independent pack protection
-JDRV,Independent JR power injection leads,2,unknown,inspect independent power leads,Confirm separate actuator rail and returns with no power link to the controller or Pi
+SAFE,Main protection and drive isolation,1 set,unknown,inspect first,External pack fuse and master and voltage limits. E04 J4 requires an external latching drive cutoff. Verify interruption and reset feedback and retained control power
+PM,Analog battery measurement circuit,1,unknown,integrate into E04 on the same PCB,Use the six-wire POWER lead. No extra module. Verify sense range and calibration independently of pack protection
+JDRV,Preterminated JR signal and reference lead,2,unknown,OUT1 to IN1 and OUT2 to IN2,Positive position vacant at both ends. Stock servo leads plug directly into the vehicle power board

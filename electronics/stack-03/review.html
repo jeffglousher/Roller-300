@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Roller 300 · S03 power board</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#203043);font:14px/1.4 var(--font-sans,system-ui)}main{max-width:1000px;margin:auto}nav{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:9px}
+button{background:transparent;color:inherit;font:inherit;font-weight:550;border-radius:var(--radius,8px);padding:6px 10px;cursor:pointer;border:1px solid var(--border,#bcc6ce)}
+button[aria-pressed=true]{background:var(--primary,#176682);color:var(--primary-foreground,white);border-color:var(--primary,#176682)}
+figure{position:relative;overflow:hidden;aspect-ratio:1.63;margin:0;border-radius:var(--radius,8px);background:#292d32}
+img{position:absolute;left:50%;top:50%;transform:translate(-57.7%,-52%);width:var(--zoom,155%);max-width:none;display:none}
+img.active{display:block}figure.wide img{width:100%;transform:translate(-50%,-50%)}
+#full{position:absolute;bottom:8px;right:9px;background:#17202bd9;color:#fff;padding:6px 9px;border-color:#ffffff4d;font-size:12px}
+p{min-height:3em;margin:10px 0}.chart{padding-top:10px;border-top:1px solid var(--border,#bfcad4)}
+aside{display:flex;gap:5px;align-items:center;flex-wrap:wrap;margin-bottom:9px}aside strong{margin-right:auto}
+aside button{padding:4px 9px;font-size:12px}
+.row{display:grid;grid-template-columns:10em 1fr 5.4em;align-items:center;height:25px;font-variant-numeric:tabular-nums}
+.row b{text-align:right;font-size:13px}.row i{height:9px;background:var(--chart-2,#158a88);border-radius:0 3px 3px 0}.row+.row i{background:var(--chart-4,#b58b47)}
+small{display:block;color:var(--muted-foreground,#4d647a);margin-top:5px}@media(max-width:490px){.row{font-size:12px}body{font-size:13px}button{padding:5px 7px}}
+</style></head><body><main><nav aria-label="Limo CAD views"></nav><figure>
+<img src="module.png" alt="R09 underside with the power PCB attached horizontally" data-label="Module" data-note="The green power board sits beneath the controller on the two turquoise arms. The purple battery lead exits to the side. The yellow Pi power lead clears the floor lights.">
+<img src="stack.png" alt="Complete robot with near wheel hidden" data-label="Installed" style="--zoom:193%" data-note="The controller sits 8 mm farther forward. The near wheel is hidden to expose the board, motor and rear battery.">
+<img src="under.png" alt="View up at the power card and cable exits" data-label="Ports" data-note="The plugs face down for access. The red plug marks the cutoff circuit. Its switch and the two servo cable runs still need physical fitting.">
+<img src="service.png" alt="Power board removed from below" data-label="Board removal" data-note="Exploded view with cables removed. Four M3 screws release the board downward. Support the robot for access and retain the loose nuts.">
+<img src="withdraw.png" alt="Rear removal of the strapped battery" data-label="Battery" style="--zoom:188%" data-note="The K21 shoe slides 170 mm back after disconnection. The power board stays on the arms. The one-piece K22 carrier uses the same feet.">
+<img src="lights.png" alt="Keep-out columns below the four ground illumination guides" data-label="Lights" data-note="The four gold columns represent reserved light paths. All four cleared the board and modeled wiring. Physical brightness and reflections remain untested.">
+<button id="full">Full capture</button></figure><p aria-live="polite"></p>
+<section class="chart"><aside><strong>Estimated drop at the charging face</strong><button id="k21">K21 shoe</button><button id="k22">K22 tray</button></aside>
+<div class="row"><span>Under controller</span><i></i><b></b></div><div class="row"><span>Above battery</span><i></i><b></b></div>
+<small>Closer to zero is better. Both estimates include the 8 mm shift and a 35 g power board. The rear shelf is a mass estimate only.</small></section>
+</main><script>
+const one=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],pics=all('img');
+let btn=pics.map(p=>{let b=document.createElement('button');b.textContent=p.dataset.label;one('nav').append(b);b.onclick=()=>show(p);return b});
+function show(p){pics.forEach((u,j)=>{u.classList.toggle('active',p===u);btn[j].setAttribute('aria-pressed',String(p===u))});one('p').textContent=p.dataset.note}
+one('#full').onclick=()=>one('#full').textContent=one('figure').classList.toggle('wide')?'Detail':'Full capture';
+function chart(key){all('aside button').forEach(b=>b.setAttribute('aria-pressed',String(b.id===key)));(key==='k21'?[3.71,18.78]:[2.84,18.38]).forEach((v,i)=>{all('.row i')[i].style.width=(v*5)+'%';all('.row b')[i].textContent=v.toFixed(1)+' mm'})}
+all('aside button').forEach(b=>b.onclick=()=>chart(b.id));show(pics[0]);chart('k21')
+</script></body></html>

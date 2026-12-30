@@ -1,0 +1,179 @@
+{
+ "source": {
+  "path": "electronics/stack-01/joint.json",
+  "sha256": "f01dbd32a04a0753ab6f03788e56c9a669d0b5ae7e5249c1ec94855d1a38284d",
+  "bytes": 80273
+ },
+ "pitch": [
+  {
+   "nose_down_deg": -12,
+   "ground_lower_bound_mm": 4.106,
+   "body": "K21 shoe bolt 0",
+   "rear_centre_delta_z_mm": -25.192,
+   "rear_centre_x_mm": -111.689,
+   "face_skew_over_44_mm": 9.148,
+   "stop_to_face_skew_over_50_mm": 10.396
+  },
+  {
+   "nose_down_deg": -10,
+   "ground_lower_bound_mm": 7.417,
+   "body": "K21 shoe bolt 0",
+   "rear_centre_delta_z_mm": -21.239,
+   "rear_centre_x_mm": -114.768,
+   "face_skew_over_44_mm": 7.641,
+   "stop_to_face_skew_over_50_mm": 8.682
+  },
+  {
+   "nose_down_deg": -5,
+   "ground_lower_bound_mm": 16.303,
+   "body": "K21 shoe bolt 0",
+   "rear_centre_delta_z_mm": -10.909,
+   "rear_centre_x_mm": -121.848,
+   "face_skew_over_44_mm": 3.835,
+   "stop_to_face_skew_over_50_mm": 4.358
+  },
+  {
+   "nose_down_deg": -3,
+   "ground_lower_bound_mm": 20.088,
+   "body": "K21 shoe bolt 0",
+   "rear_centre_delta_z_mm": -6.61,
+   "rear_centre_x_mm": -124.423,
+   "face_skew_over_44_mm": 2.303,
+   "stop_to_face_skew_over_50_mm": 2.617
+  },
+  {
+   "nose_down_deg": 0,
+   "ground_lower_bound_mm": 25.2,
+   "body": "Head Arm (-11, -34)",
+   "rear_centre_delta_z_mm": 0.0,
+   "rear_centre_x_mm": -128.0,
+   "face_skew_over_44_mm": 0.0,
+   "stop_to_face_skew_over_50_mm": 0.0
+  },
+  {
+   "nose_down_deg": 3,
+   "ground_lower_bound_mm": 24.575,
+   "body": "Head Arm (11, -34)",
+   "rear_centre_delta_z_mm": 6.788,
+   "rear_centre_x_mm": -131.226,
+   "face_skew_over_44_mm": 2.303,
+   "stop_to_face_skew_over_50_mm": 2.617
+  },
+  {
+   "nose_down_deg": 5,
+   "ground_lower_bound_mm": 23.793,
+   "body": "Arm 1",
+   "rear_centre_delta_z_mm": 11.403,
+   "rear_centre_x_mm": -133.178,
+   "face_skew_over_44_mm": 3.835,
+   "stop_to_face_skew_over_50_mm": 4.358
+  },
+  {
+   "nose_down_deg": 10,
+   "ground_lower_bound_mm": 14.341,
+   "body": "Arm 1",
+   "rear_centre_delta_z_mm": 23.214,
+   "rear_centre_x_mm": -137.343,
+   "face_skew_over_44_mm": 7.641,
+   "stop_to_face_skew_over_50_mm": 8.682
+  },
+  {
+   "nose_down_deg": 12,
+   "ground_lower_bound_mm": 10.788,
+   "body": "Arm 1",
+   "rear_centre_delta_z_mm": 28.033,
+   "rear_centre_x_mm": -138.717,
+   "face_skew_over_44_mm": 9.148,
+   "stop_to_face_skew_over_50_mm": 10.396
+  }
+ ],
+ "mass": {
+  "source": {
+   "path": "electronics/docking/side/balance/measurements.json",
+   "sha256": "42b7b2e1738fd938ef1c657cd921d2423299e99240dc2b21c110ab92041efc07",
+   "bytes": 3920
+  },
+  "electronics_g_x_z": {
+   "R09": [
+    270.265247,
+    91.18776889507735,
+    153.52365231570082
+   ],
+   "G": [
+    35,
+    93,
+    101
+   ],
+   "A110B": [
+    510,
+    -54.5,
+    58
+   ]
+  },
+  "sliced": {
+   "frame": {
+    "source": {
+     "path": "design/roller-k21/chassis/verified.json",
+     "sha256": "2f105ee6b59a1ac38d185329f3c6f38711c123ca750600a6cc82ffd6976408c9",
+     "bytes": 7915
+    },
+    "grams": 171.89242553710938
+   },
+   "K21 cradle": {
+    "source": {
+     "path": "design/roller-k21/cradle/verified.json",
+     "sha256": "66075529fbe89c6a79a0a2bf36342ee2f4f5696155d4ec5c0f0c33afa5a7e34f",
+     "bytes": 5379
+    },
+    "grams": 92.2610092163086
+   },
+   "K21 shoe": {
+    "source": {
+     "path": "design/roller-k21/shoe/verified.json",
+     "sha256": "40a597167a5bd2c2890940e0125dd041526ddb494c9a40b9bc678eb3936f8aed",
+     "bytes": 4897
+    },
+    "grams": 24.457538604736328
+   }
+  },
+  "material_density_g_cm3": 1.28,
+  "examples": [
+   {
+    "estimated_fraction_of_unsliced_solid": 0,
+    "plastic_g": 0.0,
+    "forward_gmm": 104.88,
+    "downward_gmm": 25670.52,
+    "nose_down_deg": 0.234,
+    "rear_centre_dz_mm": 0.524,
+    "shift_R09_forward_for_trim_mm": -0.388
+   },
+   {
+    "estimated_fraction_of_unsliced_solid": 0.45,
+    "plastic_g": 317.81,
+    "forward_gmm": -2677.37,
+    "downward_gmm": 40125.45,
+    "nose_down_deg": -3.817,
+    "rear_centre_dz_mm": -8.378,
+    "shift_R09_forward_for_trim_mm": 9.906
+   },
+   {
+    "estimated_fraction_of_unsliced_solid": 0.7,
+    "plastic_g": 334.04,
+    "forward_gmm": -1859.78,
+    "downward_gmm": 40720.11,
+    "nose_down_deg": -2.615,
+    "rear_centre_dz_mm": -5.772,
+    "shift_R09_forward_for_trim_mm": 6.881
+   },
+   {
+    "estimated_fraction_of_unsliced_solid": 1.0,
+    "plastic_g": 353.51,
+    "forward_gmm": -878.67,
+    "downward_gmm": 41433.71,
+    "nose_down_deg": -1.215,
+    "rear_centre_dz_mm": -2.699,
+    "shift_R09_forward_for_trim_mm": 3.251
+   }
+  ]
+ }
+}

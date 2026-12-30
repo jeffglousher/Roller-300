@@ -84,7 +84,7 @@ button{padding:6px 8px}
 <h3>5.0–5.5 V at the controller</h3>
 <p>Pixracer or Pro · target 5.3 V at source</p>
 <div class="tree">
-<div class="leaf"><strong>Six-pin JST-GH</strong>1 and 2 supply · 5 and 6 return.<small>3 and 4 reserved for analog sensing.</small></div>
+<div class="leaf"><strong>Six-pin JST-GH</strong>1 and 2 supply · 5 and 6 return.<small>3 measures total current, 4 measures battery bus voltage.</small></div>
 <div class="leaf"><strong>Controller and peripherals</strong>2.5 A source target. Qualify the cable separately at the actual load.</div>
 <div class="leaf"><strong>OUT1 left · OUT2 right</strong>PWM and reference ground only.<small>Servo power stays on the vehicle.</small></div>
 </div>
@@ -104,7 +104,7 @@ const get=id=>document.getElementById(id);
 const states={
 run:'Both computers have power. The Pi supplies its own USB devices. J4 provides no supply to the Pi.',
 pi:'Only the Pixracer remains supplied. It must expire stale commands and disarm. Verify that serial signals cannot backfeed the Pi.',
-fc:'The Pi can remain powered, but it has no drive controller. Require independent drive isolation and deliberate rearming after recovery.',
+fc:'The Pi may stay on. Controller telemetry is unavailable. Verify that both sense paths open. Require independent drive isolation and deliberate rearming after recovery.',
 usb:'After a fault, disable U8 and hold the camera off. The Pi and controller should stay up. Inhibit motion if the missing view is required.',
 drive:'Both servo feeds are physically cut outside the brain. The Pi, cameras and Pixracer should retain power. A reset must leave drive inhibited.'
 };

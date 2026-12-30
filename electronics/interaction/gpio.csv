@@ -1,0 +1,13 @@
+J1,BCM,R09_function,proposed_net,use
+12,18,IO18,PCM_CK,BCLK to both mics and amp via R29
+35,19,IO19,PCM_WS,WS to both mics and amp via R30
+38,20,IO20,MIC_SD,Shared left and right microphone data to Pi
+40,21,IO21,SPK_SD,Pi audio data to amplifier
+15,22,IO22,AMP_EN,Active high left channel playback
+29,5,IO5,MIC_EN,Both microphones and live indicator
+19,10,MOSI,EP_TX,SPI0 MOSI to display via R31
+23,11,SCLK,EP_CK,SPI0 SCLK to display via R32
+24,8,CE0,EP_CS_N,SPI0 CE0
+7,4,IO4,EP_RST_N,Display reset. Keep 1-Wire off GPIO4
+31,6,IO6,EP_BUSY,Input from display via R34
+26,7,CE1,EP_DC,Display command or data. Disable CE1

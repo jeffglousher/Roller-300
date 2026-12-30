@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>R07 camera mount and M4 wheel</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,CanvasText);font:14px/1.46 var(--font-sans,system-ui,sans-serif)}main{max-width:940px;margin:auto}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+h3{font-weight:600;font-size:15px;margin:0 0 7px}p{margin:7px 0}
+small,figcaption{font-size:12px;color:var(--muted-foreground,#84909b)}b{font-weight:600}
+figure{margin:0}figcaption{margin:6px 0;min-height:4.4em}
+.scene{aspect-ratio:1.25;background:#292c33;border-radius:var(--radius,9px);position:relative;overflow:hidden}
+img{display:block;position:absolute;width:220%;height:auto;left:-79%;top:-41.5%}
+.scene img[data-wheel]{width:231%;left:-86.5%;top:-49%}
+.scene img[data-track]{width:231%;left:-86.5%;top:-49%}
+.scene img[data-cradle],.scene img[data-socket]{top:-41.5%}
+[hidden]{display:none!important}
+nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin-bottom:9px}
+button{color:inherit;background:none;border:1px solid var(--border,#83909c6b);border-radius:var(--radius,6px);font:inherit;font-size:12px;padding:4px 8px;cursor:pointer}
+button[aria-pressed=true]{background:#188d8d20;border-color:var(--chart-2,#299892);font-weight:600}
+.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--border,#8885);border-bottom:1px solid var(--border,#8885);padding:10px 0;margin:10px 0}
+.path{display:flex;align-items:center;gap:8px;flex-wrap:wrap}i{color:var(--chart-2,#25978f);font-style:normal}
+.strip{display:flex;align-items:center;gap:9px;font-size:12px;margin-bottom:8px}
+.marks{display:flex;background:#303943;border:1px solid #6f7885;flex:1;height:13px;border-radius:3px;overflow:hidden}
+.marks span{width:100%;background:linear-gradient(to right,#f1eee1 50%,transparent 50%);background-size:calc(100% / 24) 100%}
+@media(max-width:640px){.grid{grid-template-columns:1fr}figcaption{min-height:0}nav{margin-bottom:6px}}
+</style></head><body><main>
+<div class="grid">
+<section>
+<h3>Plug-in thermal camera</h3>
+<nav aria-label="Camera views"><button aria-pressed="true">Lift out</button><button aria-pressed="false">Socket</button><button aria-pressed="false">Seated</button><button aria-pressed="false">Case</button></nav>
+<figure><div class="scene">
+<img src="module/lift.png" alt="A TOPDON camera gauge above two teal support rails and a vertical USB-C port">
+<img hidden data-socket src="module/socket.png" alt="Four recessed screws through two printed rails, USB-C centered between them">
+<img hidden data-cradle src="module/cradle.png" alt="Camera seated in teal rails with the Pixracer and Pi behind it">
+<img hidden src="module/installed.png" alt="Closed case with a raised camera bay and offset thermal aperture">
+</div><figcaption aria-live="polite">Remove the lid and front mask, then lift the camera straight up. The teal guides take side loads off the USB-C plug.</figcaption></figure>
+</section>
+<section>
+<h3>Print the track into the wheel</h3>
+<nav aria-label="Wheel views"><button aria-pressed="true">Inboard</button><button aria-pressed="false">Angle</button></nav>
+<figure><div class="scene">
+<img data-track src="encoder/track.png" alt="Inboard face of the dark M4 wheel with a flush band of 24 white PETG sectors">
+<img hidden data-wheel src="encoder/wheel.png" alt="Angled view of the integral M4 wheel, showing the journal and the two-color inboard lip">
+</div><figcaption aria-live="polite">24 white sectors share the existing 6.2 mm lip with the dark wheel. The faces are flush. The tread and axle stay unchanged.</figcaption></figure>
+<div class="strip"><div class="marks"><span></span></div>24 pulses / turn</div>
+</section>
+</div>
+<div class="line"><div class="path"><b>Pi USB host</b><i>→</i>OTG jumper<i>→</i>J8 Micro-B<i>→</i>carrier traces<i>→</i>J7 USB-C<i>→</i><b>TOPDON</b></div></div>
+<p><b>Fit checks</b> · Four M2.5 mounts on a 14 × 28 mm pattern. The raised lid leaves 1.53 mm inside the nominal wheel circle. Check the real plug, case and lens before fixing the dimensions.</p>
+<p><small>Native CAD studies · USB circuits pending · Geometry only, no printer settings or machine instructions</small></p>
+</main>
+<script>
+const notes=[['Four screws hold the printed guides around the upward-facing J7 socket. The smaller port at the rear is J8 for the Pi lead.','The camera sits on two ledges. The lid holds it down through compliant pads. The visible lens offset is provisional.','The 4 mm rise allows for the socket and a conservative 42 mm camera body. The open thermal aperture follows the lens.'],['The test piece repeats three cycles at the wheel radius. Check reflected contrast at 13.4 mm before enabling speed feedback.']];
+document.querySelectorAll('section').forEach((s,i)=>{
+ const btns=[...s.querySelectorAll('button')],pics=[...s.querySelectorAll('img')],caption=s.querySelector('figcaption'),copy=[caption.textContent,...notes[i]];
+ btns.forEach((b,j)=>b.addEventListener('click',()=>{
+  btns.forEach((c,k)=>{c.setAttribute('aria-pressed',String(j===k));pics[k].hidden=j!==k});
+  caption.textContent=copy[j];
+ }));
+});
+</script></body></html>

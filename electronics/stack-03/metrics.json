@@ -1,0 +1,672 @@
+{
+ "model": {
+  "path": "electronics/stack-03/S03.limo",
+  "sha256": "0dbedb934b6f9fc3aa72413bf70fa149adac1083ab0f3f85390ffa3a6823cc8a",
+  "bytes": 4856130
+ },
+ "script": {
+  "path": "electronics/stack-03/assess.py",
+  "sha256": "b93efaea3d7002ab700702449ee7e3ab3d607705acc456351b62298115e4b715",
+  "bytes": 5845
+ },
+ "sources": [
+  {
+   "path": "electronics/stack-03/assembly.json",
+   "sha256": "c140fe45ef9d62a75159b5474881f1ade2c6a42a534c16869d11648037f948c8",
+   "bytes": 84482
+  },
+  {
+   "path": "electronics/stack-03/slices.json",
+   "sha256": "cbaf940242673e7c4c12a869035e5dedb9899ca260ad3c575fd4792bf90949d6",
+   "bytes": 2489
+  },
+  {
+   "path": "electronics/stack-03/supported.json",
+   "sha256": "5b2802b7ef78403e015a3a0886717cd7ac824216786985922a76de60f8d2429e",
+   "bytes": 3374
+  },
+  {
+   "path": "electronics/stack-03/k22.json",
+   "sha256": "c273afb89982d504e03b2cd5e51a930ddf7a2ced374860d0ba8c24751c2f7bcd",
+   "bytes": 2203
+  },
+  {
+   "path": "electronics/stack-01/joint-static.json",
+   "sha256": "ba34382ecc50d63c5b6c9ed41c6de46aadde088b11b18a16ac96dc6e6146a8f3",
+   "bytes": 4671
+  },
+  {
+   "path": "design/roller-k22/carrier/build.json",
+   "sha256": "0ca4922152d29eec13d998adb950fe81e1ba34041d794d62f3a265166101bed7",
+   "bytes": 3919
+  },
+  {
+   "path": "design/roller-k22/plate/verified.json",
+   "sha256": "586577487b25dc1331a29a85918cb028772aeabfe9e1429aca82c416919a3495",
+   "bytes": 5661
+  },
+  {
+   "path": "electronics/stack-03/slices.py",
+   "sha256": "181944fb1197396bd189dfd7c57960083580a87cba66065decaae3d31321a77a",
+   "bytes": 3507
+  },
+  {
+   "path": "electronics/hub-r09/fit.py",
+   "sha256": "955c24a419654e4337b9cfaa74636ba4f7ea2bef7555e7af358b33e033595b87",
+   "bytes": 10717
+  }
+ ],
+ "power_connectors": {
+  "J1": {
+   "part": "BM06B-GHS-TBT",
+   "anchor_world": [
+    97.55,
+    0.0,
+    100.5
+   ],
+   "exit_axis": "-Z",
+   "gauge": "J1 POWER",
+   "bounds": [
+    [
+     94.0,
+     -5.75,
+     83.5
+    ],
+    [
+     101.0,
+     5.75,
+     93.5
+    ]
+   ]
+  },
+  "J2": {
+   "part": "USB4105-GF-A",
+   "anchor_world": [
+    87.0,
+    -30.325,
+    100.5
+   ],
+   "exit_axis": "-Y",
+   "gauge": "J2 C exposed",
+   "bounds": [
+    [
+     81.0,
+     -56.5,
+     93.0999984741211
+    ],
+    [
+     93.0,
+     -34.5,
+     101.0999984741211
+    ]
+   ]
+  },
+  "J3": {
+   "part": "USB1130-15-A",
+   "anchor_world": [
+    88.01,
+    35.0,
+    100.5
+   ],
+   "exit_axis": "+X",
+   "gauge": "J3 A exposed",
+   "bounds": [
+    [
+     101.5,
+     27.0,
+     89.69999694824219
+    ],
+    [
+     131.0,
+     43.0,
+     100.69999694824219
+    ]
+   ]
+  },
+  "J4": {
+   "part": "39-28-1023",
+   "anchor_world": [
+    71.0,
+    -28.5,
+    100.5
+   ],
+   "exit_axis": "-Z",
+   "gauge": "J4 CUT",
+   "bounds": [
+    [
+     66.0,
+     -34.0,
+     68.5
+    ],
+    [
+     76.0,
+     -23.0,
+     85.5
+    ]
+   ]
+  },
+  "J5": {
+   "part": "61300311121",
+   "anchor_world": [
+    49.0,
+    10.46,
+    100.5
+   ],
+   "exit_axis": "-Z",
+   "gauge": "J5 plug",
+   "bounds": [
+    [
+     46.0,
+     8.5,
+     77.5
+    ],
+    [
+     52.0,
+     17.5,
+     89.0
+    ]
+   ]
+  },
+  "J6": {
+   "part": "61300311121",
+   "anchor_world": [
+    49.0,
+    21.46,
+    100.5
+   ],
+   "exit_axis": "-Z",
+   "gauge": "J6 plug",
+   "bounds": [
+    [
+     46.0,
+     19.5,
+     77.5
+    ],
+    [
+     52.0,
+     28.5,
+     89.0
+    ]
+   ]
+  },
+  "J7": {
+   "part": "61300311121",
+   "anchor_world": [
+    97.0,
+    8.46,
+    100.5
+   ],
+   "exit_axis": "-Z",
+   "gauge": "J7 plug",
+   "bounds": [
+    [
+     94.0,
+     6.5,
+     77.5
+    ],
+    [
+     100.0,
+     15.5,
+     89.0
+    ]
+   ]
+  },
+  "J8": {
+   "part": "61300311121",
+   "anchor_world": [
+    97.0,
+    19.46,
+    100.5
+   ],
+   "exit_axis": "-Z",
+   "gauge": "J8 plug",
+   "bounds": [
+    [
+     94.0,
+     17.5,
+     77.5
+    ],
+    [
+     100.0,
+     26.5,
+     89.0
+    ]
+   ]
+  },
+  "J9": {
+   "part": "BM04B-SRSS-TB",
+   "anchor_world": [
+    98.0,
+    -21.5,
+    100.5
+   ],
+   "exit_axis": "-Z",
+   "gauge": "J9 SERVICE",
+   "bounds": [
+    [
+     95.0,
+     -25.5,
+     79.5
+    ],
+    [
+     101.0,
+     -17.5,
+     93.5
+    ]
+   ]
+  },
+  "J10": {
+   "part": "61300311121",
+   "anchor_world": [
+    49.0,
+    -24.6,
+    100.5
+   ],
+   "exit_axis": "-Z",
+   "gauge": "J10 plug",
+   "bounds": [
+    [
+     46.0,
+     -26.559999465942383,
+     77.5
+    ],
+    [
+     52.0,
+     -17.559999465942383,
+     89.0
+    ]
+   ]
+  }
+ },
+ "old": {
+  "rigid": {
+   "bounds": [
+    [
+     34.812,
+     -47.0,
+     58.0
+    ],
+    [
+     137.112,
+     94.0,
+     197.2
+    ]
+   ],
+   "span_mm": [
+    102.3,
+    141.0,
+    139.2
+   ]
+  },
+  "plus_routes": {
+   "bounds": [
+    [
+     14.255,
+     -47.0,
+     54.7
+    ],
+    [
+     137.112,
+     99.297,
+     197.2
+    ]
+   ],
+   "span_mm": [
+    122.86,
+    146.3,
+    142.5
+   ]
+  }
+ },
+ "current": {
+  "rigid": {
+   "bounds": [
+    [
+     42.812,
+     -56.5,
+     68.5
+    ],
+    [
+     145.112,
+     52.0,
+     197.2
+    ]
+   ],
+   "span_mm": [
+    102.3,
+    108.5,
+    128.7
+   ]
+  },
+  "plus_routes": {
+   "bounds": [
+    [
+     26.25,
+     -76.3,
+     54.7
+    ],
+    [
+     145.112,
+     65.9,
+     197.2
+    ]
+   ],
+   "span_mm": [
+    118.86,
+    142.2,
+    142.5
+   ]
+  }
+ },
+ "pitch": [
+  {
+   "nose_down_deg": -12,
+   "ground_lower_bound_mm": 4.106,
+   "body": "K21 shoe bolt 0",
+   "rear_centre_delta_z_mm": -25.192,
+   "rear_centre_x_mm": -111.689,
+   "face_skew_over_44_mm": 9.148,
+   "stop_to_face_skew_over_50_mm": 10.396
+  },
+  {
+   "nose_down_deg": -10,
+   "ground_lower_bound_mm": 7.417,
+   "body": "K21 shoe bolt 0",
+   "rear_centre_delta_z_mm": -21.239,
+   "rear_centre_x_mm": -114.768,
+   "face_skew_over_44_mm": 7.641,
+   "stop_to_face_skew_over_50_mm": 8.682
+  },
+  {
+   "nose_down_deg": -5,
+   "ground_lower_bound_mm": 16.303,
+   "body": "K21 shoe bolt 0",
+   "rear_centre_delta_z_mm": -10.909,
+   "rear_centre_x_mm": -121.848,
+   "face_skew_over_44_mm": 3.835,
+   "stop_to_face_skew_over_50_mm": 4.358
+  },
+  {
+   "nose_down_deg": -3,
+   "ground_lower_bound_mm": 20.088,
+   "body": "K21 shoe bolt 0",
+   "rear_centre_delta_z_mm": -6.61,
+   "rear_centre_x_mm": -124.423,
+   "face_skew_over_44_mm": 2.303,
+   "stop_to_face_skew_over_50_mm": 2.617
+  },
+  {
+   "nose_down_deg": 0,
+   "ground_lower_bound_mm": 25.2,
+   "body": "Head Arm (-11, -34)",
+   "rear_centre_delta_z_mm": 0.0,
+   "rear_centre_x_mm": -128.0,
+   "face_skew_over_44_mm": 0.0,
+   "stop_to_face_skew_over_50_mm": 0.0
+  },
+  {
+   "nose_down_deg": 3,
+   "ground_lower_bound_mm": 24.575,
+   "body": "Head Arm (11, -34)",
+   "rear_centre_delta_z_mm": 6.788,
+   "rear_centre_x_mm": -131.226,
+   "face_skew_over_44_mm": 2.303,
+   "stop_to_face_skew_over_50_mm": 2.617
+  },
+  {
+   "nose_down_deg": 5,
+   "ground_lower_bound_mm": 24.308,
+   "body": "Head Arm (11, -34)",
+   "rear_centre_delta_z_mm": 11.403,
+   "rear_centre_x_mm": -133.178,
+   "face_skew_over_44_mm": 3.835,
+   "stop_to_face_skew_over_50_mm": 4.358
+  },
+  {
+   "nose_down_deg": 10,
+   "ground_lower_bound_mm": 15.904,
+   "body": "Arm -1",
+   "rear_centre_delta_z_mm": 23.214,
+   "rear_centre_x_mm": -137.343,
+   "face_skew_over_44_mm": 7.641,
+   "stop_to_face_skew_over_50_mm": 8.682
+  },
+  {
+   "nose_down_deg": 12,
+   "ground_lower_bound_mm": 12.659,
+   "body": "Arm -1",
+   "rear_centre_delta_z_mm": 28.033,
+   "rear_centre_x_mm": -138.717,
+   "face_skew_over_44_mm": 9.148,
+   "stop_to_face_skew_over_50_mm": 10.396
+  }
+ ],
+ "balance": {
+  "K21": {
+   "masses_g_x_z": {
+    "R09": [
+     270.265247,
+     99.18776889507735,
+     153.52365231570082
+    ],
+    "G": [
+     35,
+     73,
+     95
+    ],
+    "A110B": [
+     510,
+     -54.5,
+     58
+    ],
+    "frame": [
+     171.89242553710938,
+     -0.0,
+     99.235
+    ],
+    "K21 cradle": [
+     92.2610092163086,
+     -29.618,
+     45.192
+    ],
+    "K21 shoe": [
+     24.457538604736328,
+     -62.203,
+     36.284
+    ],
+    "Arm 1": [
+     17.7334,
+     42.809,
+     84.164
+    ],
+    "Arm -1": [
+     17.4967,
+     42.356,
+     83.794
+    ]
+   },
+   "under": {
+    "front_gmm": -1186.67,
+    "down_gmm": 40639.72,
+    "nose_down_deg": -1.67,
+    "rear_dz_mm": -3.71
+   },
+   "rear": {
+    "front_gmm": -6156.67,
+    "down_gmm": 39852.22,
+    "nose_down_deg": -8.78,
+    "rear_dz_mm": -18.78
+   },
+   "board_grams": {
+    "25": {
+     "front_gmm": -1916.67,
+     "down_gmm": 40359.72,
+     "nose_down_deg": -2.72,
+     "rear_dz_mm": -6.0
+    },
+    "35": {
+     "front_gmm": -1186.67,
+     "down_gmm": 40639.72,
+     "nose_down_deg": -1.67,
+     "rear_dz_mm": -3.71
+    },
+    "45": {
+     "front_gmm": -456.67,
+     "down_gmm": 40919.72,
+     "nose_down_deg": -0.64,
+     "rear_dz_mm": -1.42
+    }
+   }
+  },
+  "K22": {
+   "masses_g_x_z": {
+    "R09": [
+     270.265247,
+     99.18776889507735,
+     153.52365231570082
+    ],
+    "G": [
+     35,
+     73,
+     95
+    ],
+    "A110B": [
+     510,
+     -54.5,
+     58
+    ],
+    "frame": [
+     171.89242553710938,
+     -0.0,
+     99.235
+    ],
+    "Arm 1": [
+     17.7334,
+     42.809,
+     84.164
+    ],
+    "Arm -1": [
+     17.4967,
+     42.356,
+     83.794
+    ],
+    "K22 carrier": [
+     103.35469055175781,
+     -38.212857300380946,
+     43.473768551793576
+    ]
+   },
+   "under": {
+    "front_gmm": -882.23,
+    "down_gmm": 39559.62,
+    "nose_down_deg": -1.28,
+    "rear_dz_mm": -2.84
+   },
+   "rear": {
+    "front_gmm": -5852.23,
+    "down_gmm": 38772.12,
+    "nose_down_deg": -8.58,
+    "rear_dz_mm": -18.38
+   },
+   "board_grams": {
+    "25": {
+     "front_gmm": -1612.23,
+     "down_gmm": 39279.62,
+     "nose_down_deg": -2.35,
+     "rear_dz_mm": -5.19
+    },
+    "35": {
+     "front_gmm": -882.23,
+     "down_gmm": 39559.62,
+     "nose_down_deg": -1.28,
+     "rear_dz_mm": -2.84
+    },
+    "45": {
+     "front_gmm": -152.23,
+     "down_gmm": 39839.62,
+     "nose_down_deg": -0.22,
+     "rear_dz_mm": -0.49
+    }
+   }
+  },
+  "supported_arms_consumption_g": 39.729600000000005,
+  "unsupported_arm_mass_proxy_g": 35.2301
+ },
+ "optics": {
+  "Floor": {
+   "angles_deg": [
+    41,
+    66
+   ],
+   "origin": [
+    119.812,
+    0,
+    115
+   ],
+   "bounds_screened": 5861,
+   "nearest_axis_exclusions": [
+    [
+     2.444,
+     "PWM1 2"
+    ],
+    [
+     3.453,
+     "PWM2 3"
+    ],
+    [
+     3.478,
+     "PWM2 2"
+    ],
+    [
+     4.313,
+     "PWM1 1"
+    ]
+   ],
+   "candidates": []
+  },
+  "Thermal": {
+   "angles_deg": [
+    56,
+    42
+   ],
+   "origin": [
+    145.112,
+    13,
+    173.2
+   ],
+   "bounds_screened": 5861,
+   "nearest_axis_exclusions": [],
+   "candidates": []
+  },
+  "Depth": {
+   "angles_deg": [
+    60,
+    60
+   ],
+   "origin": [
+    145.162,
+    0,
+    128
+   ],
+   "bounds_screened": 5861,
+   "nearest_axis_exclusions": [],
+   "candidates": []
+  },
+  "Light (110.812, -22)": {
+   "min_bounds_gap": 6.612,
+   "nearest": "G PCB"
+  },
+  "Light (110.812, 22)": {
+   "min_bounds_gap": 1.8,
+   "nearest": "J3 A exposed"
+  },
+  "Light (130.812, -22)": {
+   "min_bounds_gap": 17.0286,
+   "nearest": "Arm -1 triangle 864"
+  },
+  "Light (130.812, 22)": {
+   "min_bounds_gap": 1.8,
+   "nearest": "J3 A exposed"
+  }
+ }
+}

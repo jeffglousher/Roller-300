@@ -1,12 +1,18 @@
 # Roller 300 electronics
 
+**[K19 integration review · 30 December 2026](stack-audit/README.md)** · [Native fit study](stack-audit/K19-fit.limo) · [Current purchasing assumptions](cost-review/pcbway/README.md). Use R09 and E04 G for design work. The inventory, earlier harness sheets and costing records include older revisions. The rear battery and its C1 plug reservation intersect K19. No fabrication or powered operation is released.
+
 **R09 is the active design.** The board supplier delivers two fully soldered carriers, including every fitted connector and USB shield tab. At home, 3D print the housing and mounts, install the Pi and Pixracer and plug in the cameras and harnesses. No soldering or crimping at home. Use one carrier design and common housing for the original Pixracer in unit A and the mRo Pixracer Pro M10064C in unit B. Verify each controller's mounts separately. Keep drive power, protection and the replaceable vehicle adapter on the vehicle side.
 
 [Home assembly](hub-r09/assembly.md) · [PCB assembly](hub-r09/factory.md) · [Carrier and cost review](hub-r09/README.md) · [Assembly views](hub-r09/review.html) · [Two-unit parts](hub-r09/components.csv) · [Controller differences](hub-r06/package/controllers.md) · [KiCad board](hub-r09/Hub.kicad_pcb) · [Connections](hub-r09/interfaces.csv) · [Inventory](inventory.csv) · [Control contract](control.md)
 
+**I2 interaction draft** · [Four-mic voice bearing and 2.8-inch touch display](interaction-02/README.md) · [Options](interaction-02/options.html) · [KiCad schematic](interaction-02/Interaction2.pdf) · [Checks](interaction-02/checks.json). The USB array shares a proposed powered hub with thermal. The display reuses the spare B supply and I²C branch. Hub power, assembly fit and routing remain open. [I1](interaction/README.md) is superseded for planning. The R09 and E04 layouts are unchanged.
+
 ## First build
 
-[Power architecture](hub-r09/power.md) · [Interactive power paths](hub-r09/power.html) · [Test register](hub-r09/power-tests.csv). The removable brain requires PI PWR and FC POWER. The Pi powers its USB host, CSI and the carrier. The vehicle supplies the actuators separately.
+**[E04 Rev G USB-C power board](power/rev-g/README.md)** is the current power draft. [Routed board](power/rev-g/Power.kicad_pcb) · [Schematic](power/rev-g/Power.pdf) · [Rear dock target](docking/side/README.md). One proposed A110B USB-C output supplies the board. It supplies PI PWR, FC POWER and two independently protected wheels. The Pi powers its USB host, CSI and the carrier. Keep the [Rev D and K12 study](power/usb-pd/README.md) for history.
+
+Keep the [Rev C battery input](power/board/README.md), [power architecture](hub-r09/power.md), [battery diagram](hub-r09/power-trace.html), [tests](hub-r09/power-tests.csv), [mount](power/board/installation.md) and [cost estimate](power/board/cost.csv) as baseline records. Their XT30 input, cable assumptions and pricing apply to Rev C.
 
 | Function | Selected hardware and responsibility |
 |---|---|
@@ -16,9 +22,9 @@
 | Ground tracking | Camera Module 3 Standard on CSI facing down. Four white floor LEDs on one normally off circuit. Estimate travel only after testing exposure, camera timing and pitch compensation. |
 | Local sensing | HDC2080 for enclosure temperature and humidity. INA219 for the depth supply. Use Pixracer motion data. |
 
-The [design methodology](design-methodology.md) specifies Pixhawk DS-009 for vehicle interfaces and 3.3 V Qwiic for local I²C. See [what the carrier connects](hub-r09/README.md#what-the-carrier-connects) and the [cable list](hub-r09/cables.md). Keep the straight JST-GH six-pin telemetry cable captive and route the separate analog POWER lead from the vehicle. These plugs fit the same sockets but have different pin assignments. Give both servos independent signal paths and protected power branches. The Pi has its own feed.
+The [design methodology](design-methodology.md) specifies Pixhawk DS-009 for vehicle interfaces and 3.3 V Qwiic for local I²C. See [what the carrier connects](hub-r09/README.md#what-the-carrier-connects) and the [cable list](hub-r09/cables.md). Keep the straight JST-GH six-pin telemetry cable captive and route the separate analog POWER lead from the vehicle. These plugs fit the same sockets but have different pin assignments. Give the wheels independent commands and one shared, protected drive supply with a physical cutoff.
 
-Leave the second range port and accelerometer unpopulated. Reserve two inputs for optional wheel readers. Omit a second controller PCB, extra radio and IR flood. Keep analog battery telemetry on the existing Pixracer POWER port and defer its monitor. Earlier designs are archived locally. R05 supplied the checked electrical core. R09 retains the M5 interface, puts the Pi and every fitted part on top, moves one bridge fixing and supersedes the R08 assembly and cost assumptions. At home, plug both Micro-B leads and the camera ribbon into the Pi before seating it and fitting the printed bridge.
+Leave the second range port and accelerometer unpopulated. Reserve two inputs for optional wheel readers. Omit a second controller PCB, extra radio and IR flood. The [battery monitor draft](power/README.md) adds total current and bus voltage on the existing six-wire Pixracer POWER lead. The vehicle power PCB carries the sensing circuit. Earlier designs are archived locally. R05 supplied the checked electrical core. R09 retains the M5 interface, puts the Pi and every fitted part on top, moves one bridge fixing and supersedes the R08 assembly and cost assumptions. At home, plug both Micro-B leads and the camera ribbon into the Pi before seating it and fitting the printed bridge.
 
 ## Fit decision
 

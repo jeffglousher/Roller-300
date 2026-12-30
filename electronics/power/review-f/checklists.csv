@@ -1,0 +1,177 @@
+Checklist,Item,Requirement
+checklist_example.md,1,Every production component must have a non-empty Reference.
+checklist_example.md,2,Every production component must have a concrete Value.
+checklist_example.md,3,"Placeholder values such as `R`, `C`, `L`, `D`, `Q`, `U`, and `J` should be replaced."
+checklist_example.md,4,Every production component should have a Footprint.
+checklist_example.md,5,"Datasheet should be filled for ICs, connectors, regulators, and special parts."
+checklist_example.md,6,The schematic should not contain unintentionally floating pins.
+checklist_example.md,7,Intentional unconnected pins should use no-connect markers.
+checklist_example.md,8,Power rails should use clear and consistent net names.
+checklist_example.md,9,Global labels should be used only when cross-sheet connectivity is intended.
+checklist_example.md,10,Power inputs should show polarity and expected voltage.
+checklist_example.md,11,Regulators should include input and output capacitors according to datasheets.
+checklist_example.md,12,IC power pins should have nearby decoupling capacitors.
+checklist_example.md,13,IC supply rails should stay within recommended operating conditions from datasheets.
+checklist_example.md,14,Exposed pads and special ground pins should follow datasheet guidance.
+checklist_example.md,15,Each IC should have a matching local datasheet or a clear datasheet path in the schematic.
+checklist_example.md,16,"Reset, enable, boot, mode, address, and strap pins should have intentional states."
+checklist_example.md,17,"Required reference, regulator, charge-pump, or internal LDO capacitors should be present."
+checklist_example.md,18,"Clock, crystal, and oscillator pins should match datasheet requirements."
+checklist_example.md,19,Unused IC pins should follow datasheet guidance.
+checklist_example.md,20,Interface pins should connect to compatible voltage domains.
+checklist_example.md,21,Differential or high-speed signals should preserve polarity and required termination.
+checklist_example.md,22,Components excluded from BOM or board should be intentional.
+checklist_example.md,23,Footprints should match package and assembly intent.
+checklist_example.md,24,Test points should be considered for important rails and programming/debug signals.
+motor_driver.md,1,Each motor-driver VM/VBB/VBAT supply pin must have datasheet-required local ceramic bypass capacitance.
+motor_driver.md,2,"Each motor-driver supply rail should have local bulk capacitance sized for startup, braking, and cable/load transients."
+motor_driver.md,3,The bulk capacitor voltage rating should exceed the worst-case supply voltage with margin.
+motor_driver.md,4,"Bulk capacitors should be near the board power entry or motor driver supply path, use low ESR where appropriate, and connect to power/ground planes with enough vias for current."
+motor_driver.md,5,Small high-frequency bypass capacitors should be closest to the driver or power stage pins; larger capacitors should follow after the smaller local capacitors.
+motor_driver.md,6,"Motor supply entry connectors, fuses, switches, and traces must be rated for continuous and startup/stall current."
+motor_driver.md,7,"If motor power is annotated in the schematic, compute nominal current from `I = P / V` and use it in the power-path review."
+motor_driver.md,8,Motor outputs must route directly to the intended motor connector/load pins with polarity documented.
+motor_driver.md,9,"Output connector current, voltage, wire gauge, and temperature ratings must be checked against continuous and startup/stall current."
+motor_driver.md,10,"Inductive-load protection, snubbers, TVS, or EMI parts should be considered when cable length or motor environment is unknown."
+motor_driver.md,11,High-current output nets must be called out for later PCB trace-width and copper-area review.
+motor_driver.md,12,Input pins must have defined controller voltage domains and safe startup/reset states.
+motor_driver.md,13,"Enable, sleep, mode, brake/coast, and fault pins must have intentional states."
+motor_driver.md,14,"Current-sense resistors must include value, package, power rating, tolerance, and pulse capability."
+motor_driver.md,15,"Use the actual resistor datasheet when available. As a rough default only, common chip-resistor package power ratings are: 0201 1/20 W, 0402 1/16 W, 0603 1/10 W, 0805 1/8 W, 1206 1/4 W, 1210 1/3 W, 1812 1/2 W, 2010 3/4 W, 2512 1 W."
+motor_driver.md,16,Current-limit equations from the datasheet must be evaluated using schematic resistor values and reference voltages.
+motor_driver.md,17,Sense traces should be reviewed for Kelvin routing when current accuracy matters.
+motor_driver.md,18,"For FOC/current-loop designs, current-sense topology and ADC sampling timing should be reviewed with `current_sensing.md` and `motor_control_foc.md`."
+motor_driver.md,19,"For integrated current-sense amplifiers, check required filtering/decoupling on SPx/SNx or equivalent sense pins and preserve differential symmetry where the datasheet expects it."
+motor_driver.md,20,"Fault, overcurrent, thermal-warning, and diagnostic outputs should connect to the controller or have a documented reason for being unused."
+motor_driver.md,21,Exposed pads and thermal pins must connect as the datasheet requires.
+motor_driver.md,22,"PCB review must check driver copper area, thermal vias, high-current loops, and separation from sensitive inputs."
+motor_driver.md,23,"A continuous low-impedance ground return is preferred; analog, digital, and power regions may be partitioned, but should not create broken return paths or accidental ground-plane slots."
+motor_driver.md,24,"High-current motor/output loops, bootstrap circuits, charge pumps, switch nodes, and power-stage FETs should be routed away from sensitive analog and digital signals."
+motor_driver.md,25,Gate-drive traces should be short and wide; high-side gate traces should run close to their switch-node/source return path to minimize loop area.
+motor_driver.md,26,Avoid routing high-frequency bypass current through vias between the bypass capacitor and active device when same-layer placement is feasible.
+motor_driver.md,27,"PCB review should look for right-angle bends, narrow current bottlenecks, excessive via gaps that split ground return, and insufficient vias for bulk capacitors or high-current paths."
+motor_driver.md,28,"If PCB layout is missing or empty, thermal and high-current layout items remain `manual_review`."
+motor_driver.md,29,Enriched from TI motor-driver board-layout best practices and the hardware onboarding manual motor-driver sections.
+connector_power.md,1,Every current-carrying connector or terminal must have a datasheet or supplier rating source.
+connector_power.md,2,"Compare current per contact against continuous current, startup/stall/peak current, ambient temperature, and wire gauge."
+connector_power.md,3,Flag warning when expected continuous current exceeds 70% of the contact rating unless a project checklist gives a different derating rule.
+connector_power.md,4,Flag fail when expected continuous current exceeds the contact rating.
+connector_power.md,5,"Verify voltage rating against the maximum possible rail voltage, not only the nominal label."
+connector_power.md,6,"If contacts are paralleled, require explicit cable/harness evidence and current-sharing rationale."
+connector_power.md,7,"Power entry must show polarity, expected voltage, return path, and protection strategy."
+connector_power.md,8,Supply and return contacts should have matched current capacity.
+connector_power.md,9,"Fuses, switches, shunts, and protection parts must have current, voltage, power, and interrupt ratings where applicable."
+connector_power.md,10,"Shunt, precharge, bleed, load, and current-limit resistors must be checked for resistance value, package power rating, pulse energy, voltage rating, tolerance, and temperature coefficient where relevant."
+connector_power.md,11,Connector footprints must match the exact series/pitch/current class assumed by the datasheet.
+connector_power.md,12,"If datasheet fetch returns an HTML wrapper or supplier page, resolve the actual PDF/drawing before calling ratings verified."
+connector_power.md,13,"If current is unknown, ask for continuous and peak/stall current and still report unknown rating margin as `manual_review`."
+connector_power.md,14,"If PCB layout is missing, mark trace width, copper weight, thermal rise, and creepage/clearance as `manual_review`."
+dcdc.md,1,"Input capacitors must match datasheet value, voltage rating, ripple current, and placement guidance."
+dcdc.md,2,"Output capacitors must match datasheet value, ESR/stability range, voltage rating, and ripple current."
+dcdc.md,3,"Inductor value, saturation current, RMS current, DCR, and package must be checked against load current and switching current."
+dcdc.md,4,"Inductor saturation current should be checked against the regulator current-limit or peak switch current, not only nominal load current; include short-circuit behavior when the datasheet exposes it."
+dcdc.md,5,"Bootstrap, charge-pump, compensation, soft-start, bias, and internal-regulator capacitors must be present when required."
+dcdc.md,6,Feedback divider values must produce the intended output voltage using the datasheet equation.
+dcdc.md,7,"For constant-on-time, hysteretic, or ripple-injection regulators, verify that the FB ripple generation method is intentional and matches the datasheet or application note. All-ceramic output capacitors can remove the ESR ripple needed for stable operation unless a Type III/ramp-injection or equivalent network is provided."
+dcdc.md,8,"For Fly-Buck or coupled-inductor topologies, verify transformer/coupled-inductor turns ratio, isolation rating, rectifier voltage rating, primary and secondary output capacitors, Type III ripple requirement when specified, and secondary load regulation assumptions."
+dcdc.md,9,"Soft-start, compensation, feed-forward, and frequency-setting parts should be checked against startup overshoot, transient load response, and switching-frequency expectations."
+dcdc.md,10,"EN/UVLO, PGOOD, MODE/SYNC, RT/FSW, SS/TRK, BOOT/SW, FB, COMP, and exposed pad pins must have intentional connections."
+dcdc.md,11,"Absolute maximum and recommended operating voltage ranges must be checked for VIN, SW, BOOT, EN, FB, and bias pins."
+dcdc.md,12,Unused pins must follow datasheet guidance.
+dcdc.md,13,"UVLO divider values and hysteresis must match the expected input range and brownout behavior. If UVLO is tied directly to VIN, state the implied startup threshold."
+dcdc.md,14,Internal regulator pins such as VCC must have the required bypass capacitor and must not be overloaded by external circuitry unless the datasheet permits it.
+dcdc.md,15,"Hot loop, switch node, input capacitor return, diode/FET path, and sense/feedback routing must be flagged for PCB review."
+dcdc.md,16,"Power components must be rated for worst-case voltage, current, ripple, temperature, and derating."
+dcdc.md,17,"The high-frequency input bypass capacitor should be directly across VIN and return pins with minimal loop area; if the bulk capacitor is remote, require a small local ceramic bypass near the IC."
+dcdc.md,18,"VCC, bootstrap, and charge-pump capacitors should be close to their IC pins with short, low-loop connections."
+dcdc.md,19,"Feedback traces should be routed away from inductors, transformers, switch nodes, and other fast switching traces; if PCB evidence is unavailable, keep this as `manual_review`."
+dcdc.md,20,Switch-node copper should be only as large as needed and must not be tied to unnecessary planes or pours.
+dcdc.md,21,"The inductor should be close to the SW pin, but the SW copper should balance current capacity against EMI and parasitic capacitance; do not enlarge it into unrelated copper."
+dcdc.md,22,"Input-capacitor ground, output-capacitor ground, power ground, and exposed pad/thermal ground should form a short low-impedance power return where the datasheet layout shows it."
+dcdc.md,23,"Thermal vias and solid copper should be reviewed for regulator ICs, power diodes/FETs, and hot inductors; thermal-relief spokes can be inappropriate for high-current/thermal paths."
+dcdc.md,24,"For long input leads plus low-ESR ceramic input capacitors, check for damping or bulk capacitance that prevents VIN overshoot and input-filter instability."
+dcdc.md,25,"If PCB layout is missing, layout-sensitive claims remain `manual_review`."
+dcdc.md,26,Enriched from TI LM5017 datasheet layout/ripple guidance and TI AN-1481/SNVA166A COT ripple-generation guidance.
+dcdc_bringup_test.md,1,"Define test conditions for minimum, nominal, and maximum input voltage; no-load, light-load, half-load, full-load, and expected transient load cases."
+dcdc_bringup_test.md,2,"Measure output voltage accuracy, load regulation, line regulation, output ripple, input ripple, efficiency, no-load current, startup waveform, and shutdown behavior."
+dcdc_bringup_test.md,3,"Check switching frequency, SW-node voltage stress, diode/FET voltage stress, bootstrap/VCC rail behavior, and thermal rise under worst-case load."
+dcdc_bringup_test.md,4,"Verify short-circuit/overcurrent protection, recovery behavior, hiccup/latch mode, and whether downstream loads tolerate the protection response."
+dcdc_bringup_test.md,5,"For adjustable regulators, verify feedback resistor values and output voltage before applying sensitive loads."
+dcdc_bringup_test.md,6,Use short ground spring or coax/differential probing for ripple and SW-node measurements; long probe ground leads can overstate ringing.
+dcdc_bringup_test.md,7,"State oscilloscope bandwidth limit, probe type, coupling mode, and measurement location for ripple and transient data."
+dcdc_bringup_test.md,8,Measure output ripple at the load and near the regulator when the distribution path is material.
+dcdc_bringup_test.md,9,"For high-voltage or noisy switch nodes, prefer properly rated differential probes and keep probe loops small."
+dcdc_bringup_test.md,10,"Excessive SW overshoot or ringing should trigger review of hot-loop layout, input bypass placement, snubber need, gate/slew settings, and diode/FET ratings."
+dcdc_bringup_test.md,11,"Poor load transient response should trigger review of compensation, output capacitance, ESR/ESL, current limit, and soft-start interactions."
+dcdc_bringup_test.md,12,"High temperature should trigger review of conduction loss, switching loss, inductor/core loss, diode/FET loss, copper area, thermal vias, and airflow assumptions."
+dcdc_bringup_test.md,13,"If test data is missing, final reports should list these items as recommended bring-up checks, not verified results."
+dcdc_bringup_test.md,14,Enriched from DCDC training and MP4560 test-report material.
+current_sensing.md,1,"Identify whether the design uses high-side, low-side, inline phase, single-shunt, dual-shunt, three-shunt, isolated, Hall, or magnetic current sensing; do not mix their assumptions."
+current_sensing.md,2,"The sensing location must match the protection/control goal: supply current, phase current, inductor current, solenoid current, or fault-only overcurrent detection."
+current_sensing.md,3,"High-side and phase-current sensing must check amplifier common-mode range, PWM/common-mode transient rejection, input survival during switching, and supply/headroom over the full bus range."
+current_sensing.md,4,"Low-side sensing must account for ground lift, return-path voltage drop, and whether the load/controller can tolerate the shunt in the return path."
+current_sensing.md,5,Single-shunt or two-shunt motor-current sensing must have valid PWM/ADC sampling windows over the expected modulation range.
+current_sensing.md,6,Shunt value must produce enough signal at minimum current without exceeding ADC/amplifier input range at peak or fault current.
+current_sensing.md,7,"Shunt package, temperature coefficient, tolerance, continuous power, pulse energy, and Kelvin-terminal availability must match the current profile."
+current_sensing.md,8,Calculate shunt dissipation with both `I_RMS^2 * R` and relevant pulse/fault energy; do not use only nominal current.
+current_sensing.md,9,Sense input filters must preserve differential symmetry and must not create excessive delay for overcurrent protection or current-loop control.
+current_sensing.md,10,"Comparator thresholds, blanking/filter times, and fault latch/reset behavior must match the power-stage safe operating area."
+current_sensing.md,11,Current-sense gain and offset must map expected bidirectional or unidirectional current into the ADC input range with margin.
+current_sensing.md,12,The sensor/amplifier reference and ADC reference relationship must be explicit; ratiometric and absolute-reference designs should be reviewed differently.
+current_sensing.md,13,"Differential-to-single-ended conversion, output common-mode voltage, and ADC input range must be checked when isolated or fully differential sensors are used."
+current_sensing.md,14,"ADC sampling time, input RC filter, source impedance, and channel sequencing must allow the sample capacitor to settle to the required accuracy."
+current_sensing.md,15,"Calibration or offset removal should be planned for precision current loops, low-current measurement, and bidirectional sensing."
+current_sensing.md,16,Shunt sense lines should use Kelvin routing directly from the shunt terminals to the amplifier input pins.
+current_sensing.md,17,"Sense traces should avoid switch nodes, gate-drive traces, motor phases, bootstrap nodes, and high-current copper; if PCB evidence is missing, keep these items as `manual_review`."
+current_sensing.md,18,Common-mode and differential input filtering should be located at the amplifier pins unless the datasheet recommends otherwise.
+current_sensing.md,19,"For high dv/dt motor or solenoid systems, require PWM-rejection/current-sense amplifier suitability or document why a slower/filtered measurement is acceptable."
+current_sensing.md,20,"Enriched from TI current-sense application material, high-side/low-side motor current monitoring notes, and ADC sampling guidance."
+signal_power_integrity.md,1,"Identify each high-speed or noise-sensitive interface, its expected data rate, voltage domain, connector/cable length, and termination requirement."
+signal_power_integrity.md,2,"Differential interfaces must preserve polarity, common-mode range, bias/failsafe network, termination value/location, and ESD protection strategy."
+signal_power_integrity.md,3,"Single-ended fast signals should have clear source/load, return path, edge-rate control, and series damping/termination when trace length or ringing risk is material."
+signal_power_integrity.md,4,"Clocks, crystals, oscillators, and time-critical PWM/ADC trigger signals should be routed and reviewed as noise-sensitive nets."
+signal_power_integrity.md,5,"External connectors should include ESD, surge, common-mode choke, isolation, or filtering when the environment or cable length requires it."
+signal_power_integrity.md,6,"Every fast signal must have a nearby continuous return path; avoid routing over plane splits, slots, voids, or poorly stitched layer transitions."
+signal_power_integrity.md,7,Ground/power plane stitching and decoupling should support return-current continuity when signals change layers.
+signal_power_integrity.md,8,"Partitioning analog, digital, and power regions must not create broken return paths or shared-impedance coupling into sensitive references."
+signal_power_integrity.md,9,"High-current loops, motor phases, switch nodes, and gate-drive loops should be physically separated from low-level analog, clocks, communication lines, and feedback nodes."
+signal_power_integrity.md,10,"IC power pins should have local high-frequency decoupling matched to the datasheet and package pinout, plus bulk capacitance for load transients."
+signal_power_integrity.md,11,"PDN-sensitive rails should have a clear source, load current budget, bulk/local capacitor placement, and expected ripple/noise target."
+signal_power_integrity.md,12,"Ferrite beads or filters between analog and digital supplies must include DC current rating, impedance target, damping/stability considerations, and local decoupling on both sides where needed."
+signal_power_integrity.md,13,Test points for important rails should allow ripple/noise probing without creating large loops or adding excessive parasitic capacitance.
+signal_power_integrity.md,14,Scope probing plans should specify ground-spring/differential probing for fast edges and ripple; long ground leads can create misleading ringing.
+signal_power_integrity.md,15,"Bring-up should include measured rail ripple, switching-node stress, clock quality, communication waveforms, reset/boot timing, and interface error rate where relevant."
+signal_power_integrity.md,16,"If only schematic evidence is available, impedance, crosstalk, return-path, EMI, and PDN target-impedance conclusions remain `manual_review`."
+signal_power_integrity.md,17,"Enriched from signal/power integrity material, sampling/reconstruction notes, and project bring-up test reports."
+power_entry_inrush.md,1,"Power entry must state nominal voltage, maximum voltage, reverse-polarity behavior, expected continuous current, and expected peak/inrush current."
+power_entry_inrush.md,2,"Connectors, fuses, switches, relays, MOSFETs, shunts, and current-sense parts must be rated for continuous current, pulse current, voltage, temperature, and fault interruption where applicable."
+power_entry_inrush.md,3,Supply and return paths must have comparable current capacity; do not verify only the positive-side path.
+power_entry_inrush.md,4,"Input capacitors must have voltage rating, ripple-current rating, surge tolerance, and temperature derating appropriate for the bus."
+power_entry_inrush.md,5,"If large downstream capacitors or multiple motor controllers are present, estimate worst-case inrush from bus voltage, initial capacitor voltage, capacitance, source impedance, and any series resistance."
+power_entry_inrush.md,6,"A precharge, soft-start, hot-swap, NTC, current-limited switch, or staged-enable strategy should be present when inrush can exceed connector, relay, MOSFET, fuse, or battery limits."
+power_entry_inrush.md,7,"Precharge resistors must be checked for pulse energy, average power during repeated startup, voltage rating, and bypass timing."
+power_entry_inrush.md,8,"Bleed/discharge resistors must be checked for steady-state dissipation, voltage rating, discharge time, and user-accessible residual voltage assumptions."
+power_entry_inrush.md,9,Bypass MOSFETs/relays must not close until downstream capacitance is sufficiently charged; the control circuit should fail safe if timing or sensing fails.
+power_entry_inrush.md,10,Discharge paths and residual bus voltage behavior should be documented when large capacitors remain charged after power-off.
+power_entry_inrush.md,11,"Parallel MOSFET paths require current-sharing rationale, matched layout, thermal coupling assumptions, and per-device current/thermal calculations."
+power_entry_inrush.md,12,"Gate-drive voltage, gate-source protection, pulldowns, turn-on speed, and source/drain orientation must be checked for the actual high-side or low-side topology."
+power_entry_inrush.md,13,"Load disconnect must consider inductive kick, regenerative current, reverse current, and body-diode conduction paths."
+power_entry_inrush.md,14,"If the switching element sees a capacitive load, distinguish steady-state current from charging surge current in the finding."
+power_entry_inrush.md,15,"Bring-up should include no-load and loaded rail checks, input/output ripple, switch-node waveform, short-circuit/overcurrent behavior, and thermal observation under realistic load."
+power_entry_inrush.md,16,"If expected bus capacitance, cable length, battery/internal resistance, or load profile is unknown, report inrush margin as `manual_review`."
+power_entry_inrush.md,17,"Enriched from the hardware onboarding manual sections on robot power entry, solid-state relay failures, large input capacitors, and precharge/current limiting."
+mcu_adc.md,1,Every MCU power pin and analog-power pin must have datasheet-required local decoupling; special regulator pins such as VCAP must use the specified capacitance and voltage rating.
+mcu_adc.md,2,"Reset, boot, mode, programming/debug, and strap pins must have intentional default states through pull-ups, pull-downs, or controller connections."
+mcu_adc.md,3,"Oscillator/crystal load capacitors, bias parts, and layout-sensitive crystal pins must match the datasheet and selected crystal parameters."
+mcu_adc.md,4,"Voltage domains must be checked for every interface pin, especially when MCU I/O connects to drivers, sensors, transceivers, or isolated circuits."
+mcu_adc.md,5,Divider values must keep ADC input voltage inside absolute maximum and recommended input range over worst-case sensor/input voltage.
+mcu_adc.md,6,"ADC source impedance and RC filter settling time must be compatible with sampling time, input sampling capacitance, and required accuracy."
+mcu_adc.md,7,"For SAR ADCs, check both the sampling capacitor charge kickback into the input capacitor and the final settling time through the source/filter resistance."
+mcu_adc.md,8,Sequential ADC channel sampling should consider worst-case previous-channel voltage; high source impedance can produce channel-to-channel memory errors.
+mcu_adc.md,9,Anti-alias filtering should be considered when sampled signals may contain frequency content above half the sampling rate.
+mcu_adc.md,10,"Reference pins and analog supply pins must have datasheet-required filtering, decoupling, and grounding treatment."
+mcu_adc.md,11,"Protection parts should be considered for external analog inputs, long cables, inductive environments, or user-accessible connectors."
+mcu_adc.md,12,"Analog traces and references should be isolated from switch nodes, motor phases, clocks, and high-current loops; if PCB evidence is unavailable, keep this as `manual_review`."
+mcu_adc.md,13,"Important rails, reset/programming signals, references, and analog measurements should have test access unless the project intentionally omits it."
+mcu_adc.md,14,"Differential or precision measurement paths must preserve polarity, input filtering symmetry, and Kelvin/current-return assumptions where applicable."
+mcu_adc.md,15,"Enriched from the hardware onboarding manual sections on MCU decoupling, VCAP, ADC front-end RC filters, anti-aliasing, and bring-up testing."

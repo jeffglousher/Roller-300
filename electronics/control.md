@@ -1,5 +1,7 @@
 # Robot Studio • live control design
 
+**Open integration decision · 30 December 2026.** The following wheel-optional controller concept predates the [Rev G offline guard](power/rev-g/guard.py). That guard requires fresh reports and per-wheel edges for sustained motion. The [R09 factory build omits both inputs](stack-audit/README.md#motion-and-control). Reconcile them before motion release. No live controller has been changed.
+
 **[R09 hub](hub-r09/README.md) ·** Optional single-channel wheel pulses indicate speed magnitude only. Missing, stale or implausible readings are unknown. Never infer direction or a safe stop from commands, optical flow or missing pulses. No control dependency on the readers.
 
 **One operator, one mixer.** Robot Studio is selected. Use the existing local Robot Studio. The Windows application is the first target. The following is an integration contract. The existing simulator cannot drive Roller today. No additional UI or installed software is assumed.
@@ -62,6 +64,8 @@ The official [Pixracer Rover directory](https://firmware.ardupilot.org/Rover/sta
 
 Test return traffic explicitly. Require [MAVLink](https://mavlink.io/en/messages/common.html) HEARTBEAT for mode/armed/link, ATTITUDE for body pitch/roll, RC_CHANNELS for accepted input, SERVO_OUTPUT_RAW for commanded pulse widths, STATUSTEXT for prearm/fault reports, COMMAND_ACK for acknowledged commands and SYS_STATUS/BATTERY_STATUS only with a configured, calibrated monitor. A streamed override has no per-frame execution acknowledgement. Compare outputs to a scope. No encoder, distance, absolute indoor position, battery percentage, thermal stream or actual wheel velocity follows from a heartbeat. Mark stale or absent measurements unavailable.
 
+The [vehicle board monitor](power/README.md#rover-settings) uses the existing POWER and T2 cables. Read the calibrated pack estimate and discharge current from MAVLink BATTERY_STATUS for the intended battery. Suppress stale or invalid values. A plausible analog reading alone cannot prove a healthy sensor or replace physical pack protection.
+
 ## Configuration review only
 
 | Control | Candidate and verification |
@@ -83,7 +87,7 @@ Test return traffic explicitly. Require [MAVLink](https://mavlink.io/en/messages
 | Shift released, keyboard disconnected or Studio loses focus while heartbeats continue | Capture the actual outbound stream and both PWM traces. Reject frozen or replayed nonzero demand even if link health looks good. |
 | Wi-Fi loss, router kill, serial break, GCS exit, loss of return telemetry, short reconnect | Test each separately. Record last good command → neutral → disarm → wheel stop. Confirm disarm and no automatic restart, including after brief outages. A one-way loss may need operator isolation. |
 | Stuck command, one signal unplugged, stalled drive, FC loss, power sag | Physical drive cut removes both servo feeds independent of software. Verify no parasitic power via signal wiring. Current protection must not reset logic during faults. A single disconnected wheel cannot be inferred from commanded PWM. |
-| Low pack or monitor fails | Validate low and critical actions against the actual pack and measured sag. Require stop/disarm, independent pack protection and visible operator warning. No pack telemetry claim with unconnected sense pins. |
+| Low pack or monitor fails | Validate low and critical actions against the actual pack and measured sag. Require stop/disarm, independent pack protection and visible operator warning. Mark uncalibrated, stale or invalid readings unavailable. Verify detection of open sense leads separately. |
 | Camera/ToF hangs or saturates the Pi | Disconnect optional loads. Drive must retain a proven stop path. Never make unqualified optical data a collision safeguard. |
 
 Require a supervised, independently effective drive disconnect before energized testing. If the stock link cannot prevent restart or stale-command motion within the approved stopping envelope, require an independent fail-off enable/deadman or another control path before free running. Record maximum speed and measured coast. At speed v, allow at least v × measured response time plus measured coast and margin. No child-use release.

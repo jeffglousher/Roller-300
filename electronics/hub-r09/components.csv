@@ -17,11 +17,11 @@ Mount,Original controller M2.5 set,4,0,4,?,H28,Centering shoulder and washer. Ve
 Mount,Pro M3 soft-mount set,0,4,4,?,-,Grommet and compression limiter. Confirm bore and actual kit,Home fit hardware
 Mount,Cable restraint and baffle set,1,1,2,?,-,Separate captive T2 and FC POWER paths. Check wrong-port reach on both units. Keep lead pull off GPIO and lenses. Keep vent open,Home print and fit
 Dock,Vehicle adapter and mounting set,1,1,2,?,-,Proposed four M3 stations. Design once per host. No finished mating part,Vehicle provision
-Dock,Protected Pi regulator and Micro-B feed,1,1,2,?,E04,PI PWR. Preterminated 5 V class PWR IN lead. Target 5.10 V delivered and 2.5 A source capability including J1 and USB. Independent of FC POWER,Vehicle provision
-Dock,Protected POWER supply and GH6 lead,1,1,2,?,E04,FC POWER. Preterminated analog JST-GH6. Target 5.3 V at source. Verify ratings and drop separately. Use both positives and returns. Leave sense pair open at source pending qualification,Vehicle provision
+Vehicle,Assembled power board,1,1,2,?,E04,One 3S input. Dual logic regulator plus shared drive regulator and PM sensing per power/bom.csv. Factory fit protection and connectors including LEFT and RIGHT JR. Source and drive ratings pending,Vehicle provision
+Dock,PI PWR lead,1,1,2,?,-,Power board to Micro-B PWR IN. Target 5.10 V at Pi with 2.5 A source capability including J1 and USB. Confirm board end and drop,Vehicle provision
 Dock,Independent drive power cut and protection set,1,1,2,?,SAFE,Vehicle-specific. Feedback and deliberate reset required,Vehicle provision
-Vehicle,External actuator supply for both wheels,1,1,2,?,E04,One regulated drive function per vehicle. Qualify both servos under sustained high load and peaks. No brain power input or carrier BOM addition,Vehicle provision
-Dock,Two-channel signal and return harness,1,1,2,?,JDRV,OUT1 and OUT2. Two independent JR receiver bypass leads per set. Separate switched servo supply. Verify ground return and peak ratings. No signal Y,Vehicle provision
+Dock,FC POWER lead,1,1,2,?,-,Straight six-wire JST-GH6. Target 5.3 V at source. Both positives and returns. Integrated E04 monitor on pins 3 current and 4 voltage. Qualify before mating,Vehicle provision
+Dock,Preterminated JR signal and reference lead,2,2,4,?,JDRV,OUT1 to IN1 and OUT2 to IN2. No positive contact either end. Stock servo plugs mate directly to LEFT and RIGHT,Vehicle provision
 Service,Original switch and buzzer set,1,0,1,?,-,Check original kit. Keep switch accessible,Service accessory
 Service,Pro CAN safety switch if required,0,1,1,?,-,Conditional. Verify supported switch and preterminated JST-GH4 CAN lead with twisted data pair. Retain independent cutoff,Service accessory
 Service,Micro-B data service lead,1,0,1,?,-,Original controller. Disconnect power and other interfaces,Service accessory

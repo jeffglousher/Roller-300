@@ -1,0 +1,16 @@
+from,to,role,qualification
+Pi Zero 2 W USB data Micro-B,StarTech UUUSBOTG8IN host plug then device plug at J8,One shielded directional OTG lead with dedicated host end,Check ID grounded only at Pi end and High Speed enumeration. PWR IN remains separate
+J8.1 VBUS,Current limiter then U7 IN1 pins 2/3 IN2 pin 4 AUX pin 5,Camera source branch only,No tie to J1 5V. Prove inrush voltage drop and reverse isolation with cable disconnected
+J8.2 D-,J7 A7 and B7,USB 2.0 DM,Short same-polarity join at J7. Low capacitance ESD
+J8.3 D+,J7 A6 and B6,USB 2.0 DP,90 ohm differential with DM over continuous return. Keep branch lengths under 2.5 mm
+J8.4 ID,NC,Device end,Verify cable direction and permanent host role at Pi
+J8.5 ground,J7 A1 A12 B1 B12 and U7 ground/thermal pad,Common signal and supply return,Review both connector shells and shield path. Protect CC pins at connector
+U7.11 CC1,J7 A5,Independent CC1,Source controller detects attach and orientation
+U7.13 CC2,J7 B5,Independent CC2,Do not join CC pins or add sink resistors
+U7.14 and 15 OUT,J7 A4 A9 B4 B9,Switched 5 V VBUS,Keep off until valid attach. No charging input or PD. Verify detach discharge
+U7.6 EN,Qualified branch enable,Defined state during ramp,Enable only with valid Pi USB feed
+U7.7 CHG and U7.8 CHG_HI,GND,Default USB current,Up to 500 mA after USB 2 configuration. The 1.7 A typical internal limit is too high for branch protection
+U7.10 REF,U7.9 REF_RTN via 100 kOhm 1 percent 100 ppm resistor,Reference,Place at pins
+U7.1 FAULT and limiter fault,3.3 V compatible monitored fault node,Open drain,Verify unpowered behavior. Require deliberate recovery after fault
+J7 A8 and B8 SBU,NC,No alternate modes,Verify pin names against selected footprint
+J7 receptacle,TOPDON integral male USB-C,Camera is peripheral,Check seated depth lens offset key direction extraction and both plug orientations before retaining

@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Roller 300 · Hearing and status</title>
+<style>
+:root{--a:var(--chart-2,#159a80);--b:var(--chart-1,#507bc7);--dim:var(--muted-foreground,#888);--bd:var(--border,#9996);--fg:var(--foreground,CanvasText);--bad:var(--destructive,#dd4644)}
+*{box-sizing:border-box}body{margin:0;color:var(--fg);font:14px/1.4 var(--font-sans,system-ui);font-variant-numeric:tabular-nums}h3,p{margin:0}h3{font-size:15px;letter-spacing:-.02em}.small,small{color:var(--dim);font-size:12px}button{appearance:none;font:inherit;color:inherit;background:transparent;border:0;cursor:pointer}button:focus-visible{outline:2px solid var(--ring,#555)}a{color:inherit;text-underline-offset:3px}.frame{border:1px solid var(--bd);border-radius:var(--radius,12px);padding:16px}.head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}.plan{display:grid;grid-template-columns:1.62fr 1fr;gap:15px;align-items:center;margin:8px 0 16px}.metrics{display:flex;gap:13px;flex-wrap:wrap}b{font-weight:620}.metrics b{font-size:18px;display:block}svg{display:block;width:100%;height:auto;color:var(--fg)}svg text{fill:currentColor;font-size:7.1px;font-family:inherit;font-weight:550;text-anchor:middle}.wire{stroke:var(--bd);fill:none}.tire{fill:var(--dim);fill-opacity:.11;stroke:var(--dim);stroke-width:.5}.ledge{fill:var(--a);fill-opacity:.1;stroke:var(--a);stroke-width:.7}.side{display:grid;gap:10px;align-content:start}.tag{font-size:10px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:var(--dim)}.row{display:grid;width:100%;grid-template-columns:1.2fr 1fr 1fr 1.1fr .56fr;gap:8px;align-items:center;text-align:left;padding:9px 10px;font-size:13px;border-top:1px solid var(--bd)}.row>span:last-child{text-align:right}.row[aria-pressed=true]{background:color-mix(in srgb,var(--a) 9%,transparent);border-radius:6px;box-shadow:inset 3px 0 0 var(--a)}.row:hover{background:color-mix(in srgb,var(--b) 8%,transparent)}.row small{display:block;font-size:11.5px}.row.headings{font-size:11.5px;color:var(--dim);border:0}.track{display:block;margin-top:4px;height:5px;border-radius:1px;background:var(--bd)}.track i{display:block;height:100%;background:var(--b);border-radius:1px}.row[aria-pressed=true] .track i{background:var(--a)}.note{margin:9px 0 14px}.end{border-top:1px solid var(--bd);padding-top:12px;display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap}.alert{color:var(--bad)}#why{min-height:72px;font-size:13px}
+@media(max-width:575px){.plan{grid-template-columns:1fr}.side{gap:6px}.row{grid-template-columns:1.16fr .98fr 1fr .58fr;font-size:12px;padding:9px 5px;gap:5px}.row span:nth-child(2){display:none}.row small{font-size:10px}.frame{padding:12px}#why{min-height:57px}.metrics{justify-content:space-between}}
+</style></head>
+<body><div class="head"><h3>Roller 300 · Top view</h3><span class="small">Proposed envelopes in mm · front ↑</span></div>
+<div class="plan"><svg viewBox="-153 -86 306 186" role="img" aria-label="Plan view with wheels, four microphones, front camera, power tray, and selected display on the right">
+<defs><pattern id="ridges" width="10" height="9" patternUnits="userSpaceOnUse"><path d="M0 6L5 3L10 6" fill="none" stroke="currentColor" opacity=".15" stroke-width=".7"/></pattern></defs>
+<g id="wheel"><rect class="tire" x="-148.3" y="-76" width="39.9" height="161" rx="6"/><rect x="-146" y="-73" width="35" height="155" fill="url(#ridges)"/></g><use href="#wheel" transform="scale(-1,1)"/>
+<rect x="-47" y="-62" width="94" height="102" rx="3" stroke="currentColor" stroke-width=".6" fill="var(--dim)" fill-opacity=".07"/>
+<rect x="-35.5" y="-55.5" width="71" height="14" rx="2" fill="var(--b)" fill-opacity=".25" stroke="var(--b)" stroke-width=".4"/><text y="-46.5">Thermal camera</text>
+<g fill="var(--a)"><rect x="-43" y="-61" width="9" height="2"/><rect x="34" y="-61" width="9" height="2"/></g>
+<rect x="-50" y="47" width="100" height="25" rx="2" class="tire"/><text y="61">Power tray</text>
+<circle cy="-2" r="37.51" fill="var(--a)" fill-opacity=".07" stroke="var(--a)" stroke-width=".7"/>
+<g id="ring"></g><g fill="var(--a)"><circle cx="-22" cy="-24" r="2.6"/><circle cx="22" cy="-24" r="2.6"/><circle cx="-22" cy="20" r="2.6"/><circle cx="22" cy="20" r="2.6"/></g>
+<text y="-4" style="font-size:8px">4 mics</text><text y="5">44 mm spacing</text>
+<g transform="translate(-78 0)"><text y="-12">Lid</text><path d="M-23 -7H23" class="wire"/><text y="1">94 mm</text><text y="9">across</text></g>
+<rect id="body" class="ledge" rx="1.7"/><rect id="active" fill="var(--a)" fill-opacity=".25" rx="1"/>
+<g id="panelText"><text y="-2" id="diag" style="font-size:7px"></text><text y="7" id="res"></text></g>
+<path d="M108.4 -66V76" stroke="var(--dim)" stroke-width=".65" stroke-dasharray="1.5 2"/>
+<path id="dim" stroke="var(--a)" stroke-width=".9" fill="none"/><text x="80" y="65" id="gapLabel"></text>
+<text y="-74" style="letter-spacing:.8px">↑ FRONT</text>
+<text y="95" style="fill:var(--dim)">Hub below display · outlines only · plugs excluded</text></svg>
+<div class="side" aria-live="polite"><div class="tag" id="choice"></div><h3 id="sel"></h3><div class="metrics"><div><b id="area"></b><small>active area¹</small></div><div><b id="gap"></b><small>wheel gap</small></div></div><p id="why"></p><a id="spec" target="_blank" rel="noreferrer" class="small">Manufacturer details ↗</a></div></div>
+<div class="head"><h3>Compare one panel at a time</h3><span class="small">Select a row to check size</span></div>
+<div class="row headings"><span>Panel</span><span>Module · mm</span><span>Active area¹</span><span>Update²</span><span>USD</span></div>
+<div id="rows"></div>
+<p class="small note">¹ Relative to the previous 1.89″ display. The inner rectangle shows active size, centered for comparison. ² LCD times cover a full RGB565 SPI transfer at 8 MHz before overhead. E-paper times are rated optical refreshes. No measured frame rates.</p>
+<div class="end"><div><b id="cost"></b><p class="small">Array $57.90 + hub $12 + selected panel</p></div><div><b id="pair"></b><p class="small">Two sets · modules only</p></div></div>
+<script>
+const $=id=>document.getElementById(id),D=[
+['2.4″ LCD','Budget','No touch',70.5,43.3,48.96,36.72,10.99,'320 × 240','154 ms','SPI data','Lowest cost. Same pixel count as the 2.8″, with smaller text and an eight-wire lead.','https://www.waveshare.com/product/displays/lcd-oled/2.4inch-lcd-module.htm'],
+['2.66″ e-paper','Retained image','Monochrome',83.5,37,60.088,30.704,13.99,'296 × 152','0.3 s partial','6 s full','The driver comes on the module. Keeps a static label without power. A full clear is slower than I1.','https://www.waveshare.com/product/displays/e-paper/2.66inch-e-paper-module.htm'],
+['2.8″ LCD','Working choice','Capacitive',73.06,50.54,57.6,43.2,16.99,'320 × 240','154 ms','SPI data','One flex for display, backlight and touch. An 80 × 80 update takes 12.8 ms of wire time.','https://www.waveshare.com/product/2.8inch-capacitive-touch-lcd.htm'],
+['3.5″ IPS','Needs new mount','Capacitive',92.44,61,73.44,48.96,18.99,'480 × 320','307 ms','SPI data','Only $2 more than the 2.8″. Twice the pixel traffic and the board overlaps the wheel envelope.','https://www.waveshare.com/product/3.5inch-capacitive-touch-lcd.htm'],
+['2.8″ HMI','Onboard rendering','Nextion',85,50,57.6,43.2,20.40,'320 × 240','UART','Local draw','The display has its own processor. It needs a separate screen project and another serial path.','https://itead.cc/product/nx3224f028-nextion-2-8-discovery-series-hmi-touch-display/']];
+const area=d=>(d[5]*d[6]/(38.2*29.03)), money=n=>'$'+n.toFixed(2);
+$('ring').innerHTML=Array.from({length:24},(_,i)=>'<circle cx="0" cy="-36" fill="var(--a)" opacity=".6" r=".91" transform="rotate('+i*15+' 0 -2)"/>').join('');
+D.forEach((d,i)=>{const b=document.createElement('button');b.className='row';b.onclick=()=>select(i);b.innerHTML='<span><b>'+d[0]+'</b><small>'+d[2]+'</small></span><span>'+d[3]+' × '+d[4]+'</span><span>'+area(d).toFixed(2)+'×<span class="track"><i style="width:'+area(d)*30+'%"></i></span></span><span>'+d[9]+'<small>'+d[10]+'</small></span><span>'+money(d[7])+'</span>';$('rows').append(b)});
+function select(i){let d=D[i],q=58.4-d[4],x=50+d[4]/2,bad=q<0,edge=x+d[4]/2;
+Array.from($('rows').children).forEach((e,j)=>e.setAttribute('aria-pressed',i===j));
+for(let [id,v] of Object.entries({choice:d[1],sel:d[0]+' · '+d[2],gap:q.toFixed(2)+' mm',area:area(d).toFixed(2)+'×',why:d[11],diag:d[0].split(' ')[0],res:d[8],gapLabel:Math.abs(q).toFixed(2)+(bad?' overlap':' clear'),cost:money(69.90+d[7])+' per robot',pair:money((69.90+d[7])*2)}))$(id).textContent=v;
+$('spec').href=d[12];$('gap').className=bad?'alert':'';
+for(let [id,w,h]of [['body',d[4],d[3]],['active',d[6],d[5]]]){for(let [k,v] of Object.entries({x:x-w/2,y:-h/2,width:w,height:h}))$(id).setAttribute(k,v)}
+$('panelText').setAttribute('transform','translate('+x+' 0)');
+$('dim').setAttribute('d','M'+edge+' 50v6m0 -3H108.4m0 -3v6');
+for(let id of ['dim','body'])$(id).style.stroke=bad?'var(--bad)':'var(--a)';
+$('gapLabel').style.fill=bad?'var(--bad)':'currentColor'}
+select(2);
+</script></body></html>

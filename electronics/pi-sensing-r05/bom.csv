@@ -1,0 +1,21 @@
+references,qty,part,manufacturer,package,side,assembly_check,source,population
+J1,1,M20-7832046,Harwin,PinSocket_2x20_P2.54mm_Vertical,back,Through hole 8.5 mm body candidate. Check square post length insertion drill tail clearance and solder after SMT,https://www.harwin.com/products/M20-7832046,base
+J2,1,BM04B-SRSS-TB,JST,JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,front,Top entry 1 mm. Match SHR-04V-S and verify pin 1 GND and 3.3 V pin 2,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf,base
+J4,1,BM06B-GHS-TBT,JST,JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,front,Top entry 1.25 mm. Match GHR-06V-S. TELEM2 only. Pad 1 may be live,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,base
+U1,1,AP2112K-3.3TRG1,Diodes Incorporated,SOT-23-5,front,SOT25 3.3 V. Check pin 1 heat rise and dropout at the installed load,https://www.diodes.com/assets/Datasheets/AP2112.pdf,base
+U3,1,TCA9543APWR,Texas Instruments,TSSOP-14_4.4x5mm_P0.65mm,front,PW 14 pins. Address pins grounded. Verify pin 1 and reset release,https://www.ti.com/lit/ds/symlink/tca9543a.pdf,base
+C1 C2,2,CL21B225KOFNFNE,Samsung Electro-Mechanics,C_0805_2012Metric,front,2.2 uF 16 V X7R 10%. Verify at least 1 uF effective at 5 V including bias temperature tolerance and aging,https://product.samsungsem.com/mlcc/CL21B225KOFNFN.do,base
+C5 C6 C7,3,CL10B104KO8NNNC,Samsung Electro-Mechanics,C_0603_1608Metric,front,100 nF 16 V X7R 10% local bypass,https://uk.farnell.com/samsung-electro-mechanics/cl10b104ko8nnnc/cap-0-1uf-16v-mlcc-0603/dp/3013413,base
+R1 R3 R7,3,RC0603FR-0710KL,Yageo,R_0603_1608Metric,front,10 kOhm 1%. R1 pulls EN_A low. R3 and R7 pull RESET and INT_BIAS high respectively,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL,base
+U4,1,HDC2080DMBR,Texas Instruments,Texas_S-PWSON-N6-HDC2080,front,DMB WSON-6. Pad 7 soldered and electrically floating. Keep vent clear and follow humidity handling guidance,https://www.ti.com/lit/ds/symlink/hdc2080.pdf,base
+U5,1,INA219AIDCNR,Texas Instruments,SOT-23-8,front,DCN pin 1 IN+. Do not substitute SOIC pin order. Check shunt calibration and orientation,https://www.ti.com/lit/ds/symlink/ina219.pdf,base
+R4,1,SCRR0805SG-R100F,Delta Electronics/Cyntec,R_0805_2012Metric,front,100 milliohm 1% 250 mW high-side sensor shunt. Verify short and pulse behavior with E04 protection,https://www.digikey.com/en/products/detail/delta-electronics-cyntec/SCRR0805SG-R100F/9762107,base
+R5 R6,2,RC0603FR-071KL,Yageo,R_0603_1608Metric,front,1 kOhm 1%. Series UART. Verify partial power behavior and data integrity,https://www.digikey.com/en/products/detail/yageo/RC0603FR-071KL/732737,base
+J3,1,BM04B-SRSS-TB,JST,JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,front,Top entry 1 mm. Match SHR-04V-S and verify pin 1 GND and 3.3 V pin 2,https://www.jst-mfg.com/product/pdf/eng/eSH.pdf,depth_b
+U2,1,AP2112K-3.3TRG1,Diodes Incorporated,SOT-23-5,front,SOT25 3.3 V. Check pin 1 heat rise and dropout at the installed load,https://www.diodes.com/assets/Datasheets/AP2112.pdf,depth_b
+C3 C4,2,CL21B225KOFNFNE,Samsung Electro-Mechanics,C_0805_2012Metric,front,2.2 uF 16 V X7R 10%. Verify at least 1 uF effective at 5 V including bias temperature tolerance and aging,https://product.samsungsem.com/mlcc/CL21B225KOFNFN.do,depth_b
+R2,1,RC0603FR-0710KL,Yageo,R_0603_1608Metric,front,10 kOhm 1%. Required with U2 to pull EN_B low,https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL,depth_b
+C8,1,CL10B104KO8NNNC,Samsung Electro-Mechanics,C_0603_1608Metric,front,100 nF 16 V X7R 10% local bypass,https://uk.farnell.com/samsung-electro-mechanics/cl10b104ko8nnnc/cap-0-1uf-16v-mlcc-0603/dp/3013413,vibration
+U6,1,LIS2DW12TR,STMicroelectronics,LGA-12_2x2mm_P0.5mm,front,LGA12 verify land pattern stencil pin 1 tilt and mounting stress. Optional local vibration measurement,https://www.st.com/resource/en/datasheet/lis2dw12.pdf,vibration
+C9,1,CL21A106KPFNNNG,Samsung Electro-Mechanics,C_0805_2012Metric,front,10 uF 10 V X5R 10%. Trial ceramic in place of ST aluminum bulk example. Check DC bias ESR and supply stability,https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL21A106KPFNNNG.pdf,vibration
+H1 H2,2,NPTH,PCB,MountingHole_2.7mm_M2.5,mechanical,2.7 mm unplated holes only. Fit stack hardware separately after checking actual engagement and head diameter,,holes

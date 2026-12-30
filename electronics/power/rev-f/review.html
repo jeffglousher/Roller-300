@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roller 300 · E04 F power study</title>
+<style>
+body{font-family:var(--font-sans,system-ui,sans-serif);font-size:13px;line-height:1.42;margin:0 auto;max-width:770px;font-variant-numeric:tabular-nums}
+header,.note{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap}
+h2{font-size:16px;margin:0;font-weight:630}small,.note,figcaption{color:var(--muted-foreground,#707781);font-size:12px}
+.bars{margin:10px 0}.row{display:grid;grid-template-columns:154px 1fr 56px;gap:10px;align-items:center;height:29px}
+.track{height:12px;background:var(--muted,#e6ebef);border-right:2px solid var(--muted-foreground,#737781)}
+i{display:block;height:100%}strong{text-align:right;font-weight:620}
+p{margin:8px 0 14px}.board{position:relative;max-width:604px;margin:auto}
+img{width:100%;display:block}
+.dot{box-sizing:border-box;position:absolute;width:5%;aspect-ratio:1;top:74.7%;transform:translate(-50%,-50%);border:2px solid #ffda6b;border-radius:50%;box-shadow:0 0 0 1px #171d21}
+figure{border-top:1px solid var(--border,#9996);margin:12px 0 0;padding-top:13px}
+@media(max-width:480px){.row{font-size:11px;grid-template-columns:119px 1fr 45px;gap:5px}h2{font-size:14px}small,figcaption{font-size:11px}}
+</style>
+<header><h2>Estimated draw at USB-C</h2><small>14 V × 5 A PPS target · 70 W</small></header>
+<div class="bars"><div class="row"><span>Trip average</span><div class="track"><i style="width:23.21%;background:var(--chart-1,#2a8ba3)"></i></div><strong>16.2 W</strong></div><div class="row"><span>Trip with margin</span><div class="track"><i style="width:30.06%;background:var(--chart-2,#669d4c)"></i></div><strong>21.0 W</strong></div><div class="row"><span>Hard pull with margin</span><div class="track"><i style="width:50.99%;background:var(--chart-2,#669d4c)"></i></div><strong>35.7 W</strong></div><div class="row"><span>One wheel jammed</span><div class="track"><i style="width:72.93%;background:var(--chart-3,#cf8336)"></i></div><strong>51.1 W</strong></div><div class="row"><span>Both wheels jammed</span><div class="track"><i style="width:84.22%;background:var(--chart-3,#cf8336)"></i></div><strong>59.0 W</strong></div></div>
+<div class="note"><span>Pixracer Pro · 20% stationary, 55% rolling, 25% hard pull</span><span>Design factor ×1.25</span></div>
+<p>Both wheels at 3 A leave <b>11.0 W</b> at the proposed source and <b>0 A</b> of drive converter margin. Jam cases use full controller allocations and have no duty discount.</p>
+<figure><header><h2>Power board · E04 Rev F</h2><small>86 × 56 mm · KiCad top view</small></header>
+<div class="board"><img src="top.png" alt="KiCad top view with the left and right eFuses circled just above the two servo plugs">
+<div class="dot" style="left:55.7%"></div><div class="dot" style="left:64.2%"></div></div>
+<figcaption>U11 and U12 are circled in gold. Each watches one wheel. Either trip requests shutdown of both. A fresh RUN edge is required. Estimated continuous overload timing is 84 ms nominal after startup. Pulsed stalls can escape detection. Unpowered design study.</figcaption></figure></html>

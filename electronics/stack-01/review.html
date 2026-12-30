@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Roller 300 · S02 fit review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#233445);font:14px/1.42 var(--font-sans,system-ui)}main{max-width:1050px;margin:auto}
+nav{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:10px}button{padding:7px 11px;color:inherit;font:inherit;font-weight:550;border:1px solid var(--border,#cad1d9);background:none;cursor:pointer;border-radius:var(--radius,8px)}
+button[aria-pressed=true]{color:var(--primary-foreground,white);background:var(--primary,#196076);border-color:var(--primary,#196076)}
+figure{margin:0;position:relative;aspect-ratio:1.72;overflow:hidden;border-radius:var(--radius,8px);background:#282d33}
+figure img{display:none;position:absolute;width:204%;max-width:none;left:50%;top:50%;transform:translate(-57.7%,-52%)}
+figure img.active{display:block}figure.all img{width:100%;transform:translate(-50%,-50%)}
+#zoom{position:absolute;bottom:10px;right:10px;color:white;background:#18202ade;font-size:12px;border:1px solid #ffffff42}
+p{margin:10px 0 8px;min-height:3em}strong{font-weight:650}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-top:1px solid var(--border,#bac4cd);padding-top:10px;margin:0}
+dt{font-size:12px;color:var(--muted-foreground,#556878)}dd{font-size:19px;font-weight:650;margin:0}small{color:var(--muted-foreground,#576574);font-size:12px}
+</style><main><nav aria-label="Assembly views"></nav>
+<figure><img src="loaded.png" alt="S02 on K21 with near wheel hidden" data-label="Stack" data-note="One wheel is hidden. The front enclosure carries the Pi and Pixracer. The green power board sits on the left arm, with the dock at the rear.">
+<img src="cradle.png" alt="Pack at the wall dock" data-label="Battery" data-note="The orange pack sits on a removable blue shoe. Two frame stops flank the dock. The charging face projects 5 mm behind the tires at level.">
+<img src="withdraw.png" alt="Battery shoe withdrawn from frame" data-label="Removal" data-note="With the dock and USB-C lead clear, four shoe screws come out. The shoe slides 170 mm straight back while the controller and power board stay in place.">
+<img src="brain.png" alt="Open sensor and compute hub" data-label="Electronics" data-note="The cover and drive are hidden. Purple shows battery input, gold Pi power, green Pixracer power and blue the control leads. The red plug reserves the cutoff connection.">
+<img src="arms.png" alt="Electronics mounting arms above cradle" data-label="Arms" data-note="The two arms are lifted 40 mm to reveal their four mounting points. The larger arm also carries the power board. The battery travels between the feet.">
+<img src="hardware.png" alt="Power card and battery on mounting hardware" data-label="Mounts" data-note="The exposed front plate uses all four power-board holes. The hub sits on four separate M3 stations on the upper rails. Cable boots are fit allowances.">
+<button id="zoom">Full capture</button></figure>
+<p aria-live="polite"></p>
+<dl><div><dt>Pack to frame</dt><dd>2.0 mm</dd></div><div><dt>USB-C to shoe lip</dt><dd>1.0 mm</dd></div><div><dt>Level floor gap</dt><dd>25.2 mm</dd></div></dl>
+<small>S02 · K21 · Nominal CAD clearances · Unpowered study</small>
+<script>
+const q=s=>document.querySelector(s),pics=[...document.querySelectorAll('img')];
+const btn=p=>{let b=document.createElement('button');b.textContent=p.dataset.label;b.onclick=()=>select(p);q('nav').append(b);return b};
+const buttons=pics.map(btn);
+function select(p){pics.forEach((im,i)=>{im.classList.toggle('active',im===p);buttons[i].setAttribute('aria-pressed',String(im===p))});q('p').textContent=p.dataset.note}
+q('#zoom').onclick=()=>{q('#zoom').textContent=q('figure').classList.toggle('all')?'Detail':'Full capture'};select(pics[0])
+</script></main></html>

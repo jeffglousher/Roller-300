@@ -1,0 +1,386 @@
+{
+  "Hub": {
+    "source": {
+      "hub-r09/bom.csv": "da1555fe44034d1886c3eb54f777d18289c5eb084e856d5632078feabaedacd2",
+      "hub-r09/fp-lib-table": "0e00a767f0e05f247d6a2b61dda66059e89c19c660f1f300977ad759dabf1254",
+      "hub-r09/Hub.kicad_pcb": "8a11c884fb7e29204540137f4391a3a0cd86b8ad0b014986b0eb60a8ecc43eb7",
+      "hub-r09/Hub.kicad_pro": "25db803ef8089a5cee1d2fb59ab724e9f752f4df0b8299401229418e2dfd885e",
+      "hub-r09/Hub.kicad_sch": "08a7c54307fb51f071808ba6746283a88fbd8ab65a1f0d2407fdd2c39f15c259",
+      "hub-r09/R300.kicad_sym": "612f0d696fa5a8902053e2fb5ec982c2eefe3d6511b962679770bd0e8d98c156",
+      "hub-r09/Roller.pretty/Floor.kicad_mod": "7c16af81c5e89eddf72d4b624aa7a50d37f1a7e28bbdb1b5011ca10de0134f38",
+      "hub-r09/Roller.pretty/Front.kicad_mod": "ee1258ac3d7a6a53fb2fe4a048c796c4711f79899e6f14966f739e53cf0170fd",
+      "hub-r09/Roller.pretty/USB4145.kicad_mod": "c10b19c6b17387746d929669d17fea0a584511b20f04120fd80e9e2aaa8dd4f4",
+      "hub-r09/sym-lib-table": "a7bb1cc9bdd514f84b70158a14c6dfdaabe773edeb4a46f9ce22b127f67a46e7"
+    },
+    "sheets": 1,
+    "release": false,
+    "checklists": [
+      "checklist_example",
+      "connector_power",
+      "half_bridge_gate_drive",
+      "current_sensing",
+      "signal_power_integrity",
+      "power_entry_inrush",
+      "mcu_adc"
+    ],
+    "skill_findings_by_confidence": {
+      "analyze_schematic": {
+        "deterministic": 34,
+        "heuristic": 19,
+        "datasheet_backed": 0
+      },
+      "analyze_pcb": {
+        "deterministic": 13,
+        "heuristic": 1,
+        "datasheet_backed": 0
+      },
+      "cross_analysis": {
+        "deterministic": 0,
+        "heuristic": 3,
+        "datasheet_backed": 0
+      }
+    },
+    "automatic_datasheet_review": false,
+    "cross_advisories": [
+      "Connector J7: 3 unprotected signal pin(s)",
+      "Connector J8: 2 unprotected signal pin(s)",
+      "Rail OPT_5V: 1 caps for 2 ICs"
+    ],
+    "emc_screen": {
+      "by_severity": {
+        "error": 2,
+        "warning": 26,
+        "info": 8
+      },
+      "review": [
+        {
+          "rule": "GP-001",
+          "summary": "Signal has partial reference plane gap",
+          "nets": [
+            "/USB_EN"
+          ],
+          "detail": "Net /USB_EN has 93% reference plane coverage over 57.3mm of routing. Return current must detour around the gap, creating a loop antenna."
+        },
+        {
+          "rule": "RP-001",
+          "summary": "Missing stitching via at layer transition: /USB_FAULT_N",
+          "nets": [
+            "/USB_FAULT_N"
+          ],
+          "detail": "Net /USB_FAULT_N has 2 layer transition(s) across B.Cu, F.Cu. 2 transition(s) have no ground stitching via within 1.0mm. The return current must find an alternate path, creating a loop antenna."
+        }
+      ]
+    },
+    "kicad": "10.0.9",
+    "native_checks": {
+      "erc": 0,
+      "drc": 0,
+      "unrouted": 0,
+      "parity": 0
+    },
+    "native_only_names": [],
+    "electrical_pins": 259,
+    "footprints": 66,
+    "fitted": 52,
+    "size_mm": [
+      86.0,
+      95.0
+    ],
+    "interaction": {
+      "erc": 0,
+      "electrical_pins": 338,
+      "gpio_bcm_to_header": {
+        "18": 12,
+        "19": 35,
+        "20": 38,
+        "21": 40,
+        "22": 15,
+        "5": 29,
+        "10": 19,
+        "11": 23,
+        "8": 24,
+        "4": 7,
+        "6": 31,
+        "7": 26
+      },
+      "preserved_existing_pins": 247,
+      "new_parts": 23,
+      "stereo_channels": 2,
+      "bclk_Hz": 3072000,
+      "routed": false,
+      "release": false,
+      "source": {
+        "Interaction.kicad_sch": "8db7cd07972c3d0a2d48b701d22579db791053ac266971856313ba5e583bd9b3",
+        "Voice.kicad_sym": "6297d7a8cf7c70b2a5016932bad6c3c3892a559eaf52370bf426fbd82b547d7b",
+        "gpio.csv": "55f2d734040450c4e9551cc8d11a96f893dfe1deb2b97c3a5474a9c84316e4b5",
+        "additions.csv": "e47c8eacf7d3460f8971938d9801d8e27c4f8d85d64e1156f8c39a12acda58c7",
+        "Interaction.kicad_pro": "07c43c49956e8993a9d6cfdc0d74792522c9b4e5638c42f61cbfbe442ee945fe",
+        "sym-lib-table": "0885a59466f456fa58f56990770329b5d2e941c0e4fdb1975a7f997086131f53",
+        "fp-lib-table": "44084674f04d01e552c96bc169a680054749857bbcdbf5e176f46a55bcf35e93",
+        "make_draft.py": "1a21866201ac7e7f4ec14518ca8068b64c69089bdbbcba90c7d66b7ff34f520a"
+      }
+    },
+    "fit_trial": {
+      "limo_model": "512244621d0fcad2d7346f916a7aacf6972b37ba19a594862765f2466616706c",
+      "assembly_record": "99b41e21df5edfaf53fd38ed1a689894eff339f79ced674ac8ed58078aa21640",
+      "proposed_boxes_mm": {
+        "mic_minus_y": [
+          [
+            56.5,
+            -37.0,
+            176.6
+          ],
+          [
+            63.5,
+            -31.0,
+            180.6
+          ]
+        ],
+        "mic_plus_y": [
+          [
+            56.5,
+            31.0,
+            176.6
+          ],
+          [
+            63.5,
+            37.0,
+            180.6
+          ]
+        ],
+        "amp": [
+          [
+            43.5,
+            -13.0,
+            176.6
+          ],
+          [
+            56.5,
+            -3.0,
+            180.6
+          ]
+        ],
+        "J9": [
+          [
+            55.5,
+            1.5,
+            176.6
+          ],
+          [
+            64.5,
+            10.5,
+            192.6
+          ]
+        ],
+        "J10": [
+          [
+            43.5,
+            -2.0,
+            176.6
+          ],
+          [
+            52.5,
+            22.0,
+            193.6
+          ]
+        ],
+        "D11_light_pipe": [
+          [
+            17.5,
+            -37.0,
+            176.6
+          ],
+          [
+            22.5,
+            -33.0,
+            225.6
+          ]
+        ],
+        "lid_module_space": [
+          [
+            6.5,
+            -22.5,
+            212
+          ],
+          [
+            55.5,
+            22.5,
+            227
+          ]
+        ]
+      },
+      "side_vent_boxes_mm": [
+        [
+          [
+            58.5,
+            -47.0,
+            179
+          ],
+          [
+            61.5,
+            -34.0,
+            182
+          ]
+        ],
+        [
+          [
+            58.5,
+            34.0,
+            179
+          ],
+          [
+            61.5,
+            47.0,
+            182
+          ]
+        ]
+      ],
+      "rigid_overlaps_except_cover": 0,
+      "rejected_vertical_mic_paths": [
+        [
+          "Serial 2"
+        ],
+        [
+          "Servo leads"
+        ]
+      ],
+      "spacing_mm": 68,
+      "ideal_max_delay_samples_at_343m_s": 9.52,
+      "front_track_or_via_hits_in_board_boxes": 0,
+      "routed": false,
+      "cable_fit_qualified": false
+    }
+  },
+  "Power": {
+    "source": {
+      "power/board/bom.csv": "15327fc32ed5bdef3d82937200d99afcefae45f62f5534b7b9bc7fcefeca8006",
+      "power/board/E04.kicad_sym": "b877b60e87b4f66e92639481beb73afae46b318d846d674f423f34c0ff6c4f74",
+      "power/board/fp-lib-table": "c2fdbc0e483329f381570a8896e82c78000dd16c0cb899876e7006be2eec42de",
+      "power/board/Power.kicad_pcb": "c77767ea266484e84ec6e34986b996dbe27540a2350424dba87061891ee49e31",
+      "power/board/Power.kicad_pro": "c14f5a62f8fa7ec4a6ad9b830ecfe94166d94e1e033fdfc41c2008438879dec0",
+      "power/board/Power.kicad_sch": "0478c975b1f9f3130e3aff977a9a62d437c19b6de3476921eda2b6d0be5454b2",
+      "power/board/RollerBoard.pretty/USB1130.kicad_mod": "5602d22429185446db8a45606706b1813e67f8441a31da2c41ab73a6cd856a1f",
+      "power/board/sym-lib-table": "404bf772d0e40cf0ecbbd8dba1e3058c5b421044aa05043e8d6df8b6b09524ca",
+      "power/RollerPower.kicad_sym": "8c87e15cc2be675050307a0553dff6cc1e78cfa7d0b6b75a171047d058e3ce58"
+    },
+    "sheets": 1,
+    "release": false,
+    "checklists": [
+      "checklist_example",
+      "dcdc",
+      "current_sensing",
+      "power_entry_inrush",
+      "mcu_adc"
+    ],
+    "skill_findings_by_confidence": {
+      "analyze_schematic": {
+        "deterministic": 24,
+        "heuristic": 5,
+        "datasheet_backed": 0
+      },
+      "analyze_pcb": {
+        "deterministic": 18,
+        "heuristic": 0,
+        "datasheet_backed": 0
+      },
+      "cross_analysis": {
+        "deterministic": 0,
+        "heuristic": 0,
+        "datasheet_backed": 0
+      }
+    },
+    "automatic_datasheet_review": false,
+    "cross_advisories": [],
+    "emc_screen": {
+      "by_severity": {
+        "error": 1,
+        "warning": 17,
+        "info": 11
+      },
+      "review": [
+        {
+          "rule": "IO-001",
+          "summary": "No EMC filtering near J3",
+          "nets": [],
+          "detail": "Connector J3 (PI POWER) has no ferrite bead, CM choke, or ESD protection within 25mm. Unfiltered I/O cables are the dominant source of radiated emissions \u2014 common-mode current as low as 5 \u00b5A can exceed FCC Class B."
+        }
+      ]
+    },
+    "kicad": "10.0.9",
+    "native_checks": {
+      "erc": 0,
+      "drc": 0,
+      "unrouted": 0,
+      "parity": 0
+    },
+    "native_only_names": [
+      "R3.2",
+      "R4.1",
+      "R8.1",
+      "R9.1",
+      "U1.12",
+      "U1.13",
+      "U1.4",
+      "U1.5",
+      "U2.2",
+      "U2.6"
+    ],
+    "electrical_pins": 180,
+    "footprints": 64,
+    "fitted": 60,
+    "size_mm": [
+      86.0,
+      56.0
+    ]
+  },
+  "proposal": {
+    "measured": false,
+    "release": false,
+    "baseline_mA": 2100,
+    "target_mA": 2500,
+    "assumed_mA": {
+      "stereo_and_indicator": 10,
+      "display": 50,
+      "amp": 150
+    },
+    "cases_mA": {
+      "muted": {
+        "amp": 0,
+        "total": 2160,
+        "target_margin": 340,
+        "usb_limit_substitution": 2333.129,
+        "margin_at_limit": 166.871,
+        "f2_25C_margin": 465,
+        "f2_example_70C_margin": -60
+      },
+      "low_gain": {
+        "amp": 150,
+        "total": 2310,
+        "target_margin": 190,
+        "usb_limit_substitution": 2483.129,
+        "margin_at_limit": 16.871,
+        "f2_25C_margin": 315,
+        "f2_example_70C_margin": -210
+      },
+      "stress": {
+        "amp": 250,
+        "total": 2410,
+        "target_margin": 90,
+        "usb_limit_substitution": 2583.129,
+        "margin_at_limit": -83.129,
+        "f2_25C_margin": 215,
+        "f2_example_70C_margin": -310
+      }
+    },
+    "sine_example_W": [
+      0.352,
+      0.404,
+      0.464
+    ],
+    "sources": {
+      "hub-r09/power-budget.json": "86aebedc30d1e9d77f6970699975bab4391a233502bdf614c10226e787e54a48",
+      "power/board/ratings.json": "222eb429f790676828bcec46fefe7c0425a0c020f76dfb669ffaa9e72b4ef545",
+      "power/board/fuses.csv": "a2bfebad2760530e4588833df08f5f78a86f9b5d15388fcd003306977dbfbf7e"
+    }
+  }
+}

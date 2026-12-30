@@ -26,8 +26,8 @@ Keep [two protected power inputs](hub-r09/power.md) on the removable brain. Mode
 | Feed | Supplies | Keep separate |
 |---|---|---|
 | Protected PI PWR | Pi PWR IN, carrier logic and lights via J1, camera via the Pi USB host | No parallel feed through J4. Keep J8 VBUS separate from J1 on the carrier. |
-| Protected FC POWER | Pixracer POWER input and qualified controller peripherals | Use both supply and return contacts. Qualify the whole harness. Keep current and voltage sense open at source until the analog monitor is validated. |
-| Protected, independently switched actuator rail | Each servo through its own preterminated bypass branch | Only PWM and signal return reach each controller output. Keep servo load returns on the actuator wiring. No servo positive on the controller or Pi. |
+| Protected FC POWER | Pixracer POWER input and qualified controller peripherals | Use both supply and return contacts. Qualify the whole harness. Use pins 3 and 4 for [scaled current and voltage](power/README.md). Qualify the source, shutdown and receiver limits before mating. |
+| Protected, independently switched actuator rail | Both stock servo plugs directly on the [vehicle power board](hub-r09/power.md#vehicle-power-board) | Only PWM and signal return reach each controller output. Keep servo load returns on the actuator wiring. No servo positive on the controller or Pi. |
 
 These are separate positive feeds with defined signal references. Keep the Pixracer and Pi alive when drive power is cut. Size protection, wire and contacts against real loads and transients. A regulator's output rating alone cannot qualify a cable. Retain the independent cutoff, fault feedback and deliberate reset.
 
