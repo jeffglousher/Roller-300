@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>K18 · Assembly review</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:950px;font:14px/1.4 var(--font-sans,system-ui);color:var(--foreground,inherit)}
+nav{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 9px}button{font:inherit;cursor:pointer;background:none;border:1px solid var(--border,#8796ad);padding:5px 9px;color:inherit;border-radius:var(--radius,7px)}
+button[aria-pressed=true]{background:var(--primary,#135e58);color:var(--primary-foreground,#fff);border-color:transparent}
+figure{margin:0}[hidden]{display:none}.img{overflow:hidden;position:relative;aspect-ratio:1.6;border-radius:var(--radius,8px);background:#272930}
+img{width:var(--w);left:var(--x);top:var(--y);position:absolute}figcaption{margin:7px 0 12px;min-height:2.8em}
+section{display:grid;gap:7px;grid-template-columns:repeat(3,minmax(0,1fr))}section .img{aspect-ratio:1.22}strong{font-weight:600}small{display:block;color:var(--muted-foreground,inherit);font-size:12px}
+header{margin:5px 0 9px;border-top:1px solid var(--border,#aaa8);padding-top:10px}section strong{display:block;margin-top:5px}
+@media(max-width:495px){button{font-size:12px;padding:5px}section strong,small{font-size:11px}}
+</style><main><nav aria-label="Compare views"></nav>
+<figure data-title="Two halves" ><div class="img" style="--w:191.54929577464787%;--x:-65.07042253521126%;--y:-43.29577464788733%"><img src="detail/lift.png" alt="Two halves"></div><figcaption>The orange lower has two integral guides. The green lid has matching stepped pockets between the bearing screws. The drive is hidden here.</figcaption></figure>
+<figure data-title="Lid underside" hidden><div class="img" style="--w:242.85714285714286%;--x:-97.67857142857142%;--y:-37.42857142857143%"><img src="detail/slots.png" alt="Lid underside"></div><figcaption>Each pocket has a shallow entry and a deep seat. Both open upward when printed. The screw and bearing locations stay where they were.</figcaption></figure>
+<figure data-title="With drive" hidden><div class="img" style="--w:186.3013698630137%;--x:-59.17808219178082%;--y:-50.82191780821918%"><img src="final/lift.png" alt="With drive"></div><figcaption>The drive stays in its saddle while the lid moves. The nuts shown with the screws actually load from the sides.</figcaption></figure>
+<figure data-title="Raised roof" hidden><div class="img" style="--w:276.4227642276423%;--x:-124.79674796747966%;--y:-54.71544715447155%"><img src="height-only/closed.png" alt="Raised roof"></div><figcaption>Height study only. A local 6 mm rise covers both crowns, with 3.4 mm of PETG above the nominal Ø55.2 seat. The surrounding screw lands stay low.</figcaption></figure>
+<figure data-title="Print problem" hidden><div class="img" style="--w:302.22222222222223%;--x:-124.66666666666666%;--y:-114.26666666666668%"><img src="height-only/float.png" alt="Print problem"></div><figcaption>Rejected in this orientation. Only the center of the bearing block touches the plate. The servo clamp and bridge start 6 mm in the air.</figcaption></figure>
+<header><strong>Through one guide</strong> &nbsp; · &nbsp; Servo on the left, wheel on the right</header><section>
+<div><div class="img" style="--w:693.8775510204082%;--x:-416.3265306122449%;--y:-142.33673469387756%"><img src="detail/start.png" alt="1  Rest on step"></div><strong>1  Rest on step</strong><small>4 mm outboard</small></div>
+<div><div class="img" style="--w:693.8775510204082%;--x:-417.85714285714283%;--y:-141.09183673469389%"><img src="detail/aligned.png" alt="2  Slide 4 mm ←"></div><strong>2  Slide 4 mm ←</strong><small>Toward the servo</small></div>
+<div><div class="img" style="--w:683.4170854271357%;--x:-413.31658291457285%;--y:-133.91959798994975%"><img src="detail/seated.png" alt="3  Lower 11.6 mm"></div><strong>3  Lower 11.6 mm</strong><small>Seat before clamping</small></div>
+</section><script>
+const items=[...document.querySelectorAll('figure')],nav=document.querySelector('nav');
+function show(i){items.forEach((it,j)=>{it.hidden=j!==i;nav.children[j].setAttribute('aria-pressed',String(i===j))})}
+items.forEach((it,i)=>{let b=document.createElement('button');b.textContent=it.dataset.title;b.onclick=()=>show(i);nav.appendChild(b)});show(0);
+</script></main></html>
