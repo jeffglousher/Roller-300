@@ -1,0 +1,1319 @@
+{
+ "plates": {
+  "02-TPU-gyroid": {
+   "files": [
+    {
+     "path": "design/roller-k14/plates/02-TPU-gyroid.3mf",
+     "sha256": "d0b8b30a5c637a1dfc3f9e40de4314ad9f3c573ca17c572be1056859f9f61f0e",
+     "bytes": 53177
+    },
+    {
+     "path": "design/roller-k14/plates/02-TPU-gyroid.gcode.3mf",
+     "sha256": "639d1e5bc081d9fad4f2f489d14d7d5f593def1c3bca87e8b1e418e1d5c7704a",
+     "bytes": 384110
+    },
+    {
+     "path": "design/roller-k14/plates/02-TPU-gyroid.json",
+     "sha256": "c64bf92da14c410bf95017e7c1730140287027c91fccaf14284d843d78ff3ba6",
+     "bytes": 3011
+    },
+    {
+     "path": "design/roller-k14/plates/02-TPU-gyroid.png",
+     "sha256": "39775b7293e4032ce0ecd13491ecb6a9d11f1a2a78cc2ba3482b135d85e1d30f",
+     "bytes": 2391
+    }
+   ],
+   "gcode_sha256": "55933e0aad121991779d6612471fdda4c78c9cec2acbdc46cd7f771e16793514",
+   "settings": {
+    "print_sequence": "by object",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "enable_support": "0",
+    "enable_prime_tower": "0",
+    "sparse_infill_density": "35%",
+    "sparse_infill_pattern": "gyroid",
+    "bottom_shell_layers": "3",
+    "top_shell_layers": "3",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "filament_settings_id": [
+     "Bambu TPU for AMS @BBL X2D 0.4 nozzle"
+    ],
+    "filament_ids": [
+     "GFU02"
+    ],
+    "filament_colour": [
+     "#5898DD"
+    ],
+    "filament_map": [
+     "1"
+    ],
+    "filament_nozzle_map": [
+     "1"
+    ],
+    "physical_extruder_map": [
+     "1",
+     "0"
+    ],
+    "top_shell_thickness": "0.6",
+    "minimum_sparse_infill_area": "0"
+   },
+   "bed_bbox_mm": [
+    46.12547000000001,
+    59.125750000000004,
+    210.57883,
+    196.57883
+   ],
+   "paths": {
+    "order": [
+     {
+      "name": "cushion",
+      "slot": 4,
+      "center_mm": [
+       62,
+       75
+      ],
+      "layers": 38,
+      "last_z_mm": 7.6,
+      "features": {
+       "Brim": 478,
+       "Outer wall": 6042,
+       "Inner wall": 4576,
+       "Bottom surface": 207,
+       "Internal solid infill": 796,
+       "Sparse infill": 9210,
+       "Floating vertical shell": 255,
+       "Gap infill": 35,
+       "Top surface": 92
+      },
+      "inspection_layers": {
+       "Floating vertical shell": [
+        36
+       ]
+      },
+      "stl": {
+       "path": "design/roller-k14/input/cushion.stl",
+       "sha256": "234ad8e7ce3e79ff2fd1190c50a83bbeb27107eca7361240b5e73db1bd868c38",
+       "bytes": 96084
+      },
+      "pose": "inboard down",
+      "max_source_error_mm": 0.0
+     },
+     {
+      "name": "liner",
+      "slot": 4,
+      "center_mm": [
+       190,
+       176
+      ],
+      "layers": 28,
+      "last_z_mm": 5.6,
+      "features": {
+       "Brim": 534,
+       "Outer wall": 6961,
+       "Inner wall": 6346,
+       "Gap infill": 551,
+       "Internal solid infill": 502,
+       "Floating vertical shell": 302,
+       "Sparse infill": 6738,
+       "Top surface": 112
+      },
+      "inspection_layers": {
+       "Floating vertical shell": [
+        3,
+        26
+       ]
+      },
+      "stl": {
+       "path": "design/roller-k14/output/liner.stl",
+       "sha256": "3d4e6283ba90404dc7f8bf9bc72202a9be29052e5ea20d7f4b8601d64e39bf55",
+       "bytes": 88084
+      },
+      "pose": "inboard down",
+      "max_source_error_mm": 0.0
+     }
+    ],
+    "bed_commands_C": [
+     35,
+     35,
+     35,
+     35,
+     35,
+     0
+    ],
+    "ams_logical_selection_zero_based": [
+     0,
+     0
+    ],
+    "flush_lengths_mm": []
+   },
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 1920,
+      "maximum_vertex_coordinate_difference_mm": 3.864111327800401e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        48.9679003,
+        75.0320997
+       ],
+       [
+        61.9678955,
+        88.0320969
+       ],
+       [
+        0.0,
+        7.59999848
+       ]
+      ]
+     },
+     {
+      "part_index": 1,
+      "triangles": 1760,
+      "maximum_vertex_coordinate_difference_mm": 3.86450196288024e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        172.2635918,
+        207.7364082
+       ],
+       [
+        158.2635956,
+        193.736412
+       ],
+       [
+        -3.8199999998767e-06,
+        5.54999161
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "seconds": 1161,
+   "filaments": [
+    {
+     "filament_id": "GFU02",
+     "id": 1,
+     "main_used_g": 3.11234188079834,
+     "total_used_g": 3.11234188079834,
+     "material": "TPU-AMS",
+     "density_g_cm3": 1.26,
+     "deposited_features_g": {
+      "Custom": 0.0,
+      "Brim": 0.125405,
+      "Outer wall": 0.983917,
+      "Inner wall": 1.012233,
+      "Bottom surface": 0.020789,
+      "Internal solid infill": 0.119142,
+      "Sparse infill": 0.718144,
+      "Floating vertical shell": 0.05384,
+      "Gap infill": 0.01398,
+      "Top surface": 0.0558
+     },
+     "gcode_deposited_main_g": 3.10325,
+     "object_g": 2.9778450000000003,
+     "support_g": 0,
+     "brim_g": 0.125405,
+     "prime_tower_g": 0,
+     "slicer_total_minus_main_and_deposited_tower_g": 0.0,
+     "slot": 4,
+     "profile_price_per_kg": 34.99
+    }
+   ],
+   "changes": 0,
+   "grams": 3.11234188079834,
+   "estimated_USD": 0.10890084240913392
+  },
+  "03-6907-spacer-center": {
+   "files": [
+    {
+     "path": "design/roller-k14/plates/03-6907-spacer-center.3mf",
+     "sha256": "002e99fe6fca28339e25ec683dad17775956ac2a3c2bd5bfd887138ea232dd8d",
+     "bytes": 39551
+    },
+    {
+     "path": "design/roller-k14/plates/03-6907-spacer-center.gcode.3mf",
+     "sha256": "a03a704ddf3dec4c2b541eb78ae34a12b0c5419e1c4fc7435883641765a1c628",
+     "bytes": 1115198
+    },
+    {
+     "path": "design/roller-k14/plates/03-6907-spacer-center.json",
+     "sha256": "e9a89e5d3cf91527a152b6319ce387a9ae1d165259551fd9b297cdff0a90921b",
+     "bytes": 3083
+    },
+    {
+     "path": "design/roller-k14/plates/03-6907-spacer-center.png",
+     "sha256": "2792516b9916db64a0e26772f26a0dc3f519cce8250af9f932665e40187eccd2",
+     "bytes": 3725
+    }
+   ],
+   "gcode_sha256": "b67f2713fc9176871b3863b4bae09407b0e87dedd81a85756c3ed7c21debb891",
+   "settings": {
+    "print_sequence": "by object",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "enable_support": "0",
+    "enable_prime_tower": "0",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "bottom_shell_layers": "3",
+    "top_shell_layers": "5",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "filament_settings_id": [
+     "Bambu PETG Basic @BBL X2D 0.4 nozzle"
+    ],
+    "filament_ids": [
+     "GFG00"
+    ],
+    "filament_colour": [
+     "#FCE300"
+    ],
+    "filament_map": [
+     "1"
+    ],
+    "filament_nozzle_map": [
+     "1"
+    ],
+    "physical_extruder_map": [
+     "1",
+     "0"
+    ]
+   },
+   "bed_bbox_mm": [
+    34.35954,
+    37.3598,
+    210.83329,
+    185.83826000000002
+   ],
+   "paths": {
+    "order": [
+     {
+      "name": "inner",
+      "slot": 2,
+      "center_mm": [
+       57,
+       60
+      ],
+      "layers": 105,
+      "last_z_mm": 21.0,
+      "features": {
+       "Brim": 509,
+       "Outer wall": 19284,
+       "Inner wall": 18897,
+       "Gap infill": 8893,
+       "Top surface": 198
+      },
+      "inspection_layers": {},
+      "stl": {
+       "path": "design/roller-k13/shaft/inner.stl",
+       "sha256": "5adcadc8197278d937c97799b3db910a498129b02d391349a7a24f48de73168a",
+       "bytes": 33684
+      },
+      "pose": "inboard down",
+      "max_source_error_mm": 0.0
+     },
+     {
+      "name": "wheel-center",
+      "slot": 2,
+      "center_mm": [
+       183,
+       158
+      ],
+      "layers": 81,
+      "last_z_mm": 16.2,
+      "features": {
+       "Brim": 552,
+       "Outer wall": 15757,
+       "Inner wall": 43639,
+       "Bottom surface": 389,
+       "Internal solid infill": 7703,
+       "Sparse infill": 22327,
+       "Floating vertical shell": 1502,
+       "Bridge": 603,
+       "Top surface": 512,
+       "Gap infill": 4626,
+       "Overhang wall": 12
+      },
+      "inspection_layers": {
+       "Floating vertical shell": [
+        44,
+        46,
+        47,
+        68,
+        69,
+        70,
+        77
+       ],
+       "Bridge": [
+        45,
+        47
+       ],
+       "Overhang wall": [
+        50
+       ]
+      },
+      "stl": {
+       "path": "design/roller-k12/shaft/wheel-center.stl",
+       "sha256": "f8ecd67caf3a6074357518556e78a75673ea865f78876a7c231bafd293514a9a",
+       "bytes": 88284
+      },
+      "pose": "outboard down",
+      "max_source_error_mm": 0.0
+     }
+    ],
+    "bed_commands_C": [
+     70,
+     70,
+     70,
+     70,
+     70,
+     0
+    ],
+    "ams_logical_selection_zero_based": [
+     0,
+     0
+    ],
+    "flush_lengths_mm": []
+   },
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 672,
+      "maximum_vertex_coordinate_difference_mm": 4.960937616260708e-08,
+      "placed_xyz_bounds_mm": [
+       [
+        37.2000008,
+        76.7999992
+       ],
+       [
+        40.1999969,
+        79.8000031
+       ],
+       [
+        0.0,
+        21.0
+       ]
+      ]
+     },
+     {
+      "part_index": 1,
+      "triangles": 1764,
+      "maximum_vertex_coordinate_difference_mm": 7.629999998925996e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        158.0074482,
+        207.9925518
+       ],
+       [
+        133.0037231,
+        182.9962769
+       ],
+       [
+        -7.629999998925996e-06,
+        16.299995430000003
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "seconds": 3131,
+   "filaments": [
+    {
+     "filament_id": "GFG00",
+     "id": 1,
+     "main_used_g": 17.153106689453125,
+     "total_used_g": 17.153106689453125,
+     "material": "PETG",
+     "density_g_cm3": 1.25,
+     "deposited_features_g": {
+      "Custom": 0.0,
+      "Brim": 0.186232,
+      "Outer wall": 4.029116,
+      "Inner wall": 7.944313,
+      "Gap infill": 1.659036,
+      "Top surface": 0.305892,
+      "Bottom surface": 0.147137,
+      "Internal solid infill": 0.951837,
+      "Sparse infill": 1.48364,
+      "Floating vertical shell": 0.114534,
+      "Bridge": 0.312785,
+      "Overhang wall": 0.009564
+     },
+     "gcode_deposited_main_g": 17.144086,
+     "object_g": 16.957854,
+     "support_g": 0,
+     "brim_g": 0.186232,
+     "prime_tower_g": 0,
+     "slicer_total_minus_main_and_deposited_tower_g": 0.0,
+     "slot": 2,
+     "profile_price_per_kg": 13.99
+    }
+   ],
+   "changes": 0,
+   "grams": 17.153106689453125,
+   "estimated_USD": 0.23997196258544923
+  },
+  "04-6907-caps-hub": {
+   "files": [
+    {
+     "path": "design/roller-k14/plates/04-6907-caps-hub.3mf",
+     "sha256": "adbfc50ea31fdb78f7e679eb0089299838ef271ced90fbd3d35246a256be5659",
+     "bytes": 1613129
+    },
+    {
+     "path": "design/roller-k14/plates/04-6907-caps-hub.gcode.3mf",
+     "sha256": "642e7a27fdd17ca4fec264991507e11f1f784cebc623235202693e63881ea3b6",
+     "bytes": 4325783
+    },
+    {
+     "path": "design/roller-k14/plates/04-6907-caps-hub.json",
+     "sha256": "fcf91c0206e5faad9941bf5229183f1d4aa4071849175f367ef4e78b7d143f2a",
+     "bytes": 3285
+    },
+    {
+     "path": "design/roller-k14/plates/04-6907-caps-hub.png",
+     "sha256": "2ea765017760def09dd32426e03b37131e6aa01ae8bd8fcdf00afc092b935725",
+     "bytes": 5017
+    }
+   ],
+   "gcode_sha256": "a87a1de420076d97e304adc950fd8b909109cfe5ddcd4ef2317ebc50777f1130",
+   "settings": {
+    "print_sequence": "by object",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "enable_support": "0",
+    "enable_prime_tower": "0",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "bottom_shell_layers": "3",
+    "top_shell_layers": "5",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "filament_settings_id": [
+     "Bambu PETG Basic @BBL X2D 0.4 nozzle"
+    ],
+    "filament_ids": [
+     "GFG00"
+    ],
+    "filament_colour": [
+     "#000000"
+    ],
+    "filament_map": [
+     "1"
+    ],
+    "filament_nozzle_map": [
+     "1"
+    ],
+    "physical_extruder_map": [
+     "1",
+     "0"
+    ]
+   },
+   "bed_bbox_mm": [
+    24.657570000000003,
+    27.164810000000003,
+    228.34044000000003,
+    211.83519
+   ],
+   "paths": {
+    "order": [
+     {
+      "name": "keeper-out",
+      "slot": 1,
+      "center_mm": [
+       69,
+       47
+      ],
+      "layers": 78,
+      "last_z_mm": 15.6,
+      "features": {
+       "Brim": 856,
+       "Outer wall": 8389,
+       "Inner wall": 22524,
+       "Bottom surface": 322,
+       "Internal solid infill": 2810,
+       "Sparse infill": 16993,
+       "Floating vertical shell": 1967,
+       "Bridge": 737,
+       "Gap infill": 1098,
+       "Top surface": 400
+      },
+      "inspection_layers": {
+       "Floating vertical shell": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        23,
+        29,
+        30,
+        31,
+        32,
+        33,
+        48,
+        73
+       ],
+       "Bridge": [
+        12,
+        24,
+        56,
+        74
+       ]
+      },
+      "stl": {
+       "path": "design/roller-k12/mount/keeper-out.stl",
+       "sha256": "2f604a15b77a9deeb501b28b6cb834d7b411c54c5e29d264f09cd58eaa3c35be",
+       "bytes": 54284
+      },
+      "pose": "outboard down",
+      "max_source_error_mm": 0.0
+     },
+     {
+      "name": "keeper-in",
+      "slot": 1,
+      "center_mm": [
+       71,
+       192
+      ],
+      "layers": 78,
+      "last_z_mm": 15.6,
+      "features": {
+       "Brim": 857,
+       "Outer wall": 8364,
+       "Inner wall": 22638,
+       "Bottom surface": 323,
+       "Internal solid infill": 2774,
+       "Sparse infill": 16928,
+       "Floating vertical shell": 2073,
+       "Bridge": 741,
+       "Gap infill": 1093,
+       "Top surface": 400
+      },
+      "inspection_layers": {
+       "Floating vertical shell": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        23,
+        29,
+        30,
+        31,
+        32,
+        33,
+        48,
+        73
+       ],
+       "Bridge": [
+        12,
+        24,
+        56,
+        74
+       ]
+      },
+      "stl": {
+       "path": "design/roller-k13/mount/keeper-in.stl",
+       "sha256": "14309f97360c06073bd2ce0677759bc33bb75c8e2ec226181e130764d854873d",
+       "bytes": 54284
+      },
+      "pose": "inboard down",
+      "max_source_error_mm": 0.0
+     },
+     {
+      "name": "receiver",
+      "slot": 1,
+      "center_mm": [
+       205,
+       133
+      ],
+      "layers": 452,
+      "last_z_mm": 90.4,
+      "features": {
+       "Brim": 510,
+       "Outer wall": 47301,
+       "Inner wall": 133779,
+       "Bottom surface": 306,
+       "Internal solid infill": 2846,
+       "Sparse infill": 181612,
+       "Floating vertical shell": 18059,
+       "Bridge": 1323,
+       "Gap infill": 518,
+       "Top surface": 1065,
+       "Overhang wall": 662
+      },
+      "inspection_layers": {
+       "Floating vertical shell": [
+        49,
+        54,
+        55,
+        58,
+        59,
+        61,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        114,
+        115,
+        116,
+        117,
+        118,
+        123,
+        124,
+        125,
+        126,
+        127,
+        129,
+        130,
+        327,
+        328,
+        330,
+        331,
+        332,
+        334,
+        335,
+        358,
+        360,
+        361,
+        362,
+        364,
+        365,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        418,
+        424,
+        425,
+        447
+       ],
+       "Bridge": [
+        78,
+        124,
+        329,
+        359,
+        409,
+        413,
+        419,
+        443,
+        448
+       ],
+       "Overhang wall": [
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        443
+       ]
+      },
+      "stl": {
+       "path": "design/roller-k14/hub/receiver.stl",
+       "sha256": "dc5e4b097532eb94a80bb424477dc730863164704baf30125a67a9d54413e6a2",
+       "bytes": 4595784
+      },
+      "pose": "inboard down",
+      "max_source_error_mm": 0.0
+     }
+    ],
+    "bed_commands_C": [
+     70,
+     70,
+     70,
+     70,
+     70,
+     0
+    ],
+    "ams_logical_selection_zero_based": [
+     0,
+     0
+    ],
+    "flush_lengths_mm": []
+   },
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 1084,
+      "maximum_vertex_coordinate_difference_mm": 7.664160158071809e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        27.5,
+        110.5
+       ],
+       [
+        30.0072327,
+        63.992752100000004
+       ],
+       [
+        0.0,
+        15.69999694
+       ]
+      ]
+     },
+     {
+      "part_index": 1,
+      "triangles": 1084,
+      "maximum_vertex_coordinate_difference_mm": 7.664160165177236e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        29.5,
+        112.5
+       ],
+       [
+        175.0072479,
+        208.9927673
+       ],
+       [
+        0.0,
+        15.69999694
+       ]
+      ]
+     },
+     {
+      "part_index": 2,
+      "triangles": 91914,
+      "maximum_vertex_coordinate_difference_mm": 9.824218238918547e-08,
+      "placed_xyz_bounds_mm": [
+       [
+        184.5,
+        225.5
+       ],
+       [
+        112.5,
+        153.5
+       ],
+       [
+        0.0,
+        90.3999938
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "seconds": 9556,
+   "filaments": [
+    {
+     "filament_id": "GFG00",
+     "id": 1,
+     "main_used_g": 55.03483581542969,
+     "total_used_g": 55.03483581542969,
+     "material": "PETG",
+     "density_g_cm3": 1.25,
+     "deposited_features_g": {
+      "Custom": 0.0,
+      "Brim": 0.405395,
+      "Outer wall": 8.209728,
+      "Inner wall": 25.364461,
+      "Bottom surface": 0.352733,
+      "Internal solid infill": 2.35991,
+      "Sparse infill": 13.835321,
+      "Floating vertical shell": 2.10733,
+      "Bridge": 1.381303,
+      "Gap infill": 0.028715,
+      "Top surface": 0.936809,
+      "Overhang wall": 0.044104
+     },
+     "gcode_deposited_main_g": 55.025809,
+     "object_g": 54.620414000000004,
+     "support_g": 0,
+     "brim_g": 0.405395,
+     "prime_tower_g": 0,
+     "slicer_total_minus_main_and_deposited_tower_g": 0.0,
+     "slot": 1,
+     "profile_price_per_kg": 13.99
+    }
+   ],
+   "changes": 0,
+   "grams": 55.03483581542969,
+   "estimated_USD": 0.7699373530578613
+  },
+  "05-6907-half-frame": {
+   "files": [
+    {
+     "path": "design/roller-k14/plates/05-6907-half-frame.3mf",
+     "sha256": "27a72286d054447eba2895d23fc2b7b8e6bcae16040fddaec2ba2d27ee9e7e6b",
+     "bytes": 56704
+    },
+    {
+     "path": "design/roller-k14/plates/05-6907-half-frame.gcode.3mf",
+     "sha256": "73de3887fb9a04e382d7e68008e2b4a9ad5363704d13e32d7911b503c6f27941",
+     "bytes": 4145696
+    },
+    {
+     "path": "design/roller-k14/plates/05-6907-half-frame.json",
+     "sha256": "427bf4ee6ea14235cab7777a6bdb633f37e551992bd2c37a05a51481ba66e04f",
+     "bytes": 2732
+    },
+    {
+     "path": "design/roller-k14/plates/05-6907-half-frame.png",
+     "sha256": "5939e37a3e2c82f1b825f1a932c7baabe51ae86bf7947a7bbbf1fcf9c39297db",
+     "bytes": 6123
+    }
+   ],
+   "gcode_sha256": "a83d9becc8b38652e2807676977ea2fce0ef8af3bfe60240d04fcfa1fc41612b",
+   "settings": {
+    "print_sequence": "by object",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "enable_support": "0",
+    "enable_prime_tower": "0",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "bottom_shell_layers": "3",
+    "top_shell_layers": "5",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "filament_settings_id": [
+     "Bambu PETG Basic @BBL X2D 0.4 nozzle"
+    ],
+    "filament_ids": [
+     "GFG00"
+    ],
+    "filament_colour": [
+     "#000000"
+    ],
+    "filament_map": [
+     "1"
+    ],
+    "filament_nozzle_map": [
+     "1"
+    ],
+    "physical_extruder_map": [
+     "1",
+     "0"
+    ]
+   },
+   "bed_bbox_mm": [
+    103.55757000000001,
+    61.40757000000001,
+    152.44241000000002,
+    194.59241000000003
+   ],
+   "paths": {
+    "order": [
+     {
+      "name": "frame-coupon",
+      "slot": 1,
+      "center_mm": [
+       128,
+       128
+      ],
+      "layers": 396,
+      "last_z_mm": 79.2,
+      "features": {
+       "Brim": 511,
+       "Outer wall": 33334,
+       "Inner wall": 69909,
+       "Bottom surface": 685,
+       "Internal solid infill": 11148,
+       "Sparse infill": 518208,
+       "Floating vertical shell": 8816,
+       "Bridge": 4377,
+       "Top surface": 2442,
+       "Gap infill": 444,
+       "Overhang wall": 1149
+      },
+      "inspection_layers": {
+       "Floating vertical shell": [
+        50,
+        56,
+        57,
+        65,
+        71,
+        72,
+        89,
+        149,
+        155,
+        156,
+        190,
+        196,
+        197,
+        202,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        304,
+        305,
+        324,
+        331,
+        337,
+        338,
+        340,
+        349,
+        350,
+        351,
+        352,
+        353,
+        355,
+        356,
+        375,
+        391
+       ],
+       "Bridge": [
+        51,
+        66,
+        150,
+        177,
+        191,
+        203,
+        205,
+        281,
+        298,
+        299,
+        323,
+        332,
+        341,
+        350,
+        374,
+        392
+       ],
+       "Overhang wall": [
+        323,
+        374
+       ]
+      },
+      "stl": {
+       "path": "design/roller-k14/mount/frame-coupon.stl",
+       "sha256": "ce45fd38e9bb25f395082a020eee47ee3abdcf659e12c56c0ae8e9fa0d09f58a",
+       "bytes": 234484
+      },
+      "pose": "assembly Z down",
+      "max_source_error_mm": 0.0
+     }
+    ],
+    "bed_commands_C": [
+     70,
+     70,
+     70,
+     70,
+     70,
+     0
+    ],
+    "ams_logical_selection_zero_based": [
+     0,
+     0
+    ],
+    "flush_lengths_mm": []
+   },
+   "geometry": {
+    "normal_parts": [
+     {
+      "part_index": 0,
+      "triangles": 4688,
+      "maximum_vertex_coordinate_difference_mm": 1.9568603590869316e-06,
+      "placed_xyz_bounds_mm": [
+       [
+        86.5,
+        169.5
+       ],
+       [
+        64.25,
+        191.75
+       ],
+       [
+        0.0,
+        79.199997
+       ]
+      ]
+     }
+    ],
+    "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+    "support_blockers_excluded_from_normal_part_comparison": true,
+    "passed": true
+   },
+   "seconds": 14343,
+   "filaments": [
+    {
+     "filament_id": "GFG00",
+     "id": 1,
+     "main_used_g": 125.69436645507812,
+     "total_used_g": 125.69436645507812,
+     "material": "PETG",
+     "density_g_cm3": 1.25,
+     "deposited_features_g": {
+      "Custom": 0.0,
+      "Brim": 0.234015,
+      "Outer wall": 19.033123,
+      "Inner wall": 58.787007,
+      "Bottom surface": 0.502975,
+      "Internal solid infill": 5.801149,
+      "Sparse infill": 34.857974,
+      "Floating vertical shell": 2.749527,
+      "Bridge": 2.24539,
+      "Top surface": 1.394651,
+      "Gap infill": 0.023946,
+      "Overhang wall": 0.055579
+     },
+     "gcode_deposited_main_g": 125.685336,
+     "object_g": 125.45132100000001,
+     "support_g": 0,
+     "brim_g": 0.234015,
+     "prime_tower_g": 0,
+     "slicer_total_minus_main_and_deposited_tower_g": 0.0,
+     "slot": 1,
+     "profile_price_per_kg": 13.99
+    }
+   ],
+   "changes": 0,
+   "grams": 125.69436645507812,
+   "estimated_USD": 1.758464186706543
+  }
+ },
+ "script": {
+  "path": "design/roller-k14/slice14.py",
+  "sha256": "4a21a1adfd1f81fd43faa50f92945174547b7733d8cff9c70fdcf5d69aa24604",
+  "bytes": 4193
+ },
+ "exe": "caf2e7511c339481de3af64eded5a55ceae80ea391a8db9610b179708d92a76d",
+ "engine": "265b4dc058be421b434d0673965c45f6bde2f98805ae31c4ccd0d33b7a478b3d",
+ "helpers": [
+  {
+   "path": "design/roller-k11/print11.py",
+   "sha256": "cfba7262d949aea5f9c6e439d978707cdd39467f465bd59f4627d0c530110826",
+   "bytes": 2555
+  },
+  {
+   "path": "design/roller-k11/audit11.py",
+   "sha256": "969de67d94e5ef5d46c0dbfdec41a764af9ca257b36d41295697a4e82863b0e7",
+   "bytes": 7526
+  },
+  {
+   "path": "design/roller-k14/audit14.py",
+   "sha256": "f583e1c8f2e9447dc18e693ff9e3071c2117b2806179ce0c49527d7f3a6523a3",
+   "bytes": 4950
+  },
+  {
+   "path": "design/roller-k10-ams/arrange.py",
+   "sha256": "d237c3ab442ead2b33a09bd960b8462a0b8a37233cc848ab6c159b781b14b795",
+   "bytes": 7040
+  },
+  {
+   "path": "design/roller-k13/flex13.py",
+   "sha256": "d46c520cb25e86f7ec70caa060d569bc82c92035184d4e0b213c311d6f945422",
+   "bytes": 3694
+  }
+ ],
+ "previous": {
+  "path": "design/roller-k11/plates/verified.json",
+  "sha256": "558d57b61c1200c954f121b8dc275159145880c85bf32a3187848b320637c88c",
+  "bytes": 33452
+ },
+ "grams": 200.99465084075928,
+ "with_servo_grams": 217.02128911018372,
+ "seconds": 28191,
+ "with_servo_seconds": 32979,
+ "estimated_USD": 2.8772743447589875,
+ "with_servo_estimated_USD": 3.1014870141482356,
+ "changes": 0,
+ "with_servo_changes": 1
+}
