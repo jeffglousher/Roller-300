@@ -1,28 +1,28 @@
 # Roller-300
 
-Roller-300 is a two-wheel indoor roller under fit and assembly development. Canonical [Roller-300.nbcad](Roller-300.nbcad) is **S31: 2,818 features, zero feature errors and 40 saved views**. The saved-file binding and scoped checks are recorded in [current validation](design/interior-refit-2026-10-10/validation-summary.json). Use the installed CAD application for authoring, rendering and geometry inspection; preserve its features, named views and actual assembly datums.
+**K26 is the current bench build.** Two continuous servos drive the wheels directly. Each printed hub runs on two 6907 bearings. The bare 128 mm wheels let the mechanism rest on the bench while you check fit and service access.
 
-The enclosure has **one removable structural hood**, combining the roof hatch and front skin. Four screws close it: two rear top screws and two front screws. Its hard seats, locating pins and sealing overlap let the installed hood locate against and brace the fixed chassis. The gasket, screw sealing and actual PETG stiffness still need qualification. Internal drive guards, the electronics cassette and the low rear battery cradle remain independently mounted; remove only the hood for initial interior access.
+[Open the assembly](design/roller-k26/review/Roller-300-K26.limo) · [Parts and CAD](design/README.md) · [Assembly order](design/roller-k26/README.md) · [Fit sheet](design/roller-k26/fit.csv)
 
-Keep the rigid 24T/48T belt drivetrain, metal servo horn and independently supported outputs. **Do not cut the two D8 x 150 mm output shafts.** The S31 fallback has a nominal 302 mm envelope with a 2 mm center gap and 23.8 mm minimum checked native wheel/retainer clearance. The separate [NIW3 indoor wheel candidate](design/indoor-wheel-2026-10-17/README.md) develops a fixed printed spindle, larger sealed bearings and a smooth 2 mm TPU wear surface. Its nominal mirrored width including designed axial play is 299.8 mm; received fits, actual width, quietness and grip remain physical gates. This version is intended for indoor use.
+![The one-piece frame and both drives on bare test wheels](design/roller-k26/review/pair.png)
 
-The first article is an **unpowered, roof-open, one-drive assembly test** using PETG, a 0.4 mm nozzle and the Bambu X2D. Follow the [four-stage print sequence](first-prints/README.md): small receiving-fit gate, carrier roof/bearing trial, then larger fixture and selected wheel after those fits pass. The selected wheel remains 336.71 g/8h38. The current stage-three plate contains the remaining four parts, about 212.72 g/6h15; reuse passing earlier parts. Separate interior coupons and P08/P09/P11 fit projects are sliced candidates. The separate P10 panel is retired from the current print set; the single hood has a saved HOLD print position and remains unsliced.
+## Print the fit set
 
-- [Assembly guide](output/pdf/Roller-300-assembly-guide.pdf): the assembled chassis first, then an exploded native drawing with part callouts.
-- [PLAN.md](PLAN.md): current mechanical interfaces, bench assembly, one-hood closure and remaining gates.
-- [Volume/access summary](design/volume-access-summary.json): partial native occupancy estimate, assumed cable budgets and service-access limits.
-- [Assembly/access study](design/assembly-access-review.json): specific installation phases, hood-inclusive access counts and remaining service gaps.
-- [Battery corridor review](design/battery-corridor-review.json): complete nominal pack lift, larger body alternatives and a checked distributor-position proposal; selected equipment and new retention remain open.
-- [Positioning allowance review](design/positioning-allowance-review.json): fresh native service-space trials support the rear 1300 mAh body and front distributor proposals; the 2200 mAh trial still catches the cassette. Position components before comparing one main opening with two smaller openings, preserving the fixed perimeter and bearing supports.
-- [Assembly register](design/interior-refit-2026-10-10/assembly-register.json): module ownership, fasteners, installation order and service dependencies. P08 stays on two chassis screws; each board has four top-access screws into retained nuts.
-- [Current refit](design/interior-refit-2026-10-10/README.md), [current native assembly views and 35 improvements](design/interior-refit-2026-10-10/index.html), and [compiled validation](design/interior-refit-2026-10-10/validation-summary.json): current closed/open hood views, retained donor evidence and print HOLD positions.
-- [Nominal harness register](design/interior-refit-2026-10-10/harness-register.json): board datums, five cassette anchors, one fixed-frame power-loom keeper and logical branches. Actual connected ports, plugs, pinouts and installed routes remain unknown.
-- [BOM.xlsx](BOM.xlsx), [parts-sources.json](parts-sources.json), [parameters.json](parameters.json), [test-record.json](test-record.json), [component knowledge](knowledge/index.md) and [current equipment facts](design/interior-refit-2026-10-10/equipment-interface-research.json): quantities, dated sources, nominal dimensions and receiving gates. Component knowledge uses Google OKF v0.2.
+In Bambu Studio, use **File → Open Project** on the editable 3MF. Files ending in `.gcode.3mf` open in Preview.
 
-Confirmed electronics are Pi Zero 2 W with a GPIO header, original Pixracer and an unselected 3S battery. Assorted drone/RC regulators are available but unidentified; none is selected, and ownership of a complete E04 assembly is unconfirmed. The [component-selection milestone](design/component-selection-milestone.json) defines the remaining hardware decisions and required evidence. The cassette layout moves the Pixracer 6 mm rearward, adds eight retained board-nut cells, relocates five tie anchors and reserves five connected packing proposals. The pack-body allocation is 32 x 65 x 25 mm. Individual board and output-clamp access have scoped native checks. The current installation proposal bench-builds both boards on P08, uses one grouped removable Pi GPIO loom and a separately reachable fixed I2C boundary, then secures P08 with its existing two chassis screws. Exact GPIO header/socket height, positive orientation and wire exit remain unqualified. Actual board accessories, power hardware, optical datums, battery leads, complete connectors and straps, the I2C distributor mount, installed harnesses, belt handling, receiving/PETG fits and tread attachment remain unfinished. Strength optimization and powered testing follow successful fit and service validation.
+| Project | Contents | Slicer estimate |
+| --- | --- | --- |
+| [TPU for AMS](design/roller-k24/flex/K24-flex.3mf) | Two servo cushions and two wheel liners | 6.22 g · 33 min |
+| [PETG, both plates](design/roller-k26/plates/Roller-K26-Prepare.3mf) | Frame and drives on plate 1, two bare wheels on plate 2 | 232.95 g · 8 h 32 min |
 
-**No physical print, received fit or powered test has occurred.** No purchase or printer submission is recorded. Do not rerun one-time CAD migrations.
+The X2D reported the TPU run finished on 30 December 2026. Inspect those four parts before making replacements. The [bench guide](design/roller-k26/README.md) lists hardware, print settings and the latest recorded trial status.
 
-Run `python -B tools/check_ci.py` for the read-only validation gate (`py -B tools/check_ci.py` on Windows). It checks Python syntax, adversarial regression tests and current source-bound design/print evidence using the standard library and Git. The same gate is configured for Windows and Linux in GitHub Actions. It does not replay CAD or qualify physical assembly. Repository attributes preserve exact evidence bytes, including historical line endings. The purchased-wheel decision summary is checked against all six native body-band trials, including retained hub collisions, uncut-shaft width and unqualified attachment/fit gates.
+**Keep both servos disconnected and the assembly unloaded.** The one-wall PETG parts are fit samples. Check the actual spline, bearing play, pin release and 300 mm width limit before considering powered work.
 
-The public repository is https://github.com/jeffglousher/Roller-300. No hardware/source license has been assigned; linked third-party material retains its own terms.
+## Other work
+
+- [Full-size wheel study](design/roller-k23/README.md) covers the 246 mm wheel with a replaceable tread.
+- [Electronics integration](electronics/installed-s05/README.md) is developed separately. The bench chassis omits the battery and electronics.
+- [S31 belt-drive reference](S31.md) covers the older root CAD, plan, workbook and first prints. Use the K26 parts list for this build.
+
+Run `py -B tools/check_ci.py` for portable checks. The [design index](design/README.md) lists the detailed native and slicer checks. No hardware or source license has been assigned. Third-party materials retain their own terms.

@@ -4,7 +4,7 @@ Press **Ctrl+O** in Bambu Studio and open the [two-plate PETG project](plates/Ro
 
 ![K26 assembled drive frame on its two bare wheels](review/pair.png)
 
-[Native assembly](review/Roller-300-K26.limo) · [Wheel history](wheel/Bare-128.limo) · [STEP](wheel/bare-128.step) · [STL](wheel/bare-128.stl) · [Access view](review/outward.png) · [Level view](review/level.png)
+[Parts and CAD sources](../README.md) · [Native assembly](review/Roller-300-K26.limo) · [Wheel history](wheel/Bare-128.limo) · [STEP](wheel/bare-128.step) · [STL](wheel/bare-128.stl) · [Access view](review/outward.png) · [Level view](review/level.png)
 
 ## Print record
 
@@ -18,7 +18,7 @@ On 2026-12-30 the X2D reported **finished** for `Roller-TPU-4.gcode_Roller K24-f
 | PETG 01 | [Frame and drives](plates/01-Frame-and-drives.3mf) | One production frame, two lids, two adapters, two hubs, two spacers, two nuts, two pins and one fork | 177.16 | 6:49:14 | $2.48 |
 | PETG 02 | [Bare wheels](plates/02-Bare-wheels.3mf) | Two identical Ø128 wheels with integral sockets | 55.79 | 1:42:48 | $0.78 |
 
-The two PETG rows are the two plates in the main project. Print each once, clearing the bed between runs. The standalone files repeat the layouts for convenience. **PETG total 232.95 g and 8:32:02**, about $3.26 at the saved rate. With the inserts, 239.18 g and 9:05:24. Times exclude cooling, clearing and rejects. The hub liners stay inside the drive. There is no rubber tread, separate rim, dummy bearing, test journal, extra center coupon, practice pin, battery or tray.
+The two PETG rows are the two plates in the main project. Print each once, clearing the bed between runs. The standalone files repeat the layouts for convenience. **PETG total 232.95 g and 8:32:02**, about $3.26 at the saved rate. With the inserts, 239.18 g and 9:05:24. Times exclude cooling, clearing and rejects. The wheel liners stay inside the drive. There is no rubber tread, separate rim, dummy bearing, test journal, extra center coupon, practice pin, battery or tray.
 
 - X2D with 0.4 mm standard nozzle and textured PEI. Confirm the actual filament assignment. The four inserts use the K24 two-wall by-object process at 35 °C. Keep them on their own job. The submitted TPU package `Roller-TPU-4.gcode.3mf` contains the same G-code as the checked K24 slice. The print job name starts with Roller-TPU-4. Do not print it again if already received.
 - PETG Basic uses 0.20 mm layers, one wall, 5% gyroid, five top and three bottom layers at 70 °C. Both plates use **by layer**. The 2 mm outer frame brim and 2.5 mm hub brims are intentional. No supports or prime tower. Each servo adapter sits inside the spacer opening on the plate. Separate them after cooling. Keep the lids roof down and wheels outboard face down.

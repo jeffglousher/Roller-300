@@ -1,5 +1,7 @@
 # Roller K25 · One PETG plate for both drives
 
+> This study uses wheel centers. For wheels that support the unloaded frame, use [K26](../roller-k26/README.md).
+
 **Disconnected bench fit only.** The full frame and both drives use the [K24 assembly](../roller-k24/README.md) unchanged. One thin wall trades stiffness and durability for a low-cost fit check. Keep the servos disconnected. Do not run or load this build. No printer submission or physical result.
 
 ## Open in Bambu Studio

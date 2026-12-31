@@ -1,13 +1,46 @@
-# Current Roller-300 design
+# Mechanical design
 
-[Roller-300.nbcad](../Roller-300.nbcad) is the editable S31 assembly: 2,818 features, zero feature errors and 40 saved views. Keep its native feature history and named views. Do not apply one-time migration scripts to this model.
+[Open K26 in Limo-CAD](roller-k26/review/Roller-300-K26.limo) · [Print and assemble](roller-k26/README.md) · [Measure both sides](roller-k26/fit.csv)
 
-[Current review and image gallery](interior-refit-2026-10-10/README.md) describe the assembly, installation routes, minimal removable holders and remaining work. [Compiled validation](interior-refit-2026-10-10/validation-summary.json) records the scope and limits of completed native CAD inspections. [Equipment interfaces](interior-refit-2026-10-10/equipment-interface-research.json) retain published dimensions, primary sources, dates and unverified assumptions. [Harness register](interior-refit-2026-10-10/harness-register.json) tracks connector and cable work.
+Use view **41** for the complete mechanism, **42** for bench clearance and **43** for wheel and pin access.
 
-[PLAN.md](../PLAN.md), [parameters.json](../parameters.json), [test-record.json](../test-record.json) and [BOM.xlsx](../BOM.xlsx) define the current end state. [Component knowledge](../knowledge/index.md) stores OPKF records; [vendor](vendor/) retains primary hardware geometry and drawings. [Saved-view register](assembly-view-presets.json) mirrors the views in the native CAD file.
+![Wheel and pin access](roller-k26/review/outward.png)
 
-One structural hood combines the roof and front skin and closes last with two rear top and two front screws. The rear hard seats, integral front locators and exterior gasket overlap provide nominal clamping and sealing interfaces; physical sealing and loaded stiffness remain open. See the [assembly guide](assembly-guide-2026-10-12/README.md) for the current closed assembly and exploded callouts.
+## One frame, two direct drives
 
-The unselected rear battery allocation is 32 x 65 x 25 mm, with an independent two-screw cradle and separate fixed power-loom keeper. Routine pack exchange targets hatch access, lead disconnects and strap release with cradle/P08 retained. Board service uses each board's four top-access screws and retained nuts; whole-cassette removal is deeper bench service. The actual pack, complete plugs, distributor mount and installed cable routes remain unresolved; scoped certificates define which nominal paths pass.
+The table lists the actual sources used by K26. Earlier revision folders remain in place because the current assembly reuses these parts. Each row gives the total for both sides.
 
-The first article is an unpowered, one-drive PETG assembly test on the Bambu X2D with a 0.4 mm nozzle. Follow the [receiving-fit print sequence](../first-prints/README.md). Separate [interior fit projects](../first-prints/current-holder-fit-2026-10-12/README.md) are sliced candidates; small coupons precede whole holders. No physical print or powered test has occurred; complete connected equipment, actual battery selection, received hardware fits and tread attachment remain open.
+| Part | Qty | Source | Print mesh |
+| --- | ---: | --- | --- |
+| Frame with both lower mounts | 1 | [K21](roller-k21/core/core.limo) | [Frame](roller-k21/core/frame.stl) |
+| Combined bearing and servo lid | 2 | [K20](roller-k20/joint/joint.limo) | [Lid](roller-k20/joint/lid.stl) |
+| Servo spline adapter | 2 | [DS12 adapter STEP](../work/DS12-6007-inline-2026-12-05/bench-r4/donor-servo-adapter.step) | [Adapter](../work/DS12-6007-inline-2026-12-05/bench-r4/donor-servo-adapter.stl) |
+| Servo cushion, TPU | 2 | [K14](roller-k14/input/input.limo) | [Free cushion](roller-k14/input/cushion.stl) |
+| Threaded hub and journal | 2 | [K14](roller-k14/hub/hub.limo) | [Hub](roller-k14/hub/receiver.stl) |
+| Inner race spacer, 21 mm | 2 | [K13](roller-k13/shaft/shaft.limo) | [Spacer](roller-k13/shaft/inner.stl) |
+| Wheel liner, TPU | 2 | [K14](roller-k14/output/output.limo) | [Free liner](roller-k14/output/liner.stl) |
+| Bare wheel, 128 mm | 2 | [K26](roller-k26/wheel/Bare-128.limo) | [Wheel](roller-k26/wheel/bare-128.stl) |
+| Printed wheel nut | 2 | [K10](roller-k10/hub/hub.limo) | [Nut](roller-k10/hub/nut.stl) |
+| Split locking pin | 2 | [K10](roller-k10/lock/lock.limo) | [Pin](roller-k10/lock/key.stl) |
+| Pin release fork, shared tool | 1 | [K10](roller-k10/lock/lock.limo) | [Fork](roller-k10/lock/tool.stl) |
+
+Use the [editable PETG plates](roller-k26/plates/Roller-K26-Prepare.3mf) and [TPU inserts](roller-k24/flex/K24-flex.3mf) for the checked orientations. The installed TPU shapes show compression. Print the free shapes in the table. The [bench guide](roller-k26/README.md) covers purchased hardware and service order.
+
+## Related assemblies
+
+| Study | Use |
+| --- | --- |
+| [K23](roller-k23/README.md) | Full wheel, retaining ring and tire |
+| [K22](roller-k22/README.md) | Battery carrier for the separate integration study |
+| [S31](S31.md) and [DS10](../DS10-FIT-TRIAL.md) | Historical belt-drive chassis and one-drive fixture |
+
+## Verify a change
+
+From the repository root run `py -B tools/check_ci.py` for portable checks of current files and retained evidence. On the CAD workstation, run both commands below against the recorded Limo-CAD and Bambu Studio builds.
+
+```powershell
+py -B design/roller-k26/check26.py
+py -B design/roller-k26/audit26.py
+```
+
+These read saved results. They do not replay CAD, reslice, send jobs or qualify physical fit. Save new studies separately so the older source files and their measurements stay paired.

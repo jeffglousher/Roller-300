@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only current-state integrity/link checks; no CAD replay, geometry inspection or authoring.
+"""Read-only S31 and DS10 integrity/link checks; no CAD replay, geometry inspection or authoring.
 
 Run from any directory: python tools/check_current_state.py [--root PATH]
 Only retained current registers and their referenced local files are traversed.
@@ -71,6 +71,15 @@ if REVISION in {"S30", "S31"}:
 if REVISION == "S31":
     JSON_ROOTS += (hood.TRANSFER_PATH, f"{REFIT}/single-hood-validation.json",
                    f"{REFIT}/single-hood-authoring.json")
+# The published S31 pages moved together with their original relative link bases.
+# Only these three fields of the immutable improvements report cite those bytes.
+S31_PAGES = {
+    "/sources/7": ("first-prints/README.md", "a1d241fc2778a56876009f2d44cd51eef2891bd50320fe98efe1984b893497f9"),
+    "/sources/21": ("README.md", "3cf84829640b5669ca91f69b21f2f7c45632e173ba919ce186841df08e8d388d"),
+    "/sources/22": ("design/README.md", "42ca6429a5b6409c200c0e02e4a5571b1454ad46ba95a04ea4a8cc9d8289ef4d"),
+}
+S31_PATHS = {path: path.replace("README.md", "S31.md") for path, _ in S31_PAGES.values()}
+
 DOC_ROOTS = (
     "README.md", "PLAN.md", "design/README.md", "first-prints/README.md",
     f"{REFIT}/README.md", f"{REFIT}/index.html", "knowledge/index.md",
@@ -305,6 +314,11 @@ class Check:
             return False
 
     def hash_file(self, relative, expected, document=None, location=None):
+        if document == f"{REFIT}/improvements.json" and location in S31_PAGES:
+            if not self.require(S31_PAGES[location] == (relative, expected),
+                                f"{document}:{location}: wrong S31 document or hash"):
+                return False
+            relative = S31_PATHS[relative]
         actual = self.digest(relative)
         if expected and actual != expected and self.historical_snapshot(document, location, relative, expected):
             return True
@@ -1469,7 +1483,9 @@ class Check:
             queue.append("DS10-FIT-TRIAL.md")
         seen = set()
         while queue:
+            # Traverse the original evidence graph. Live build links are tested separately.
             relative = queue.popleft()
+            relative = S31_PATHS.get(relative, relative)
             if relative in seen:
                 continue
             seen.add(relative)

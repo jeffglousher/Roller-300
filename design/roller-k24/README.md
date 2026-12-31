@@ -1,5 +1,7 @@
 # Roller K24 · Two drives on one production frame
 
+> This study uses wheel centers. For wheels that support the unloaded frame, use [K26](../roller-k26/README.md).
+
 Use the [editable Bambu projects](Roller-K24-X2D-projects.zip) and [bench card](PRINT.md) for the disconnected mechanical trial. [CAD review and print layouts](review.html) · [Native assembly](review/Roller-300-K24.limo) · [Assembly register](register.json) · [Run list](plates.csv) · [Blank inspection sheet](checks.csv)
 
 This route replaces the earlier one-side print sequence for this test. Keep the one-piece [K21 frame](../roller-k21/core/frame.step) and both complete drive stacks. Exchange the Ø246 mm wheels for two identical Ø50 × 16.3 mm center coupons cut from the wheel geometry. Each uses the real output liner, hub shoulder, nut and through-pin interface. The [two-way subtraction](../roller-k23/roll.json) checks the center cut. No change to motor mounts, bearing separation, lid pads, carrier screw pattern or electronics. No joined half-frames or throwaway chassis. Battery hardware, lower structure and electronics are omitted.
