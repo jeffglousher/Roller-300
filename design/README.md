@@ -30,6 +30,7 @@ Use the [editable PETG plates](roller-k26/plates/Roller-K26-Prepare.3mf) and [TP
 
 | Study | Use |
 | --- | --- |
+| [K27](roller-k27/README.md) | Next drive study with servo and gearmotor options. Keep K26 for printing. |
 | [K23](roller-k23/README.md) | Full wheel, retaining ring and tire |
 | [K22](roller-k22/README.md) | Battery carrier for the separate integration study |
 | [S31](S31.md) and [DS10](../DS10-FIT-TRIAL.md) | Historical belt-drive chassis and one-drive fixture |
