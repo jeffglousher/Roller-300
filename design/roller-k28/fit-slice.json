@@ -1,0 +1,440 @@
+{
+ "files": [
+  {
+   "path": "design/roller-k28/plates/K28-Fit.3mf",
+   "sha256": "3dbb7b9bfb79aed65a166719e84b2162b00e0c87571a812de48d213d4e75e8cc",
+   "bytes": 239000
+  },
+  {
+   "path": "design/roller-k28/plates/K28-Fit.gcode.3mf",
+   "sha256": "4a5a6588cd1013d08c71fdee7aca067e3b35333507b37b00dc7bf18d651d9086",
+   "bytes": 6381669
+  },
+  {
+   "path": "design/roller-k28/plates/Fit.json",
+   "sha256": "e7e24504b8577b711da79e5c0d004b8ad13e6fd08d5c1275884814272403f0b6",
+   "bytes": 3315
+  },
+  {
+   "path": "design/roller-k28/profile28.py",
+   "sha256": "1ea9e9571e522d88fc647401a57c67cac35fe78076b4c8c3b034c58ec1bdc279",
+   "bytes": 1517
+  },
+  {
+   "path": "design/roller-k28/section28.py",
+   "sha256": "0ee24516fa297275238f7a2017ad13de1cdf47e111a7f99c8c844973d016d017",
+   "bytes": 6921
+  },
+  {
+   "path": "design/roller-k28/slicing.json",
+   "sha256": "550ea6af6346240740c6b318366c738869f8133013e2e0178ba8529660390afa",
+   "bytes": 16793
+  }
+ ],
+ "rejected_uniform": {
+  "lid-L": {
+   "rail_z_mm": 51.2,
+   "bed_z_mm": 11,
+   "center_top_mm": 20.6,
+   "feet_layers_mm": [
+    20.8
+   ],
+   "step_mm": 0.2,
+   "case_opening_mm": 40.4
+  },
+  "lid-R": {
+   "rail_z_mm": 51.2,
+   "bed_z_mm": 11,
+   "center_top_mm": 20.6,
+   "feet_layers_mm": [
+    20.8
+   ],
+   "step_mm": 0.2,
+   "case_opening_mm": 40.4
+  }
+ },
+ "fit": {
+  "lid-L": {
+   "rail_z_mm": 51.2,
+   "bed_z_mm": 11,
+   "center_top_mm": 20.5,
+   "feet_layers_mm": [
+    20.6,
+    20.7,
+    20.8
+   ],
+   "step_mm": 0.3,
+   "case_opening_mm": 40.5
+  },
+  "lid-R": {
+   "rail_z_mm": 51.2,
+   "bed_z_mm": 11,
+   "center_top_mm": 20.5,
+   "feet_layers_mm": [
+    20.6,
+    20.7,
+    20.8
+   ],
+   "step_mm": 0.3,
+   "case_opening_mm": 40.5
+  }
+ },
+ "grams": 126.7891616821289,
+ "seconds": 16409,
+ "usd": 1.7737803719329834,
+ "gcode_sha256": "0a773ac56ad726abd3db9bca85cdfbe0d56a39bf9f055a60e0af8f84c8cee6e2",
+ "geometry": {
+  "normal_parts": [
+   {
+    "part_index": 0,
+    "triangles": 13364,
+    "maximum_vertex_coordinate_difference_mm": 3.924218958673009e-07,
+    "placed_xyz_bounds_mm": [
+     [
+      8.498954010999995,
+      247.501045989
+     ],
+     [
+      8.498954010999995,
+      247.501045989
+     ],
+     [
+      0.0,
+      51.199997
+     ]
+    ],
+    "name": "frame",
+    "stl": {
+     "path": "design/roller-k28/parts/frame/frame.stl",
+     "sha256": "513fe491890c22782a7d799cccde73d6692bbc9f0c7e63534efac69a4126be1b",
+     "bytes": 668284
+    },
+    "pose": "assembly Z down",
+    "source_error_mm": 4.263256414560601e-13
+   },
+   {
+    "part_index": 1,
+    "triangles": 5740,
+    "maximum_vertex_coordinate_difference_mm": 1.4282591962455626e-06,
+    "placed_xyz_bounds_mm": [
+     [
+      16.412447777249994,
+      139.09547428075
+     ],
+     [
+      11.032447777249999,
+      133.71547428075002
+     ],
+     [
+      0.0,
+      31.0
+     ]
+    ],
+    "name": "lid-L",
+    "stl": {
+     "path": "design/roller-k28/parts/lid/lid.stl",
+     "sha256": "ae41ffe2e8299065122a8604387927e561515eddeb629d4bbc6f9b1e2c7991ed",
+     "bytes": 287084
+    },
+    "pose": "assembly Z up",
+    "source_error_mm": 2.5579538487363607e-13
+   },
+   {
+    "part_index": 2,
+    "triangles": 5740,
+    "maximum_vertex_coordinate_difference_mm": 1.4282591962455626e-06,
+    "placed_xyz_bounds_mm": [
+     [
+      116.90452571925002,
+      239.58755222275002
+     ],
+     [
+      122.28452571925001,
+      244.96755222275002
+     ],
+     [
+      0.0,
+      31.0
+     ]
+    ],
+    "name": "lid-R",
+    "stl": {
+     "path": "design/roller-k28/parts/lid/lid.stl",
+     "sha256": "ae41ffe2e8299065122a8604387927e561515eddeb629d4bbc6f9b1e2c7991ed",
+     "bytes": 287084
+    },
+    "pose": "assembly Z up",
+    "source_error_mm": 2.7000623958883807e-13
+   }
+  ],
+  "native_geometry_and_saved_print_placement_match_within_mm": 0.0001,
+  "support_blockers_excluded_from_normal_part_comparison": true,
+  "passed": true
+ },
+ "bridges": {
+  "frame": [
+   {
+    "layer": 10,
+    "paths": 130,
+    "max_interval_mm": 19.016,
+    "longest_mm": 38.471
+   },
+   {
+    "layer": 16,
+    "paths": 488,
+    "max_interval_mm": 26.034,
+    "longest_mm": 45.483
+   },
+   {
+    "layer": 40,
+    "paths": 395,
+    "max_interval_mm": 7.821,
+    "longest_mm": 8.035
+   },
+   {
+    "layer": 44,
+    "paths": 156,
+    "max_interval_mm": 4.904,
+    "longest_mm": 4.95
+   },
+   {
+    "layer": 51,
+    "paths": 524,
+    "max_interval_mm": 16.325,
+    "longest_mm": 32.289
+   },
+   {
+    "layer": 63,
+    "paths": 462,
+    "max_interval_mm": 27.932,
+    "longest_mm": 77.019
+   },
+   {
+    "layer": 64,
+    "paths": 194,
+    "max_interval_mm": 26.574,
+    "longest_mm": 30.037
+   },
+   {
+    "layer": 65,
+    "paths": 138,
+    "max_interval_mm": 24.024,
+    "longest_mm": 33.853
+   },
+   {
+    "layer": 74,
+    "paths": 122,
+    "max_interval_mm": 16.357,
+    "longest_mm": 20.196
+   },
+   {
+    "layer": 121,
+    "paths": 269,
+    "max_interval_mm": 19.536,
+    "longest_mm": 38.517
+   },
+   {
+    "layer": 143,
+    "paths": 156,
+    "max_interval_mm": 20.122,
+    "longest_mm": 46.783
+   },
+   {
+    "layer": 161,
+    "paths": 687,
+    "max_interval_mm": 19.148,
+    "longest_mm": 37.519
+   },
+   {
+    "layer": 185,
+    "paths": 729,
+    "max_interval_mm": 7.821,
+    "longest_mm": 8.035
+   },
+   {
+    "layer": 194,
+    "paths": 104,
+    "max_interval_mm": 15.688,
+    "longest_mm": 21.453
+   },
+   {
+    "layer": 203,
+    "paths": 912,
+    "max_interval_mm": 18.78,
+    "longest_mm": 48.009
+   },
+   {
+    "layer": 212,
+    "paths": 274,
+    "max_interval_mm": 11.438,
+    "longest_mm": 11.994
+   },
+   {
+    "layer": 219,
+    "paths": 180,
+    "max_interval_mm": 5.727,
+    "longest_mm": 5.861
+   },
+   {
+    "layer": 236,
+    "paths": 369,
+    "max_interval_mm": 7.821,
+    "longest_mm": 8.036
+   },
+   {
+    "layer": 254,
+    "paths": 522,
+    "max_interval_mm": 19.211,
+    "longest_mm": 43.356
+   }
+  ],
+  "lid-L": [
+   {
+    "layer": 13,
+    "paths": 172,
+    "max_interval_mm": 27.294,
+    "longest_mm": 46.196
+   },
+   {
+    "layer": 46,
+    "paths": 520,
+    "max_interval_mm": 20.264,
+    "longest_mm": 67.178
+   },
+   {
+    "layer": 56,
+    "paths": 80,
+    "max_interval_mm": 9.185,
+    "longest_mm": 9.441
+   },
+   {
+    "layer": 57,
+    "paths": 84,
+    "max_interval_mm": 5.021,
+    "longest_mm": 6.054
+   },
+   {
+    "layer": 58,
+    "paths": 82,
+    "max_interval_mm": 1.735,
+    "longest_mm": 2.897
+   },
+   {
+    "layer": 98,
+    "paths": 193,
+    "max_interval_mm": 13.672,
+    "longest_mm": 14.061
+   },
+   {
+    "layer": 100,
+    "paths": 173,
+    "max_interval_mm": 7.395,
+    "longest_mm": 9.141
+   },
+   {
+    "layer": 109,
+    "paths": 160,
+    "max_interval_mm": 9.185,
+    "longest_mm": 9.441
+   },
+   {
+    "layer": 110,
+    "paths": 168,
+    "max_interval_mm": 5.02,
+    "longest_mm": 6.054
+   },
+   {
+    "layer": 111,
+    "paths": 165,
+    "max_interval_mm": 1.736,
+    "longest_mm": 2.899
+   },
+   {
+    "layer": 134,
+    "paths": 136,
+    "max_interval_mm": 13.56,
+    "longest_mm": 13.728
+   },
+   {
+    "layer": 153,
+    "paths": 563,
+    "max_interval_mm": 11.928,
+    "longest_mm": 17.517
+   }
+  ],
+  "lid-R": [
+   {
+    "layer": 13,
+    "paths": 173,
+    "max_interval_mm": 19.318,
+    "longest_mm": 29.502
+   },
+   {
+    "layer": 46,
+    "paths": 444,
+    "max_interval_mm": 19.526,
+    "longest_mm": 66.649
+   },
+   {
+    "layer": 56,
+    "paths": 80,
+    "max_interval_mm": 9.185,
+    "longest_mm": 9.44
+   },
+   {
+    "layer": 57,
+    "paths": 84,
+    "max_interval_mm": 5.02,
+    "longest_mm": 6.053
+   },
+   {
+    "layer": 58,
+    "paths": 81,
+    "max_interval_mm": 1.724,
+    "longest_mm": 2.895
+   },
+   {
+    "layer": 98,
+    "paths": 139,
+    "max_interval_mm": 12.511,
+    "longest_mm": 13.068
+   },
+   {
+    "layer": 100,
+    "paths": 191,
+    "max_interval_mm": 7.135,
+    "longest_mm": 9.475
+   },
+   {
+    "layer": 109,
+    "paths": 160,
+    "max_interval_mm": 9.185,
+    "longest_mm": 9.441
+   },
+   {
+    "layer": 110,
+    "paths": 168,
+    "max_interval_mm": 5.02,
+    "longest_mm": 6.054
+   },
+   {
+    "layer": 111,
+    "paths": 166,
+    "max_interval_mm": 1.735,
+    "longest_mm": 2.899
+   },
+   {
+    "layer": 134,
+    "paths": 140,
+    "max_interval_mm": 26.221,
+    "longest_mm": 26.221
+   },
+   {
+    "layer": 153,
+    "paths": 613,
+    "max_interval_mm": 12.973,
+    "longest_mm": 13.165
+   }
+  ]
+ }
+}

@@ -28,7 +28,7 @@ class BuildGuideTests(unittest.TestCase):
 
     def test_local_links(self):
         check = Check(ROOT)
-        for page in ("README.md", "design/README.md", "first-prints/README.md", "CURRENT.md",
+        for page in ("README.md", "design/README.md", "design/roller-k28/README.md", "first-prints/README.md", "CURRENT.md",
                      "K10-REVIEW.md", *(f"design/roller-k{k}/README.md" for k in range(23, 27))):
             check.document_links(page, [])
         self.assertEqual(check.errors, [])
@@ -61,6 +61,75 @@ class BuildGuideTests(unittest.TestCase):
                 self.assertFalse(any(p.endswith(".gcode") for p in project.namelist()))
                 settings = ET.fromstring(project.read("Metadata/model_settings.config"))
                 self.assertEqual([len(p.findall("model_instance")) for p in settings.findall("plate")], counts)
+
+    def test_k28_replacements_and_retained_control(self):
+        base = "design/roller-k28"
+        trace = load(f"{base}/slicing.json")
+        fit = load(f"{base}/fit-slice.json")
+        guide = ROOT / base / "README.md"
+        links = re.findall(r"\]\(([^)]+\.3mf)\)", guide.read_text(encoding="utf8"))
+        jobs = [fit, trace["TPU"]]
+        self.assertEqual(links, ["plates/K28-Fit.3mf", "plates/K28-Inserts.3mf"])
+        meshes = Counter()
+        for link, job, n in zip(links, jobs, [3, 4], strict=True):
+            files = [self.verified(f) for f in job["files"]]
+            self.assertEqual(files[0], guide.parent / link)
+            with ZipFile(files[0]) as project:
+                self.assertFalse(any(p.endswith(".gcode") for p in project.namelist()))
+                conf = ET.fromstring(project.read("Metadata/model_settings.config"))
+                self.assertEqual([len(p.findall("model_instance")) for p in conf.findall("plate")], [n])
+                self.assertEqual("Metadata/layer_heights_profile.txt" in project.namelist(), n == 3)
+            with ZipFile(files[1]) as job_file:
+                code = job_file.read("Metadata/plate_1.gcode")
+                self.assertEqual(hashlib.sha256(code).hexdigest(), job["gcode_sha256"])
+                self.assertNotIn(b"; FEATURE: Support", code)
+            for part in job["geometry"]["normal_parts"]:
+                self.assertLess(part["source_error_mm"], 0.0001)
+                meshes[self.verified(part["stl"])] += 1
+        expected = Counter()
+        for row in guide.read_text(encoding="utf8").splitlines():
+            mesh = re.search(r"\]\(([^)]+\.stl)\)", row)
+            if mesh:
+                expected[guide.parent / mesh[1]] += int(row.split("|")[2])
+        self.assertEqual(meshes, expected)
+        self.assertEqual(set(fit["fit"]), {"lid-L", "lid-R"})
+        for side, case in fit["fit"].items():
+            self.assertEqual(case["feet_layers_mm"], [20.6, 20.7, 20.8])
+            self.assertEqual(case["case_opening_mm"], 40.5)
+            self.assertEqual(fit["rejected_uniform"][side]["case_opening_mm"], 40.4)
+        for item in trace["TPU"]["paths"]["order"]:
+            delta = item["flat_shift_mm"]
+            self.assertEqual(delta["count"], 24)
+            self.assertTrue(0.04 < delta["low"] <= delta["high"] < 0.06)
+
+    def test_k28_pair_and_lid_evidence(self):
+        base = "design/roller-k28"
+        v = load(f"{base}/review/views.json")
+        original = load(f"{K26}/review/views.json")
+        self.assertEqual(v["source"], original["model"])
+        self.assertEqual(v["views"][:43], original["views"])
+        self.assertEqual(len(v["views"]), 48)
+        self.verified(v["model"])
+        scan = load(f"{base}/review/scan.json")
+        self.assertEqual(scan["model"], v["model"])
+        self.assertTrue(scan["restored"])
+        self.assertEqual(scan["flags"], [[1, 3], [2, 4]])
+        self.assertEqual(len(scan["rows"]), 139)
+        for name, count in {"stops": 43, "close": 48, "lift": 39, "access": 86, "drop": 24}.items():
+            data = load(f"{base}/{name}.json")
+            self.assertEqual(data["model"], v["model"])
+            self.assertEqual(data["runtime"], v["runtime"])
+            self.assertEqual(data["status"], "completed")
+            self.assertEqual(data["findings"], [])
+            self.verified(data["method"])
+            self.verified(data["script"])
+            self.assertEqual(sum(len(g["native_boolean_ledger"]) for g in data["groups"]), count)
+            for g in data["groups"]:
+                self.assertTrue(g["source_metrics_preserved"])
+                self.assertTrue(g["controls"])
+                for i, row in enumerate(g["native_boolean_ledger"]):
+                    self.assertEqual(i in g["controls"], not row["empty_native_topology"])
+                    self.assertEqual(row["empty_native_topology"], g["expect_empty"][row["label"]])
 
     def test_wheel_and_assembly_history(self):
         for report in ("wheel/wheel.json", "review/views.json"):

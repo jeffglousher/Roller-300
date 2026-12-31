@@ -1,12 +1,14 @@
 # Roller-300
 
-**K26 is the current bench build.** Two continuous servos drive the wheels directly. Each printed hub runs on two 6907 bearings. The bare 128 mm wheels let the mechanism rest on the bench while you check fit and service access.
+**For the next fit check, use the [K28 matching frame, lids and TPU inserts](design/roller-k28/README.md).** Reuse the K26 drivetrain and wheels. Keep both halves of each holder from the same generation.
+
+**K26 is the original bench build.** Two continuous servos drive the wheels directly. Each printed hub runs on two 6907 bearings. The bare 128 mm wheels let the mechanism rest on the bench while you check fit and service access.
 
 [Open the assembly](design/roller-k26/review/Roller-300-K26.limo) · [Parts and CAD](design/README.md) · [Assembly order](design/roller-k26/README.md) · [Fit sheet](design/roller-k26/fit.csv)
 
 ![The one-piece frame and both drives on bare test wheels](design/roller-k26/review/pair.png)
 
-## Print the fit set
+## Original K26 print set
 
 In Bambu Studio, use **File → Open Project** on the editable 3MF. Files ending in `.gcode.3mf` open in Preview.
 
@@ -15,7 +17,7 @@ In Bambu Studio, use **File → Open Project** on the editable 3MF. Files ending
 | [TPU for AMS](design/roller-k24/flex/K24-flex.3mf) | Two servo cushions and two wheel liners | 6.22 g · 33 min |
 | [PETG, both plates](design/roller-k26/plates/Roller-K26-Prepare.3mf) | Frame and drives on plate 1, two bare wheels on plate 2 | 232.95 g · 8 h 32 min |
 
-The X2D reported the TPU run finished on 30 December 2026. Inspect those four parts before making replacements. The [bench guide](design/roller-k26/README.md) lists hardware, print settings and the latest recorded trial status.
+The X2D reported the TPU run finished on 30 December 2026. The inserts fit tightly by hand. K28 adds a small allowance to the inside flats. The [bench guide](design/roller-k26/README.md) lists hardware, print settings and the latest recorded trial status.
 
 **Keep both servos disconnected and the assembly unloaded.** The one-wall PETG parts are fit samples. Check the actual spline, bearing play, pin release and 300 mm width limit before considering powered work.
 

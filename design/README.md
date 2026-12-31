@@ -1,5 +1,11 @@
 # Mechanical design
 
+**Next fit check · [K28 replacements](roller-k28/README.md)** · [Open K28](roller-k28/review/Roller-300-K28.limo) · [Record fit](roller-k28/fit.csv)
+
+Keep the existing continuous servos. Replace the frame and both lids as a set. Use the K28 free inserts to trial the extra clearance. Views 44–48 show the new bearing grooves, fit and complete assembly.
+
+## Original K26 build
+
 [Open K26 in Limo-CAD](roller-k26/review/Roller-300-K26.limo) · [Print and assemble](roller-k26/README.md) · [Measure both sides](roller-k26/fit.csv)
 
 Use view **41** for the complete mechanism, **42** for bench clearance and **43** for wheel and pin access.
@@ -30,18 +36,21 @@ Use the [editable PETG plates](roller-k26/plates/Roller-K26-Prepare.3mf) and [TP
 
 | Study | Use |
 | --- | --- |
-| [K27](roller-k27/README.md) | Next drive study with servo and gearmotor options. Keep K26 for printing. |
+| [K27](roller-k27/README.md) | Separate future drive comparison. No changes to the current servos. |
 | [K23](roller-k23/README.md) | Full wheel, retaining ring and tire |
 | [K22](roller-k22/README.md) | Battery carrier for the separate integration study |
 | [S31](S31.md) and [DS10](../DS10-FIT-TRIAL.md) | Historical belt-drive chassis and one-drive fixture |
 
 ## Verify a change
 
-From the repository root run `py -B tools/check_ci.py` for portable checks of current files and retained evidence. On the CAD workstation, run both commands below against the recorded Limo-CAD and Bambu Studio builds.
+From the repository root run `py -B tools/check_ci.py` for portable checks of current files and retained evidence. On the CAD workstation, run the commands below against the recorded Limo-CAD and Bambu Studio builds.
 
 ```powershell
 py -B design/roller-k26/check26.py
 py -B design/roller-k26/audit26.py
+py -B design/roller-k28/check28.py
+py -B design/roller-k28/audit28.py
+py -B design/roller-k28/section28.py
 ```
 
 These read saved results. They do not replay CAD, reslice, send jobs or qualify physical fit. Save new studies separately so the older source files and their measurements stay paired.
