@@ -8,17 +8,17 @@ Use the 6907 pair together. Keep the 6007 parts bagged as K11. This is an unpowe
 - One INJS035-360 with its own center screw. Six M4 × 20 socket screws, six M4 plain hex nuts and six flat washers. Four sets close the bearing caps and two close the servo strap.
 - Reuse an inspected K10 printed nut and release fork. K11 job 01 supplies the pin, servo adapter, strap and two gauges. Have measured rigid packing and shim stock available. No full wheel, clear dummy rings, outer spacer, shaft bolt or belt are needed.
 - You can reuse both K12 caps and the K12 wheel center. The hub, 21 mm spacer and integrated half-frame must be K13 together. Never substitute the 11 mm spacer or K12 frame. Keep the old TPU parts labeled for comparison. The saved jobs include both caps and the center. Use the editor and reslice if omitting duplicate pieces.
-- Use **one version per job** from the plates folder. K11 supplies [01](../roller-k11/plates/01-Servo-and-fit.3mf). Plain .3mf is editable. The matching .gcode.3mf contains the saved toolpaths. Check printer, nozzle, plate and physical AMS assignments before printing. The directory names and colors refer to earlier material choices. Verify your spools. If changing a profile, reslice and inspect the result. Never add supports without approval.
+- Each job below opens an editable Bambu Studio project. The matching .gcode.3mf opens in Preview. Use one version per job. Confirm the printer, nozzle, bed and AMS assignments. Reslice and inspect after any change. Supports require approval.
 
 ## Staged jobs
 
 | Job | Bed order | Filament | Time |
 |---|---|---:|---:|
-| 01 · unchanged K11 | Yellow pin flat, black strap test end, strap, nut slot gauge, servo adapter square up | 16.03 g | 1 h 19 m 48 s |
-| 02 · K13 | Blue TPU for AMS, small servo cushion first, large wheel liner second, open ends down | 2.65 g | 18 m 13 s |
-| 03 · K13 | Yellow PETG Basic 21 mm inner spacer then K12 wheel center, socket up | 17.15 g | 52 m 11 s |
-| 04 · K13 | Black PETG Basic two identical caps, stop faces down, then new hub, large mouth down | 55.05 g | 2 h 39 m 16 s |
-| 05 · K13 | Black PETG Basic production frame cut, straight bearing seat open upward | 136.62 g | 4 h 22 m 38 s |
+| [01 · unchanged K11](../roller-k11/plates/01-Servo-and-fit.3mf) | Yellow pin flat, black strap test end, strap, nut slot gauge, servo adapter square up | 16.03 g | 1 h 19 m 48 s |
+| [02 · K13](plates/02-TPU-gyroid.3mf) | Blue TPU for AMS, small servo cushion first, large wheel liner second, open ends down | 2.65 g | 18 m 13 s |
+| [03 · K13](plates/03-6907-spacer-center.3mf) | Yellow PETG Basic 21 mm inner spacer then K12 wheel center, socket up | 17.15 g | 52 m 11 s |
+| [04 · K13](plates/04-6907-caps-hub.3mf) | Black PETG Basic two identical caps, stop faces down, then new hub, large mouth down | 55.05 g | 2 h 39 m 16 s |
+| [05 · K13](plates/05-6907-half-frame.3mf) | Black PETG Basic production frame cut, straight bearing seat open upward | 136.62 g | 4 h 22 m 38 s |
 
 Jobs 02–05 use 211.47 g and take 8 h 12 m 18 s. Jobs 01–05 use 227.50 g and take 9 h 32 m 06 s. Estimated filament costs are $3.01 and $3.24 respectively at profile prices. Includes brims and planned purge. Excludes the reused nut and fork, hardware, cooling and scrap.
 

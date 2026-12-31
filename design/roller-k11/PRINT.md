@@ -16,10 +16,10 @@ X2D, 0.4 mm nozzle, textured PEI, 0.20 mm layers, four walls, five top and three
 
 | Job | Object order and purpose | g | Slicer time |
 |---|---|---:|---:|
-| 01 Servo and fit | Yellow split pin flat. Black strap end sample, top strap, nut slot sample, servo adapter with servo end down and square up. | 16.03 | 1 h 19 m 48 s |
-| 02 Input TPU | Blue input cushion upright. The output liner is already in K10. | 1.43 | 12 m 38 s |
-| 03 Hub and caps | Black outer cap then inner cap on their axial faces, then the long hub with its large opening down and thread up. | 58.87 | 2 h 46 m 08 s |
-| 04 Integrated frame | Black chassis half on its base. Keep the saddles open upward. | 135.46 | 4 h 21 m 03 s |
+| [01 Servo and fit](plates/01-Servo-and-fit.3mf) | Yellow split pin flat. Black strap end sample, top strap, nut slot sample, servo adapter with servo end down and square up. | 16.03 | 1 h 19 m 48 s |
+| [02 Input TPU](plates/02-Input-TPU.3mf) | Blue input cushion upright. The output liner is already in K10. | 1.43 | 12 m 38 s |
+| [03 Hub and caps](plates/03-Hub-and-caps.3mf) | Black outer cap then inner cap on their axial faces, then the long hub with its large opening down and thread up. | 58.87 | 2 h 46 m 08 s |
+| [04 Integrated frame](plates/04-Integrated-frame.3mf) | Black chassis half on its base. Keep the saddles open upward. | 135.46 | 4 h 21 m 03 s |
 | Total | Eight installed parts and two sacrificial fit samples | 211.79 | 8 h 39 m 37 s |
 
 Estimated filament cost $2.99 at $13.99/kg for PETG and $34.99/kg for TPU. One color change on 01. PETG bed 70 °C, TPU bed 35 °C. Estimates exclude setup, cooling, failures, hardware and K10 parts. The first two jobs together use 17.46 g and take 1 h 32 m 26 s.

@@ -2,11 +2,10 @@
 from assembly20 import *
 from paths20 import check as inspect_paths
 from plate20 import items
-from check11 import check_print_set, references,topology,candidates
+from check11 import check_print_set, references, topology, candidates
 from collections import Counter
 from copy import deepcopy
 from zipfile import ZipFile
-import re
 
 def data(k):return load(D/(k+'.json'))
 SPEC={
@@ -159,8 +158,9 @@ def run():
     assert data('detail/reopen')['model']==data('detail/views')['model']
     assert data('detail/reopen')['views_match'] and data('detail/reopen')['unchanged']
     assert data('detail/views')['samples']=={key:v['step']for key,v in data('trial/build')['parts'].items()}
-    assert data('register')==register()
-    check_print_set(D, data('register')['jobs'], expected_jobs=6, min_rows=30)
+    saved = data('register')
+    assert saved == register()
+    check_print_set(D, saved['jobs'], expected_jobs=6, min_rows=30)
     m=data('middle/views')
     assert m['parent']==src['model'] and m['runtime']==src['runtime'] and m['original_metrics_preserved']
     assert m['sources']=={k:selected()[k] for k in ('frame','servo','cap')}

@@ -188,6 +188,11 @@ def reject(func,record,edit):
 def check_print_set(folder, jobs, expected_jobs, min_rows):
     """Verify the individual project/slice pairs and bench sheets without a second ZIP."""
     assert len(jobs) == expected_jobs
+    card = (folder / 'PRINT.md').read_text(encoding='utf8')
+    links = re.findall(r'\]\(([^)]+\.3mf)\)', card)
+    assert [(folder / path).resolve() for path in links] == [
+        ROOT / job['files'][0]['path'] for job in jobs.values()
+    ], 'Job links must open every editable project in assembly order'
     for name, job in jobs.items():
         stem = 'K20-' + name if folder.name == 'roller-k20' and not name.startswith('0') else name
         for suffix, source in zip(('.3mf', '.gcode.3mf'), job['files'][:2], strict=True):
@@ -198,7 +203,7 @@ def check_print_set(folder, jobs, expected_jobs, min_rows):
         rows = list(csv.reader(stream))
     assert len(rows) > min_rows and all(len(r) == 7 and not any(r[3:]) for r in rows[1:])
     for page in ('PRINT.md', 'README.md', 'review.html'):
-        text = (folder / page).read_text(encoding='utf8')
+        text = card if page == 'PRINT.md' else (folder / page).read_text(encoding='utf8')
         for target in re.findall(r'(?:\]\(|(?:src|href)=")([^)"\n]+)', text):
             if not target.startswith(('https://', 'http://', '#')):
                 assert (folder / target.split('#')[0]).is_file(), target

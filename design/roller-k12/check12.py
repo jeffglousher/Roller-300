@@ -1,5 +1,5 @@
-"""K12 retained proofs and trial packaging. No printer connection or CAD edits."""
-import csv, copy, math, re, zipfile
+"""K12 retained proofs and print projects. No printer connection or CAD edits."""
+import math
 from k12 import *
 from assembly12 import updated, CHANGED
 from collections import Counter

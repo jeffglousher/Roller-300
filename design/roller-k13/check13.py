@@ -1,5 +1,6 @@
-"""K13 retained proofs and trial packaging. No printer connection or CAD edits."""
-import csv, copy, math, re, zipfile
+"""K13 retained proofs and print projects. No printer connection or CAD edits."""
+import math
+import zipfile
 from k13 import *
 from assembly13 import updated, CHANGED
 from collections import Counter

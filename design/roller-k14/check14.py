@@ -1,10 +1,9 @@
-"""K14 retained proofs and trial packaging. No printer connection or CAD edits."""
-import csv, copy, math, re, zipfile
+"""K14 retained proofs and print projects. No printer connection or CAD edits."""
+import math
 from k14 import *
 from assembly14 import updated, CHANGED
 from collections import Counter
 from check11 import check_print_set, topology, references, native, reject, candidates
-from paths_retry import surrounding
 from slice14 import JOBS
 
 # Fixed group signature, step count and intended positive controls.
