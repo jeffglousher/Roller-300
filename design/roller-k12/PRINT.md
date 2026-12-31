@@ -7,7 +7,7 @@ Use the 6907 pair together. Keep the 6007 parts bagged as K11. This is an unpowe
 - Two actual 6907-2RS bearings, each 35 × 55 × 10 mm. Measure them including seal protrusion before relying on the CAD fits.
 - One INJS035-360 with its own center screw. Six M4 × 20 socket screws, six M4 plain hex nuts and six flat washers. Four sets close the bearing caps and two close the servo strap.
 - Reuse the inspected K10 AMS printed nut, TPU wheel liner and bench release fork. Carry over K11 plates 01 and 02 if already printed, including a fresh pin. Set aside the old 7 mm spacer, short hub, wheel center, long hub, frame and caps. No 6007 dummy rings, outer spacer, through-bolt, metal horn or belt.
-- Use **one version per job** from the plates folder. Plain .3mf is editable. The matching .gcode.3mf contains the saved toolpaths. Check printer, nozzle, plate and physical AMS assignments before printing. The directory names and colors refer to earlier material choices. Verify your spools. If changing a profile, reslice and inspect the result. Never add supports without approval.
+- Use **one version per job** from the plates folder. K11 supplies [01](../roller-k11/plates/01-Servo-and-fit.3mf) and [02](../roller-k11/plates/02-Input-TPU.3mf). Plain .3mf is editable. The matching .gcode.3mf contains the saved toolpaths. Check printer, nozzle, plate and physical AMS assignments before printing. The directory names and colors refer to earlier material choices. Verify your spools. If changing a profile, reslice and inspect the result. Never add supports without approval.
 
 ## Staged jobs
 

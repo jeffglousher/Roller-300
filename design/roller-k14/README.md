@@ -1,8 +1,10 @@
 ﻿# Roller K14 · Replaceable TPU and a lighter frame
 
-[Interactive review and layer 13](review.html) · [Complete Roller](review/Roller-300-K14.limo) · [Free parts](survey/K14-free-parts.limo) · [Section](overview/K14-stack.limo) · [X2D pack](Roller-K14-6907-X2D.zip) · [Fit card](PRINT.md) · [Register](register.json) · [Blank measurements](measurements.csv)
+> Historical one-drive study. For the current two-drive fit, use [K26](../roller-k26/README.md).
 
-**29 December 2026 · One-drive unpowered trial.** Use the [K14 hub](hub/receiver.step) with its matching [small cushion](input/cushion.step). The K13 socket is too small. Fit the [large liner](output/liner.step) inside the unchanged wheel center. Use the [cut](mount/frame-coupon.step) from the [one-piece frame](mount/frame.step). Two real 6907-2RS bearings stay 31 mm apart. The five-job pack includes the strap, servo adapter, pin, gauges, both caps, 21 mm spacer and wheel center. Reuse the inspected K10 nut and release fork. No rim required.
+[Interactive review and layer 13](review.html) · [Complete Roller](review/Roller-300-K14.limo) · [Free parts](survey/K14-free-parts.limo) · [Section](overview/K14-stack.limo) · [Fit card](PRINT.md) · [Register](register.json) · [Blank measurements](measurements.csv)
+
+**29 December 2026 · One-drive unpowered trial.** Use the [K14 hub](hub/receiver.step) with its matching [small cushion](input/cushion.step). The K13 socket is too small. Fit the [large liner](output/liner.step) inside the unchanged wheel center. Use the [cut](mount/frame-coupon.step) from the [one-piece frame](mount/frame.step). Two real 6907-2RS bearings stay 31 mm apart. The five jobs include the strap, servo adapter, pin, gauges, both caps, 21 mm spacer and wheel center. Reuse the inspected K10 nut and release fork. No rim required.
 
 ![Free servo cushion on the left and wheel liner on the right](survey/wear.png)
 
@@ -41,4 +43,4 @@ The full envelope remains 296.60 mm nominal. Allocate per side 0.30 mm pocket tr
 - [TPU evidence](tpu-paths.json) shows sparse extrusion in 32 of 38 input layers and 22 of 28 wheel layers. The input's sparse filament length rises from 31.68 to 148.13 mm. A [35% control](control/result.json) on identical geometry leaves the input unchanged. The 45% wheel override adds 3.5% model extrusion over 35%. The thin relief centers can still fill with walls. Neither extrusion nor nominal gyroid implies a stiffness or damping value. Check backlash, twist, slip, migration, set and removal by hand at assembly, ten reversals and after 24 hours.
 - Next gate is the disconnected fit trial with measured hardware. No physical fit, fatigue, noise, powered operation or child-use qualification. Electronics and the charger interface remain separate, including cable, optics and pitch clearance. The earlier belt studies and S31 remain intact.
 
-Run `py -B check14.py`, `py -B slice14.py`, `py -B paths14.py`, `py -B review14.py` and `py -B package14.py` here for retained verification. Authoring and native inspections require unused destinations. Roller mechanical retains this evidence under 64 MiB until superseded and unreferenced.
+Run `py -B check14.py`, `py -B slice14.py`, `py -B paths14.py` and `py -B review14.py` here for retained verification. Authoring and native inspections require unused destinations. Roller mechanical retains this evidence under 64 MiB until superseded and unreferenced.

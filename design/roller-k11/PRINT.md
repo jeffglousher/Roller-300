@@ -10,7 +10,7 @@ Have one INJS035-360 servo and its matching center screw, two 6007-2RS bearings 
 
 ## Print one version of each job
 
-Extract the ZIP. The plates folder contains the editable .3mf project and its sliced .gcode.3mf for each job. Pick one version. Confirm actual material and AMS mapping before use. The planned colors follow the earlier setup, yellow PETG Basic on 2, black PETG Basic on 1 and blue TPU for AMS on 4. A saved logical filament number does not select a physical spool. If the profile or material changes, reslice and recheck supports, bridges and object order.
+The plates folder contains the editable .3mf project and its sliced .gcode.3mf for each job. Pick one version. Confirm actual material and AMS mapping before use. The planned colors follow the earlier setup, yellow PETG Basic on 2, black PETG Basic on 1 and blue TPU for AMS on 4. A saved logical filament number does not select a physical spool. If the profile or material changes, reslice and recheck supports, bridges and object order.
 
 X2D, 0.4 mm nozzle, textured PEI, 0.20 mm layers, four walls, five top and three bottom layers, 15% gyroid, by object, supports and tower off. Outer brim 3 mm except on the pin. Remove brims and check cooled dimensions across seams. Stop for sag, split layers, fused tips, contact with previously printed objects or a need for supports. Keep the saved bed faces and order.
 

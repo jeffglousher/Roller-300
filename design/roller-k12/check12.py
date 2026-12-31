@@ -3,7 +3,7 @@ import csv, copy, math, re, zipfile
 from k12 import *
 from assembly12 import updated, CHANGED
 from collections import Counter
-from check11 import topology, references, native, reject, candidates
+from check11 import check_print_set, topology, references, native, reject, candidates
 from paths_retry import surrounding
 from slice12 import JOBS
 
@@ -182,6 +182,7 @@ def main():
     reg=register()
     plates=plate_set()
     audit_plates(plates,reg)
+    check_print_set(D, plates, expected_jobs=5, min_rows=20)
     if sys.argv[1:]==['--register']:
         assert not (D/'register.json').exists()
         save(D/'register.json',reg)

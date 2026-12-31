@@ -1,6 +1,8 @@
 ﻿# Roller K13 · 31 mm bearing span
 
-[Interactive section and TPU paths](review.html) · [Complete native assembly](review/Roller-300-K13.limo) · [Native section](overview/K13-stack.limo) · [X2D projects and slices](Roller-K13-6907-X2D.zip) · [Fit card](PRINT.md) · [Parts register](register.json) · [Blank record](measurements.csv)
+> Historical one-drive study. For the current two-drive fit, use [K26](../roller-k26/README.md).
+
+[Interactive section and TPU paths](review.html) · [Complete native assembly](review/Roller-300-K13.limo) · [Native section](overview/K13-stack.limo) · [Fit card](PRINT.md) · [Parts register](register.json) · [Blank record](measurements.csv)
 
 **29 December 2026 · One unpowered drive.** The servo and wheel stay in position. K13 moves the servo-side bearing, its cap, captured nuts and screws 10 mm inboard on each hand. Use the new [hub](shaft/receiver.step), [spacer](shaft/inner.step) and [frame coupon](mount/frame-coupon.step) together. Both [caps](mount/keeper-in.step) and the [small wheel center](../roller-k12/shaft/wheel-center.step) keep the K12 geometry. The coupon is an exact half of the [integrated frame](mount/frame.step). No full wheel required for the trial. K12 remains the 21 mm span reference.
 
@@ -46,4 +48,4 @@ Both earlier jobs requested 15% gyroid. Four walls consumed the available space.
 - Nominal overall width stays 296.60 mm. Per side allow 0.30 pocket movement, 0.15 internal bearing play, 0.40 location, 0.35 runout and 0.20 joint, clamp and print variation. The resulting 299.40 budget leaves 0.60 before 300. Keep individual allocations, 149.90 per side and 299.80 overall as receiving limits. Measure actual width under reversal. Reject preload, drag, cap lift, outer-ring creep or excessive float. The longer upright journal, printed threads, split pin, upper-only cap stops, spacer parallelism and PETG creep remain structural risks.
 - **Next gate** is the [unpowered one-drive check](measurements.csv) with received hardware. Both-hand physical fit, load, fatigue, noise, guarding, power and child use remain open. No printer or powered hardware commands. Electronics, S31 and earlier studies are unchanged.
 
-From this directory run `py -B check13.py`, `py -B slice13.py`, `py -B paths_tpu.py` and `py -B package13.py` for retained checks. The assembly and native inspection scripts create new artifacts and require unused destinations. Roller mechanical retains K13 under 64 MiB until superseded and no longer referenced.
+From this directory run `py -B check13.py`, `py -B slice13.py` and `py -B paths_tpu.py` for retained checks. The assembly and native inspection scripts create new artifacts and require unused destinations. Roller mechanical retains K13 under 64 MiB until superseded and no longer referenced.

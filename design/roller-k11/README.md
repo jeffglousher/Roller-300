@@ -1,6 +1,8 @@
 # Roller K11 · Installed servo trial
 
-[Native Roller](release/review/Roller-300-K11.limo) · [Six views](review.html) · [Service detail](release/detail/K11-service.limo) · [X2D print set](Roller-K11-X2D.zip) · [Assembly card](PRINT.md) · [Record a trial](measurements.csv) · [Parts register](register.json)
+> Historical one-drive study. For the current two-drive fit, use [K26](../roller-k26/README.md).
+
+[Native Roller](release/review/Roller-300-K11.limo) · [Six views](review.html) · [Service detail](release/detail/K11-service.limo) · [Assembly card](PRINT.md) · [Record a trial](measurements.csv) · [Parts register](register.json)
 
 **29 December 2026. Prepared for staged, unpowered fit checks. Physical integration is open.** Start with the adapter and M4 coupons in [01](plates/01-Servo-and-fit.3mf). Check them on the real hardware before progressing through [02](plates/02-Input-TPU.3mf), [03](plates/03-Hub-and-caps.3mf) and [04](plates/04-Integrated-frame.3mf). No print submission or powered test. Keep electronics separate.
 
@@ -38,7 +40,7 @@ The nominal 0.60 gap is a datum calculation. A rigid fixed cushion first interse
 * [68 operations](paths.json) include enclosing vertical drop and rotation volumes, the two halves rejoining the production frame, the frame additions confined to the pad zones, clearance to four retained S31 reference shapes, and the hub change confined inboard of Y78. Existing source-matched [K10 checks](../roller-k10/drive-proof.json) cover the output center, aligned extraction and bearing pocket. The corresponding drop and pull envelopes start at Y78. The added rails end before Y57. Unchanged [lock access](../roller-k10/lock-proof.json) is outboard. [114 retained slot checks](../roller-kit/mounting.json) cover lateral nut entry, shank and Ø9 upper tool paths at Y19, 95 and 117. No earlier through-bolt procedure applies.
 * [82 operations](stops.json) include both hands clear at 0, 0.36 and 0.59 travel, overlap with **each** pad at 0.61 and isolated insert bracketing on the left. Aligned axial envelopes include the drive and installed sleeve through 0.90 inward. The 0.25° interference controls show ideal contact only. [34 more](travel.json) check the continuous stepped hub envelope with caps, fasteners, bearings and spacer retained up to the 0.60 limit. The extra 0.01 overrun intersects both handed frames and the crop. The endpoint tangent is defined by the datums. Empty volume does not measure a gap.
 * [32 operations](mating.json) register the printed adapter and spacer to their installed solids, check screw access before docking and check the entire bearing loading path. Ø3 shank, Ø6 head and Ø5 tool gauges pass, Ø6.5 head obstructs. The round Ø5.70 adapter overlaps the smooth Ø5.90 servo proxy by 0.10 radially. The intersection is confined to the spline zone. **Actual teeth, grip and screw depth remain unresolved.** Stop at plate 01 if it will not seat freely. Revise the small adapter on measured data.
-* [Bambu evidence](plates/verified.json) verifies the ten print meshes against the selected source STLs, saved positions, material order, toolpaths, no support moves or slicer warnings, and split-pin separation on all 16 layers. A clean slice cannot establish successful PETG bridges. See [fit sequence and layer checks](PRINT.md). The ZIP contains exactly four projects, their four slices, the card and a blank measurement sheet.
+* [Bambu evidence](plates/verified.json) verifies the ten print meshes against the selected source STLs, saved positions, material order, toolpaths, no support moves or slicer warnings, and split-pin separation on all 16 layers. A clean slice cannot establish successful PETG bridges. See [fit sequence and layer checks](PRINT.md). The four projects and slices are in the plates folder.
 
 ## What still needs evidence
 
@@ -49,6 +51,6 @@ The nominal 0.60 gap is a datum calculation. A rigid fixed cushion first interse
 
 ## Recheck
 
-Run `py -B design/roller-k11/check11.py` for retained evidence and rejection tests, `py -B design/roller-k11/audit11.py` for complete saved slicing checks and `py -B design/roller-k10/verify10.py` for the unchanged output geometry. The retained checker also checks the mount groups and the package. The assembly and fit scripts use the installed native runtime. Write new revisions separately.
+Run `py -B design/roller-k11/check11.py` for retained evidence and rejection tests, `py -B design/roller-k11/audit11.py` for complete saved slicing checks and `py -B design/roller-k10/verify10.py` for the unchanged output geometry. The checker also verifies the mount groups, individual projects and slices. The assembly and fit scripts use the installed native runtime. Write new revisions separately.
 
 Earlier drafts in rejected-do-not-print.zip preserve the incomplete receiver difference test and a real adapter/frame collision on both hands. The relief originally ended at Y56, leaving material at the end of the pad. The final cut reaches Y58 and clears the adapter. The final difference checks explicitly test removal only. The rejected archive has no role in printing or passing the trial. Roller mechanical owns this folder under 64 MiB until superseded and no longer referenced.

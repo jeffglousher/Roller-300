@@ -8,7 +8,7 @@ Use the 6907 pair together. Keep the 6007 parts bagged as K11. This is an unpowe
 - One INJS035-360 with its own center screw. Six M4 × 20 socket screws, six M4 plain hex nuts and six flat washers. Four sets close the bearing caps and two close the servo strap.
 - Reuse an inspected K10 printed nut and release fork. K11 job 01 supplies the pin, servo adapter, strap and two gauges. Have measured rigid packing and shim stock available. No full wheel, clear dummy rings, outer spacer, shaft bolt or belt are needed.
 - You can reuse both K12 caps and the K12 wheel center. The hub, 21 mm spacer and integrated half-frame must be K13 together. Never substitute the 11 mm spacer or K12 frame. Keep the old TPU parts labeled for comparison. The saved jobs include both caps and the center. Use the editor and reslice if omitting duplicate pieces.
-- Use **one version per job** from the plates folder. Plain .3mf is editable. The matching .gcode.3mf contains the saved toolpaths. Check printer, nozzle, plate and physical AMS assignments before printing. The directory names and colors refer to earlier material choices. Verify your spools. If changing a profile, reslice and inspect the result. Never add supports without approval.
+- Use **one version per job** from the plates folder. K11 supplies [01](../roller-k11/plates/01-Servo-and-fit.3mf). Plain .3mf is editable. The matching .gcode.3mf contains the saved toolpaths. Check printer, nozzle, plate and physical AMS assignments before printing. The directory names and colors refer to earlier material choices. Verify your spools. If changing a profile, reslice and inspect the result. Never add supports without approval.
 
 ## Staged jobs
 

@@ -3,7 +3,7 @@ import csv, copy, math, re, zipfile
 from k13 import *
 from assembly13 import updated, CHANGED
 from collections import Counter
-from check11 import topology, references, native, reject, candidates
+from check11 import check_print_set, topology, references, native, reject, candidates
 from paths_retry import surrounding
 from slice13 import JOBS
 
@@ -183,6 +183,20 @@ def verify_installed(r,src):
     assert all(w['code']=='holes_overlap' and w['confirmed'] is False for w in warnings)
     assert Counter(w['body_id'] for w in warnings)=={3:1,4:1,17:5,18:5,31:12,38:6}
 
+def check_liner_control(project):
+    """K13 used the archived K10 project. Studio can resave the editable copy."""
+    folder = D.parent / 'roller-k10-ams'
+    member = 'plates/02-K10-TPU.3mf'
+    original = load(folder / 'plates/verification.json')['plates']['02-K10-TPU']['files'][0]
+    assert project == original and project['path'] == 'design/roller-k10-ams/' + member
+    with zipfile.ZipFile(folder / 'Roller-K10-X2D-AMS.zip') as bundle:
+        assert bundle.namelist().count(member) == 1
+        raw = bundle.read(member)
+    assert sha(raw) == project['sha256'] and len(raw) == project['bytes']
+    if ref(folder / member) != project:
+        print('K13 uses the archived K10 liner control. The edited Studio copy differs and is unverified.')
+
+
 def main():
     if not __debug__:raise RuntimeError('Assertions required')
     src=data('review/views')
@@ -197,18 +211,23 @@ def main():
     assert sum(len(g['native_boolean_ledger'])for k in SPEC for g in data(k)['groups'])==280
     from paths_tpu import audit
     assert audit()[0]==data('tpu-paths')
-    assert data('tpu-study')['script']==ref(D/'flex13.py')
+    study = data('tpu-study')
+    assert study['script']==ref(D/'flex13.py')
+    control = study['tests']['liner']['project']
+    check_liner_control(control)
     reg=register()
     plates=plate_set()
     audit_plates(plates,reg)
+    check_print_set(D, plates, expected_jobs=5, min_rows=20)
     if sys.argv[1:]==['--register']:
         assert not (D/'register.json').exists()
         save(D/'register.json',reg)
     assert data('register')==reg
-    for report in [plates]+[data(n) for n in [*SPEC,'installed','review/views','review/reopen','detail/views',
-              'detail/detail','overview/views','overview/detail','shaft/build','mount/build','register','plates/verified','tpu-paths','tpu-study']]:
+    for report in [plates,study]+[data(n) for n in [*SPEC,'installed','review/views','review/reopen','detail/views',
+              'detail/detail','overview/views','overview/detail','shaft/build','mount/build','register','plates/verified','tpu-paths']]:
         for row in references(report):
-            read({k:row[k] for k in ('path','bytes','sha256')})
+            if row is not control:
+                read({k:row[k] for k in ('path','bytes','sha256')})
             refs.add(row['path'])
     for edit in (lambda r:r['operations'].pop(),lambda r:r.update(self_controls=53),
                  lambda r:r['nonempty'].clear(),lambda r:r.update(source_metrics_preserved=False)):

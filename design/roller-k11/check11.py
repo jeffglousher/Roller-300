@@ -185,31 +185,32 @@ def reject(func,record,edit):
     except AssertionError:return
     raise AssertionError('mutation accepted')
 
-def package():
-    names=['PRINT.md','measurements.csv']+['plates/'+job+ext for job in JOBS for ext in ('.3mf','.gcode.3mf')]
-    path=D/'Roller-K11-X2D.zip'
-    if sys.argv[1:]==['--package']:
-        assert not path.exists()
-        allocated=sum(p.stat().st_size for p in D.rglob('*') if p.is_file())
-        assert allocated+sum((D/n).stat().st_size for n in names)+65536<64*1024**2
-        with zipfile.ZipFile(path,'x',zipfile.ZIP_DEFLATED) as z:
-            for n in names:z.write(D/n,n)
-    with zipfile.ZipFile(path) as z:
-        assert z.namelist()==names and z.testzip() is None
-        for n in names:assert z.read(n)==(D/n).read_bytes()
+def check_print_set(folder, jobs, expected_jobs, min_rows):
+    """Verify the individual project/slice pairs and bench sheets without a second ZIP."""
+    assert len(jobs) == expected_jobs
+    for name, job in jobs.items():
+        stem = 'K20-' + name if folder.name == 'roller-k20' and not name.startswith('0') else name
+        for suffix, source in zip(('.3mf', '.gcode.3mf'), job['files'][:2], strict=True):
+            assert source['path'].endswith('/' + stem + suffix), source['path']
+            read(source)  # Check the recorded size and SHA-256, including reused earlier jobs.
+
+    with (folder / 'measurements.csv').open(encoding='utf8', newline='') as stream:
+        rows = list(csv.reader(stream))
+    assert len(rows) > min_rows and all(len(r) == 7 and not any(r[3:]) for r in rows[1:])
+    for page in ('PRINT.md', 'README.md', 'review.html'):
+        text = (folder / page).read_text(encoding='utf8')
+        for target in re.findall(r'(?:\]\(|(?:src|href)=")([^)"\n]+)', text):
+            if not target.startswith(('https://', 'http://', '#')):
+                assert (folder / target.split('#')[0]).is_file(), target
+
+
+def check_rejected_drafts():
     rejects=D/'rejected-do-not-print.zip'
     assert sha(rejects.read_bytes())=='cc1a6440565b253bede785c488e69f9033106ab51653cad7e46e6f874defb82e'
     with zipfile.ZipFile(rejects) as z:
         assert len(z.namelist())==46 and z.testzip() is None
         assert json.loads(z.read('service.json'))['unexpected']==['L donor/frame','R donor/frame']
         assert json.loads(z.read('chassis.json'))['status']=='incomplete'
-    sheet=list(csv.reader((D/'measurements.csv').read_text(encoding='utf8').splitlines()))
-    assert len(sheet)>25 and all(len(r)==7 and not any(r[3:]) for r in sheet[1:])
-    for link in re.findall(r'\]\(([^)]+)\)',(D/'README.md').read_text(encoding='utf8')):
-        assert (D/link).is_file(),link
-    for link in re.findall(r'src="([^"]+)"',(D/'review.html').read_text(encoding='utf8')):
-        assert (D/link).is_file(),link
-    print('Checked 10 package members and 46 preserved draft files.')
 
 def main():
     if not __debug__:raise RuntimeError('Checks need normal Python, without -O')
@@ -242,7 +243,8 @@ def main():
                  lambda d:d['groups'][1]['native_boolean_ledger'][1].update(operation='cut')]:
         reject(lambda d:check_groups('stops',d,src),report('stops'),edit)
     reject(check_plates,p,lambda d:d['plates']['04-Integrated-frame']['settings'].update(enable_support='1'))
-    package()
+    check_print_set(D, p['plates'], expected_jobs=4, min_rows=25)
+    check_rejected_drafts()
     print(len(receipts),'files verified. 55 controls, 185 installed candidates, 2 spline flags, 216 other operations. 9 mutations rejected.')
 
 if __name__=='__main__':main()

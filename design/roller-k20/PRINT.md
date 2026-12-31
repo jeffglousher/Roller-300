@@ -1,18 +1,18 @@
 # Roller K20 · One-drive bench card
 
-**Start with folder 01. Keep the servo disconnected.** Use K20 for both holder halves. Use the wheel center alone. Keep the full rim, tread, legacy tray and electronics off the bench. The small samples are separate gauges. The actual servo adapter from 01 goes into the drive.
+**Start with job 01. Keep the servo disconnected.** Use K20 for both holder halves. Use the wheel center alone. Keep the full rim, tread, legacy tray and electronics off the bench. The small samples are separate gauges. The actual servo adapter from 01 goes into the drive.
 
-| Folder | File stem and order within the job | Material | Filament | Time | Cost |
+| Job | File stem and order within the job | Material | Filament | Time | Cost |
 |---|---|---|---:|---:|---:|
-| 01 | K20-fit · journal, lower sample, adapter, lid sample | Black PETG Basic | 23.23 g | 1:42:27 | $0.33 |
-| 02 | K20-lock · pin, release fork, printed nut, full hub | Black PETG Basic | 46.08 g | 2:24:52 | $0.64 |
-| 03 | 02-TPU-gyroid · input cushion, wheel liner | Blue TPU for AMS | 3.11 g | 0:19:21 | $0.11 |
-| 04 | 03-6907-spacer-center · single 21 mm spacer, wheel center | Yellow PETG Basic | 17.15 g | 0:52:11 | $0.24 |
-| 05 | K20-pin · fresh pin for the installed joint | Black PETG Basic | 1.23 g | 0:09:33 | $0.02 |
-| 06 | K20-holder · inverted lid, upright half-frame | Black PETG Basic | 190.78 g | 6:19:42 | $2.67 |
+| 01 | [K20-fit](fit/K20-fit.3mf) · journal, lower sample, adapter, lid sample | Black PETG Basic | 23.23 g | 1:42:27 | $0.33 |
+| 02 | [K20-lock](lock/K20-lock.3mf) · pin, release fork, printed nut, full hub | Black PETG Basic | 46.08 g | 2:24:52 | $0.64 |
+| 03 | [02-TPU-gyroid](../roller-k14/plates/02-TPU-gyroid.3mf) · input cushion, wheel liner | Blue TPU for AMS | 3.11 g | 0:19:21 | $0.11 |
+| 04 | [03-6907-spacer-center](../roller-k14/plates/03-6907-spacer-center.3mf) · single 21 mm spacer, wheel center | Yellow PETG Basic | 17.15 g | 0:52:11 | $0.24 |
+| 05 | [K20-pin](pin/K20-pin.3mf) · fresh pin for the installed joint | Black PETG Basic | 1.23 g | 0:09:33 | $0.02 |
+| 06 | [K20-holder](holder/K20-holder.3mf) · inverted lid, upright half-frame | Black PETG Basic | 190.78 g | 6:19:42 | $2.67 |
 | **All** | **Six independent jobs** | | **281.59 g** | **11:48:06** | **$4.00** |
 
-Folders 03 and 04 retain the matching K14 file names. Use folder numbers for sequence. Choose one file per folder. The plain .3mf is editable. The .gcode.3mf contains the saved slice. Clear the bed between jobs. No need to reprint an unchanged matched set that has passed inspection. Reuse the M4 hardware from the sample. The first four jobs together use 89.58 g and 5 h 18 min 51 s. Estimates use unrounded Bambu job totals. Excludes cooling, hardware, shim stock and rejects.
+Jobs 03 and 04 use the K14 filenames. Follow the numbered table and choose one file per job. The plain .3mf is editable. The .gcode.3mf contains the saved slice. Clear the bed between jobs. No need to reprint an unchanged matched set that has passed inspection. Reuse the M4 hardware from the sample. The first four jobs together use 89.58 g and 5 h 18 min 51 s. Estimates use unrounded Bambu job totals. Excludes cooling, hardware, shim stock and rejects.
 
 - X2D, 0.4 mm nozzle, textured PEI, 0.20 mm layers, by object, gyroid. Supports and prime tower off. Leave the sequence intact. Check loaded spools and nozzle before printing. Prior AMS assignment was black 1, yellow 2, blue 4. The actual slot mapping needs confirmation. Use the matching material preset and reslice if you change anything.
 - PETG Basic uses four walls, 15% infill and five top / three bottom layers. Outer brim 3 mm except the flat pin and fork. TPU for AMS uses two walls, three top and bottom layers, 35% input and 45% wheel liner. Use dry filament and suitable release treatment. A support-free slice still has bridges. Inspect the actual closures.

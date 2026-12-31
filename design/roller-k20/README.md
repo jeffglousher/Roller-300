@@ -1,18 +1,20 @@
 # Roller K20 · Low locators and 6907 fit trial
 
+> Historical one-drive study. For the current two-drive fit, use [K26](../roller-k26/README.md).
+
 **Start with the disconnected fit samples. Hold the full chassis and powered testing.** The small parts let us check the real shaft fit, adapter, lid location and one complete screw station before printing the large holder.
 
-[Start here in Bambu Studio](fit/K20-fit.3mf) · [Saved first slice](fit/K20-fit.gcode.3mf) · [All six jobs](Roller-K20-6907-X2D.zip) · [Bench card](PRINT.md) · [Measurement sheet](measurements.csv) · [Assembly register](register.json) · [Interactive review](review.html)
+[Start here in Bambu Studio](fit/K20-fit.3mf) · [Saved first slice](fit/K20-fit.gcode.3mf) · [Bench card](PRINT.md) · [Measurement sheet](measurements.csv) · [Assembly register](register.json) · [Interactive review](review.html)
 
 [Full mechanical assembly](final/Roller-300-K20.limo) · [Inspection views](detail/K20-inspection.limo) · [Editable joint](joint/joint.limo) · [Sample cuts](trial/trial.limo) · [Frame STEP](joint/frame.step) · [Half-frame STEP](joint/frame-coupon.step) · [Lid STEP](joint/lid.step)
 
 ## What to print
 
-Use the numbered folders in the archive. Each has an editable project and its saved slice. Choose one per job. The [bench card](PRINT.md) lists individual times, material settings and the sequence. The folder names resolve the different file prefixes of the two retained jobs.
+Use the projects in the table below. The original [bench card](PRINT.md) uses numbers for job order. Each editable project has its saved slice beside it.
 
 | Stage | Purpose | X2D prediction | Decision |
 |---|---|---:|---|
-| [01 · Fit](fit/verified.json) | Ø34.90 journal cut, one local lid and base pair, actual printed servo adapter | 23.23 g · 1 h 42 min 27 s | Try one M4 set and both bearings separately. Check adapter engagement on the disconnected servo. |
+| [01 · Fit](fit/K20-fit.3mf) | Ø34.90 journal cut, one local lid and base pair, actual printed servo adapter | 23.23 g · 1 h 42 min 27 s | Try one M4 set and both bearings separately. Check adapter engagement on the disconnected servo. |
 | [02 · Hub and lock](lock/K20-lock.3mf), [03 · TPU](../roller-k14/plates/02-TPU-gyroid.3mf), [04 · Spacer and center](../roller-k14/plates/03-6907-spacer-center.3mf), [05 · Fresh pin](pin/K20-pin.3mf) | Actual shaft, printed nut, fork, two pins, two inserts, spacer and center | 67.57 g · 3 h 45 min 57 s | Try the whole rotating stack on the bench before 06. Reserve the second pin for installation. |
 | [06 · Holder](holder/K20-holder.3mf) | Full inverted lid and direct center cut of the production frame | 190.78 g · 6 h 19 min 42 s | Try the bearing stack first and add the disconnected servo second. |
 | **All jobs** | **15 printed objects including three samples, fork and bench pin** | **281.59 g · 11 h 48 min 06 s** | **$4.00 filament at saved profile rates** |
@@ -44,4 +46,4 @@ The separate packaging audit checked the same K20 assembly and reported 45,990 m
 
 Next compare a shifted or reoriented pack against a locally bridged, removable carrier around the central load path. Keep the tested servo and bearing interfaces fixed. Check pack retention, connector release, cable bend, wheel sweep, removal, pitch and ground clearance before changing the full frame. Do not remove the measured overlap volume as a shortcut. Any revised frame needs a new matching coupon check. The electronics design remains separate.
 
-Run `py -B check20.py`, `py -B paths20.py`, `py -B plate20.py fit`, `py -B plate20.py lock`, `py -B pin20.py`, `py -B plate20.py holder` and `py -B package20.py` here for retained verification. Generation uses fresh destinations. The original mechanical work and electronics files remain untouched. No printer or powered action was taken. Roller mechanical retains this study under 64 MiB until superseded and unreferenced.
+Run `py -B check20.py`, `py -B paths20.py`, `py -B plate20.py fit`, `py -B plate20.py lock`, `py -B pin20.py` and `py -B plate20.py holder` here for retained verification. Generation uses fresh destinations. The original mechanical work and electronics files remain untouched. No printer or powered action was taken. Roller mechanical retains this study under 64 MiB until superseded and unreferenced.
