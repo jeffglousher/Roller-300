@@ -1,0 +1,506 @@
+{
+ "inputs": [
+  {
+   "path": "design/roller-k27/entry.py",
+   "sha256": "32a73de4a69223058048eb21bcf4241c94cce7611149296bc04ea233041d08b0",
+   "bytes": 5121
+  },
+  {
+   "path": "design/roller-k27/verify.py",
+   "sha256": "afc5d084ccd8577d0a9e46ac9158f9c568231b1407e760c6a9f6ecf3af3cccfe",
+   "bytes": 6954
+  },
+  {
+   "path": "design/roller-k27/adapter/views.json",
+   "sha256": "7d5f3045bde2eee1dff8583319d032a61b4ed4e24b314863bc6300e4ac8986ae",
+   "bytes": 3289
+  },
+  {
+   "path": "design/roller-k27/study/views.json",
+   "sha256": "194992309a1b9b041b9144121dc22fb3e5a61547a967efc551a3e5c2da6f225b",
+   "bytes": 4453
+  },
+  {
+   "path": "design/roller-k27/study/K27-input-study.limo",
+   "sha256": "63ee90908d0439c680f4265bf5171b5595d2f151bc2ef5bbec84e25d4d33307a",
+   "bytes": 1307338
+  },
+  {
+   "path": "design/roller-k26/review/Roller-300-K26.limo",
+   "sha256": "0502ade66f560db6761c9e8a6a45e99c525a51d2f3a072cd6d9bc64f879cf5e4",
+   "bytes": 2987474
+  },
+  {
+   "path": "design/roller-k27/study/keyed-seat.step",
+   "sha256": "8872153dd7b52cb77f3d701d9c376b4082cd36d7738859eff3b834349e300644",
+   "bytes": 43148
+  },
+  {
+   "path": "design/roller-k27/adapter/adapter.step",
+   "sha256": "b07c7f75806f676e5163a15e56c6f3533a61e28dc9bd336b0fbf6c606bc617af",
+   "bytes": 115544
+  }
+ ],
+ "poses": {
+  "1": {
+   "bbox_max": [
+    10.0,
+    48.25,
+    240.0
+   ],
+   "bbox_min": [
+    -10.0,
+    15.5,
+    86.80000305175781
+   ],
+   "id": 1,
+   "name": "Body1",
+   "triangle_count": 28,
+   "vertex_count": 84
+  },
+  "3": {
+   "bbox_max": [
+    12.050000190734863,
+    67.0999984741211,
+    240.0
+   ],
+   "bbox_min": [
+    -12.050000190734863,
+    48.0,
+    110.94999694824219
+   ],
+   "id": 3,
+   "name": "Body3",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "4": {
+   "bbox_max": [
+    9.699999809265137,
+    22.899999618530273,
+    240.0
+   ],
+   "bbox_min": [
+    6.699999809265137,
+    2.0,
+    110.0
+   ],
+   "id": 4,
+   "name": "Body4",
+   "triangle_count": 12,
+   "vertex_count": 36
+  },
+  "5": {
+   "bbox_max": [
+    41.5,
+    127.5,
+    133.1999969482422
+   ],
+   "bbox_min": [
+    -41.5,
+    -127.5,
+    82.0
+   ],
+   "id": 5,
+   "name": "Body5",
+   "triangle_count": 5492,
+   "vertex_count": 16476
+  },
+  "6": {
+   "bbox_max": [
+    41.5,
+    127.5,
+    154.0
+   ],
+   "bbox_min": [
+    -41.5,
+    12.0,
+    123.0
+   ],
+   "id": 6,
+   "name": "Body6",
+   "triangle_count": 2366,
+   "vertex_count": 7098
+  },
+  "7": {
+   "bbox_max": [
+    10.0,
+    48.0,
+    132.5
+   ],
+   "bbox_min": [
+    -10.0,
+    19.0,
+    98.5
+   ],
+   "id": 7,
+   "name": "Body7",
+   "triangle_count": 24096,
+   "vertex_count": 72288
+  },
+  "8": {
+   "bbox_max": [
+    10.0,
+    48.25,
+    108.0
+   ],
+   "bbox_min": [
+    -10.0,
+    15.5,
+    86.80000305175781
+   ],
+   "id": 8,
+   "name": "Body8",
+   "triangle_count": 44,
+   "vertex_count": 132
+  },
+  "9": {
+   "bbox_max": [
+    12.0,
+    67.0999984741211,
+    135.0
+   ],
+   "bbox_min": [
+    -12.0,
+    48.0,
+    111.0
+   ],
+   "id": 9,
+   "name": "Body9",
+   "triangle_count": 1496,
+   "vertex_count": 4488
+  }
+ },
+ "ids": {
+  "bed": 5,
+  "lid": 6,
+  "x330": 7,
+  "seat": 8,
+  "adapter": 9
+ },
+ "bounds": {
+  "body": 1,
+  "adapter": 3,
+  "lead": 4
+ },
+ "lift_mm": 75,
+ "rows": [
+  {
+   "label": "self",
+   "target": 1,
+   "tool": 1,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "7e9c069047b709ee8f3f4288cc9764a2efe60d2bfb27e36dda6c5476733362bf",
+   "faces": 10,
+   "edges": 24,
+   "triangles": 28
+  },
+  {
+   "label": "self",
+   "target": 3,
+   "tool": 3,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "c55f5440013c2eb1b27412a308226f5ef76164ede5e7fbce5443b6cfee4914aa",
+   "faces": 6,
+   "edges": 12,
+   "triangles": 12
+  },
+  {
+   "label": "self",
+   "target": 4,
+   "tool": 4,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "ca538c7a10dba622741c2fc7b0cd274ac3e2933d619cd0f3d80f922619907f80",
+   "faces": 6,
+   "edges": 12,
+   "triangles": 12
+  },
+  {
+   "label": "self",
+   "target": 5,
+   "tool": 5,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "ee1dd7350af91d167f4d22f214307286bb0bdb24ad1ab08d7474f7ab07710597",
+   "faces": 244,
+   "edges": 600,
+   "triangles": 5492
+  },
+  {
+   "label": "self",
+   "target": 6,
+   "tool": 6,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "b2bc4ff4db859a38698864947b932ac1d5f7081b9e2e9db03df97a5ed42d707b",
+   "faces": 111,
+   "edges": 300,
+   "triangles": 2366
+  },
+  {
+   "label": "self",
+   "target": 7,
+   "tool": 7,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "1aa304dc5107056994bde7a2840b22c0bc6e09be2e15d92541f77cd9fd7755eb",
+   "faces": 748,
+   "edges": 1719,
+   "triangles": 25758
+  },
+  {
+   "label": "self",
+   "target": 8,
+   "tool": 8,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "8ab0d6fa5a44c2a0d05a32361bec12a7da9a021199e386912639742803866a24",
+   "faces": 14,
+   "edges": 36,
+   "triangles": 44
+  },
+  {
+   "label": "self",
+   "target": 9,
+   "tool": 9,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "054e92713b4a0c79b093c4bcb2d47843fe7c65bd8ddc920b22d6882103c2ba82",
+   "faces": 28,
+   "edges": 75,
+   "triangles": 1496
+  },
+  {
+   "label": "x330 outside opening bound",
+   "target": 7,
+   "tool": 1,
+   "operation": "cut",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "19a0ece591d250ed8e663aebdc6c8a90ce0aa85e46d420b04b25fb8e4ba782fe",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  },
+  {
+   "label": "seat outside opening bound",
+   "target": 8,
+   "tool": 1,
+   "operation": "cut",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "f3c4f08d354ecb77ecfb5612e54ac02ab62427f9f58bf6ed3a985f6280b395d7",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  },
+  {
+   "label": "adapter outside opening bound",
+   "target": 9,
+   "tool": 3,
+   "operation": "cut",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "d5ef8a7bba083291495b16a4038c4e0fea38a1cc0fc48f253300ee689466b9ed",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  },
+  {
+   "label": "+Y body vs frame",
+   "target": 1,
+   "tool": 5,
+   "operation": "intersect",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "e9cc6f7ea5c32bcefae65420d483b93670af7ce7ef6ccf4132bfeb71a81f6146",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  },
+  {
+   "label": "+Y body vs installed lid",
+   "target": 1,
+   "tool": 6,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "c02e24fda064b0ed9d86b5b3d6e93fdfe48490d3cc132486c8369c9f1e0f0b53",
+   "faces": 8,
+   "edges": 18,
+   "triangles": 20
+  },
+  {
+   "label": "+Y adapter vs frame",
+   "target": 3,
+   "tool": 5,
+   "operation": "intersect",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "88155e536d55f53e79909ad12fec4622da833837fc61305d1c31cc307b178982",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  },
+  {
+   "label": "+Y adapter vs installed lid",
+   "target": 3,
+   "tool": 6,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "9e3c3e7549916adf660a379c13ab64325222cfac7b86bea3e1f26289da4a1cf4",
+   "faces": 6,
+   "edges": 12,
+   "triangles": 12
+  },
+  {
+   "label": "+Y lead vs frame",
+   "target": 4,
+   "tool": 5,
+   "operation": "intersect",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "28d32091e222ca2cd729b31b4395fd7cf2d35a33d472f4253d989443801aa4d6",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  },
+  {
+   "label": "+Y lead vs installed lid",
+   "target": 4,
+   "tool": 6,
+   "operation": "intersect",
+   "expected": false,
+   "nonempty": true,
+   "topology_sha256": "949f5069faf3cbf5145b1533bb305aaf6ab33ad72c39785545ff4a81492e387f",
+   "faces": 6,
+   "edges": 12,
+   "triangles": 12
+  },
+  {
+   "label": "-Y body vs frame",
+   "target": 41,
+   "tool": 5,
+   "operation": "intersect",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "b86350e989ecdf5b558593b006b5157e1eba9e6a44bde471de016328b1abaca1",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  },
+  {
+   "label": "-Y body vs installed lid",
+   "target": 41,
+   "tool": 46,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "b247ba0d6e9db6b3fd0b52885a2e6ba8ec1071156ffda8fa2ca42028df491b18",
+   "faces": 8,
+   "edges": 18,
+   "triangles": 20
+  },
+  {
+   "label": "-Y body vs opposite bound",
+   "target": 41,
+   "tool": 1,
+   "operation": "intersect",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "324ce93ee6780b68021a7807c5647f70893f5de71a1c79582d3b522236a95e50",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  },
+  {
+   "label": "-Y adapter vs frame",
+   "target": 43,
+   "tool": 5,
+   "operation": "intersect",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "ba1dab9ed40505387b6934e21c3e016c89df6f4ac0b17ca8e31bbb6ca65d6120",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  },
+  {
+   "label": "-Y adapter vs installed lid",
+   "target": 43,
+   "tool": 46,
+   "operation": "intersect",
+   "expected": true,
+   "nonempty": true,
+   "topology_sha256": "9a288b2897087897786f600c82af0801ca2c255dfff4739db6cebb60b0b262bb",
+   "faces": 6,
+   "edges": 12,
+   "triangles": 12
+  },
+  {
+   "label": "-Y adapter vs opposite bound",
+   "target": 43,
+   "tool": 3,
+   "operation": "intersect",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "a60bacba7b1e88c8d6843f00b4f848ede794f4ff9c9061f423fe8e8be8cef44d",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  },
+  {
+   "label": "-Y lead vs frame",
+   "target": 44,
+   "tool": 5,
+   "operation": "intersect",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "4c29b3c33966b4afce93dd52ad12fa0d80a58dcdab8fe141435954774730d236",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  },
+  {
+   "label": "-Y lead vs installed lid",
+   "target": 44,
+   "tool": 46,
+   "operation": "intersect",
+   "expected": false,
+   "nonempty": true,
+   "topology_sha256": "6277c9b349ccbc3453ed25ad5b85719e0c484bfabfba7c354e743dcb75d7c8ad",
+   "faces": 6,
+   "edges": 12,
+   "triangles": 12
+  },
+  {
+   "label": "-Y lead vs opposite bound",
+   "target": 44,
+   "tool": 4,
+   "operation": "intersect",
+   "expected": false,
+   "nonempty": false,
+   "topology_sha256": "d033afc5bca8df52c3121bc376e32b2389e59d1ec08e8abfb96bbbaabb99b08a",
+   "faces": 0,
+   "edges": 0,
+   "triangles": 0
+  }
+ ],
+ "mismatches": [
+  "+Y lead vs installed lid",
+  "-Y lead vs installed lid"
+ ],
+ "restored": true
+}
