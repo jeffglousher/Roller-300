@@ -1,6 +1,6 @@
 # Roller-300
 
-**For the next fit check, use the [K28 matching frame, lids and TPU inserts](design/roller-k28/README.md).** Reuse the K26 drivetrain and wheels. Keep both halves of each holder from the same generation.
+**For the next fit check use the [K29 matched holder project](design/roller-k29/README.md).** Both halves now have bearing pockets. The project includes the grooved K28 frame and two K29 lids. Retain the K28 insert allowance and reuse the K26 drivetrain and wheels.
 
 **K26 is the original bench build.** Two continuous servos drive the wheels directly. Each printed hub runs on two 6907 bearings. The bare 128 mm wheels let the mechanism rest on the bench while you check fit and service access.
 
@@ -17,7 +17,7 @@ In Bambu Studio, use **File → Open Project** on the editable 3MF. Files ending
 | [TPU for AMS](design/roller-k24/flex/K24-flex.3mf) | Two servo cushions and two wheel liners | 6.22 g · 33 min |
 | [PETG, both plates](design/roller-k26/plates/Roller-K26-Prepare.3mf) | Frame and drives on plate 1, two bare wheels on plate 2 | 232.95 g · 8 h 32 min |
 
-The X2D reported the TPU run finished on 30 December 2026. The inserts fit tightly by hand. K28 adds a small allowance to the inside flats. The [bench guide](design/roller-k26/README.md) lists hardware, print settings and the latest recorded trial status.
+The X2D reported the TPU run finished on 30 December 2026. Both inserts worked and felt equally tight by hand. K28 adds a small allowance to the inside flats. The [bench guide](design/roller-k26/README.md) lists hardware, print settings and the latest recorded trial status.
 
 **Keep both servos disconnected and the assembly unloaded.** The one-wall PETG parts are fit samples. Check the actual spline, bearing play, pin release and 300 mm width limit before considering powered work.
 
@@ -25,6 +25,6 @@ The X2D reported the TPU run finished on 30 December 2026. The inserts fit tight
 
 - [Full-size wheel study](design/roller-k23/README.md) covers the 246 mm wheel with a replaceable tread.
 - [Electronics integration](electronics/installed-s05/README.md) is developed separately. The bench chassis omits the battery and electronics.
-- [S31 belt-drive reference](S31.md) covers the older root CAD, plan, workbook and first prints. Use the K26 parts list for this build.
+- [S31 belt-drive reference](S31.md) covers the older root CAD, plan, workbook and first prints. See the K29 guide for replacement parts.
 
 Run `py -B tools/check_ci.py` for portable checks. The [design index](design/README.md) lists the detailed native and slicer checks. No hardware or source license has been assigned. Third-party materials retain their own terms.

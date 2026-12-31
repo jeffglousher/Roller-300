@@ -28,7 +28,8 @@ class BuildGuideTests(unittest.TestCase):
 
     def test_local_links(self):
         check = Check(ROOT)
-        for page in ("README.md", "design/README.md", "design/roller-k28/README.md", "first-prints/README.md", "CURRENT.md",
+        for page in ("README.md", "design/README.md", "design/roller-k28/README.md",
+                     "design/roller-k29/README.md", "first-prints/README.md", "CURRENT.md",
                      "K10-REVIEW.md", *(f"design/roller-k{k}/README.md" for k in range(23, 27))):
             check.document_links(page, [])
         self.assertEqual(check.errors, [])
@@ -130,6 +131,66 @@ class BuildGuideTests(unittest.TestCase):
                 for i, row in enumerate(g["native_boolean_ledger"]):
                     self.assertEqual(i in g["controls"], not row["empty_native_topology"])
                     self.assertEqual(row["empty_native_topology"], g["expect_empty"][row["label"]])
+
+    def test_k29_uses_the_grooved_frame_and_one_matched_lid_design(self):
+        base = "design/roller-k29"
+        prior = load("design/roller-k28/review/views.json")
+        review = load(f"{base}/review/views.json")
+        self.assertEqual(review["source"], prior["model"])
+        self.assertEqual(review["views"][:48], prior["views"])
+        self.assertEqual(len(review["views"]), 52)
+        self.verified(review["model"])
+        for name in ("frame", "frame-coupon", "liner", "cushion"):
+            self.assertEqual(review["stock"][name], prior["stock"][name])
+        self.assertNotEqual(review["stock"]["lid"], prior["stock"]["lid"])
+        evidence = load(f"{base}/slicing.json")
+        for f in evidence["files"]:
+            self.verified(f)
+        with ZipFile(self.verified(evidence["files"][0])) as project:
+            self.assertNotIn("Metadata/plate_1.gcode", project.namelist())
+            self.assertIn("Metadata/layer_heights_profile.txt", project.namelist())
+        with ZipFile(self.verified(evidence["files"][1])) as job:
+            code = job.read("Metadata/plate_1.gcode")
+            self.assertEqual(hashlib.sha256(code).hexdigest(), evidence["gcode_sha256"])
+            self.assertNotIn(b"; FEATURE: Support", code)
+        parts = evidence["geometry"]["normal_parts"]
+        self.assertEqual([p["name"] for p in parts], ["frame", "lid-L", "lid-R"])
+        for p in parts:
+            self.assertEqual(p["stl"], review["stock"][p["name"].split("-")[0]]["stl"])
+            self.verified(p["stl"])
+        for side, hand in (("L", "1"), ("R", "-1")):
+            lid = evidence["fit"]["lids"]["lid-" + side]
+            self.assertEqual(lid["case_opening_mm"], 40.5)
+            for a, b in zip(lid["split"], evidence["fit"]["frame"][hand], strict=True):
+                for u, v, delta in zip(a["shoulder_paths_mm"], b["shoulder_paths_mm"],
+                                       (-0.4, 0.4, -0.4, 0.4), strict=True):
+                    self.assertAlmostEqual(u - v, delta, delta=0.002)
+
+    def test_k29_rejects_old_overtravel_assumption(self):
+        base = "design/roller-k29"
+        self.assertEqual(load(f"{base}/close.json")["status"], "failed")
+        self.assertEqual(load(f"{base}/close-full.json")["findings"], ["Axial range 1 contains 0.8"])
+        current = load(f"{base}/review/views.json")
+        for test, count in (("closure", 67), ("stops", 43), ("access", 86), ("lift", 39)):
+            r = load(f"{base}/{test}.json")
+            self.assertEqual(r["status"], "completed")
+            self.assertEqual(r["findings"], [])
+            self.assertEqual(r["model"], current["model"])
+            self.assertEqual(r["runtime"], current["runtime"])
+            self.verified(r["script"])
+            self.verified(r["method"])
+            self.assertEqual(sum(len(g["native_boolean_ledger"]) for g in r["groups"]), count)
+            for g in r["groups"]:
+                self.assertTrue(g["source_metrics_preserved"])
+                for row in g["native_boolean_ledger"]:
+                    self.assertEqual(row["empty_native_topology"], g["expect_empty"][row["label"]])
+                    self.assertEqual(row["id"] in g["controls"], not row["empty_native_topology"])
+        closure, = load(f"{base}/closure.json")["groups"]
+        expected = closure["expect_empty"]
+        self.assertTrue(expected["Axial range 1 contains -0.5"])
+        self.assertTrue(expected["Axial range 1 contains 0.3"])
+        self.assertFalse(expected["outboard plus .8 exits gauge"])
+        self.assertFalse(expected["outboard plus .8 blocked by lower shoulder"])
 
     def test_wheel_and_assembly_history(self):
         for report in ("wheel/wheel.json", "review/views.json"):

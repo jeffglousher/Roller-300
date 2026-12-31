@@ -1,6 +1,8 @@
 # K28 · Lower bearing seats and a lid that seats by hand
 
-**Replacement set for the K26 bench build.** Keep the INJORA INJS035-360 continuous servos and both direct drives. Use the new frame and both lids together. Do not mix generations. The K26 lower trough with a K28 lid has no axial end stops. The reverse combination can trap a race.
+**For the current fit check use [K29](../roller-k29/README.md).** It retains this lower frame and the two TPU designs, with a new matching lid.
+
+**Original K28 replacement set for the K26 bench build.** Keep the INJORA INJS035-360 continuous servos and both direct drives. Use the new frame and both lids together. Do not mix generations. The K26 lower trough with a K28 lid has no axial end stops. The reverse combination can trap a race.
 
 [Native assembly](review/Roller-300-K28.limo) · [Empty frame](review/grooves.png) · [Bearing positions](review/races.png) · [Lid underside](review/underside.png) · [Complete pair](review/pair.png) · [Bench record](fit.csv)
 
@@ -31,7 +33,7 @@ Bearing centers start at 88 and 119 mm, 31 mm apart. A nominal 41.30 mm seat spa
 
 ### TPU for AMS
 
-The physical report was that the fit worked but was very tight. The specific tight joint was not identified. The first trial assumes resistance on the peg, and changes only the inside drive faces. Compare an old and new insert on the same mating parts.
+Both original TPU joints worked and felt equally tight by hand. The first trial assumes resistance on the peg, and changes only the inside drive faces. Compare an old and new insert on the same mating parts.
 
 | Across flats, mm | Old bore | New bore | Peg | Unchanged outside / socket |
 | --- | ---: | ---: | ---: | ---: |
