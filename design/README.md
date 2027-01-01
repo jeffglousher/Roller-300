@@ -4,6 +4,8 @@
 
 Replace the entire lower frame and both lids as a set. Views 53–58 show the K30 split, seating faces, locators, twin drives and relieved bearing pockets. Keep the continuous servos, real bearings and the [K28 free inserts](roller-k28/plates/K28-Inserts.3mf) with 0.05 mm relief on each internal drive face. The [previous K29 split](roller-k29/README.md) remains available for comparison.
 
+**Battery and wall dock** · [K32 forward carrier and tilt review](roller-k32/README.md) · [Open K32 at view 65](roller-k32/review/Roller-300-K32.limo). Check actual balance before fixing the stand.
+
 **Circular chassis study** · [K31 integration and clearance review](roller-k31/README.md) · [Open K31 full wheels](roller-k31/review/Roller-300-K31.limo). Keep K30 for the separate fit trial.
 
 ## Original K26 build
