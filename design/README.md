@@ -4,6 +4,8 @@
 
 Replace the entire lower frame and both lids as a set. Views 53–58 show the K30 split, seating faces, locators, twin drives and relieved bearing pockets. Keep the continuous servos, real bearings and the [K28 free inserts](roller-k28/plates/K28-Inserts.3mf) with 0.05 mm relief on each internal drive face. The [previous K29 split](roller-k29/README.md) remains available for comparison.
 
+**Circular chassis study** · [K31 integration and clearance review](roller-k31/README.md) · [Open K31 full wheels](roller-k31/review/Roller-300-K31.limo). Keep K30 for the separate fit trial.
+
 ## Original K26 build
 
 [Open K26 in Limo-CAD](roller-k26/review/Roller-300-K26.limo) · [Print and assemble](roller-k26/README.md) · [Measure both sides](roller-k26/fit.csv)
