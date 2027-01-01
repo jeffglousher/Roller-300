@@ -1,5 +1,7 @@
 # Mechanical design
 
+**Twin-drive test coupon** · [K33 print and assembly guide](roller-k33/README.md) · [Editable X2D plates](roller-k33/plates/Roller-K33-Prepare.3mf) · [Native assembly, view 59](roller-k33/review/Roller-300-K33.limo). Uses the K30 housing and real bearings with bare wheels and a removable CyberBrick shelf. Fit checks first. Power remains on hold.
+
 **Next fit check · [K30 seam-down housing and parts](roller-k30/README.md)** · [Open K30](roller-k30/review/Roller-300-K30.limo) · [Record fit](roller-k30/fit.csv)
 
 Replace the entire lower frame and both lids as a set. Views 53–58 show the K30 split, seating faces, locators, twin drives and relieved bearing pockets. Keep the continuous servos, real bearings and the [K28 free inserts](roller-k28/plates/K28-Inserts.3mf) with 0.05 mm relief on each internal drive face. The [previous K29 split](roller-k29/README.md) remains available for comparison.
