@@ -1,6 +1,8 @@
 # Mechanical design
 
-**Next print · [K34 one-plate housing coupon](roller-k34/README.md)** · [Editable X2D project](roller-k34/plate/K34-Housings.3mf) · [Native assembly, view 59](roller-k34/review/Roller-300-K34.limo). Transfer the two drives and Ø128 wheels. Keep the original circular sections above the housing underside. No electronics mount.
+**Next print · [K35 lightweight fit coupon](roller-k35/README.md)** · [Editable X2D project](roller-k35/plate/K35-Light.3mf) · [Native assembly, view 63](roller-k35/review/Roller-300-K35.limo). One lower and two lids reuse both Ø128 drives. The extra openings and 4% grid are for the unpowered coupon only.
+
+**Original coupon · [K34 one-plate housing coupon](roller-k34/README.md)** · [Editable X2D project](roller-k34/plate/K34-Housings.3mf) · [Native assembly, view 59](roller-k34/review/Roller-300-K34.limo). Transfer the two drives and Ø128 wheels. Keep the original circular sections above the housing underside. No electronics mount.
 
 **Housing reference · [K30 seam-down housing and parts](roller-k30/README.md)** · [Open K30](roller-k30/review/Roller-300-K30.limo) · [Record fit](roller-k30/fit.csv)
 
