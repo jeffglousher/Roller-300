@@ -1,0 +1,10 @@
+# Earlier K30 attempts
+
+These frozen diagnostics describe superseded outputs. Paths inside them refer to the working names used at the time. Do not resolve them against current files to qualify a model. The [inventory](inventory.json) maps the copies here to local archives with exact sizes and hashes. The project retains the rejected CAD, scripts, slices and images under the ignored archive path for diagnosis until fit review and evidence retention are settled. Only the parent [K30 report](../README.md) identifies the current set.
+
+- The [first native scan](offset-scan.json) caught four extra lid and servo hardware collisions. The final authoring pass disables sketch snapping and checks the centers of all washer, limit and shank sketches. Fresh split edges confirm the actual hole locations. The [first slice](cantilever.json) warned of a floating cantilever. The revised input relief, nut bridges and continuous motor bed were sliced again.
+- The [first closure script](first-closure.json) stopped on a variable naming error. The [old parking gauge](old-stop.json) did not cover the extended rails. The final check confines the hit to the thin annulus at the parking face and checks onset on both sides.
+- The direct +0.12 mm bearing probes failed to triangulate a thin intersection in [closure](closure.json) and [stops](stops.json). The final probe checks positive common material by containment with an independent outside control. Both original errors are retained.
+- Two early layouts failed with G-code conflicts. See the [first](layout-conflict.json) and [second](layout-tight.json) slicer reports. A split servo floor also left two free edges. The final design bridges between the rails.
+- The [45° slice](infill45.json) on the final shape had a 47.978 mm interval in the sparse infill screen. The 22.5° setting reduced it to 27.472 mm, adding 0.245 g. The metric estimates previous-layer path spacing. It cannot establish physical sag.
+- An [incomplete capture](partial.json) recorded only one image. The full six-view capture has a separate receipt bound to the same native model.

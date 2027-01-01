@@ -1,9 +1,11 @@
 """Portable checks for the build guide, editable projects and archived S31 pages."""
 from collections import Counter
+import copy
 import hashlib
 import json
 from pathlib import Path
 import re
+import runpy
 import unittest
 import xml.etree.ElementTree as ET
 from zipfile import ZipFile
@@ -29,7 +31,8 @@ class BuildGuideTests(unittest.TestCase):
     def test_local_links(self):
         check = Check(ROOT)
         for page in ("README.md", "design/README.md", "design/roller-k28/README.md",
-                     "design/roller-k29/README.md", "first-prints/README.md", "CURRENT.md",
+                     "design/roller-k29/README.md", "design/roller-k30/README.md",
+                     "design/roller-k30/rejected/README.md", "first-prints/README.md", "CURRENT.md",
                      "K10-REVIEW.md", *(f"design/roller-k{k}/README.md" for k in range(23, 27))):
             check.document_links(page, [])
         self.assertEqual(check.errors, [])
@@ -191,6 +194,127 @@ class BuildGuideTests(unittest.TestCase):
         self.assertTrue(expected["Axial range 1 contains 0.3"])
         self.assertFalse(expected["outboard plus .8 exits gauge"])
         self.assertFalse(expected["outboard plus .8 blocked by lower shoulder"])
+
+    def test_k30_native_split_and_rejection_of_mislocated_features(self):
+        base = ROOT / "design/roller-k30"
+        split = runpy.run_path(str(base / "split30.py"))["verify_split"]
+        edges = load(base / "split-edges.json")
+        self.verified(edges["script"])
+        prior = load("design/roller-k29/review/views.json")
+        v = load(base / "review/views.json")
+        self.assertEqual(v["source"], prior["model"])
+        self.assertEqual(v["runtime"], edges["runtime"])
+        with ZipFile(self.verified(v["model"])) as native, ZipFile(self.verified(v["source"])) as old:
+            doc = json.loads(native.read("model.json"))
+            self.assertEqual(doc["views"][:52], json.loads(old.read("model.json"))["views"])
+        self.assertEqual(len(doc["views"]), 58)
+        self.assertEqual(len(doc["document"]["history"]["features"]), 54)
+        replay = load(base / "review/reopen.json")
+        self.assertEqual(replay["model"], v["model"])
+        self.assertTrue(replay["unchanged"] and replay["views_match"])
+        self.assertEqual(replay["reopen"]["error_count"], 0)
+        self.assertEqual([p["view"] for p in replay["captures"]], v["views"][52:])
+        for p in replay["captures"]:
+            self.verified(p["photo"])
+        for role in ("cushion", "liner"):
+            self.assertEqual(v["stock"][role], prior["stock"][role])
+        for role, entry in edges["profiles"].items():
+            build = load(base / role / "build.json")
+            self.assertTrue(build["replayed"])
+            self.verified(build["model"])
+            self.verified(build["script"])
+            self.assertEqual(entry["step"], v["stock"][role]["step"])
+            self.assertEqual(entry["step"], build["parts"][role]["step"])
+            self.verified(entry["step"])
+        split(edges["profiles"])
+        for role, x, y in (("frame", 27.6, -83), ("lid", 41.5, 79.8),
+                           ("frame", 30.88, 96.86), ("lid", 20.75, 19)):
+            damaged = copy.deepcopy(edges["profiles"])
+            point = next(p for path in damaged[role]["edges"] for p in path if p == [x, y])
+            point[0] += .1
+            with self.assertRaises(AssertionError):
+                split(damaged)
+
+    def test_k30_housing_and_service_exceptions_are_exact(self):
+        base = ROOT / "design/roller-k30"
+        v = load(base / "review/views.json")
+        self.verified(v["script"])
+        scan = load(base / "review/scan.json")
+        self.verified(scan["views"])
+        self.assertEqual(scan["model"], v["model"])
+        self.assertTrue(scan["restored"])
+        self.assertEqual((scan["pairs"], scan["close"], scan["controls"]), (666, 102, 37))
+        self.assertEqual(scan["width_mm"], 295.8)
+        self.assertEqual(scan["flags"], [[1, 3], [2, 4]])
+        self.assertEqual(len({tuple(row["pair"]) for row in scan["rows"]}), 139)
+        for row in scan["rows"]:
+            a, b = row["pair"]
+            self.assertEqual(row["hit"], a == b or row["pair"] in scan["flags"])
+        counts = {"access": (86, 26), "closure": (93, 43), "lift": (39, 18),
+                  "drop": (27, 14), "stops": (51, 20), "order": (14, 9), "service": (53, 22)}
+        for name, expected in counts.items():
+            record = load(base / (name + ".json"))
+            findings = ["vertical lift near cap", "vertical lift far cap"] if name == "service" else []
+            self.assertEqual(record["findings"], findings)
+            self.assertEqual(record["status"], "findings" if findings else "completed")
+            self.assertEqual(record["model"], v["model"])
+            self.assertEqual(record["runtime"], v["runtime"])
+            for key in ("script", "method", "access_source"):
+                self.verified(record[key])
+            rows, controls, actual = 0, 0, []
+            for group in record["groups"]:
+                self.assertTrue(group["source_metrics_preserved"])
+                for item in group["imports"]:
+                    self.verified(item["file"])
+                    self.assertEqual(item["file"]["sha256"], item["payload_sha256"])
+                for i, row in enumerate(group["native_boolean_ledger"]):
+                    label, empty = row["label"], row["empty_native_topology"]
+                    self.assertEqual(row["id"], i)
+                    self.assertEqual(empty, row["result_metrics"]["triangle_count"] == 0)
+                    self.assertEqual(i in group["controls"], not group["expect_empty"][label])
+                    if empty != group["expect_empty"][label]:
+                        actual.append(label)
+                    rows += 1
+                controls += len(group["controls"])
+            self.assertEqual(actual, findings)
+            self.assertEqual((rows, controls), expected)
+        self.assertEqual(load(base / "rejected/offset-scan.json")["flags"][2:],
+                         [[32, 36], [32, 38], [33, 37], [33, 39]])
+        inventory = load(base / "rejected/inventory.json")
+        by_path = {item["path"]: item for item in inventory["files"]}
+        for file, archive in inventory["copies"].items():
+            self.verified(dict(by_path[archive], path=base / "rejected" / file))
+
+    def test_k30_seam_down_prepare_and_sliced_paths(self):
+        base = ROOT / "design/roller-k30"
+        s = load(base / "slicing.json")
+        parts = load(base / "review/views.json")["stock"]
+        project, job, report, *_ = [self.verified(ref) for ref in s["files"]]
+        self.assertGreater(s["bed_margin_mm"], 1.25)
+        self.assertEqual(load(report)["sliced_plates"][0]["warning_message"], "")
+        self.assertTrue(s["geometry"]["passed"])
+        self.assertEqual([p["stl"] for p in s["geometry"]["normal_parts"]],
+                         [parts[role]["stl"] for role in ("frame", "lid", "lid")])
+        for part in s["geometry"]["normal_parts"]:
+            self.verified(part["stl"])
+            self.assertLess(part["source_error_mm"], .0001)
+        with ZipFile(project) as f:
+            self.assertFalse(any(p.endswith(".gcode") for p in f.namelist()))
+            self.assertIn("Metadata/layer_heights_profile.txt", f.namelist())
+            cfg = json.loads(f.read("Metadata/project_settings.config"))
+            for key, expected in {"wall_loops": "1", "enable_support": "0", "infill_direction": "22.5",
+                                  "sparse_infill_pattern": "gyroid", "sparse_infill_density": "5%",
+                                  "print_sequence": "by layer", "filament_type": ["PETG"]}.items():
+                self.assertEqual(cfg[key], expected)
+        with ZipFile(job) as f:
+            code = f.read("Metadata/plate_1.gcode")
+            self.assertEqual(hashlib.sha256(code).hexdigest(), s["gcode_sha256"])
+            self.assertNotRegex(code, rb"; FEATURE: (Support|Prime tower|Inner wall)")
+        for hand in ("-1", "1"):
+            self.assertEqual(s["fit"][hand]["bearings"], [[26, 7.13], [26, 7.13]])
+        for lid in ("lid-L", "lid-R"):
+            self.assertEqual(s["fit"][lid]["case_opening_mm"], 40.5)
+        self.assertLess(max(b["max_interval_mm"] for g in s["bridges"].values() for b in g), 28)
 
     def test_wheel_and_assembly_history(self):
         for report in ("wheel/wheel.json", "review/views.json"):

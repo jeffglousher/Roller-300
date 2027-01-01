@@ -1,6 +1,8 @@
 # K29 · Matching bearing housings
 
-**Use the [K29 PETG project](plates/K29-Matched.3mf) for the next disconnected fit.** It includes the grooved K28 frame and two new K29 lids. A smooth K26 frame needs replacement. Reuse a grooved K28 frame if already printed and undamaged. The two lids are identical, rotated 180° from one side to the other.
+**For the next disconnected fit use the [K30 frame and lids](../roller-k30/README.md) together.**
+
+The [K29 PETG project](plates/K29-Matched.3mf) records the previous fit trial. It includes the grooved K28 frame and two new K29 lids. A smooth K26 frame needs replacement. Reuse a grooved K28 frame if already printed and undamaged. The two lids are identical, rotated 180° from one side to the other.
 
 [Complete native model](review/Roller-300-K29.limo) · [Exploded view](review/split.png) · [Inside of lid](review/under.png) · [Both drives](review/pair.png) · [Fit sheet](../roller-k28/fit.csv)
 

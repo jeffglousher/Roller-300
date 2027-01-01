@@ -1,6 +1,6 @@
 # K28 · Lower bearing seats and a lid that seats by hand
 
-**For the current fit check use [K29](../roller-k29/README.md).** It retains this lower frame and the two TPU designs, with a new matching lid.
+**For the current fit check use [K30](../roller-k30/README.md).** Retain the K28 inserts. Replace the frame and both lids. [K29](../roller-k29/README.md) was the last lid to use this frame.
 
 **Original K28 replacement set for the K26 bench build.** Keep the INJORA INJS035-360 continuous servos and both direct drives. Use the new frame and both lids together. Do not mix generations. The K26 lower trough with a K28 lid has no axial end stops. The reverse combination can trap a race.
 

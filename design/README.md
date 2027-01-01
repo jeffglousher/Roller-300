@@ -1,8 +1,8 @@
 # Mechanical design
 
-**Next fit check · [K29 matched housing](roller-k29/README.md)** · [Open K29](roller-k29/review/Roller-300-K29.limo) · [Record fit](roller-k28/fit.csv)
+**Next fit check · [K30 seam-down housing and parts](roller-k30/README.md)** · [Open K30](roller-k30/review/Roller-300-K30.limo) · [Record fit](roller-k30/fit.csv)
 
-Keep the existing continuous servos. The K29 project combines the grooved K28 frame and two K29 lids. Both halves have corresponding bearing seats. Use the K28 free inserts for the 0.05 mm trial change on each internal drive face. Views 49–52 show the updated mechanism.
+Replace the entire lower frame and both lids as a set. Views 53–58 show the K30 split, seating faces, locators, twin drives and relieved bearing pockets. Keep the continuous servos, real bearings and the [K28 free inserts](roller-k28/plates/K28-Inserts.3mf) with 0.05 mm relief on each internal drive face. The [previous K29 split](roller-k29/README.md) remains available for comparison.
 
 ## Original K26 build
 
@@ -54,6 +54,8 @@ py -B design/roller-k28/section28.py
 py -B design/roller-k29/check29.py
 py -B design/roller-k29/compare29.py
 py -B design/roller-k29/audit29.py
+py -B design/roller-k30/check30.py
+py -B design/roller-k30/audit30.py
 ```
 
 These read saved results. They do not replay CAD, reslice, send jobs or qualify physical fit. Save new studies separately so the older source files and their measurements stay paired.

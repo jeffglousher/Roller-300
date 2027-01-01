@@ -1,10 +1,16 @@
 # Roller-300
 
-**For the next fit check use the [K29 matched holder project](design/roller-k29/README.md).** Both halves now have bearing pockets. The project includes the grooved K28 frame and two K29 lids. Retain the K28 insert allowance and reuse the K26 drivetrain and wheels.
+**Use the [K30 seam-down housing](design/roller-k30/README.md) for the next disconnected fit.** Replace the frame and both lids together. Keep the continuous servos, 6907 bearings, K28 TPU inserts and K26 drive parts. The new PETG project is sliced for review. Physical fit is open.
 
-**K26 is the original bench build.** Two continuous servos drive the wheels directly. Each printed hub runs on two 6907 bearings. The bare 128 mm wheels let the mechanism rest on the bench while you check fit and service access.
+[Open K30 in Limo-CAD](design/roller-k30/review/Roller-300-K30.limo) · [Inspect the split](design/roller-k30/review/seam.png) · [Record both sides](design/roller-k30/fit.csv)
 
-[Open the assembly](design/roller-k26/review/Roller-300-K26.limo) · [Parts and CAD](design/README.md) · [Assembly order](design/roller-k26/README.md) · [Fit sheet](design/roller-k26/fit.csv)
+![Matched K30 housing with the bearing stack lifted](design/roller-k30/review/split.png)
+
+## Original K26 bench build
+
+Two continuous servos drive the wheels directly. Each printed hub runs on two 6907 bearings. The bare 128 mm wheels let the mechanism rest on the bench while you check fit and service access.
+
+[Open K26](design/roller-k26/review/Roller-300-K26.limo) · [Parts and CAD](design/README.md) · [Assembly order](design/roller-k26/README.md) · [Fit sheet](design/roller-k26/fit.csv)
 
 ![The one-piece frame and both drives on bare test wheels](design/roller-k26/review/pair.png)
 
@@ -25,6 +31,6 @@ The X2D reported the TPU run finished on 30 December 2026. Both inserts worked a
 
 - [Full-size wheel study](design/roller-k23/README.md) covers the 246 mm wheel with a replaceable tread.
 - [Electronics integration](electronics/installed-s05/README.md) is developed separately. The bench chassis omits the battery and electronics.
-- [S31 belt-drive reference](S31.md) covers the older root CAD, plan, workbook and first prints. See the K29 guide for replacement parts.
+- [S31 belt-drive reference](S31.md) covers the older root CAD, plan, workbook and first prints. See the K30 guide for replacement parts.
 
 Run `py -B tools/check_ci.py` for portable checks. The [design index](design/README.md) lists the detailed native and slicer checks. No hardware or source license has been assigned. Third-party materials retain their own terms.
