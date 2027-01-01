@@ -1,5 +1,7 @@
 # K33 · Two-drive chassis coupon for CyberBrick
 
+**Superseded for the next trial.** Use the [K34 housing-only plate](../roller-k34/plate/K34-Housings.3mf) to reuse the drives and wheels. Skip the receiver shelf. The following full-set study remains for reference.
+
 [Open the two editable PETG plates](plates/Roller-K33-Prepare.3mf) · [TPU for AMS](../roller-k28/plates/K28-Inserts.3mf) · [Native assembly](review/Roller-300-K33.limo) · [Bench sheet](trial.csv)
 
 **Ready for a print and unpowered fit check. Powered testing remains on hold.** Nothing has been sent to a printer. No controller or power configuration has been changed.
