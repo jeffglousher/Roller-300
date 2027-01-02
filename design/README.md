@@ -1,6 +1,6 @@
 # Mechanical design
 
-**Thin tire · [K37 traction trial](roller-k37/README.md)** · [Editable X2D tire](roller-k37/plate/K37-Tire.3mf) · [Native pair, view 71](roller-k37/review/Roller-300-K37.limo). Fit one 1.2 mm TPU for AMS band to a K36 wheel first. Compare grip and check for rim slip. Mounted diameter is nominally 248.4 mm.
+**[Mechanical completion review](mechanical-review/README.md)** · Check the bearing axis on the K35/K36 trial. Continue the full design from the [K32 assembly](roller-k32/review/Roller-300-K32.limo). The [K37 slip-on tire study](roller-k37/README.md) is parked. Use bare wheels for this coupon.
 
 **Full-diameter wheel · [K36 light-duty coupon](roller-k36/README.md)** · [Editable X2D project](roller-k36/plate/K36-Wheel-246.3mf) · [Native assembly, view 67](roller-k36/review/Roller-300-K36.limo). One bare Ø246 PETG wheel per plate. Fit one first, then repeat for the second drive. The internal TPU liners transfer.
 

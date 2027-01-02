@@ -1,6 +1,8 @@
 # Roller-300
 
-**Use the [K30 seam-down housing](design/roller-k30/README.md) for the next disconnected fit.** Replace the frame and both lids together. Keep the continuous servos, 6907 bearings, K28 TPU inserts and K26 drive parts. The new PETG project is sliced for review. Physical fit is open.
+**[Mechanical completion review](design/mechanical-review/README.md)** · Use the [K35 lightweight housing](design/roller-k35/README.md) and [K36 bare wheels](design/roller-k36/README.md) for the disconnected fit. Keep the continuous servos, four 6907 bearings and both internal TPU joints. Check the hub axis relative to the servo under opposite load directions. Save the traction tire for the full wheel.
+
+[Full chassis and carrier, K32 view 70](design/roller-k32/review/Roller-300-K32.limo) · [Bare trial, K36 view 67](design/roller-k36/review/Roller-300-K36.limo) · [K30 drive dimensions](design/roller-k30/README.md)
 
 [Open K30 in Limo-CAD](design/roller-k30/review/Roller-300-K30.limo) · [Inspect the split](design/roller-k30/review/seam.png) · [Record both sides](design/roller-k30/fit.csv)
 
