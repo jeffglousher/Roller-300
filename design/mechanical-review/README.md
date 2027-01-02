@@ -1,5 +1,7 @@
 # Roller-300 mechanical completion review
 
+**Update** · [K38](../roller-k38/README.md) revises all four seats, locates both arches and adds a replaceable rear skid. The measurements and open items below describe the earlier design. Use the [K38 fit sheet](../roller-k38/fit.csv) for the revised hardware.
+
 **Start with the [K35 housing](../roller-k35/README.md) and bare [K36 wheels](../roller-k36/README.md) for the unpowered fit trial.** Skip the K37 tire. Keep both internal TPU connections. If temporary tape is needed for a traction comparison, mark it on the trial record and recheck runout. Leave the tread decision for the full wheel.
 
 **Full build reference** · [K32 assembly, view 70](../roller-k32/review/Roller-300-K32.limo) · [K31 editable lower and arches](../roller-k31/integrated/Chassis.limo) · [K30 drive section](../roller-k30/README.md) · [K23 full treaded wheel](../roller-k23/README.md)

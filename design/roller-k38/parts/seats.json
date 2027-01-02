@@ -1,0 +1,201 @@
+{
+ "sources": [
+  {
+   "path": "design/roller-k32/review/Roller-300-K32.limo",
+   "sha256": "99b37025c7cec86c10553b9a1387ceae3a0bb0c5115d5c7fd272f770f32a8069",
+   "bytes": 3669905
+  },
+  {
+   "path": "design/roller-k31/integrated/Chassis.limo",
+   "sha256": "16e2092e0608f51014b6e3fc095091475b6f58424470d5fff706d2dd9fe11d73",
+   "bytes": 404733
+  },
+  {
+   "path": "design/roller-k30/frame/frame.limo",
+   "sha256": "a789167d69e4933d69442859b621471721957a87c0adecb90b43eb2f2d3c9ef2",
+   "bytes": 25328
+  },
+  {
+   "path": "design/roller-k30/lid/lid.limo",
+   "sha256": "9a4e7b79b9340a409251ed78e963b6100f7110e5ac989d3a629f4527caad4849",
+   "bytes": 19294
+  }
+ ],
+ "script": {
+  "path": "design/roller-k38/seats38.py",
+  "sha256": "7583cfe459f1ded39b233925480a2930d205af3d3f3f4e157f9a5205a797482a",
+  "bytes": 3960
+ },
+ "runtime": {
+  "build": "4e5a3dfd73b0be2e1f7d81644f82136907d8363a",
+  "executable_sha256": "17136cf287522ecc3183d5a01847f4797110fee88faa7c64b0ce7d21bfbd39e7",
+  "manifest_sha256": "e504f29c778524734789a3ab0968a19555cbcef2dc11737d06a9ddea2820ebe4",
+  "payloads_verified": 64
+ },
+ "radius": 27.54,
+ "frame": {
+  "model": {
+   "path": "design/roller-k38/parts/frame.limo",
+   "sha256": "a442c43a2c93ad7b48090dec4370e02c0ce26d2ea031e93da8911086f4309f5f",
+   "bytes": 25328
+  },
+  "parts": {
+   "frame": {
+    "body": 1,
+    "step": {
+     "path": "design/roller-k38/parts/frame.step",
+     "sha256": "e5d17ad702bd7f4cfb005e49c18107d56142601d741aba92537eb6f467450c57",
+     "bytes": 1697494
+    },
+    "stl": {
+     "path": "design/roller-k38/parts/frame.stl",
+     "sha256": "2f42846add8eeddbe22d026f0bcdc45dc1cf971a7ff860b77af1327ad7f2f14c",
+     "bytes": 679084
+    },
+    "mesh": {
+     "triangle_count": 13580,
+     "encoding": "binary",
+     "bbox_min_mm": [
+      -41.5,
+      -127.5,
+      82.0
+     ],
+     "bbox_max_mm": [
+      41.5,
+      127.5,
+      123.0
+     ],
+     "connected_components": 1,
+     "boundary_edge_count": 0,
+     "nonmanifold_edge_count": 0,
+     "absolute_signed_mesh_volume_mm3": 446213.9728965345,
+     "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+     "vertex_merge_decimal_places_mm": 5
+    },
+    "pose": "assembly Z up"
+   }
+  },
+  "replayed": true,
+  "poses": [
+   {
+    "bbox_max": [
+     41.5,
+     127.5,
+     123.0
+    ],
+    "bbox_min": [
+     -41.5,
+     -127.5,
+     82.0
+    ],
+    "id": 1,
+    "name": "Body1",
+    "triangle_count": 6764,
+    "vertex_count": 20292
+   },
+   {
+    "bbox_max": [
+     41.5,
+     127.5,
+     123.0
+    ],
+    "bbox_min": [
+     -41.5,
+     0.0,
+     82.0
+    ],
+    "id": 76,
+    "name": "Body76",
+    "triangle_count": 3396,
+    "vertex_count": 10188
+   }
+  ],
+  "features": 326,
+  "views": [
+   "01 frame",
+   "02 Grooves and screw seats",
+   "03 Split face"
+  ],
+  "changed": [
+   "6907 pocket 0 flats",
+   "6907 pocket 0 arc",
+   "6907 pocket 1 flats",
+   "6907 pocket 1 arc"
+  ]
+ },
+ "lid": {
+  "model": {
+   "path": "design/roller-k38/parts/lid.limo",
+   "sha256": "e9adbb033fcb3b38b1bdecf15ebc584e6f64369c44181368bdb8b7030f4a9112",
+   "bytes": 19296
+  },
+  "parts": {
+   "lid": {
+    "body": 1,
+    "step": {
+     "path": "design/roller-k38/parts/lid.step",
+     "sha256": "481750afff811bf65f4216de5da225f5ef32f9dd6564a0a46a6071a08b394791",
+     "bytes": 479001
+    },
+    "stl": {
+     "path": "design/roller-k38/parts/lid.stl",
+     "sha256": "cc3b79ec3c366772d6783efee9d7fc4c8a97468bfcb373b95c0936bdfe8dd7ec",
+     "bytes": 268284
+    },
+    "mesh": {
+     "triangle_count": 5364,
+     "encoding": "binary",
+     "bbox_min_mm": [
+      -41.5,
+      0.4000000059604645,
+      119.80000305175781
+     ],
+     "bbox_max_mm": [
+      41.5,
+      127.5,
+      154.0
+     ],
+     "connected_components": 1,
+     "boundary_edge_count": 0,
+     "nonmanifold_edge_count": 0,
+     "absolute_signed_mesh_volume_mm3": 144622.4094724223,
+     "volume_method": "Signed tetrahedral volume of native exported float32 STL; tessellation approximation, not native BRep mass or a printed mass estimate.",
+     "vertex_merge_decimal_places_mm": 5
+    },
+    "pose": "assembly Z up"
+   }
+  },
+  "replayed": true,
+  "poses": [
+   {
+    "bbox_max": [
+     41.5,
+     127.5,
+     154.0
+    ],
+    "bbox_min": [
+     -41.5,
+     0.4000000059604645,
+     119.80000305175781
+    ],
+    "id": 1,
+    "name": "Body1",
+    "triangle_count": 2562,
+    "vertex_count": 7686
+   }
+  ],
+  "features": 205,
+  "views": [
+   "01 lid",
+   "02 Flat roof"
+  ],
+  "changed": [
+   "Race (0, -0.22)",
+   "Race (0, 0.22)",
+   "Race (1, -0.22)",
+   "Race (1, 0.22)",
+   "Crown tangent 0",
+   "Crown tangent 1"
+  ]
+ }
+}

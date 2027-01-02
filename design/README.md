@@ -1,6 +1,6 @@
 # Mechanical design
 
-**[Mechanical completion review](mechanical-review/README.md)** · Check the bearing axis on the K35/K36 trial. Continue the full design from the [K32 assembly](roller-k32/review/Roller-300-K32.limo). The [K37 slip-on tire study](roller-k37/README.md) is parked. Use bare wheels for this coupon.
+**[K38 integrated housing and skid](roller-k38/README.md)** · [Full K38 model](roller-k38/Roller-300-K38.limo) · [Short fit sample](roller-k38/coupon/Samples.limo). Use K38 for the next mechanical check. The [previous review](mechanical-review/README.md) records the original clearances. Keep the K35/K36 rig for comparison and leave the K37 tire parked.
 
 **Full-diameter wheel · [K36 light-duty coupon](roller-k36/README.md)** · [Editable X2D project](roller-k36/plate/K36-Wheel-246.3mf) · [Native assembly, view 67](roller-k36/review/Roller-300-K36.limo). One bare Ø246 PETG wheel per plate. Fit one first, then repeat for the second drive. The internal TPU liners transfer.
 
