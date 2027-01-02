@@ -14,6 +14,7 @@ from check_current_state import Check, REFIT, S31_PAGES
 
 ROOT = Path(__file__).resolve().parents[1]
 K26 = "design/roller-k26"
+K39 = "design/roller-k39"
 FLEX = "design/roller-k24/flex"
 
 
@@ -31,7 +32,7 @@ class BuildGuideTests(unittest.TestCase):
     def test_local_links(self):
         check = Check(ROOT)
         for page in ("README.md", "design/README.md", "design/roller-k28/README.md",
-                     "design/roller-k29/README.md", "design/roller-k30/README.md",
+                     "design/roller-k29/README.md", "design/roller-k30/README.md", f"{K39}/README.md",
                      "design/roller-k30/rejected/README.md", "first-prints/README.md", "CURRENT.md",
                      "K10-REVIEW.md", *(f"design/roller-k{k}/README.md" for k in range(23, 27))):
             check.document_links(page, [])
@@ -55,16 +56,54 @@ class BuildGuideTests(unittest.TestCase):
         projects = {
             f"{K26}/plates/Roller-K26-Prepare.3mf": [14, 2],
             f"{FLEX}/K24-flex.3mf": [4],
+            f"{K39}/seat/K39-Seat.3mf": [2],
+            f"{K39}/plate/K39-Drive.3mf": [5],
         }
         guide = (ROOT / "README.md").read_text(encoding="utf8")
         self.assertCountEqual(re.findall(r"\]\(([^)]+\.3mf)\)", guide), projects.keys())
         files = load(f"{K26}/slicing.json")["files"] + load(f"{FLEX}/verified.json")["job"]["files"]
+        files.extend(load(f"{K39}/{folder}/audit.json")["project"] for folder in ("seat", "plate"))
         for name, counts in projects.items():
             ref, = [f for f in files if f["path"] == name]
             with ZipFile(self.verified(ref)) as project:
                 self.assertFalse(any(p.endswith(".gcode") for p in project.namelist()))
                 settings = ET.fromstring(project.read("Metadata/model_settings.config"))
                 self.assertEqual([len(p.findall("model_instance")) for p in settings.findall("plate")], counts)
+
+    def test_k39_bearing_check_and_drive_transfer(self):
+        short, full = (load(f"{K39}/{folder}/audit.json") for folder in ("seat", "plate"))
+        for audit, names in [(short, ["seat", "cap"]),
+                             (full, ["frame", "lid-L", "lid-R", "fresh-pin-L", "fresh-pin-R"])]:
+            self.assertTrue(audit["geometry"]["passed"])
+            self.assertFalse(audit["support_paths"] or audit["warnings"])
+            report = load(self.verified(audit["report"]))
+            self.assertEqual(report["return_code"], 0)
+            result, = report["sliced_plates"]
+            self.assertFalse(result["warning_message"])
+            self.assertEqual(audit["grams"], result["filaments"][0]["total_used_g"])
+            self.assertEqual(audit["seconds"], int(result["total_predication"]))
+            with ZipFile(self.verified(audit["project"])) as project:
+                self.assertIsNone(project.testzip())
+                settings = ET.fromstring(project.read("Metadata/model_settings.config"))
+                objects = [obj.find("metadata[@key='name']").get("value") for obj in settings.findall("object")]
+                self.assertEqual(objects, ["K39 " + name for name in names])
+                cfg = json.loads(project.read("Metadata/project_settings.config"))
+                for key, value in dict(printer_model="Bambu Lab X2D", filament_type=["PETG"],
+                                       wall_loops="1", sparse_infill_density="5%", sparse_infill_pattern="gyroid",
+                                       enable_support="0", print_sequence="by layer").items():
+                    self.assertEqual(cfg[key], value)
+                profiles = project.read("Metadata/layer_heights_profile.txt").splitlines()
+                self.assertEqual(len(profiles), 2 if audit is short else 3)
+            for row in audit["geometry"]["normal_parts"]:
+                self.verified(row["stl"])
+                self.assertLess(row["maximum_vertex_coordinate_difference_mm"], 0.0001)
+        for lid in ("lid-L", "lid-R"):
+            self.assertEqual(short["sections"]["cap"], full["paths"][lid]["sections"])
+        self.assertEqual(len(full["paths"]["frame"]["sections"]), 4)
+        for hand in ("L", "R"):
+            gaps = full["paths"]["fresh-pin-" + hand]["slot_half_gap_centerline_mm"]
+            self.assertEqual(len(gaps), 16)
+            self.assertTrue(all(1.56 < x < 1.92 for x in gaps))
 
     def test_k28_replacements_and_retained_control(self):
         base = "design/roller-k28"

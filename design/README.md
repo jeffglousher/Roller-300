@@ -1,6 +1,8 @@
 # Mechanical design
 
-**[K38 integrated housing and skid](roller-k38/README.md)** · [Full K38 model](roller-k38/Roller-300-K38.limo) · [Short fit sample](roller-k38/coupon/Samples.limo). Use K38 for the next mechanical check. The [previous review](mechanical-review/README.md) records the original clearances. Keep the K35/K36 rig for comparison and leave the K37 tire parked.
+**[K39 direct-drive housing transfer](roller-k39/README.md)** · [Short bearing check](roller-k39/seat/K39-Seat.3mf) · [Editable twin plate](roller-k39/plate/K39-Drive.3mf) · [K39 assembly](roller-k39/review/Roller-300-K39.limo). Use the matched K38 beam and two lids with the existing servos and bare wheels. Check both sides unpowered.
+
+**[K38 integrated housing and skid](roller-k38/README.md)** · [Full K38 model](roller-k38/Roller-300-K38.limo) · [Short fit sample](roller-k38/coupon/Samples.limo). The [previous review](mechanical-review/README.md) records the original clearances. Keep the K35/K36 rig for comparison and leave the K37 tire parked.
 
 **Full-diameter wheel · [K36 light-duty coupon](roller-k36/README.md)** · [Editable X2D project](roller-k36/plate/K36-Wheel-246.3mf) · [Native assembly, view 67](roller-k36/review/Roller-300-K36.limo). One bare Ø246 PETG wheel per plate. Fit one first, then repeat for the second drive. The internal TPU liners transfer.
 

@@ -1,6 +1,8 @@
 # Roller-300
 
-**[K38 mechanical revision](design/roller-k38/README.md)** · [Complete assembly, view 77](design/roller-k38/Roller-300-K38.limo) · [Bench checks](design/roller-k38/fit.csv). Start with the short bearing and arch samples. Keep the existing bare wheel trial separate. No power or child-use release.
+**[K39 servo-to-wheel fit trial](design/roller-k39/README.md)** · [Short 6907 check](design/roller-k39/seat/K39-Seat.3mf) · [Twin housing and two pins](design/roller-k39/plate/K39-Drive.3mf) · [Native assembly, view 71](design/roller-k39/review/Roller-300-K39.limo). Reuse a matched pair of bare wheels. Unpowered fit only.
+
+**[K38 mechanical revision](design/roller-k38/README.md)** · [Complete assembly, view 77](design/roller-k38/Roller-300-K38.limo) · [Bench checks](design/roller-k38/fit.csv). Keep the full chassis study separate from the drive trial.
 
 [Full chassis and carrier, K32 view 70](design/roller-k32/review/Roller-300-K32.limo) · [Bare trial, K36 view 67](design/roller-k36/review/Roller-300-K36.limo) · [K30 drive dimensions](design/roller-k30/README.md)
 
