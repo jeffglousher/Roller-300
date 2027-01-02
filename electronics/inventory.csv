@@ -1,26 +1,32 @@
 id,component,needed,recorded_on_hand,decision,release_evidence
-M01,INJORA INJS035-360,2,1,one short,Check both labels and JR polarity plus neutral and peak current at selected voltage
-E02,Original Pixracer,1,1,reuse,Identify revision and firmware plus case orientation grommets headers GH leads safety device card and USB access
-E02P,mRo Pixracer Pro M10064C,1,1,second controller per user order confirmation,Verify PCB markings grommets header and physical ports. Use Pro-specific image and monitor pin settings. No wired original safety switch
-E03,Pi Zero 2 W with GPIO header,1,1,reuse for Wi-Fi and sensing,Check TOPDON stream and load plus header pin 1 and microSD image and both USB plugs
-E01,3S pack,1,1,identity open,BOM quantity is a placeholder for selection purposes until chemistry capacity connector balance lead weight and fit match
-E04,Vehicle power board,1,unknown,revision C edge layout and rear mounting study per vehicle,See power/board. No complete board confirmed. Verify FC limit and Pi cable drop and simultaneous drive loads
+M01,INJORA INJS035-360,2,1,Current count second servo,One confirmed minimum. Check both labels and JR polarity plus neutral and peak current at selected voltage
+E02,Original Pixracer,1,1,Current proposed controller,FMUv4 running PX4 1.18.0 Rover with live Studio telemetry. Confirm availability and mounting. No Roller drive verified
+W01,ESP-01 on original Pixracer,1,1,Current keep installed,Radio release 3 paired Wi-Fi telemetry and limited inspection only. See local pixracer-usb/wifi/adapter.md
+E02P,mRo Pixracer Pro M10064C,1,1,reserve for separate work,Studio USB observation verified on PX4. No Pro required on Current
+E03,Pi Zero 2 W with GPIO header,1,1,Future imaging candidate,Check TOPDON stream and load plus header pin 1 and microSD image and both USB plugs
+E01,3S pack,1,1,legacy BOM placeholder only,Current pack unselected. Verify actual type and condition plus compatible charger and protection before any use
+PACK,Existing lithium pack and matching charger,1 set,unknown,Current inspect existing packs,Owner checking labels and condition. No pack or charger qualified. Replaces the E01 assumption for this prototype
+E04,Power and protection hardware,unknown,unknown,Current identify available hardware,Original BOM leaves E04 quantities open. Future Rev G is a design only
+BEC,Existing RC and drone regulators,unknown,unknown,Current inspect before reuse,Assortment reported. Models and counts unknown. Verify input range and regulated output ratings plus protections and connectors
 S01,ACEIRMC TOF400C seller identity,4,4,spares only. Original quantity retained,No headers installed verify PCB revision pad order protocol supply current address and aperture before reuse
-R03A,Adafruit 6574 VL53L7CX,1,unrecorded,one forward head on J2,Confirm aperture and connector exit plus bus power and pull-ups
-R07,Roller 300 Pi hub,1,0,archived design,See R09 for the active carrier and two-unit list
-R09,Roller 300 assembled carrier,2,0,hold fabrication,See hub-r09/components.csv and hub-r09/cables.md. Confirm both installations before release
-R03C,Preterminated jumpers,1 GH6 and 1 SH4 per hub,unknown,check kit before sourcing,Trial straight MRC0206 150 mm plus Qwiic 5524 160 mm. Verify orientation and cable retention
-S02,TOPDON TC002C Duo,1,1,reuse on Pi USB subject to qualification,Community Linux capture reported but verify Pi USB speed and modes plus load accuracy FOV and mated USB chain
-CSI,22 to 15 pin CSI ribbon,1,unknown,inspect first,Route and latch before stacking. Select length from measured path
-USB,Camera dock and directional USB OTG data lead,1 set,unknown,inspect owned camera kit first,J8 to Pi data. J7 vertical receptacle to TOPDON. Verify host capture and cable dimensions per hub-r09/cables.md
-LED,White illumination,2 forward + 4 down,unknown,two normally off switches on carrier,Separate resistors. Verify guides glare exposure heat and current. Both banks routed on R09
-DOCK,Printed cassette and sensor supports,1 set,0,single assembly. Hold printing,"Verify R09 harness derivative, depth opening, printed restraints and M5 fit with actual hardware"
-S03,Camera Module 3 Standard,1,0,downward CSI camera,Confirm ribbon routing and focus then test exposure and pitch compensation against measured travel
-S04,Wheel readers,2,0,optional speed only. Reserve J5/J6,Check SEN0017 against flush 24-cycle PETG print on M4. No direction or stop proof
-H02,Harness set,unknown,unknown,inspect first,Count matching GH and JR leads protected distribution strain relief and service connectors
-H28,Board screw and nut sets,8,unknown,inspect first,Pi and controller sets only. See hub-r09/components.csv for additional supports. Confirm threaded stack
-H29,10 mm pack straps,2,unknown,inspect first,Check usable closure length against pack and P11 proposed minimum length 180 mm
-UI,Robot Studio on Windows,1 set,source only,selected,Robot Lab Studio simulation exists but physical command and telemetry integration remain open
-SAFE,Main protection and drive isolation,1 set,unknown,inspect first,External pack fuse and master and voltage limits. E04 J4 requires an external latching drive cutoff. Verify interruption and reset feedback and retained control power
-PM,Analog battery measurement circuit,1,unknown,integrate into E04 on the same PCB,Use the six-wire POWER lead. No extra module. Verify sense range and calibration independently of pack protection
-JDRV,Preterminated JR signal and reference lead,2,unknown,OUT1 to IN1 and OUT2 to IN2,Positive position vacant at both ends. Stock servo leads plug directly into the vehicle power board
+R03A,Adafruit 6574 VL53L7CX,1,unrecorded,Future forward head on J2,Confirm aperture and connector exit plus bus power and pull-ups
+R06,Roller 300 bare carrier PCB,2,0,archived design,Historical two-unit list in hub-r06/package/components.csv
+R07,Roller 300 Pi hub,1,0,archived design,See Future for the reusable package
+R09,Roller 300 assembled carrier,2,0,historical two-unit estimate,See hub-r09/components.csv and hub-r09/cables.md. Future R10 changes the wheel inputs
+R10,Roller 300 sensor carrier,unknown,0,Future parked,See installed-s05/README.md. No assembly order
+E04G,Rev G USB-C power board,unknown,0,Future parked,See power/rev-g/README.md. No fabrication or power release
+R03C,Preterminated jumpers,1 GH6 and 1 SH4 per hub,unknown,Future carrier leads,Trial straight MRC0206 150 mm plus Qwiic 5524 160 mm. Verify orientation and cable retention
+S02,TOPDON TC002C Duo,1,1,Future Pi USB candidate,Community Linux capture reported but verify Pi USB speed and modes plus load accuracy FOV and mated USB chain
+CSI,22 to 15 pin CSI ribbon,1,unknown,Future camera lead,Route and latch before stacking. Select length from measured path
+USB,Camera dock and directional USB OTG data lead,1 set,unknown,Future inspect owned camera kit first,J8 to Pi data. J7 vertical receptacle to TOPDON. Verify host capture and cable dimensions per hub-r09/cables.md
+LED,White illumination,2 forward + 4 down,unknown,Future two switched lighting zones,Separate resistors. Verify guides glare exposure heat and current. Both banks routed on R09
+DOCK,Printed cassette and sensor supports,1 set,0,Future hold printing,"Verify R10 fit, depth opening, printed restraints and mounts with actual hardware"
+S03,Camera Module 3 Standard,1,0,Future downward CSI camera,Confirm ribbon routing and focus then test exposure and pitch compensation against measured travel
+S04,Wheel readers,2,0,Future one per wheel on R10 J5/J6,See wheel-sensing/coded/review. Timing simulations only. Verify optics and reversal behavior
+H02,Harness set,unknown,unknown,Current inspect first,Count matching GH and JR leads protected distribution strain relief and service connectors
+H28,Board screw and nut sets,8,unknown,Future carrier mounting,Pi and controller sets only. See hub-r09/components.csv for additional supports. Confirm threaded stack
+H29,10 mm pack straps,2,unknown,legacy P11 dimensions,Check existing restraints against actual pack before selecting a quantity or length
+UI,Robot Studio on Windows,1 set,bench verified,Current reuse,Live observation via original Wi-Fi and Pro USB verified separately. Wheel commands and stop behavior remain open
+SAFE,Main protection and drive isolation,1 set,unknown,Current inspect first,Check pack limits and fault protection plus independent physical isolation of both drives. J4 applies to Future Rev G only
+PM,Analog battery measurement circuit,1,unknown,Future integrated on Rev G,Monitors regulated input to the board. Verify sense range and calibration independently of pack protection
+JDRV,Preterminated JR signal and reference lead,2,unknown,Future Rev G PWM inputs,Positive position vacant at both ends. Stock servo leads plug directly into the vehicle power board

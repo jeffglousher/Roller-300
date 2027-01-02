@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Roller 300 · Signed wheel speed</title>
+<style>
+body{margin:0;font:14px/1.4 var(--font-sans,system-ui);color:var(--foreground,#263542)}*{box-sizing:border-box}
+section{display:grid;grid-template-columns:43% minmax(0,1fr);align-items:center;gap:20px}
+figure{margin:0}svg{display:block;width:100%}.wheel{background:#9fb1bc;border-radius:var(--radius,12px)}
+.btns,.row,.readout{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.btns{margin:4px 0 14px}.btns button{flex:1;border:1px solid var(--border,#b6bfc8);background:transparent;border-radius:7px;padding:7px;font:inherit;font-weight:550;cursor:pointer;color:inherit}.btns button[aria-pressed=true]{background:var(--foreground,#243546);color:var(--background,white);border-color:transparent}
+#speed{width:100%;accent-color:var(--foreground,#253947);margin:10px 0 9px}.row output,b{font-variant-numeric:tabular-nums;font-weight:630}.row output{font-size:18px}.readout>div{flex:1}b{display:block;font-size:19px}small,figcaption,aside{font-size:12px;color:var(--muted-foreground,#637480)}
+figcaption,aside{margin-top:8px}figcaption{text-align:center}aside{padding-top:10px;border-top:1px solid var(--border,#ced5da)}#signals{overflow:visible}#signals text{font-family:var(--font-sans,system-ui);fill:currentColor;font-size:12px}#order{font-size:14px;font-weight:600}
+@media(max-width:575px){section{grid-template-columns:1fr;gap:12px}figure{width:100%;max-width:310px;margin:auto}}
+</style>
+<section><figure>
+<svg class="wheel" viewBox="0 0 552 552" role="img" aria-label="Sliced wheel with reader A and B sensing the same printed ring">
+<image x="20" y="20" width="512" height="512" href="../recessed/wheel-top.png" id="rim"/>
+<g fill="#18313f" font-size="18" font-weight="650"><text x="18" y="33">UP ↑</text><text x="536" y="531" text-anchor="end">FRONT →</text></g>
+<g stroke="#fff" stroke-width="3.5"><path stroke="#137a7e" stroke-width="5" d="M406 132L379 71"/><circle cx="406" cy="132" r="10" fill="#147980"/><circle cx="379" cy="71" r="21" fill="#147980"/>
+<path stroke="#ac4f10" stroke-width="5" d="M445.4 181.43L502 147"/><circle cx="445.4" cy="181.43" r="10" fill="#af5012"/><circle cx="502" cy="147" r="21" fill="#af5012"/></g>
+<g font-size="24" font-weight="700" text-anchor="middle" fill="white"><text x="379" y="79">A</text><text x="502" y="155">B</text></g>
+<g id="arrow" stroke-linecap="round" stroke="#eef6f8" stroke-width="8" fill="none"><path d="M231 300A51 51 0 1 1 322 298"/><path d="M343 289L321 302L313 279"/></g>
+</svg><figcaption>Same 24 marks · two fixed readers per wheel</figcaption></figure>
+<div><div class="btns"><button id="forward" aria-pressed="true">Forward</button><button id="reverse" aria-pressed="false">Reverse</button></div>
+<label class="row" for="speed">Wheel speed <output id="rpm">+5 rpm</output></label>
+<input type="range" min="5" max="60" value="5" id="speed">
+<div id="order">A rises first</div>
+<svg id="signals" viewBox="0 0 358 134" role="img" aria-label="Ideal phase waveforms and time interval">
+<g id="ticks" stroke="currentColor" opacity=".19" stroke-dasharray="3 3"></g>
+<g stroke-width="3.5" fill="none" stroke-linejoin="round"><path id="a" stroke="#23a4a4"/><path id="b" stroke="#e58a48"/></g>
+<g font-weight="700"><text x="3" y="41">A</text><text x="3" y="87">B</text></g>
+<text x="33" y="122" text-anchor="middle">0</text><text id="first" x="185" y="122" text-anchor="middle"></text><text id="second" x="337" y="122" text-anchor="end"></text>
+<path d="M33 11H71M33 7V15M71 7V15" stroke="currentColor" fill="none"/><text id="lag" x="80" y="15"></text>
+</svg>
+<div class="readout"><div><b id="ups"></b><small>Edges per second</small></div><div><b>8.05 mm</b><small>Nominal travel per edge</small></div></div></div></section>
+<aside>Simulated steady rotation. The first two transitions establish direction. The decoder averages up to four intervals for speed and clears the estimate on reversal.</aside>
+<script>
+const el=id=>document.getElementById(id);let dir=1;for(let i=0;i<=8;i++){el("ticks").innerHTML+='<path d="M'+(33+i*38)+' 21v84"/>'}
+function wave(lag,y){let s='M19 '+y;for(let k=0;k<2;k++){let x=33+lag+152*k;s+=' H'+x+' v-25 h76 v25'}return s+' H347'}
+function update(){
+const v=+el("speed").value,period=2500/v,fmt=x=>+x.toFixed(2)+' ms';
+el("rpm").value=(dir>0?'+':'−')+v+' rpm';el("forward").setAttribute("aria-pressed",dir>0);el("reverse").setAttribute("aria-pressed",dir<0);
+el("order").textContent=dir>0?'A rises first':'B rises first';
+el("a").setAttribute('d',wave(dir>0?0:38,49));el("b").setAttribute('d',wave(dir>0?38:0,96));
+el("lag").textContent=fmt(period/4)+' apart';el("first").textContent=fmt(period);el("second").textContent=fmt(period*2);
+el("ups").textContent=+(v*1.6).toFixed(1);el("arrow").setAttribute("transform",dir>0?'':'translate(552 0) scale(-1 1)')}
+el("speed").oninput=update;el("forward").onclick=()=>{dir=1;update()};el("reverse").onclick=()=>{dir=-1;update()};update()
+</script></html>

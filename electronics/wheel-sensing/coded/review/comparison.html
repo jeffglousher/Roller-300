@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Roller 300 · Single-reader review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 var(--font-sans,system-ui);color:var(--foreground,#20303c);font-variant-numeric:tabular-nums;--old:var(--muted-foreground,#80878d);--new:var(--chart-2,#078577)}
+.row,header,.opts{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.opts{gap:5px;margin:2px 0 16px}
+button{cursor:pointer;flex:1;color:inherit;border:1px solid var(--border,#bac2c8);background:transparent;padding:7px 4px;font:inherit;font-weight:600;border-radius:8px}
+button[aria-pressed=true]{background:var(--foreground,#243747);color:var(--background,#fff);border-color:transparent}
+.key{display:flex;gap:16px;align-items:center}small,.key,.sub{font-size:12px;color:var(--muted-foreground,#63727c)}
+i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}i,.bar{background:var(--old)}.new{background:var(--new)}
+h3{font-size:16px;margin:0 0 4px;font-weight:600}.datum{margin:16px 0 0}
+.row b{font-weight:600}.track{flex:1;display:grid;gap:4px}.bar{height:9px;border-radius:2px}
+.qty{display:grid;grid-template-columns:1fr 18px 1fr;text-align:right;align-items:center;gap:4px;width:132px}.qty span:first-child{color:var(--muted-foreground,#63727c)}.qty span:nth-child(2){text-align:center}
+.head{margin-bottom:6px}.head span{font-size:13px}aside{border-top:1px solid var(--border,#cbd5da);margin-top:16px;padding-top:10px;font-size:12px;color:var(--muted-foreground,#63727c)}
+@media(max-width:465px){button{font-size:12px}.row,header{gap:5px}.head small{font-size:11px}.qty{width:116px;gap:1px;font-size:13px}header{flex-wrap:wrap}.key{gap:10px}h3{font-size:15px}}
+</style>
+<div class="opts"><button aria-pressed="true">Reversals</button><button>Speed error</button><button>Coverage</button></div>
+<header><h3 id="heading"></h3><div class="key"><span><i></i>Original</span><span><i class="new"></i>Revised</span></div></header>
+<div class="sub" id="sub"></div><div id="plot"></div>
+<aside id="note"></aside>
+<script>
+const data={"established":{"cases":1824,"old_wrong_cases":300,"new_wrong_cases":96,"old_wrong_samples":356,"new_wrong_samples":114,"held_wrong_samples":0,"not_recovered":0},"mixed":{"cases":7296,"old_wrong_cases":607,"new_wrong_cases":185,"old_wrong_samples":721,"new_wrong_samples":202,"held_wrong_samples":0,"not_recovered":0},"steady":{"possible":38016,"old_reported":38016,"new_reported":37245,"old_wrong":0,"new_wrong":0,"matched":37245,"old_rpm_mae":0.123338,"new_rpm_mae":0.040244,"polls":109143,"old_angle_mae":3.75109,"new_projection_mae":0.050557},"ramp":{"possible":25344,"old_reported":25327,"new_reported":24666,"old_wrong":0,"new_wrong":0,"matched":24651,"old_rpm_mae":0.929829,"new_rpm_mae":0.490857,"polls":72231,"old_angle_mae":3.752714,"new_projection_mae":0.100804},"hard":{"possible":25344,"old_reported":19682,"new_reported":20287,"old_wrong":0,"new_wrong":0,"matched":19026,"old_rpm_mae":1.776171,"new_rpm_mae":0.571189,"polls":56214,"old_angle_mae":3.764429,"new_projection_mae":0.101429},"offset":{"possible":8448,"old_reported":3640,"new_reported":8275,"old_wrong":0,"new_wrong":0,"matched":3544,"old_rpm_mae":0.348411,"new_rpm_mae":0.021559,"polls":10401,"old_angle_mae":3.601379,"new_projection_mae":0.088945}};
+const labels={established:'While tracking',mixed:'During startup',steady:'Steady rotation',ramp:'24 ↔ 42 rpm',hard:'12 ↔ 54 rpm',offset:'Larger optical width error'};
+const names=['steady','ramp','hard','offset'];
+const byId=id=>document.getElementById(id);
+function draw(mode){
+ const [heading,sub,note]=[
+ ['Reversals with a wrong reading','Share of simulated runs with at least one wrong position or direction while reporting a speed.','Lower is better. Both versions used the same traces without advance warning. The revised version can still be fooled when the wheel changes direction.'],
+ ['Mean absolute speed error','Errors in rpm at matched crossings, using the same noisy timing data.','Lower is better. Each speed ramp was run separately in both directions. The optical stress case shifts the effective width of each color by 0.45°.'],
+ ['How often a reading was available','Share of eligible crossings with a speed estimate, starting at interval five.','Higher is better. Both directions were tested. The revised reader sometimes waits up to three more intervals to resolve ambiguity. Coverage includes acquisition and reacquisition delays.']
+ ][mode];
+ byId('heading').textContent=heading;byId('sub').textContent=sub;byId('note').textContent=note;
+ const keys=mode===0?['established','mixed']:names;
+ const stats=keys.map(k=>{
+ const d=data[k],values=['old','new'].map(v=>mode===0?100*d[v+'_wrong_cases']/d.cases:mode===1?d[v+'_rpm_mae']:100*d[v+'_reported']/d.possible);
+ const desc=mode===0?d.cases.toLocaleString()+' runs':mode===1?d.matched.toLocaleString()+' shared edges':d.possible.toLocaleString()+' eligible edges';
+ return [labels[k],desc,...values]});
+ const max=[20,2,100][mode],fmt=v=>mode===1?v.toFixed(3):v.toFixed(1)+'%';
+ byId('plot').innerHTML=stats.map(([name,desc,a,b])=>'<div class="datum"><div class="row head"><span>'+name+'</span><small>'+desc+'</small></div><div class="row"><div class="track"><div class="bar" style="width:'+100*a/max+'%"></div><div class="bar new" style="width:'+100*b/max+'%"></div></div><div class="qty"><span>'+fmt(a)+'</span><span>→</span><b>'+fmt(b)+'</b></div></div></div>').join('');
+ document.querySelectorAll('button').forEach((el,i)=>el.setAttribute('aria-pressed',i===mode));
+}
+document.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>draw(i));draw(0);
+</script></html>

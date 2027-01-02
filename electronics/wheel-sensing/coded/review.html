@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roller 300 · One optical reader</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#243342);font:14px/1.4 var(--font-sans,system-ui);font-variant-numeric:tabular-nums}
+section{display:grid;grid-template-columns:43% minmax(0,1fr);gap:20px;align-items:center}
+figure{margin:0;min-width:0}.assembly{background:#acbfc9;position:relative;border-radius:var(--radius,12px);overflow:hidden}
+svg{display:block;width:100%}figcaption,aside,small{font-size:12px;color:var(--muted-foreground,#60717c)}
+figcaption{text-align:center;margin-top:7px}
+.line,.buttons,.readout{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.buttons{margin:0 0 13px}button{background:transparent;border:1px solid var(--border,#b2bec7);font:inherit;font-weight:600;color:inherit;cursor:pointer;padding:7px 9px;border-radius:8px}
+.buttons button{flex:1}button[aria-pressed=true]{background:var(--foreground,#273849);color:var(--background,white);border-color:transparent}
+input[type=range]{width:100%;accent-color:var(--foreground,#274154);cursor:pointer;margin:8px 0 9px}
+#plot{height:99px}#plot text{font-size:12px;fill:currentColor}
+.line output{font-weight:650}.readout>div{flex:1}.readout b{font-size:19px;display:block;font-weight:600}
+#advance{font-size:13px;padding:6px 8px;margin-top:4px}aside{border-top:1px solid var(--border,#ccc);padding-top:9px;margin-top:12px}
+@media(max-width:580px){section{grid-template-columns:1fr;gap:15px}figure{max-width:285px;margin:auto}.readout b{font-size:18px}}
+</style>
+<section>
+<figure><div class="assembly">
+<svg viewBox="0 0 552 552" role="img" aria-label="Inboard view of the actual sliced left wheel at the last crossing. One fixed sensor reads the sectors used to identify position.">
+<image id="rim" x="20" y="20" width="512" height="512" href="wheel-top.png"/>
+<g font-size="18" font-weight="650" fill="#182f39"><text x="16" y="32">UP ↑</text><text x="536" y="532" text-anchor="end">FRONT →</text></g>
+<path id="span" stroke="#11aca8" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M406 132L449 51H523" fill="none" stroke="#10575f" stroke-width="4"/>
+<g fill="#075961" stroke="#fff" stroke-width="3"><circle cx="406" cy="132" r="10"/><rect x="422" y="10" width="119" height="45" rx="12"/></g>
+<text x="481" y="40" fill="white" font-size="22" text-anchor="middle" font-weight="650">Sensor</text>
+<g id="arrow" stroke-linecap="round" stroke="#e5f4f4" stroke-width="8" fill="none"><path d="M231 300A51 51 0 1 1 322 298"/><path d="M343 289L321 302L313 279"/></g>
+</svg></div>
+<figcaption>Left wheel · teal arc shows the sectors read</figcaption></figure>
+<div>
+<div class="buttons"><button id="fwd" aria-pressed="true">Forward</button><button id="rev" aria-pressed="false">Reverse</button></div>
+<label class="line" for="rpm">Simulated speed <output id="speed">30 rpm</output></label>
+<input id="rpm" type="range" min="5" max="60" value="30">
+<div class="line"><span><span id="count"></span> intervals to lock</span><small>Milliseconds</small></div>
+<svg id="plot" viewBox="0 0 348 96" role="img" aria-label="Time spent over each stripe, in milliseconds"></svg>
+<div class="readout"><div><small>Direction hint</small><b id="first"></b></div><div><small>Position lock</small><b id="last"></b></div><div><small>Wheel angle</small><b id="angle"></b></div></div>
+<div class="line"><small>From the first edge</small><button id="advance">Shift start →</button></div>
+</div></section>
+<aside>Steady rotation from the sliced geometry. The decoder waits for a unique match before showing the wheel angle. Shift the starting edge to try a different part of the pattern.</aside>
+<script>
+const edges=[0,4.5,15.5,22.5,29.5,34,38.5,49.5,54,65,72,76.5,87.5,98.5,105.5,110,114.5,125.5,132.5,143.5,150.5,155,166,173,180,187,191.5,202.5,209.5,216.5,221,225.5,236.5,243.5,248,259,270,277,284,288.5,299.5,306.5,317.5,324.5,329,333.5,338,349];
+const el=id=>document.getElementById(id),wrap=x=>(x+48)%48;
+const deg=i=>(edges[wrap(i+1)]-edges[i]+360)%360;
+const windows=[[4,5],[5,5],[4,5],[4,5],[4,5],[4,6],[5,7],[6,8],[7,7],[8,8],[4,5],[5,5],[4,6],[4,7],[4,8],[4,5],[5,5],[6,6],[5,6],[5,5],[5,6],[6,7],[4,5],[5,5],[4,6],[4,5],[5,5],[4,5],[5,6],[4,6],[4,6],[5,7],[6,8],[5,6],[6,6],[4,6],[4,7],[4,8],[5,5],[4,5],[4,5],[5,6],[5,5],[5,6],[6,7],[5,5],[4,5],[4,5],[4,8],[4,7],[8,8],[7,7],[6,6],[5,5],[4,5],[5,8],[4,7],[4,6],[4,5],[4,5],[6,6],[5,6],[5,5],[5,7],[6,6],[5,5],[4,5],[5,6],[4,5],[4,5],[5,5],[4,6],[5,6],[4,8],[4,7],[6,6],[5,6],[6,6],[5,8],[4,7],[4,6],[4,5],[5,5],[4,5],[4,6],[5,5],[5,7],[6,6],[5,5],[5,5],[4,5],[4,5],[4,5],[5,5],[4,5],[4,5]];
+let forward=true,start=7;
+function draw(){
+ const rpm=Number(el('rpm').value),step=forward?-1:1;
+ const [hint,count]=windows[(forward?0:48)+start];
+ const idx=Array.from({length:count},(_,k)=>wrap(start+step*k+(forward?-1:0)));
+ const end=wrap(start+step*count),size=idx.map(deg),arc=size.reduce((a,b)=>a+b);
+ const phi=-Math.atan2(72,65)*180/Math.PI;
+ el('rim').setAttribute('transform','rotate('+(phi-edges[end])+' 276 276)');
+ el('arrow').setAttribute('transform',forward?'':'translate(552 0) scale(-1 1)');
+ const pt=a=>[276+174*Math.cos(a*Math.PI/180),276+174*Math.sin(a*Math.PI/180)].join(' ');
+ el('span').setAttribute('d','M'+pt(phi)+' A174 174 0 0 '+(forward?1:0)+' '+pt(phi-step*arc));
+ el('speed').value=rpm+' rpm';el('fwd').setAttribute('aria-pressed',forward);el('rev').setAttribute('aria-pressed',!forward);
+ const ms=degrees=>Math.round(1000*degrees/(6*rpm));
+ el("count").textContent=count;
+ let graph='',x=2,trace='';
+ size.forEach((a,k)=>{
+   let width=344*a/arc,mid=x+width/2,white=idx[k]%2===0,y=white?45:67;
+   graph+='<rect x="'+x+'" y="4" width="'+width+'" height="23" fill="'+(white?'#f3f5f5':'#2f353b')+'" stroke="#879aa4" stroke-width="1"/>';
+   graph+='<text x="'+mid+'" y="88" text-anchor="middle">'+ms(a)+'</text>';
+   graph+='<path stroke="currentColor" opacity=".25" stroke-dasharray="3 3" d="M'+x+' 28v43"/>';
+   trace+=(k?'V':'M'+x+' ')+y+'H'+(x+width);x+=width;
+ });
+ el('plot').innerHTML=graph+'<path stroke="#18a49f" stroke-linejoin="round" stroke-width="3" fill="none" d="'+trace+'"/>';
+ el('first').textContent=ms(size.slice(0,hint).reduce((a,b)=>a+b))+' ms';el('last').textContent=ms(arc)+' ms';el('angle').textContent=(360-edges[end])%360+'°';
+}
+el('rpm').oninput=draw;
+el('fwd').onclick=()=>{forward=true;draw()};el('rev').onclick=()=>{forward=false;draw()};
+el('advance').onclick=()=>{start=wrap(start+(forward?-1:1));draw()};draw();
+</script></html>

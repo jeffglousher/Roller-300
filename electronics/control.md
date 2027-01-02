@@ -1,5 +1,7 @@
 # Robot Studio • live control design
 
+> **Historical ArduPilot and Pi proposal.** Use [Roller 300 Current](current/README.md) for the original Pixracer running PX4 Rover with ESP-01 observation. The ArduPilot parameters, output function numbers, Pi wiring and proposed commands below do not apply to that bench setup. [Roller 300 Future](future/README.md) retains them as design history. Neither controller has a verified Roller drive path.
+
 **Open integration decision · 30 December 2026.** The following wheel-optional controller concept predates the [Rev G offline guard](power/rev-g/guard.py). That guard requires fresh reports and per-wheel edges for sustained motion. The [R09 factory build omits both inputs](stack-audit/README.md#motion-and-control). Reconcile them before motion release. No live controller has been changed.
 
 **[R09 hub](hub-r09/README.md) ·** Optional single-channel wheel pulses indicate speed magnitude only. Missing, stale or implausible readings are unknown. Never infer direction or a safe stop from commands, optical flow or missing pulses. No control dependency on the readers.

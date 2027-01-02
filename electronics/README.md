@@ -1,14 +1,27 @@
 # Roller 300 electronics
 
-**[K19 integration review · 30 December 2026](stack-audit/README.md)** · [Native fit study](stack-audit/K19-fit.limo) · [Current purchasing assumptions](cost-review/pcbway/README.md). Use R09 and E04 G for design work. The inventory, earlier harness sheets and costing records include older revisions. The rear battery and its C1 plug reservation intersect K19. No fabrication or powered operation is released.
+**2 January 2027 · Start with [Roller 300 Current](current/README.md).** Build one small two-wheel robot with what is already at home. Target zero new purchases. Use the original Pixracer and its working ESP-01 link to Robot Studio first. The link supports observation and limited inspection. Driving still needs development and testing.
 
-**R09 is the active design.** The board supplier delivers two fully soldered carriers, including every fitted connector and USB shield tab. At home, 3D print the housing and mounts, install the Pi and Pixracer and plug in the cameras and harnesses. No soldering or crimping at home. Use one carrier design and common housing for the original Pixracer in unit A and the mRo Pixracer Pro M10064C in unit B. Verify each controller's mounts separately. Keep drive power, protection and the replaceable vehicle adapter on the vehicle side.
+**[Roller 300 Future](future/README.md) is parked.** Revisit the reusable Pi carrier, separate power PCB, dock and sensor package after learning from Current. Keep the designs available without committing to either board or a battery.
+
+[Stock record](inventory.csv) · [Unpowered twin drive](../design/roller-k39/README.md) · [Controller design history](control.md)
+
+The stock record covers several generations. Quantities matching the original vehicle BOM include placeholders. The Current checklist governs the first prototype. The bench work in `pixracer-usb/` is maintained separately in the local checkout. Neither phase has a powered drive or fabrication release.
+
+<details>
+<summary>Historical R09 assembly and fit assumptions</summary>
+
+The following is a previous build plan. Use the phase pages above for decisions. R10 supersedes the R09 wheel input population. The live PX4 observation work supersedes the earlier simulation-only status.
+
+**[K19 integration review · 30 December 2026](stack-audit/README.md)** · [Native fit study](stack-audit/K19-fit.limo) · [Historical purchasing assumptions](cost-review/pcbway/README.md). The inventory, earlier harness sheets and costing records include older revisions. The rear battery and its C1 plug reservation intersect K19. No fabrication or powered operation is released.
+
+**R09 assembly assumptions.** The board supplier delivers two fully soldered carriers, including every fitted connector and USB shield tab. At home, 3D print the housing and mounts, install the Pi and Pixracer and plug in the cameras and harnesses. No soldering or crimping at home. Use one carrier design and common housing for the original Pixracer in unit A and the mRo Pixracer Pro M10064C in unit B. Verify each controller's mounts separately. Keep drive power, protection and the replaceable vehicle adapter on the vehicle side.
 
 [Home assembly](hub-r09/assembly.md) · [PCB assembly](hub-r09/factory.md) · [Carrier and cost review](hub-r09/README.md) · [Assembly views](hub-r09/review.html) · [Two-unit parts](hub-r09/components.csv) · [Controller differences](hub-r06/package/controllers.md) · [KiCad board](hub-r09/Hub.kicad_pcb) · [Connections](hub-r09/interfaces.csv) · [Inventory](inventory.csv) · [Control contract](control.md)
 
 **I2 interaction draft** · [Four-mic voice bearing and 2.8-inch touch display](interaction-02/README.md) · [Options](interaction-02/options.html) · [KiCad schematic](interaction-02/Interaction2.pdf) · [Checks](interaction-02/checks.json). The USB array shares a proposed powered hub with thermal. The display reuses the spare B supply and I²C branch. Hub power, assembly fit and routing remain open. [I1](interaction/README.md) is superseded for planning. The R09 and E04 layouts are unchanged.
 
-## First build
+## Previous integrated build
 
 **[E04 Rev G USB-C power board](power/rev-g/README.md)** is the current power draft. [Routed board](power/rev-g/Power.kicad_pcb) · [Schematic](power/rev-g/Power.pdf) · [Rear dock target](docking/side/README.md). One proposed A110B USB-C output supplies the board. It supplies PI PWR, FC POWER and two independently protected wheels. The Pi powers its USB host, CSI and the carrier. Keep the [Rev D and K12 study](power/usb-pd/README.md) for history.
 
@@ -17,7 +30,7 @@ Keep the [Rev C battery input](power/board/README.md), [power architecture](hub-
 | Function | Selected hardware and responsibility |
 |---|---|
 | Drive | One Pixracer on isolators per unit. It owns custom control, mixing, arming, command expiry and neutral. Retain separate protected actuator power and physical drive cutoff. |
-| Operator | Robot Studio on Windows over Wi-Fi to the Pi Zero 2 W. The Pi translates fresh intent and returns telemetry over one straight J4 to TELEM2 lead. Robot Studio currently simulates the robot. Its physical link still needs implementation and fault testing. |
+| Operator | The proposed Pi path uses Robot Studio on Windows over Wi-Fi to the Pi Zero 2 W. The Pi would translate fresh intent and return telemetry over one straight J4 to TELEM2 lead. This path still needs implementation and fault testing. |
 | Forward sensing | Owned TOPDON TC002C Duo directly in J7 with a short OTG jumper from the Pi data port to J8. One Adafruit 6574 VL53L7CX on J2 below it. Two side-emitting white lamps at the front edge. Verify the routed USB pair on the chosen stack before fabrication. |
 | Ground tracking | Camera Module 3 Standard on CSI facing down. Four white floor LEDs on one normally off circuit. Estimate travel only after testing exposure, camera timing and pitch compensation. |
 | Local sensing | HDC2080 for enclosure temperature and humidity. INA219 for the depth supply. Use Pixracer motion data. |
@@ -33,3 +46,5 @@ Use the [native harness model](hub-r09/harness/Harness.limo) for the updated dep
 The [seated assembly](hub-r09/installed/Dock.limo) uses the original R07 dock frame. The complete gauge with camera rise measures 102.35 × 94 × 82.2 mm. On [M5](hub-r09/fit.json) translate the hub 33 mm aft. Four shallow recesses give the servo heads 2 mm nominal clearance. The vehicle holes are X −29 and 21, Y ±38. The camera rails use their own four M2.5 holes. Keep the forward half of the floor view for tracking. Refer to the [R09 pin map](hub-r09/pins.csv) and [lighting requirements](hub-r09/README.md#lighting).
 
 **Hold fabrication.** Verify the TOPDON USB shoulder, offset lens, Pi capture and real cable routing. The nominal wheel margin is 1.53 mm. Check loaded clearance before freezing the cover. The single-sided assembly uses four copper layers and routes USB, both PWM banks and optional wheel inputs. Keep J5, J6, R18 and R19 unfitted. Verify the USB stack, current limit, reverse LED apertures and assembly process before release. The earlier two-color M4 optical wheel and coupon studies are historical. Recheck the track against the K3 wheel before selecting a reader.
+
+</details>

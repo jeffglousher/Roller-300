@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Roller 300 · Recessed wheel encoder</title>
+<style>
+body{margin:0;font:14px/1.38 var(--font-sans,system-ui);color:var(--foreground,#243344)}*{box-sizing:border-box}
+main{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}figure{margin:0}figcaption{font-size:12px;color:var(--muted-foreground,#687176);margin-top:7px}h3{font-weight:600;font-size:15px;letter-spacing:-.02em;margin:0 0 9px}.panel{position:relative;width:100%;aspect-ratio:1.12;border-radius:var(--radius,9px);overflow:hidden;background:#292c32}.panel img{position:absolute;max-width:none;display:block}.native{width:264%;left:-105.4%;top:-49%}.panel img.slice{width:86%;left:7%;top:2%;background:#9cabb4;border-radius:50%;display:none}.slicing .panel{background:#9cabb4}.slicing .panel img.native{display:none}.slicing .panel img.slice{display:block}
+svg{display:block;width:100%;border-radius:var(--radius,9px);background:#e7eef0}svg text{fill:#244151;font-size:13px;font-weight:500}svg .white{fill:white}svg .number{font-weight:680;font-size:14px}
+button{font:inherit;font-size:12px;color:var(--foreground,#243344);background:var(--background,#fff);border:1px solid var(--border,#8396a2);border-radius:6px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+.row{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-top:6px}.row figcaption{margin:0}
+@media(max-width:565px){main{grid-template-columns:1fr}figure{max-width:365px;width:100%;margin:auto}}
+</style>
+<main><figure id="pic"><h3>Inside face of the K23 wheel</h3><div class="panel">
+<img class="native" src="wheel/inboard.png" alt="Limo CAD view of a 24-mark ring across the spokes inside the four mounting holes">
+<img class="slice" src="wheel-top.png" alt="Bambu Studio view of the complete two-colour wheel"></div><div class="row"><figcaption id="which">Limo CAD · 24 white marks</figcaption><button type="button" id="toggle">Show slice</button></div></figure>
+<figure><h3>Section between spokes</h3><svg viewBox="0 0 350 312.5" role="img" aria-label="The optical reader points parallel to the axle and sits inside the rim opening, with a 13.4 mm gap to a flat ring 19.1 mm behind the lip.">
+<text x="14" y="20">← Chassis</text><text x="336" y="20" text-anchor="end">Outside →</text>
+<path d="M70 31L80.5 41.5H309.25V77.5H70Z" fill="#344b5b"/>
+<path d="M82.4 40V26.5H308.1V40Z" fill="#21333d"/>
+<text class="white" x="190" y="63" text-anchor="middle">Rim</text>
+<path d="M70 80V164 M213.25 103V188" stroke="#788b99" stroke-dasharray="3 3"/>
+<path d="M70 109H213.25 M70 104V114 M213.25 104V114" fill="none" stroke="#425b6c"/>
+<text x="141.6" y="99" class="number" text-anchor="middle">19.1 mm</text>
+<path d="M213.25 190H223.75L249.25 215.5H309.25V224.5H249.25L223.75 250H213.25Z" fill="#334f60"/>
+<rect x="213.25" y="190" width="6" height="60" fill="#fffefa" stroke="#233b4c" stroke-width="1"/>
+<path d="M216 193L245 147H327" fill="none" stroke="#3e6273"/>
+<text x="284" y="140" text-anchor="middle">Flat track</text>
+<path d="M112.75 217L213.25 206V234L112.75 223Z" fill="#f5ae52" opacity=".33"/>
+<path d="M112.75 220H212" stroke="#b95f12" stroke-width="2.2" stroke-dasharray="6 4"/><path d="M205 215L213 220L205 225Z" fill="#b95f12"/>
+<rect x="16" y="197" width="86" height="46" rx="4" fill="#126b62"/><rect x="101" y="207" width="11.75" height="26" rx="1.5" fill="#16362f"/>
+<text class="white" x="59" y="225" text-anchor="middle">Reader</text>
+<path d="M112.75 238V265 M213.25 252V265 M112.75 259H213.25" fill="none" stroke="#425b6c"/>
+<text x="163" y="279" text-anchor="middle" class="number">13.4 mm gap</text>
+<text x="162" y="189" text-anchor="middle" style="font-size:12px">Along axle →</text>
+<path d="M286 225V248" stroke="#425b6c"/>
+<text x="286" y="263" text-anchor="middle">Printed rib</text>
+</svg><figcaption>The white face is 8 mm wide. The reader is schematic.</figcaption></figure></main>
+<script>const btn=document.getElementById('toggle');btn.onclick=()=>{const cut=document.getElementById('pic').classList.toggle('slicing');btn.textContent=cut?'Show CAD':'Show slice';document.getElementById('which').textContent=cut?'Bambu Studio · 4 changes':'Limo CAD · 24 white marks'};</script></html>
